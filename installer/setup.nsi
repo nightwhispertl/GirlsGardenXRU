@@ -54,6 +54,8 @@ VIAddVersionKey "LegalCopyright" "Фанатский перевод Nightwhisper
 !define MUI_HEADERIMAGE_BITMAP "header.bmp"
 !define MUI_HEADERIMAGE_UNBITMAP "header.bmp"
 !define MUI_ABORTWARNING
+!define MUI_BGCOLOR "F7E8F4"
+!define MUI_TEXTCOLOR "2A1E3C"
 !define MUI_ABORTWARNING_TEXT "Прервать установку?"
 
 Var Edition        ; erolabs | steam
