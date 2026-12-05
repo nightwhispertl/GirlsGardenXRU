@@ -54,8 +54,6 @@ VIAddVersionKey "LegalCopyright" "Фанатский перевод Nightwhisper
 !define MUI_HEADERIMAGE_BITMAP "header.bmp"
 !define MUI_HEADERIMAGE_UNBITMAP "header.bmp"
 !define MUI_ABORTWARNING
-!define MUI_BGCOLOR "F7E8F4"
-!define MUI_TEXTCOLOR "2A1E3C"
 !define MUI_ABORTWARNING_TEXT "Прервать установку?"
 
 Var Edition        ; erolabs | steam
@@ -69,6 +67,7 @@ Var Underage
 ; ---------------------------------------------------------------- pages
 !define MUI_WELCOMEPAGE_TITLE "Muv-Luv Girls Garden X$\r$\nрусская версия"
 !define MUI_WELCOMEPAGE_TEXT "Установщик поставит лаунчер русской версии игры.$\r$\n$\r$\nЛаунчер сам установит русификатор и будет обновлять его, а для версии Ero Labs — ещё и саму игру.$\r$\n$\r$\nПеревод: NightwhisperTL$\r$\n$\r$\nНажмите «Далее», чтобы продолжить."
+!define MUI_PAGE_CUSTOMFUNCTION_SHOW WelcomeShow
 !insertmacro MUI_PAGE_WELCOME
 Page custom EditionPage EditionLeave
 Page custom AgePage AgeLeave
@@ -89,12 +88,30 @@ Page custom BoostyPage
 !define MUI_FINISHPAGE_SHOWREADME_FUNCTION DesktopShortcut
 !define MUI_FINISHPAGE_LINK "Наш Telegram: t.me/NightwhisperTL"
 !define MUI_FINISHPAGE_LINK_LOCATION "${TELEGRAM}"
+!define MUI_PAGE_CUSTOMFUNCTION_SHOW FinishShow
 !insertmacro MUI_PAGE_FINISH
 
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
 
 !insertmacro MUI_LANGUAGE "Russian"
+
+; ---------------------------------------------------------------- welcome/finish: grey body, so it differs from the white title bar
+!define PAGEBG "F0F0F0"
+Function WelcomeShow
+  SetCtlColors $mui.WelcomePage "000000" "${PAGEBG}"
+  SetCtlColors $mui.WelcomePage.Title "000000" "${PAGEBG}"
+  SetCtlColors $mui.WelcomePage.Text "000000" "${PAGEBG}"
+FunctionEnd
+
+Function FinishShow
+  SetCtlColors $mui.FinishPage "000000" "${PAGEBG}"
+  SetCtlColors $mui.FinishPage.Title "000000" "${PAGEBG}"
+  SetCtlColors $mui.FinishPage.Text "000000" "${PAGEBG}"
+  SetCtlColors $mui.FinishPage.Run "000000" "${PAGEBG}"
+  SetCtlColors $mui.FinishPage.ShowReadme "000000" "${PAGEBG}"
+  SetCtlColors $mui.FinishPage.Link "000080" "${PAGEBG}"
+FunctionEnd
 
 ; ---------------------------------------------------------------- init
 Function .onInit
