@@ -381,5 +381,82 @@ namespace GGXLauncher
         }
 
         public string GameFolder => GameDir;
+        public static string DefaultGameDir => Path.Combine(Paths.Root, "Game");
+
+        /// <summary>Where the game would live if the user picks this folder.</summary>
+        public static string ResolveTarget(string picked)
+        {
+            picked = Path.GetFullPath(picked).TrimEnd('\\');
+            if (File.Exists(Path.Combine(picked, Config.GameExe))) return picked;
+            if (!Directory.EnumerateFileSystemEntries(picked).Any()) return picked;
+            return Path.Combine(picked, "Game");
+        }
+
+        public static bool SamePath(string a, string b) =>
+            string.Equals(Path.GetFullPath(a).TrimEnd('\\'), Path.GetFullPath(b).TrimEnd('\\'), StringComparison.OrdinalIgnoreCase);
+
+        /// <summary>Change game folder; optionally move the current files there.</summary>
+        public async Task ChangeGameDir(string target, bool move, IProgress<Prog> p, CancellationToken ct)
+        {
+            if (GameRunning) throw new Exception("Закройте игру перед переносом");
+            var src = Path.GetFullPath(GameDir).TrimEnd('\\');
+            target = Path.GetFullPath(target).TrimEnd('\\');
+            if (target.StartsWith(src + "\\", StringComparison.OrdinalIgnoreCase)) throw new Exception("Нельзя перенести игру внутрь её же папки");
+            bool adopting = File.Exists(Path.Combine(target, Config.GameExe));
+            if (move && GameInstalled && !adopting)
+            {
+                Critical = true;
+                try
+                {
+                    await Task.Run(() =>
+                    {
+                        if (Directory.Exists(target) && !Directory.EnumerateFileSystemEntries(target).Any()) Directory.Delete(target);
+                        Directory.CreateDirectory(Path.GetDirectoryName(target));
+                        if (string.Equals(Path.GetPathRoot(src), Path.GetPathRoot(target), StringComparison.OrdinalIgnoreCase))
+                        {
+                            p.Report(new Prog { Title = "Перенос игры…", Fraction = -1 });
+                            Directory.Move(src, target);
+                        }
+                        else
+                        {
+                            var files = Directory.GetFiles(src, "*", SearchOption.AllDirectories);
+                            long total = files.Sum(f => new FileInfo(f).Length), done = 0;
+                            var buf = new byte[1 << 20];
+                            foreach (var f in files)
+                            {
+                                ct.ThrowIfCancellationRequested();
+                                var t = Path.Combine(target, f.Substring(src.Length + 1));
+                                Directory.CreateDirectory(Path.GetDirectoryName(t));
+                                using (var a = File.OpenRead(f)) using (var b = File.Create(t))
+                                {
+                                    int n;
+                                    while ((n = a.Read(buf, 0, buf.Length)) > 0)
+                                    {
+                                        b.Write(buf, 0, n); done += n;
+                                        p.Report(new Prog { Title = "Перенос игры на другой диск…", Fraction = (double)done / total, Detail = $"{Fmt.Size(done)} из {Fmt.Size(total)}" });
+                                    }
+                                }
+                            }
+                            p.Report(new Prog { Title = "Удаление файлов из старой папки…", Fraction = -1 });
+                            FsUtil.DeleteDir(src);
+                        }
+                    }, ct);
+                }
+                finally { Critical = false; }
+            }
+            else if (adopting)
+            {
+                // another existing install: we do not know its build / patch versions
+                St.GameBuild = null; St.CoreVersion = null; St.TranslationVersion = null; St.Save();
+            }
+            else if (!move)
+            {
+                St.GameBuild = null; St.Save();
+            }
+            Cfg.GamePath = target;
+            Config.SaveGamePath(SamePath(target, DefaultGameDir) ? null : target);
+            Log.W($"game dir: {src} -> {target} (move={move}, adopt={adopting})");
+            Evaluate();
+        }
     }
 }

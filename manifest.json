@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.0.4",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.4.exe",
-    "sha256": "34af1a578f8f721461909d62b7fb413510d9f80b7e6996672b1554058b532856",
-    "size": 3003904,
-    "notes": "Тестовое обновление: проверка самообновления лаунчера."
+    "version": "1.0.5",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.5.exe",
+    "sha256": "6d1106509172492fab12a7f222e6d304155b03ad8df517d4dacdcdaee19ed56d",
+    "size": 3016192,
+    "notes": "Настройки: выбор и перенос папки игры. Кнопки «Поддержать» и Telegram."
   },
   "core": {
     "version": "6.0.0-be.793",

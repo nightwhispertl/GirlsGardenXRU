@@ -89,6 +89,16 @@ namespace GGXLauncher
         public string GamePath = Path.Combine(Paths.Root, "Game");
         public bool Debug;
 
+        /// <summary>Write GamePath= into launcher.ini (null removes it → default Game\\).</summary>
+        public static void SaveGamePath(string path)
+        {
+            var lines = File.Exists(Paths.Ini) ? File.ReadAllLines(Paths.Ini).ToList() : new List<string> { "# Настройки лаунчера" };
+            lines.RemoveAll(l => l.TrimStart().StartsWith("GamePath", StringComparison.OrdinalIgnoreCase) && l.Contains("="));
+            if (path != null) lines.Add("GamePath=" + path);
+            Directory.CreateDirectory(Paths.Data);
+            File.WriteAllLines(Paths.Ini, lines, new UTF8Encoding(false));
+        }
+
         public static Config Load()
         {
             var c = new Config();

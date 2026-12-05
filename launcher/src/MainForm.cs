@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Diagnostics;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -214,6 +215,7 @@ namespace GGXLauncher
         void BuildMenu()
         {
             menu = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false, Font = new Font(fam, 10f * scale, fam.IsStyleAvailable(FontStyle.Regular) ? FontStyle.Regular : FontStyle.Bold) };
+            var settings = new ToolStripMenuItem("Настройки…", null, async (s, e) => await Settings());
             var openDir = new ToolStripMenuItem("Открыть папку игры", null, (s, e) => { try { Process.Start("explorer.exe", "\"" + up.GameFolder + "\""); } catch { } });
             var toggle = new ToolStripMenuItem("Русификатор включён") { CheckOnClick = false };
             toggle.Click += (s, e) => { if (busy || up.GameRunning) return; up.TranslationEnabled = !up.TranslationEnabled; ShowIdle(); };
@@ -225,12 +227,12 @@ namespace GGXLauncher
             });
             var check = new ToolStripMenuItem("Проверить обновления", null, async (s, e) => { if (!busy) await Refresh(true); });
             var log = new ToolStripMenuItem("Открыть журнал лаунчера", null, (s, e) => { try { Process.Start("notepad.exe", "\"" + Paths.LogFile + "\""); } catch { } });
-            menu.Items.AddRange(new ToolStripItem[] { openDir, toggle, reinstall, check, new ToolStripSeparator(), log });
+            menu.Items.AddRange(new ToolStripItem[] { settings, new ToolStripSeparator(), openDir, toggle, reinstall, check, new ToolStripSeparator(), log });
             menu.Opening += (s, e) =>
             {
                 toggle.Text = up.TranslationEnabled ? "✓  Русификатор включён" : "✗  Русификатор выключен"; toggle.Enabled = up.GameInstalled && !busy;
                 reinstall.Enabled = up.GameInstalled && !busy; check.Enabled = !busy;
-                openDir.Enabled = Directory.Exists(up.GameFolder);
+                openDir.Enabled = Directory.Exists(up.GameFolder); settings.Enabled = !busy;
             };
         }
 
@@ -293,6 +295,8 @@ namespace GGXLauncher
             DrawWinBtn(g, "close", new RectangleF(W - 46, 10, 36, 30), "✕");
             DrawWinBtn(g, "min", new RectangleF(W - 86, 10, 36, 30), "—");
             DrawWinBtn(g, "menu", new RectangleF(W - 126, 10, 36, 30), "☰");
+            DrawLinkBtn(g, "tg", new RectangleF(W - 250, 10, 114, 30), "Telegram", Color.FromArgb(42, 171, 238), plane: true);
+            DrawLinkBtn(g, "boosty", new RectangleF(W - 404, 10, 146, 30), "Поддержать", Color.FromArgb(241, 95, 44), plane: false);
 
             // status
             using (var f = F(20, FontStyle.Bold)) DrawShadowText(g, Ellipsize(g, title, f, 820), f, Brushes.White, 44, 598);
@@ -349,18 +353,21 @@ namespace GGXLauncher
         }
 
         // ------------------------------------------------------------- modal dialog
-        class Dlg { public string Title, Text, Yes, No; public TaskCompletionSource<bool> Tcs = new TaskCompletionSource<bool>(); }
+        class Dlg { public string Title, Text, Yes, Alt, No; public TaskCompletionSource<int> Tcs = new TaskCompletionSource<int>(); }
         Dlg dlg;
 
-        Task<bool> Ask(string title, string text, string yes, string no)
+        async Task<bool> Ask(string title, string text, string yes, string no) => await Ask3(title, text, yes, null, no) == 1;
+
+        /// <summary>Returns 1 = yes, 2 = alt, 0 = no/cancel.</summary>
+        Task<int> Ask3(string title, string text, string yes, string alt, string no)
         {
-            dlg?.Tcs.TrySetResult(false);
-            dlg = new Dlg { Title = title, Text = text, Yes = yes, No = no };
+            dlg?.Tcs.TrySetResult(0);
+            dlg = new Dlg { Title = title, Text = text, Yes = yes, Alt = alt, No = no };
             hover = null; Invalidate();
             return dlg.Tcs.Task;
         }
 
-        void Answer(bool v) { var d = dlg; dlg = null; Invalidate(); d?.Tcs.TrySetResult(v); }
+        void Answer(int v) { var d = dlg; dlg = null; Invalidate(); d?.Tcs.TrySetResult(v); }
 
         void DrawDialog(Graphics g)
         {
@@ -376,12 +383,97 @@ namespace GGXLauncher
             using (var f = F(18)) using (var br = new SolidBrush(Color.FromArgb(230, 235, 230, 255)))
                 Center(g, dlg.Text, f, br, new RectangleF(box.X + 20, box.Y + 84, box.Width - 40, ts.Height + 6));
             float by = box.Bottom - 34 - 62;
-            var yes = new RectangleF(box.X + 48, by, 250, 62);
-            var no = new RectangleF(box.X + 318, by, 234, 62);
+            RectangleF yes, no, alt = RectangleF.Empty;
+            if (dlg.Alt == null) { yes = new RectangleF(box.X + 48, by, 250, 62); no = new RectangleF(box.X + 318, by, 234, 62); }
+            else { yes = new RectangleF(box.X + 30, by, 180, 62); alt = new RectangleF(box.X + 218, by, 180, 62); no = new RectangleF(box.X + 406, by, 164, 62); }
             hit.Clear(); hit["dlg_yes"] = yes; hit["dlg_no"] = no; hit["close"] = new RectangleF(W - 46, 10, 36, 30);
             using (var p = Skew(yes, 14)) using (var b = new LinearGradientBrush(yes, hover == "dlg_yes" ? Light(Pink, .15f) : Pink, hover == "dlg_yes" ? Light(Blue, .15f) : Blue, 0f)) g.FillPath(b, p);
             using (var p = Skew(no, 14)) using (var b = new SolidBrush(hover == "dlg_no" ? Color.FromArgb(110, 100, 140) : Color.FromArgb(80, 74, 105))) g.FillPath(b, p);
-            using (var f = F(20, FontStyle.Bold)) { Center(g, dlg.Yes, f, Brushes.White, yes); Center(g, dlg.No, f, Brushes.White, no); }
+            if (dlg.Alt != null)
+            {
+                hit["dlg_alt"] = alt;
+                using (var p = Skew(alt, 14)) using (var b = new SolidBrush(hover == "dlg_alt" ? Color.FromArgb(130, 118, 170) : Color.FromArgb(100, 90, 135))) g.FillPath(b, p);
+            }
+            using (var f = F(dlg.Alt == null ? 20 : 18, FontStyle.Bold))
+            {
+                Center(g, dlg.Yes, f, Brushes.White, yes); Center(g, dlg.No, f, Brushes.White, no);
+                if (dlg.Alt != null) Center(g, dlg.Alt, f, Brushes.White, alt);
+            }
+        }
+
+        void DrawLinkBtn(Graphics g, string id, RectangleF r, string text, Color accent, bool plane)
+        {
+            hit[id] = r;
+            bool h = hover == id;
+            using (var b = new SolidBrush(h ? accent : Color.FromArgb(150, 255, 255, 255))) FillRound(g, b, r, 15);
+            var ic = new RectangleF(r.X + 8, r.Y + 5, 20, 20);
+            var fg = h ? Color.White : accent;
+            if (plane)
+            {
+                // generic paper plane
+                using (var b = new SolidBrush(fg))
+                    g.FillPolygon(b, new[] { new PointF(ic.X + 1, ic.Y + 9), new PointF(ic.Right - 1, ic.Y + 2), new PointF(ic.X + 14, ic.Bottom - 2), new PointF(ic.X + 8, ic.Y + 12) });
+                using (var pen = new Pen(h ? accent : Color.White, 1.4f)) g.DrawLine(pen, ic.X + 8, ic.Y + 12, ic.Right - 2, ic.Y + 3);
+            }
+            else
+            {
+                // heart
+                using (var path = new GraphicsPath())
+                {
+                    float x = ic.X + 1, y = ic.Y + 2, w = 18;
+                    path.AddArc(x, y, w / 2, w / 2, 135, 225);
+                    path.AddArc(x + w / 2, y, w / 2, w / 2, 180, 225);
+                    path.AddLine(x + w - 1.3f, y + w * 0.42f, x + w / 2, y + w * 0.95f);
+                    path.CloseFigure();
+                    using (var b = new SolidBrush(fg)) g.FillPath(b, path);
+                }
+            }
+            using (var f = F(14, FontStyle.Bold)) using (var b = new SolidBrush(h ? Color.White : Ink))
+            using (var sf = new StringFormat { LineAlignment = StringAlignment.Center })
+                g.DrawString(text, f, b, new RectangleF(r.X + 32, r.Y, r.Width - 36, r.Height), sf);
+        }
+
+        static void OpenUrl(string url) { try { Process.Start(new ProcessStartInfo(url) { UseShellExecute = true }); } catch (Exception e) { Log.W("url: " + e.Message); } }
+
+        // ------------------------------------------------------------- settings
+        async Task Settings()
+        {
+            if (busy) return;
+            var cur = up.GameFolder;
+            var where = up.GameInstalled ? cur : cur + "\n(игра здесь пока не установлена)";
+            if (!await Ask("Настройки", "Папка игры:\n" + where, "Изменить папку", "Закрыть")) return;
+
+            var picked = FolderPicker.Pick(this, "Выберите папку для игры", Directory.Exists(cur) ? Path.GetDirectoryName(cur.TrimEnd('\\')) : Paths.Root);
+            if (picked == null) return;
+            string target;
+            try { target = Updater.ResolveTarget(picked); }
+            catch (Exception e) { title = "Не удалось открыть папку: " + e.Message; Invalidate(); return; }
+            if (Updater.SamePath(target, cur)) { title = "Игра уже находится в этой папке"; Invalidate(); return; }
+
+            bool adopting = File.Exists(Path.Combine(target, Config.GameExe));
+            bool move = false;
+            if (adopting)
+            {
+                if (!await Ask("Папка игры", "В выбранной папке уже есть игра:\n" + target + "\n\nИспользовать её? Лаунчер проверит версию и перевод.", "Использовать", "Отмена")) return;
+            }
+            else if (up.GameInstalled)
+            {
+                var r = await Ask3("Перенос игры", "Новая папка игры:\n" + target + "\n\nПеренести туда уже установленную игру?\nИначе игру нужно будет скачать заново.",
+                    "Перенести", "Не переносить", "Отмена");
+                if (r == 0) return;
+                move = r == 1;
+                if (move)
+                {
+                    long need = 0;
+                    try { need = new DirectoryInfo(cur).EnumerateFiles("*", SearchOption.AllDirectories).Sum(f => f.Length); } catch { }
+                    if (!string.Equals(Path.GetPathRoot(cur), Path.GetPathRoot(target), StringComparison.OrdinalIgnoreCase) && FsUtil.FreeSpace(target) < need + (200L << 20))
+                    { title = $"Недостаточно места: нужно {Fmt.Size(need)}"; Invalidate(); return; }
+                }
+            }
+            SetBusy(true, "Смена папки игры…");
+            try { await up.ChangeGameDir(target, move, new Progress<Prog>(OnProg), cts.Token); ShowIdle(); title = "Папка игры: " + target; }
+            catch (Exception e) { Log.W("move: " + e); ShowIdle(); title = "Ошибка: " + e.Message; }
+            Invalidate();
         }
 
         void DrawWinBtn(Graphics g, string id, RectangleF r, string glyph)
@@ -488,8 +580,11 @@ namespace GGXLauncher
                 case "min": WindowState = FormWindowState.Minimized; break;
                 case "menu": menu.Show(this, new Point((int)((W - 126) * scale), (int)(44 * scale))); break;
                 case "main": await DoMain(); break;
-                case "dlg_yes": Answer(true); break;
-                case "dlg_no": Answer(false); break;
+                case "dlg_yes": Answer(1); break;
+                case "dlg_alt": Answer(2); break;
+                case "dlg_no": Answer(0); break;
+                case "boosty": OpenUrl("https://boosty.to/nightwhispertl/donate"); break;
+                case "tg": OpenUrl("https://t.me/NightwhisperTL"); break;
             }
         }
 
