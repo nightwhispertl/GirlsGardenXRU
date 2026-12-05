@@ -19,12 +19,13 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.05.2",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.2.zip",
-    "sha256": "3d51772fe8d450cf383ae51e01869ccb64437812574cf9d966a031a1cf59aa4e",
-    "size": 37213102,
+    "version": "2026.12.05.4",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.4.zip",
+    "sha256": "01fbf7934bad3d397658a1baec234c995614ec8bd477a4a212fdf2511ca72450",
+    "size": 37213423,
     "changes": [
-      "Исправлены непереведённые короткие реплики и имена"
+      "Исправлены непереведённые имена и названия команд",
+      "Исправлены непереведённые короткие реплики"
     ]
   },
   "news": "",
