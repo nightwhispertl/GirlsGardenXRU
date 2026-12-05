@@ -204,6 +204,7 @@ static class ScenarioScenePatches
                     if (!ReferenceEquals(fb, rawTexts[i]))
                         ru = fb;
                 }
+                if (string.IsNullOrEmpty(ru)) ru = store.TranslateShort(rawTexts[i]);
                 if (string.IsNullOrEmpty(ru))
                 {
                     var t = rawTexts[i];

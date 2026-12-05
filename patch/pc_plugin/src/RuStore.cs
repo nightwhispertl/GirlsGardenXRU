@@ -126,6 +126,22 @@ public sealed class RuStore
                         exact[Normalize(p.Name)] = val;
                     }
 
+            // short interjections ("W-what!?") -> votes per loose key
+            var shortVotes = new Dictionary<string, Dictionary<string, int>>(StringComparer.Ordinal);
+            void addShort(string en, string ru)
+            {
+                if (string.IsNullOrEmpty(en) || string.IsNullOrEmpty(ru)) return;
+                var k = ShortKey(en);
+                if (k == null) return;
+                if (!shortVotes.TryGetValue(k, out var m)) shortVotes[k] = m = new Dictionary<string, int>(StringComparer.Ordinal);
+                m[ru] = m.TryGetValue(ru, out var c) ? c + 1 : 1;
+            }
+            foreach (var e in storyList) addShort(e.En, e.Ru);
+            if (root.TryGetProperty("exactLines", out var exObj2))
+                foreach (var p in exObj2.EnumerateObject())
+                    if (p.Value.ValueKind == JsonValueKind.String && LatinRe.IsMatch(p.Name) && !CjkRe.IsMatch(p.Name))
+                        addShort(p.Name, p.Value.GetString());
+
             var names = ReadDict(root, "names");
             var master = ReadDict(root, "master");
             var ui = ReadDict(root, "ui");
@@ -140,6 +156,7 @@ public sealed class RuStore
                 ExactToIdx = exactIdx;
                 RuToIdx = ruIdx;
                 Names = names;
+                ShortVotes = shortVotes;
                 Master = master;
                 Ui = ui;
                 UiFormatRules = uiFormats;
@@ -361,6 +378,109 @@ public sealed class RuStore
         return inter == 0 ? 0.0 : wInter / wUnion;
     }
 
+    // ---------------- short interjections ----------------
+    Dictionary<string, Dictionary<string, int>> ShortVotes = new(StringComparer.Ordinal);
+    static readonly Regex LatinRe = new("[A-Za-z]", RegexOptions.Compiled);
+    static readonly Regex CjkRe = new(@"[\u3040-\u30ff\u4e00-\u9fff]", RegexOptions.Compiled);
+    static readonly Regex TagRe = new("<[^>]+>", RegexOptions.Compiled);
+    static readonly Regex ContrRe = new(@"'(s|re|m|ll|ve|d)\b", RegexOptions.Compiled);
+    static readonly Regex StutterRe = new(@"\b([a-z]{1,3})-(?=[a-z])", RegexOptions.Compiled);
+    static readonly Regex NonAlnumRe = new("[^a-z0-9 ]+", RegexOptions.Compiled);
+    static readonly Regex RepeatRe = new(@"([a-z])\1{2,}", RegexOptions.Compiled);
+    static readonly Regex SpacesRe = new(@"\s+", RegexOptions.Compiled);
+    static readonly Regex EnStutterRe = new(@"\b([A-Za-z]{1,3})-\1", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    static readonly Regex RuStutterRe = new(@"(^|[\s.\u2026\u2014""«])([А-ЯЁа-яё]{1,2})-\2", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    static readonly Regex LeadDotsRe = new(@"^\s*(\.\.\.|\u2026)", RegexOptions.Compiled);
+
+    /// <summary>Loose key: "W-what!?" == "Wh-what?!" == "What!?"; null for lines longer than 4 words.</summary>
+    internal static string ShortKey(string s)
+    {
+        if (string.IsNullOrEmpty(s)) return null;
+        var t = s.ToLowerInvariant();
+        t = TagRe.Replace(t, " ");
+        t = t.Replace('\u2018', '\'').Replace('\u2019', '\'').Replace('`', '\'');
+        t = ContrRe.Replace(t, " $1").Replace("n't", " not");
+        t = RemoveStutters(t);
+        t = NonAlnumRe.Replace(t, " ");
+        t = RepeatRe.Replace(t, "$1$1");
+        t = SpacesRe.Replace(t, " ").Trim();
+        if (t.Length == 0) return null;
+        return t.Split(' ').Length <= 4 ? t : null;
+    }
+
+    static string RemoveStutters(string t)
+    {
+        var sb = new System.Text.StringBuilder(t.Length);
+        int last = 0;
+        foreach (Match m in StutterRe.Matches(t))
+        {
+            var rest = t.Substring(m.Index + m.Length);
+            sb.Append(t, last, m.Index - last);
+            if (!rest.StartsWith(m.Groups[1].Value, StringComparison.Ordinal)) sb.Append(m.Value);
+            last = m.Index + m.Length;
+        }
+        sb.Append(t, last, t.Length - last);
+        return sb.ToString();
+    }
+
+    static string EndClass(string s)
+    {
+        s = s.TrimEnd(' ', '"', '»', '”', '\'', '\n');
+        var tail = s.Length > 4 ? s.Substring(s.Length - 4) : s;
+        bool q = tail.IndexOf('?') >= 0, e = tail.IndexOf('!') >= 0;
+        if (q && e) return "?!";
+        if (q) return "?";
+        if (e) return "!";
+        if (s.EndsWith("...") || s.EndsWith("\u2026")) return "...";
+        if (s.EndsWith("\u2014") || s.EndsWith("\u2013") || s.EndsWith("-")) return "—";
+        return ".";
+    }
+
+    /// <summary>Last resort for short interjections the aligner refuses to guess ("W-what!?", "Hyah?!").</summary>
+    public string TranslateShort(string raw)
+    {
+        var k = ShortKey(Normalize(raw));
+        if (k == null || !ShortVotes.TryGetValue(k, out var m)) return null;
+        var ec = EndClass(raw);
+        bool st = EnStutterRe.IsMatch(raw), lead = LeadDotsRe.IsMatch(raw);
+        string best = null; int bs = -1;
+        foreach (var kv in m)
+        {
+            var ru = kv.Key;
+            int sc = kv.Value + (EndClass(ru) == ec ? 3 : 0) + (RuStutterRe.IsMatch(ru) == st ? 2 : 0)
+                     + (LeadDotsRe.IsMatch(ru) == lead ? 2 : 0) + (ru.Length <= raw.Length * 2 + 6 ? 1 : 0);
+            if (sc > bs) { bs = sc; best = ru; }
+        }
+        return best;
+    }
+
+    // ---------------- loose names (official EN differs from the fan EN the pack was built from) ----------------
+    static readonly (Regex re, string rep)[] NameSynonyms =
+    {
+        (new Regex(@"\bScalar\b", RegexOptions.Compiled), "Scala"),
+        (new Regex(@"\bSchool Building\b", RegexOptions.Compiled), "Campus"),
+        (new Regex(@"\bBuilding\b", RegexOptions.Compiled), "Campus"),
+        (new Regex(@"\bGirl\b", RegexOptions.Compiled), "Student"),
+    };
+    static readonly Regex TrailingNumRe = new(@"^(.*\S)\s+(\d+|[A-Z])$", RegexOptions.Compiled);
+
+    string TranslateNameLoose(string n)
+    {
+        string tryOne(string x)
+        {
+            if (Names.TryGetValue(x, out var h)) return h;
+            var mm = TrailingNumRe.Match(x);
+            if (mm.Success && Names.TryGetValue(mm.Groups[1].Value, out var b)) return b + " " + mm.Groups[2].Value;
+            return null;
+        }
+        var v = n;
+        foreach (var (re, rep) in NameSynonyms) v = re.Replace(v, rep);
+        if (v != n) { var r = tryOne(v); if (r != null) return r; }
+        var m = TrailingNumRe.Match(n);
+        if (m.Success && Names.TryGetValue(m.Groups[1].Value, out var bb)) return bb + " " + m.Groups[2].Value;
+        return null;
+    }
+
     static readonly Regex MultiSpeakerSplitRe = new(@"\s*(?:,\s*&\s*|&\s*|,\s*)\s*", RegexOptions.Compiled);
 
     public string TranslateName(string s)
@@ -385,6 +505,8 @@ public sealed class RuStore
             var who = norm.Substring(0, norm.Length - 8).Trim();
             if (Names.TryGetValue(who, out var wRu)) return $"Голос: {wRu}";
         }
+        var loose = TranslateNameLoose(norm);
+        if (loose != null) return loose;
         if (norm.IndexOf('&') >= 0 || norm.IndexOf(',') >= 0)
         {
             var parts = MultiSpeakerSplitRe.Split(norm);

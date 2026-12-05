@@ -71,6 +71,36 @@ export function normalize(s: string): string {
         .trim();
 }
 
+/** Loose key for short interjections: "W-what!?" == "Wh-what?!" == "What!?" */
+export function shortKey(s: string): string | null {
+    if (!s) return null;
+    let t = s.toLowerCase()
+        .replace(/<[^>]+>/g, " ")
+        .replace(/[‘’ʼ`]/g, "'")
+        .replace(/'(s|re|m|ll|ve|d)\b/g, " $1")
+        .replace(/n't\b/g, " not");
+    // stutters: "w-what", "wh-wh-what", "t-that"
+    t = t.replace(/\b([a-z]{1,3})-(?=[a-z])/g, (whole, p, off, str) => {
+        const rest = str.substring(off + whole.length);
+        return rest.startsWith(p) ? "" : whole;
+    });
+    t = t.replace(/[^a-z0-9 ]+/g, " ").replace(/([a-z])\1{2,}/g, "$1$1").replace(/\s+/g, " ").trim();
+    if (!t) return null;
+    const words = t.split(" ").length;
+    return words <= 4 ? t : null;
+}
+
+function endClass(s: string): string {
+    s = s.replace(/[\s"»”']+$/, "");
+    const tail = s.slice(-4), q = tail.indexOf("?") >= 0, e = tail.indexOf("!") >= 0;
+    if (q && e) return "?!";
+    if (q) return "?";
+    if (e) return "!";
+    if (/(\.\.\.|…)$/.test(s)) return "...";
+    if (/[—–-]$/.test(s)) return "—";
+    return ".";
+}
+
 const TAG_STRIP_RE = /<[^>]+>/g;
 const MID_SENTENCE_NL_RE = /(?<=[а-яёА-ЯЁ,»)])\s*\n\s*(?=[а-яёА-ЯЁ«(])/g;
 const ALNUM_CHAR_RE = /[А-Яа-яЁёA-Za-z0-9]/;
@@ -350,6 +380,7 @@ export class RuStore {
 
             this.storyRu = ruArr;
             this.storyEn = enArr;
+            this.shortIdx = null;
             this.exactToIdx = exactIdx;
             this.exactExtra = extra;
             this.ruToIdx = ruIdx;
@@ -595,6 +626,9 @@ export class RuStore {
             const wRu = this.names.get(n.substring(0, n.length - 8).trim());
             if (wRu) return `Голос: ${wRu}`;
         }
+        // official EN uses other words than the fan EN the pack was built from
+        const loose = this.translateNameLoose(n);
+        if (loose) return loose;
         if (n.indexOf("&") >= 0 || n.indexOf(",") >= 0) {
             const parts = n.split(/\s*(?:,\s*&\s*|&\s*|,\s*)\s*/);
             if (parts.length >= 2) {
@@ -612,6 +646,30 @@ export class RuStore {
             }
         }
         return s;
+    }
+
+    private static readonly NAME_SYNONYMS: [RegExp, string][] = [
+        [/\bScalar\b/g, "Scala"], [/\bBuilding\b/g, "Campus"], [/\bSchool Building\b/g, "Campus"],
+        [/\bHiiragi Building\b/g, "Hiiragi Campus"], [/\bGirl\b/g, "Student"], [/\bStudents\b/g, "Student"],
+    ];
+
+    private translateNameLoose(n: string): string | null {
+        const tryOne = (x: string): string | null => {
+            const h = this.names.get(x);
+            if (h !== undefined) return h;
+            const m = /^(.*\S)\s+(\d+|[A-Z])$/.exec(x);
+            if (m) {
+                const b = this.names.get(m[1]);
+                if (b !== undefined) return `${b} ${m[2]}`;
+            }
+            return null;
+        };
+        let v = n;
+        for (const [re, rep] of RuStore.NAME_SYNONYMS) v = v.replace(re, rep);
+        if (v !== n) { const r = tryOne(v); if (r) return r; }
+        const m = /^(.*\S)\s+(\d+|[A-Z])$/.exec(n);
+        if (m) { const b = this.names.get(m[1]); if (b !== undefined) return `${b} ${m[2]}`; }
+        return null;
     }
 
     translateNameWithTags(s: string): string {
@@ -731,6 +789,44 @@ export class RuStore {
             return ru;
         }
         return raw;
+    }
+
+    private shortIdx: Map<string, Map<string, number>> | null = null;
+
+    private buildShortIdx(): Map<string, Map<string, number>> {
+        const votes = new Map<string, Map<string, number>>();
+        const add = (en: string, ru: string) => {
+            if (!en || !ru) return;
+            const k = shortKey(en);
+            if (!k) return;
+            let m = votes.get(k);
+            if (!m) { m = new Map(); votes.set(k, m); }
+            m.set(ru, (m.get(ru) ?? 0) + 1);
+        };
+        for (let i = 0; i < this.storyEn.length; i++) add(this.storyEn[i], this.storyRu[i]);
+        this.exactExtra.forEach((v, k) => { if (/[a-z]/i.test(k) && !/[\u3040-\u30ff\u4e00-\u9fff]/.test(k)) add(k, v); });
+        log.info(`RuStore: short-line index ${votes.size} keys`);
+        return votes;
+    }
+
+    /** Last resort for short interjections the fuzzy aligner refuses to guess ("W-what!?", "Hyah?!"). */
+    translateShort(raw: string): string | null {
+        const k = shortKey(normalize(raw));
+        if (!k) return null;
+        if (!this.shortIdx) this.shortIdx = this.buildShortIdx();
+        const m = this.shortIdx.get(k);
+        if (!m) return null;
+        // same ending ("?!", "...", "—"), same stutter, same leading "..." win over raw frequency
+        const ec = endClass(raw), st = /\b([A-Za-z]{1,3})-\1/i.test(raw), lead = /^\s*(\.\.\.|…)/.test(raw);
+        let best: string | null = null, bs = -1;
+        m.forEach((c, ru) => {
+            const sc = c + (endClass(ru) === ec ? 3 : 0)
+                + (/(^|[\s.…—"«])([А-ЯЁа-яё]{1,2})-\2/i.test(ru) === st ? 2 : 0)
+                + (/^\s*(\.\.\.|…)/.test(ru) === lead ? 2 : 0)
+                + (ru.length <= raw.length * 2 + 6 ? 1 : 0);
+            if (sc > bs) { bs = sc; best = ru; }
+        });
+        return best;
     }
 
     private remember(norm: string, q: Query, ru: string): void {

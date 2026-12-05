@@ -187,6 +187,7 @@ export function install(): void {
                             const fb = store.translateStory(rawTexts[i]);
                             if (fb !== rawTexts[i]) ru = fb;
                         }
+                        if (!ru) ru = store.translateShort(rawTexts[i]);
                         if (!ru) {
                             const t = rawTexts[i];
                             if (t && /[A-Za-z]{3}/.test(t)) {
