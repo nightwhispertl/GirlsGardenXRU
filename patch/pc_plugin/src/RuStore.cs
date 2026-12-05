@@ -464,8 +464,36 @@ public sealed class RuStore
     };
     static readonly Regex TrailingNumRe = new(@"^(.*\S)\s+(\d+|[A-Z])$", RegexOptions.Compiled);
 
+    Dictionary<string, string> compactNames;
+    int compactRev = -1;
+    static readonly Regex CompactRe = new(@"[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]+", RegexOptions.Compiled);
+    static string Compact(string s) => CompactRe.Replace(s.ToLowerInvariant(), "");
+
+    /// <summary>"In Scarlet" == "InScarlet" (only unambiguous keys).</summary>
+    string ByCompact(string n)
+    {
+        if (compactNames == null || compactRev != Revision)
+        {
+            var m = new Dictionary<string, string>(StringComparer.Ordinal);
+            var dup = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var kv in Names)
+            {
+                if (kv.Key.IndexOf('<') >= 0) continue;
+                var c = Compact(kv.Key);
+                if (c.Length < 4) continue;
+                if (m.TryGetValue(c, out var prev) && prev != kv.Value) dup.Add(c); else m[c] = kv.Value;
+            }
+            foreach (var c in dup) m.Remove(c);
+            compactNames = m;
+            compactRev = Revision;
+        }
+        return compactNames.TryGetValue(Compact(n), out var r) ? r : null;
+    }
+
     string TranslateNameLoose(string n)
     {
+        var cmp = ByCompact(n);
+        if (cmp != null) return cmp;
         string tryOne(string x)
         {
             if (Names.TryGetValue(x, out var h)) return h;

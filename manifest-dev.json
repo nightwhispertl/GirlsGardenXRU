@@ -19,13 +19,13 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.05.2",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.2.zip",
-    "sha256": "3d51772fe8d450cf383ae51e01869ccb64437812574cf9d966a031a1cf59aa4e",
-    "size": 37213102,
+    "version": "2026.12.05.4",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.4.zip",
+    "sha256": "01fbf7934bad3d397658a1baec234c995614ec8bd477a4a212fdf2511ca72450",
+    "size": 37213423,
     "changes": [
-      "Короткие реплики вроде «W-what!?», «Hyah?!», «T-that is—...» теперь переводятся, даже если их нет в сцене пакета",
-      "Имена NPC, которые в официальном английском называются иначе (например, Scalar Building Student 1), теперь переводятся"
+      "Исправлены непереведённые имена и названия команд",
+      "Исправлены непереведённые короткие реплики"
     ]
   },
   "news": "",
@@ -36,8 +36,7 @@
       "sha256": "c42cbd5d142888861f9e83956f9d79811c8c46b00646760675ca74e21d41241b",
       "size": 15081258,
       "changes": [
-        "Тестовое обновление: проверка загрузки перевода прямо в игре",
-        "Текст перевода не изменился"
+        "Небольшие исправления перевода"
       ]
     },
     "apk": {

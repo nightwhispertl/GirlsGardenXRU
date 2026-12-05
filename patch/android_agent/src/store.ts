@@ -381,6 +381,7 @@ export class RuStore {
             this.storyRu = ruArr;
             this.storyEn = enArr;
             this.shortIdx = null;
+            this.compactNames = null;
             this.exactToIdx = exactIdx;
             this.exactExtra = extra;
             this.ruToIdx = ruIdx;
@@ -653,7 +654,29 @@ export class RuStore {
         [/\bHiiragi Building\b/g, "Hiiragi Campus"], [/\bGirl\b/g, "Student"], [/\bStudents\b/g, "Student"],
     ];
 
+    private compactNames: Map<string, string> | null = null;
+    private static compact(s: string): string { return s.toLowerCase().replace(/[^a-z0-9\u3040-\u30ff\u4e00-\u9fff]+/g, ""); }
+
+    /** "In Scarlet" == "InScarlet", "Colorful-Bouquet" == "Colorful Bouquet" (only unambiguous keys). */
+    private byCompact(n: string): string | null {
+        if (!this.compactNames) {
+            const m = new Map<string, string>(), dup = new Set<string>();
+            this.names.forEach((v, k) => {
+                if (k.indexOf("<") >= 0) return;
+                const c = RuStore.compact(k);
+                if (c.length < 4) return;
+                const prev = m.get(c);
+                if (prev !== undefined && prev !== v) dup.add(c); else m.set(c, v);
+            });
+            dup.forEach(c => m.delete(c));
+            this.compactNames = m;
+        }
+        return this.compactNames.get(RuStore.compact(n)) ?? null;
+    }
+
     private translateNameLoose(n: string): string | null {
+        const cmp = this.byCompact(n);
+        if (cmp) return cmp;
         const tryOne = (x: string): string | null => {
             const h = this.names.get(x);
             if (h !== undefined) return h;
