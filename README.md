@@ -11,6 +11,18 @@
 - ставит и обновляет русификатор;
 - обновляет сам себя.
 
+## Структура установленной игры
+
+```
+Muv-Luv Girls Garden X\
+├─ GGXLauncher.exe      — лаунчер
+├─ Launcher\            — служебные файлы лаунчера
+│  ├─ launcher.ini      — настройки (необязательно: GamePath=, Debug=1)
+│  ├─ launcher_state.json, launcher.log
+│  └─ cache\, downloads\
+└─ Game\                — сама игра + BepInEx + перевод
+```
+
 ## Как устроен репозиторий
 
 | Путь | Что там |

@@ -19,11 +19,43 @@ namespace GGXLauncher
     {
         public static readonly string ExePath = Process.GetCurrentProcess().MainModule.FileName;
         public static readonly string Root = Path.GetDirectoryName(ExePath);
-        public static string Ini => Path.Combine(Root, "launcher.ini");
-        public static string StateFile => Path.Combine(Root, "launcher_state.json");
-        public static string LogFile => Path.Combine(Root, "launcher.log");
-        public static string Downloads => Path.Combine(Root, "_downloads");
-        public static string Cache => Path.Combine(Root, "_cache");
+        /// <summary>Service folder next to the exe: settings, state, log, cache.</summary>
+        public static readonly string Data = Path.Combine(Root, "Launcher");
+        public static string Ini => Path.Combine(Data, "launcher.ini");
+        public static string StateFile => Path.Combine(Data, "launcher_state.json");
+        public static string LogFile => Path.Combine(Data, "launcher.log");
+        public static string Downloads => Path.Combine(Data, "downloads");
+        public static string Cache => Path.Combine(Data, "cache");
+
+        /// <summary>Create Launcher\ and move files left by 1.0.0/1.0.1 (which kept them next to the exe).</summary>
+        public static void Prepare()
+        {
+            try { Directory.CreateDirectory(Data); } catch { return; }
+            void mv(string from, string to)
+            {
+                try
+                {
+                    var a = Path.Combine(Root, from); var b = Path.Combine(Data, to);
+                    if (File.Exists(a) && !File.Exists(b)) File.Move(a, b);
+                    else if (Directory.Exists(a) && !Directory.Exists(b)) Directory.Move(a, b);
+                }
+                catch { }
+            }
+            mv("launcher.ini", "launcher.ini"); mv("launcher_state.json", "launcher_state.json");
+            mv("launcher.log", "launcher.log"); mv("_cache", "cache"); mv("_downloads", "downloads");
+        }
+
+        public static bool Writable()
+        {
+            try
+            {
+                Directory.CreateDirectory(Data);
+                var t = Path.Combine(Data, ".write_test");
+                File.WriteAllText(t, "1"); File.Delete(t);
+                return true;
+            }
+            catch { return false; }
+        }
     }
 
     public static class Log

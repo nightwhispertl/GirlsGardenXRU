@@ -26,6 +26,7 @@ namespace GGXLauncher
                 Application.SetCompatibleTextRenderingDefault(false);
                 Application.ThreadException += (s, e) => Log.W("ui: " + e.Exception);
                 AppDomain.CurrentDomain.UnhandledException += (s, e) => Log.W("fatal: " + e.ExceptionObject);
+                Paths.Prepare();
                 Log.W($"start {Version} args={string.Join(" ", args)}");
                 Application.Run(new MainForm());
             }

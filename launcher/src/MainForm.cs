@@ -71,6 +71,13 @@ namespace GGXLauncher
         async Task Startup()
         {
             Updater.CleanupOld();
+            if (!Paths.Writable())
+            {
+                busy = false; action = MainAction.None;
+                title = "Нет прав на запись в папку лаунчера: " + Paths.Root;
+                detail = summary = "Переустановите игру в другую папку или запустите лаунчер от имени администратора";
+                Invalidate(); return;
+            }
             await Refresh(allowSelfUpdate: true);
         }
 
@@ -201,8 +208,7 @@ namespace GGXLauncher
             });
             var check = new ToolStripMenuItem("Проверить обновления", null, async (s, e) => { if (!busy) await Refresh(true); });
             var log = new ToolStripMenuItem("Открыть журнал лаунчера", null, (s, e) => { try { Process.Start("notepad.exe", "\"" + Paths.LogFile + "\""); } catch { } });
-            var site = new ToolStripMenuItem("Страница проекта на GitHub", null, (s, e) => { try { Process.Start("https://github.com/nightwhispertl/GirlsGardenXRU"); } catch { } });
-            menu.Items.AddRange(new ToolStripItem[] { openDir, toggle, reinstall, check, new ToolStripSeparator(), log, site });
+            menu.Items.AddRange(new ToolStripItem[] { openDir, toggle, reinstall, check, new ToolStripSeparator(), log });
             menu.Opening += (s, e) =>
             {
                 toggle.Text = up.TranslationEnabled ? "✓  Русификатор включён" : "✗  Русификатор выключен"; toggle.Enabled = up.GameInstalled && !busy;
