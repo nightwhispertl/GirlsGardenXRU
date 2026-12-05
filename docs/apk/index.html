@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muv-Luv Girls Garden X — русская версия для Android</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --pink:#ff488c; --blue:#3a8cff; --ink:#1c1630; --card:#261e3e; --text:#ece8f8; --muted:#b4aacb; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text);
+         background:radial-gradient(1200px 600px at 20% -10%, #3b2a6b 0%, transparent 60%), radial-gradient(900px 500px at 110% 10%, #5a2350 0%, transparent 55%), var(--ink);
+         display:flex; align-items:flex-start; justify-content:center; padding:28px 16px; }
+  .card { width:100%; max-width:520px; background:var(--card); border-radius:18px; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,.45); }
+  .strip { height:6px; background:linear-gradient(90deg,var(--pink),var(--blue)); }
+  .in { padding:24px 22px 26px; }
+  h1 { font-size:22px; line-height:1.25; margin:0 0 4px; }
+  .badge { display:inline-block; margin:6px 0 16px; padding:5px 12px; font-weight:700; font-size:14px; color:#fff; border-radius:6px;
+           background:linear-gradient(90deg,var(--pink),var(--blue)); transform:skewX(-12deg); }
+  .badge span { display:inline-block; transform:skewX(12deg); }
+  .meta { color:var(--muted); font-size:14px; margin:0 0 18px; }
+  .btn { display:block; text-align:center; text-decoration:none; color:#fff; font-weight:800; font-size:20px; letter-spacing:.3px;
+         padding:18px 12px; border-radius:12px; background:linear-gradient(90deg,var(--pink),var(--blue)); box-shadow:0 6px 18px rgba(255,72,140,.35); }
+  .btn:active { filter:brightness(.92); }
+  .alt { display:block; text-align:center; margin:14px 0 0; color:var(--muted); font-size:14px; }
+  .alt a { color:#9fc3ff; }
+  h2 { font-size:15px; margin:24px 0 8px; color:#fff; }
+  ol, ul { margin:0; padding-left:20px; color:var(--text); font-size:15px; line-height:1.5; }
+  li { margin:4px 0; }
+  .note { margin-top:20px; font-size:13px; color:var(--muted); line-height:1.45; }
+  .tl { margin-top:22px; font-size:13px; color:var(--muted); text-align:center; }
+  .tl a { color:#9fc3ff; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="strip"></div>
+  <div class="in">
+    <h1>Muv-Luv Girls Garden X</h1>
+    <div class="badge"><span>РУССКАЯ ВЕРСИЯ · ANDROID</span></div>
+    <p class="meta" id="meta">Загрузка сведений о версии…</p>
+
+    <a class="btn" id="dl" href="https://drive.usercontent.google.com/download?id=1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y&export=download&confirm=t">Скачать APK</a>
+    <span class="alt">Не скачивается? <a id="gd" href="https://drive.google.com/file/d/1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y/view">Открыть в Google Диске</a> → ⋮ → «Скачать»</span>
+
+    <h2>Как установить</h2>
+    <ol>
+      <li>Дождитесь окончания загрузки (около 290 МБ).</li>
+      <li>Откройте скачанный файл из шторки уведомлений или из папки «Загрузки».</li>
+      <li>Если телефон спросит — разрешите установку из этого источника.</li>
+      <li>Нажмите «Обновить» / «Установить». Прогресс и аккаунт сохранятся.</li>
+    </ol>
+
+    <div id="changesBox" style="display:none">
+      <h2>Что нового</h2>
+      <ul id="changes"></ul>
+    </div>
+
+    <p class="note">Если игра из Google Play или официальный APK уже установлены — их нужно один раз удалить перед первой установкой русской версии (другая подпись). Дальше русская версия ставится поверх сама.</p>
+    <p class="note">Игра содержит материалы для взрослых (18+).</p>
+    <div class="tl">Перевод: NightwhisperTL · <a href="https://t.me/NightwhisperTL">Telegram</a> · <a href="https://boosty.to/nightwhispertl/donate">Поддержать проект</a></div>
+  </div>
+</div>
+<script>
+(async () => {
+  const meta = document.getElementById('meta');
+  try {
+    const r = await fetch('https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/manifest.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+    const m = await r.json();
+    const a = (m.android || {}).apk || {};
+    const b = (a.build || '').replace(/_/g, '.');
+    meta.textContent = (b ? 'Версия игры ' + b : 'Актуальная версия') + (a.payload ? ' · патч ' + a.payload : '');
+    const ch = Array.isArray(a.changes) ? a.changes : [];
+    if (ch.length) {
+      const ul = document.getElementById('changes');
+      ch.forEach(c => { const li = document.createElement('li'); li.textContent = c; ul.appendChild(li); });
+      document.getElementById('changesBox').style.display = '';
+    }
+  } catch (e) { meta.textContent = 'Актуальная версия'; }
+})();
+</script>
+</body>
+</html>

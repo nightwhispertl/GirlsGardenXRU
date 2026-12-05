@@ -103,7 +103,7 @@ jobs:
               m = json.load(open(name, encoding='utf-8'))
               a = m.setdefault('android', {})
               a['apk'] = {"payload": ver, "build": "${{ steps.check.outputs.build }}",
-                          "url": "https://drive.google.com/uc?export=download&id=${{ env.GDRIVE_FILE_ID }}", "changes": ch}
+                          "url": "https://nightwhispertl.github.io/GirlsGardenXRU/apk/", "changes": ch}
               open(name, 'w', encoding='utf-8').write(json.dumps(m, ensure_ascii=False, indent=2) + "\n")
           PY
           git add android/build_state.json manifest.json manifest-dev.json
