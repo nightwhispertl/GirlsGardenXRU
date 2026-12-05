@@ -1,6 +1,7 @@
 // Small in-game dialog drawn with Unity UI (no Java bridge): a full-screen dim layer that swallows taps,
 // a panel with title / text and 1–2 buttons. Clicks are detected by polling Input on the Unity thread.
-import { cls, findMethod } from "./game.js";
+import { Handle } from "./gc.js";
+import { alive, cls, findMethod } from "./game.js";
 import * as log from "./log.js";
 
 export type DialogSpec = { title: string; text: string; yes: string; no?: string | null; onYes: () => void; onNo?: () => void };
@@ -11,6 +12,9 @@ let btnYes: Il2Cpp.Object | null = null;    // RectTransform
 let btnNo: Il2Cpp.Object | null = null;
 let spec: DialogSpec | null = null;
 const queue: DialogSpec[] = [];
+let pins: Handle[] = [];           // keep managed wrappers of our objects alive
+let focusSince = 0;                // app focused continuously since (ms); 0 = not focused
+let notBefore = 0;                 // do not (re)show before this time
 
 function vec2(x: number, y: number): Il2Cpp.ValueType {
     const v = cls(CORE, "UnityEngine.Vector2").alloc().unbox();
@@ -131,12 +135,27 @@ function build(d: DialogSpec): void {
         btnNo = null;
     }
     root = go;
+    pins = [go, btnYes, btnNo].filter(x => x !== null).map(x => Handle.of(x as Il2Cpp.Object));
+}
+
+function destroyUi(): void {
+    try { if (root && alive(root.handle)) cls(CORE, "UnityEngine.Object").method("Destroy").overload("UnityEngine.Object").invoke(root); } catch { }
+    for (const h of pins) h.free();
+    pins = [];
+    root = btnYes = btnNo = null;
 }
 
 function close(): void {
-    try { if (root && !root.isNull()) cls(CORE, "UnityEngine.Object").method("Destroy").overload("UnityEngine.Object").invoke(root); } catch { }
-    root = btnYes = btnNo = null;
+    destroyUi();
     spec = null;
+}
+
+function sceneName(): string {
+    try {
+        const sm = cls(CORE, "UnityEngine.SceneManagement.SceneManager");
+        const sc = sm.method<Il2Cpp.ValueType>("GetActiveScene").invoke();
+        return sc.method<Il2Cpp.String>("get_name").invoke().content ?? "?";
+    } catch { return "?"; }
 }
 
 export function show(d: DialogSpec): void {
@@ -154,14 +173,31 @@ function hit(rt: Il2Cpp.Object | null, p: Il2Cpp.ValueType): boolean {
 /** Call every frame on the Unity thread. */
 export function tick(): void {
     try {
-        if (!spec) {
-            const next = queue.shift();
-            if (!next) return;
-            spec = next;
-            build(next);
-            log.info(`overlay: shown "${next.title}"`);
+        const now = Date.now();
+        // wait until the game has had focus for a few seconds (Ero Labs login / notice overlays steal it)
+        let focused = true;
+        try { focused = cls(CORE, "UnityEngine.Application").method<boolean>("get_isFocused").invoke(); } catch { }
+        if (!focused) focusSince = 0; else if (focusSince === 0) focusSince = now;
+        const settled = focusSince !== 0 && now - focusSince >= 4000 && now >= notBefore;
+
+        if (spec && root && !alive(root.handle)) {
+            // something wiped our dialog (scene reload, SDK overlay): show it again a bit later
+            log.info(`overlay: "${spec.title}" was removed, re-showing later`);
+            destroyUi();
+            notBefore = now + 5000;
             return;
         }
+        if (!spec) {
+            if (queue.length === 0 || !settled) return;
+            spec = queue.shift()!;
+        }
+        if (!root) {
+            if (!settled) return;
+            build(spec);
+            log.info(`overlay: shown "${spec.title}" (scene ${sceneName()})`);
+            return;
+        }
+        if (!focused) return;
         const input = cls("UnityEngine.InputLegacyModule", "UnityEngine.Input");
         if (!input.method<boolean>("GetMouseButtonUp").invoke(0)) return;
         const mp = input.method<Il2Cpp.ValueType>("get_mousePosition").invoke();
