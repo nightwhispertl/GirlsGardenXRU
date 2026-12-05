@@ -54,8 +54,10 @@ VIAddVersionKey "LegalCopyright" "Фанатский перевод Nightwhisper
 Var Edition        ; erolabs | steam
 Var RadioEro
 Var RadioSteam
-Var AgeCheck
 Var AgeOk
+Var AgeYes
+Var AgeNo
+Var Underage
 
 ; ---------------------------------------------------------------- pages
 !define MUI_WELCOMEPAGE_TITLE "Muv-Luv Girls Garden X$\r$\nрусская версия"
@@ -63,6 +65,7 @@ Var AgeOk
 !insertmacro MUI_PAGE_WELCOME
 Page custom EditionPage EditionLeave
 Page custom AgePage AgeLeave
+Page custom RickPage RickLeave
 !define MUI_PAGE_HEADER_TEXT "Папка установки"
 !define MUI_PAGE_HEADER_SUBTEXT "Куда установить лаунчер"
 !define MUI_DIRECTORYPAGE_TEXT_TOP "Лаунчер будет установлен в указанную папку. Для версии Ero Labs игра будет скачана в подпапку Game (около 3 ГБ). Папку игры можно поменять позже в настройках лаунчера."
@@ -97,6 +100,7 @@ Function .onInit
   File "/oname=$PLUGINSDIR\tl96.bmp" "tl96.bmp"
   StrCpy $Edition "erolabs"
   StrCpy $AgeOk "0"
+  StrCpy $Underage "0"
   ; previous install: keep its edition
   ReadRegStr $0 HKLM "${UNINST_KEY}" "Edition"
   ${If} $0 == "steam"
@@ -135,6 +139,7 @@ Function EditionLeave
 FunctionEnd
 
 ; ---------------------------------------------------------------- 18+
+
 Function AgePage
   ${If} $Edition == "steam"
     Abort ; Steam edition is all-ages
@@ -144,21 +149,51 @@ Function AgePage
   Pop $0
   ${NSD_CreateLabel} 0 0 100% 50u "Игра Muv-Luv Girls Garden X (Ero Labs) содержит материалы для взрослых и предназначена только для лиц, достигших 18 лет.$\r$\n$\r$\nПродолжая установку, вы подтверждаете, что вам исполнилось 18 лет и что просмотр таких материалов разрешён законами вашей страны."
   Pop $0
-  ${NSD_CreateCheckbox} 0 62u 100% 14u "Мне исполнилось 18 лет"
-  Pop $AgeCheck
+  ${NSD_CreateRadioButton} 0 62u 100% 14u "Мне исполнилось 18 лет"
+  Pop $AgeYes
+  ${NSD_CreateRadioButton} 0 80u 100% 14u "Мне ещё не исполнилось 18 лет (всё равно продолжить)"
+  Pop $AgeNo
   ${If} $AgeOk == "1"
-    ${NSD_Check} $AgeCheck
+    ${NSD_Check} $AgeYes
   ${EndIf}
   nsDialogs::Show
 FunctionEnd
 
 Function AgeLeave
-  ${NSD_GetState} $AgeCheck $0
-  ${If} $0 != ${BST_CHECKED}
-    MessageBox MB_ICONEXCLAMATION "Чтобы установить версию Ero Labs, подтвердите, что вам исполнилось 18 лет.$\r$\nИли вернитесь назад и выберите версию Steam."
+  ${NSD_GetState} $AgeYes $0
+  ${NSD_GetState} $AgeNo $1
+  ${If} $0 == ${BST_CHECKED}
+    StrCpy $AgeOk "1"
+    StrCpy $Underage "0"
+  ${ElseIf} $1 == ${BST_CHECKED}
+    StrCpy $AgeOk "0"
+    StrCpy $Underage "1"
+  ${Else}
+    MessageBox MB_ICONEXCLAMATION "Выберите один из вариантов."
     Abort
   ${EndIf}
-  StrCpy $AgeOk "1"
+FunctionEnd
+
+; ---------------------------------------------------------------- "still continue" → rickroll
+Function RickPage
+  ${If} $Underage != "1"
+    Abort
+  ${EndIf}
+  !insertmacro MUI_HEADER_TEXT "Ну что ж…" "Специально для вас"
+  nsDialogs::Create 1018
+  Pop $0
+  ${NSD_CreateLabel} 0 10u 100% 80u "Ай-ай-ай 😏$\r$\n$\r$\nДля вас мы подготовили кое-что особенное — оно уже открылось в браузере.$\r$\n$\r$\nА игру ставить пока рано. Возвращайтесь, когда исполнится 18!"
+  Pop $0
+  GetDlgItem $0 $HWNDPARENT 1
+  SendMessage $0 ${WM_SETTEXT} 0 "STR:Закрыть"
+  GetDlgItem $0 $HWNDPARENT 3
+  EnableWindow $0 0
+  ExecShell "open" "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  nsDialogs::Show
+FunctionEnd
+
+Function RickLeave
+  Quit
 FunctionEnd
 
 ; ---------------------------------------------------------------- Boosty
