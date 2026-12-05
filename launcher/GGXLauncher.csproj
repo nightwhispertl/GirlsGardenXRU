@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>GGXLauncher</AssemblyName>
+    <RootNamespace>GGXLauncher</RootNamespace>
+    <ApplicationIcon>res\icon.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>Muv-Luv Girls Garden X — русская версия</Product>
+    <Company>GGX RU</Company>
+    <Copyright>Fan translation</Copyright>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.Extensions" />
+    <EmbeddedResource Include="res\*.png;res\*.jpg;res\*.ttf" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

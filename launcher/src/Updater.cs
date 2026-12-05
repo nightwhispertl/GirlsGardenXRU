@@ -1,0 +1,356 @@
+using System;
+using System.Diagnostics;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace GGXLauncher
+{
+    public enum MainAction { None, Install, Update, Play, Running, Busy, Retry }
+
+    public class Updater
+    {
+        public readonly Config Cfg = Config.Load();
+        public readonly State St = State.Load();
+        public Manifest Man;
+        public RemoteGame Remote;
+        public string ManifestError, RemoteError;
+
+        public bool NeedGame, NeedCore, NeedTranslation;
+        public bool Critical; // do not close while true
+
+        string GameDir => Cfg.GamePath;
+        string GameExe => Path.Combine(GameDir, Config.GameExe);
+        public bool GameInstalled => File.Exists(GameExe);
+        bool CoreInstalled => File.Exists(Path.Combine(GameDir, "winhttp.dll")) && File.Exists(Path.Combine(GameDir, "BepInEx", "core", "BepInEx.Unity.IL2CPP.dll"));
+        bool TranslationInstalled => File.Exists(Path.Combine(GameDir, "BepInEx", "plugins", "GGXRuPatch", "GGXRuPatch.dll"));
+
+        public string LocalBuild
+        {
+            get
+            {
+                if (!GameInstalled) return null;
+                if (!string.IsNullOrEmpty(St.GameBuild)) return St.GameBuild;
+                var m = Regex.Match(Path.GetFileName(GameDir.TrimEnd('\\', '/')), @"^(\d+_\d+_\d+)_");
+                return m.Success ? m.Groups[1].Value : null;
+            }
+        }
+
+        public bool GameRunning =>
+            Process.GetProcessesByName(Path.GetFileNameWithoutExtension(Config.GameExe))
+                .Any(p => { try { return string.Equals(Path.GetFullPath(p.MainModule.FileName), Path.GetFullPath(GameExe), StringComparison.OrdinalIgnoreCase); } catch { return true; } });
+
+        public bool TranslationEnabled
+        {
+            get
+            {
+                var ini = Path.Combine(GameDir, "doorstop_config.ini");
+                if (!File.Exists(ini)) return false;
+                return !File.ReadAllLines(ini).Any(l => Regex.IsMatch(l, @"^\s*enabled\s*=\s*false", RegexOptions.IgnoreCase));
+            }
+            set
+            {
+                var ini = Path.Combine(GameDir, "doorstop_config.ini");
+                if (!File.Exists(ini)) return;
+                var lines = File.ReadAllLines(ini).Select(l => Regex.IsMatch(l, @"^\s*enabled\s*=", RegexOptions.IgnoreCase) ? "enabled = " + (value ? "true" : "false") : l).ToArray();
+                File.WriteAllLines(ini, lines);
+            }
+        }
+
+        // ---------------------------------------------------------------- check
+        public async Task Check(IProgress<Prog> p, CancellationToken ct)
+        {
+            p.Report(new Prog { Title = "Проверка обновлений…", Fraction = -1 });
+            var tMan = LoadManifest(ct);
+            var tRem = LoadRemote(ct);
+            await Task.WhenAll(tMan, tRem);
+            Evaluate();
+        }
+
+        async Task LoadManifest(CancellationToken ct)
+        {
+            ManifestError = null;
+            try
+            {
+                var d = Json.Obj(await Net.GetString(Cfg.ManifestUrl, ct));
+                Man = new Manifest
+                {
+                    Launcher = Package.From(Json.Obj(d, "launcher")),
+                    CoreP = Package.From(Json.Obj(d, "core")),
+                    Translation = Package.From(Json.Obj(d, "translation")),
+                    News = Json.Str(d, "news")
+                };
+            }
+            catch (Exception e) { ManifestError = e.Message; Log.W("manifest: " + e); }
+        }
+
+        async Task LoadRemote(CancellationToken ct)
+        {
+            RemoteError = null;
+            try { Remote = await Net.GetErolabs(ct); Log.W("erolabs: " + Remote.Build + " " + Remote.Url); }
+            catch (Exception e) { RemoteError = e.Message; Log.W("erolabs: " + e); }
+        }
+
+        public void Evaluate()
+        {
+            NeedGame = !GameInstalled || (Remote != null && LocalBuild != Remote.Build);
+            NeedCore = Man?.CoreP != null && (!CoreInstalled || St.CoreVersion != Man.CoreP.Version);
+            NeedTranslation = Man?.Translation != null && (!TranslationInstalled || St.TranslationVersion != Man.Translation.Version);
+        }
+
+        public bool LauncherUpdateAvailable =>
+            Man?.Launcher?.Version != null && Version.TryParse(Man.Launcher.Version, out var v) && v > Program.Version;
+
+        public MainAction Action
+        {
+            get
+            {
+                if (GameRunning) return MainAction.Running;
+                if (!GameInstalled) return Remote != null ? MainAction.Install : MainAction.Retry;
+                if (NeedGame || NeedCore || NeedTranslation) return MainAction.Update;
+                return MainAction.Play;
+            }
+        }
+
+        public string Summary
+        {
+            get
+            {
+                if (!GameInstalled)
+                    return Remote != null ? $"Игра не установлена · версия {Pretty(Remote.Build)}" + (Remote.SizeText != null ? $" · {Remote.SizeText}" : "")
+                                          : "Нет связи с Ero Labs — не удаётся получить игру";
+                var parts = new System.Collections.Generic.List<string>();
+                if (NeedGame) parts.Add(Remote != null ? $"игра {Pretty(LocalBuild) ?? "?"} → {Pretty(Remote.Build)}" : "игра");
+                if (NeedCore) parts.Add("компоненты BepInEx");
+                if (NeedTranslation) parts.Add($"перевод {Man.Translation.Version}");
+                if (parts.Count > 0) return "Доступно обновление: " + string.Join(", ", parts);
+                var warn = RemoteError != null ? " · не удалось проверить версию игры" : ManifestError != null ? " · не удалось проверить перевод" : "";
+                return "Всё готово к игре" + warn;
+            }
+        }
+
+        public static string Pretty(string build) => build?.Replace('_', '.');
+
+        // ---------------------------------------------------------------- self update
+        public async Task<bool> SelfUpdate(IProgress<Prog> p, CancellationToken ct)
+        {
+            var pkg = Man.Launcher;
+            var newExe = Paths.ExePath + ".new";
+            await Net.Download(pkg.Url, newExe, $"Обновление лаунчера до {pkg.Version}…", p, ct);
+            if (!string.IsNullOrEmpty(pkg.Sha256) && !string.Equals(Net.Sha256(newExe), pkg.Sha256, StringComparison.OrdinalIgnoreCase))
+            { File.Delete(newExe); throw new InvalidDataException("контрольная сумма лаунчера не совпала"); }
+            var old = Paths.ExePath + ".old";
+            if (File.Exists(old)) File.Delete(old);
+            File.Move(Paths.ExePath, old);
+            File.Move(newExe, Paths.ExePath);
+            Log.W("self-updated to " + pkg.Version);
+            Process.Start(new ProcessStartInfo(Paths.ExePath, "--updated") { UseShellExecute = false, WorkingDirectory = Paths.Root });
+            return true;
+        }
+
+        public static void CleanupOld()
+        {
+            var old = Paths.ExePath + ".old";
+            for (int i = 0; i < 10 && File.Exists(old); i++)
+            {
+                try { File.Delete(old); } catch { Thread.Sleep(300); }
+            }
+        }
+
+        // ---------------------------------------------------------------- update all
+        public async Task UpdateAll(IProgress<Prog> p, CancellationToken ct)
+        {
+            if (GameRunning) throw new Exception("Закройте игру перед обновлением");
+
+            string corePkg = null, trPkg = null;
+            if (Man?.CoreP != null && (NeedCore || NeedGame)) corePkg = await Fetch(Man.CoreP, "компонентов BepInEx", p, ct);
+            if (Man?.Translation != null && (NeedTranslation || NeedGame)) trPkg = await Fetch(Man.Translation, "перевода", p, ct);
+
+            if (NeedGame)
+            {
+                if (Remote == null) throw new Exception("Нет связи с Ero Labs: " + RemoteError);
+                await InstallGame(p, ct);
+                // a fresh game folder needs both packages even if versions did not change
+                if (corePkg == null && Man?.CoreP != null) corePkg = await Fetch(Man.CoreP, "компонентов BepInEx", p, ct);
+                if (trPkg == null && Man?.Translation != null) trPkg = await Fetch(Man.Translation, "перевода", p, ct);
+            }
+
+            if (corePkg != null)
+            {
+                p.Report(new Prog { Title = "Установка компонентов BepInEx…", Fraction = -1 });
+                bool coreChanged = St.CoreVersion != Man.CoreP.Version;
+                await Task.Run(() =>
+                {
+                    Zip.Extract(corePkg, GameDir, "Установка компонентов BepInEx…", p, ct,
+                        rel => rel.StartsWith(@"BepInEx\config\", StringComparison.OrdinalIgnoreCase) || rel.Equals("doorstop_config.ini", StringComparison.OrdinalIgnoreCase));
+                    if (coreChanged)
+                    {
+                        FsUtil.DeleteDir(Path.Combine(GameDir, "BepInEx", "interop"));
+                        FsUtil.DeleteDir(Path.Combine(GameDir, "BepInEx", "cache"));
+                    }
+                }, ct);
+                St.CoreVersion = Man.CoreP.Version; St.Save();
+            }
+            if (trPkg != null)
+            {
+                await Task.Run(() =>
+                {
+                    var plug = Path.Combine(GameDir, "BepInEx", "plugins", "GGXRuPatch");
+                    FsUtil.DeleteDir(plug);
+                    Zip.Extract(trPkg, GameDir, "Установка перевода…", p, ct);
+                }, ct);
+                St.TranslationVersion = Man.Translation.Version; St.Save();
+            }
+            ApplyQuietConsole();
+            CleanCache();
+            Evaluate();
+        }
+
+        async Task<string> Fetch(Package pkg, string what, IProgress<Prog> p, CancellationToken ct)
+        {
+            var dest = Path.Combine(Paths.Cache, pkg.Version + "_" + pkg.FileName);
+            if (File.Exists(dest) && (string.IsNullOrEmpty(pkg.Sha256) || Net.Sha256(dest) == pkg.Sha256.ToLowerInvariant())) return dest;
+            await Net.Download(pkg.Url, dest, $"Загрузка {what}…", p, ct, pkg.Size);
+            if (!string.IsNullOrEmpty(pkg.Sha256))
+            {
+                p.Report(new Prog { Title = $"Проверка {what}…", Fraction = -1 });
+                var h = await Task.Run(() => Net.Sha256(dest), ct);
+                if (!string.Equals(h, pkg.Sha256, StringComparison.OrdinalIgnoreCase))
+                { File.Delete(dest); throw new InvalidDataException($"файл {what} повреждён, попробуйте ещё раз"); }
+            }
+            return dest;
+        }
+
+        void CleanCache()
+        {
+            try
+            {
+                var keep = new[] { Man?.CoreP, Man?.Translation }.Where(x => x != null).Select(x => x.Version + "_" + x.FileName).ToList();
+                if (Directory.Exists(Paths.Cache))
+                    foreach (var f in Directory.GetFiles(Paths.Cache))
+                        if (!keep.Contains(Path.GetFileName(f))) File.Delete(f);
+            }
+            catch { }
+        }
+
+        async Task InstallGame(IProgress<Prog> p, CancellationToken ct)
+        {
+            var parent = Path.GetDirectoryName(Path.GetFullPath(GameDir).TrimEnd('\\'));
+            Directory.CreateDirectory(parent);
+            var zip = Path.Combine(Paths.Downloads, Remote.FileName);
+            long need = 3L * 1300 * 1024 * 1024;
+            if (FsUtil.FreeSpace(parent) < need && !File.Exists(zip))
+                throw new Exception($"Мало места на диске: нужно около {Fmt.Size(need)}");
+
+            if (!File.Exists(zip))
+                await Net.Download(Remote.Url, zip, $"Загрузка игры {Pretty(Remote.Build)}…", p, ct);
+
+            var staging = Path.Combine(parent, "_ggx_staging");
+            p.Report(new Prog { Title = "Распаковка игры…", Fraction = 0 });
+            string newDir = await Task.Run(() =>
+            {
+                FsUtil.DeleteDir(staging);
+                Directory.CreateDirectory(staging);
+                try { Zip.Extract(zip, staging, "Распаковка игры…", p, ct); }
+                catch (InvalidDataException) { File.Delete(zip); throw new InvalidDataException("архив игры повреждён, он будет скачан заново"); }
+                var exe = Directory.EnumerateFiles(staging, Config.GameExe, SearchOption.AllDirectories).FirstOrDefault();
+                if (exe == null) throw new Exception("в архиве игры не найден " + Config.GameExe);
+                return Path.GetDirectoryName(exe);
+            }, ct);
+
+            p.Report(new Prog { Title = "Замена файлов игры…", Fraction = -1 });
+            Critical = true;
+            try
+            {
+                await Task.Run(() =>
+                {
+                    var old = GameDir.TrimEnd('\\') + "_old";
+                    FsUtil.DeleteDir(old);
+                    if (Directory.Exists(GameDir)) Directory.Move(GameDir, old);
+                    try { Directory.Move(newDir, GameDir); }
+                    catch { if (Directory.Exists(old) && !Directory.Exists(GameDir)) Directory.Move(old, GameDir); throw; }
+                    // keep user's BepInEx settings and patch files; new game build needs fresh interop
+                    FsUtil.CopyDir(Path.Combine(old, "BepInEx", "config"), Path.Combine(GameDir, "BepInEx", "config"));
+                    foreach (var f in new[] { "doorstop_config.ini" })
+                        if (File.Exists(Path.Combine(old, f))) File.Copy(Path.Combine(old, f), Path.Combine(GameDir, f), true);
+                    St.GameBuild = Remote.Build; St.Save();
+                    FsUtil.DeleteDir(old);
+                    FsUtil.DeleteDir(staging);
+                    try { File.Delete(zip); } catch { }
+                }, ct);
+            }
+            finally { Critical = false; }
+            Log.W("game installed " + Remote.Build);
+        }
+
+        public void RecordAdoptedBuild()
+        {
+            // first run against an existing install: remember the build we deduced
+            if (string.IsNullOrEmpty(St.GameBuild) && LocalBuild != null) { St.GameBuild = LocalBuild; St.Save(); }
+        }
+
+        /// <summary>Hide BepInEx console unless Debug=1 in launcher.ini.</summary>
+        public void ApplyQuietConsole()
+        {
+            try
+            {
+                var cfg = Path.Combine(GameDir, "BepInEx", "config", "BepInEx.cfg");
+                if (!File.Exists(cfg)) return;
+                var lines = File.ReadAllLines(cfg);
+                bool inSec = false, changed = false;
+                for (int i = 0; i < lines.Length; i++)
+                {
+                    var l = lines[i].Trim();
+                    if (l.StartsWith("[")) inSec = l == "[Logging.Console]";
+                    else if (inSec && l.StartsWith("Enabled", StringComparison.OrdinalIgnoreCase))
+                    {
+                        var want = "Enabled = " + (Cfg.Debug ? "true" : "false");
+                        if (lines[i] != want) { lines[i] = want; changed = true; }
+                    }
+                }
+                if (changed) File.WriteAllLines(cfg, lines, new UTF8Encoding(false));
+            }
+            catch (Exception e) { Log.W("console cfg: " + e.Message); }
+        }
+
+        public bool InteropMissing => TranslationEnabled && !Directory.Exists(Path.Combine(GameDir, "BepInEx", "interop"));
+
+        public Process Launch()
+        {
+            ApplyQuietConsole();
+            var psi = new ProcessStartInfo(GameExe) { WorkingDirectory = GameDir, UseShellExecute = false };
+            Log.W("launch " + GameExe);
+            return Process.Start(psi);
+        }
+
+        public string LastBepInExLine()
+        {
+            try
+            {
+                var log = Path.Combine(GameDir, "BepInEx", "LogOutput.log");
+                if (!File.Exists(log)) return null;
+                using (var fs = new FileStream(log, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
+                {
+                    var len = fs.Length; var take = (int)Math.Min(len, 4096);
+                    fs.Seek(len - take, SeekOrigin.Begin);
+                    var buf = new byte[take]; fs.Read(buf, 0, take);
+                    var lines = Encoding.UTF8.GetString(buf).Split('\n').Select(s => s.Trim()).Where(s => s.Length > 0).ToArray();
+                    return lines.Length > 0 ? lines[lines.Length - 1] : null;
+                }
+            }
+            catch { return null; }
+        }
+
+        public void ReinstallTranslation()
+        {
+            St.TranslationVersion = null; St.CoreVersion = null; St.Save();
+            Evaluate();
+            NeedCore = NeedTranslation = Man != null;
+        }
+
+        public string GameFolder => GameDir;
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "launcher": {
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.0.exe",
+    "sha256": "3b394de7d2d784408e51b04840adcc774b8ebb739337998fd152f9f6229d0049",
+    "size": 2999296
+  },
+  "core": {
+    "version": "6.0.0-be.793",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/core/ggx_core_6.0.0-be.793.zip",
+    "sha256": "e7c6c438fe3116287fb2f0871779c3151b923d59fb34657498bf67071e9557b9",
+    "size": 39222419
+  },
+  "translation": {
+    "version": "2026.12.05",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.zip",
+    "sha256": "1c45c8ea55a9605972113913ab9421060106152b817251b7547e9e4419fae815",
+    "size": 37211335,
+    "notes": "Редактура перевода, исправления интерфейса"
+  },
+  "news": ""
+}
