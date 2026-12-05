@@ -42,7 +42,7 @@
     "apk": {
       "payload": "2026.12.05-u6",
       "build": "1204_2_1",
-      "url": "https://drive.usercontent.google.com/download?id=1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y&export=download&confirm=t",
+      "url": "https://drive.google.com/uc?export=download&id=1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y",
       "changes": [
         "Исправлены непереведённые имена и названия команд"
       ]
