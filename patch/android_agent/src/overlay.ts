@@ -1,5 +1,5 @@
 // Small in-game dialog drawn with Unity UI (no Java bridge): a full-screen dim layer that swallows taps,
-// a panel with title / text and 1–2 buttons. Clicks are detected by polling Input on the Unity thread.
+// a panel with title / text and 1–2 buttons. Clicks: UI Buttons + polling EventSystem.currentSelectedGameObject on the Unity thread.
 import { Handle } from "./gc.js";
 import { alive, cls, findMethod } from "./game.js";
 import * as log from "./log.js";
@@ -8,7 +8,7 @@ export type DialogSpec = { title: string; text: string; yes: string; no?: string
 
 const CORE = "UnityEngine.CoreModule";
 let root: Il2Cpp.Object | null = null;      // GameObject
-let btnYes: Il2Cpp.Object | null = null;    // RectTransform
+let btnYes: Il2Cpp.Object | null = null;    // GameObject of the button
 let btnNo: Il2Cpp.Object | null = null;
 let spec: DialogSpec | null = null;
 const queue: DialogSpec[] = [];
@@ -123,10 +123,13 @@ function build(d: DialogSpec): void {
     const mkBtn = (label: string, x: number, c: Il2Cpp.ValueType): Il2Cpp.Object => {
         const b = image(panel.rt, "Btn_" + label, c, true);
         place(b.rt, [0.5, 0], [0.5, 0], [x, 80], [440, 100]);
+        // a real UI Button: the EventSystem selects it on tap, we poll the selection (no Input API needed)
+        add(b.go, cls("UnityEngine.UI", "UnityEngine.UI.Button"));
         const t = text(b.rt, "Label", label, 38, color(1, 1, 1, 1));
         place(t.rt, [0, 0], [1, 1], [0, 0], [0, 0]);
-        return b.rt;
+        return b.go;
     };
+    clearSelection();
     if (d.no) {
         btnYes = mkBtn(d.yes, -240, color(0.93, 0.30, 0.58, 1));
         btnNo = mkBtn(d.no, 240, color(0.33, 0.30, 0.45, 1));
@@ -162,12 +165,20 @@ export function show(d: DialogSpec): void {
     queue.push(d);
 }
 
-let containsFn: Il2Cpp.Method<boolean> | null = null;
-function hit(rt: Il2Cpp.Object | null, p: Il2Cpp.ValueType): boolean {
-    if (!rt) return false;
-    if (!containsFn) containsFn = findMethod<boolean>(cls("UnityEngine.UIModule", "UnityEngine.RectTransformUtility"),
-        "RectangleContainsScreenPoint", ["UnityEngine.RectTransform", "UnityEngine.Vector2"]);
-    return containsFn ? containsFn.invoke(rt, p) : false;
+function eventSystem(): Il2Cpp.Object | null {
+    const es = cls("UnityEngine.UI", "UnityEngine.EventSystems.EventSystem").method<Il2Cpp.Object>("get_current").invoke();
+    return es && !es.isNull() ? es : null;
+}
+
+function clearSelection(): void {
+    try { eventSystem()?.method("SetSelectedGameObject").overload("UnityEngine.GameObject").invoke(new Il2Cpp.Object(NULL)); } catch { }
+}
+
+function selected(): NativePointer | null {
+    const es = eventSystem();
+    if (!es) return null;
+    const g = es.method<Il2Cpp.Object>("get_currentSelectedGameObject").invoke();
+    return g && !g.isNull() ? g.handle : null;
 }
 
 /** Call every frame on the Unity thread. */
@@ -198,13 +209,11 @@ export function tick(): void {
             return;
         }
         if (!focused) return;
-        const input = cls("UnityEngine.InputLegacyModule", "UnityEngine.Input");
-        if (!input.method<boolean>("GetMouseButtonUp").invoke(0)) return;
-        const mp = input.method<Il2Cpp.ValueType>("get_mousePosition").invoke();
-        const p = vec2(mp.field<number>("x").value, mp.field<number>("y").value);
+        const sel = selected();
+        if (!sel) return;
         const d = spec;
-        if (hit(btnYes, p)) { close(); d.onYes(); }
-        else if (hit(btnNo, p)) { close(); (d.onNo ?? (() => { }))(); }
+        if (btnYes && sel.equals(btnYes.handle)) { clearSelection(); close(); d.onYes(); }
+        else if (btnNo && sel.equals(btnNo.handle)) { clearSelection(); close(); (d.onNo ?? (() => { }))(); }
     } catch (e) {
         log.errorOf("overlay", e);
         const d = spec;
