@@ -21,6 +21,7 @@ import * as spritefix from "./spritefix.js";
 import { RuStore } from "./store.js";
 import * as story from "./story.js";
 import * as ui from "./ui.js";
+import * as updater from "./updater.js";
 
 // Look up native lib dir before entering Il2Cpp main thread (avoids linker deadlock)
 log.info(`GGX RU Patch Android agent starting (Frida ${Frida.version})...`);
@@ -54,6 +55,7 @@ Il2Cpp.perform(() => {
     // boot Caution disclaimer (img_game_caution) and Tap to Start are replaced on frame 1!
     step("spritefix", spritefix.install);
 
+    step("updater.prune", updater.pruneStaleExternalPack);
     ctx.store = new RuStore(ctx.base, `${LIB_DIR}/libggxru-pack.so`);
     step("store", () => ctx.store.reload());
 
@@ -78,6 +80,8 @@ Il2Cpp.perform(() => {
         }
     });
     every(0, "master", master.tick);
+    step("updater", () => updater.schedule(25000));
+    every(0.5, "updater", updater.tick);
     if (ctx.settings.SpriteFix) {
         every(0, "sprites-pending", spritefix.flushPending);
         let nextSpr = 0;

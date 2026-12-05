@@ -94,6 +94,18 @@ jobs:
              '.apkBuild=$b | .payloadHash=$h | .builtAt=$t' android/build_state.json > s.tmp && mv s.tmp android/build_state.json
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git add android/build_state.json
+          # tell installed APKs (in-game updater) that a new APK is on the Drive
+          python - <<'PY'
+          import json, os
+          ver = open('dist/android/PAYLOAD_VERSION').read().strip()
+          ch = json.load(open('dist/android/CHANGES.json', encoding='utf-8')) if os.path.exists('dist/android/CHANGES.json') else []
+          for name in ('manifest.json', 'manifest-dev.json'):
+              m = json.load(open(name, encoding='utf-8'))
+              a = m.setdefault('android', {})
+              a['apk'] = {"payload": ver, "build": "${{ steps.check.outputs.build }}",
+                          "url": "https://drive.google.com/file/d/${{ env.GDRIVE_FILE_ID }}/view", "changes": ch}
+              open(name, 'w', encoding='utf-8').write(json.dumps(m, ensure_ascii=False, indent=2) + "\n")
+          PY
+          git add android/build_state.json manifest.json manifest-dev.json
           git commit -m "Android APK ${{ steps.check.outputs.build }} собран и загружен на Диск"
-          git push
+          git pull --rebase origin main && git push

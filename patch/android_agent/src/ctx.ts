@@ -11,6 +11,7 @@ export interface Settings {
     UninterruptedVoice: boolean;
     FontFix: boolean;
     SpriteFix: boolean;
+    UpdateCheck: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -20,6 +21,7 @@ export const DEFAULT_SETTINGS: Settings = {
     UninterruptedVoice: false,
     FontFix: true,
     SpriteFix: true,
+    UpdateCheck: true,
 };
 
 export function loadSettings(path: string): Settings {
@@ -33,6 +35,7 @@ export function loadSettings(path: string): Settings {
             if (typeof raw.UninterruptedVoice === "boolean") out.UninterruptedVoice = raw.UninterruptedVoice;
             if (typeof raw.FontFix === "boolean") out.FontFix = raw.FontFix;
             if (typeof raw.SpriteFix === "boolean") out.SpriteFix = raw.SpriteFix;
+            if (typeof raw.UpdateCheck === "boolean") out.UpdateCheck = raw.UpdateCheck;
         } else {
             File.writeAllText(path, JSON.stringify(out, null, 2) + "\n");
         }
