@@ -7,6 +7,7 @@ import Java from "frida-java-bridge";
 import { PACK_VERSION, PAYLOAD_VERSION } from "./buildinfo.js";
 import { ctx } from "./ctx.js";
 import * as fs from "./fs.js";
+import { Handle } from "./gc.js";
 import * as log from "./log.js";
 
 const MANIFEST_URLS = [
@@ -52,7 +53,7 @@ export function currentPackVersion(): string {
 }
 
 // ------------------------------------------------------------------ UnityWebRequest
-type Req = { h: Il2Cpp.GCHandle; started: number; timeoutMs: number };
+type Req = { h: Handle; started: number; timeoutMs: number };
 let UWR: Il2Cpp.Class | null = null;
 
 function uwr(): Il2Cpp.Class {
@@ -67,7 +68,7 @@ function startGet(url: string, accept: string | null, timeoutSec: number): Req {
     r.method("SetRequestHeader").invoke(Il2Cpp.string("User-Agent"), Il2Cpp.string("GGXRU-Android/" + PAYLOAD_VERSION));
     try { r.method("set_timeout").invoke(timeoutSec); } catch { }
     r.method("SendWebRequest").invoke();
-    return { h: r.ref(false), started: Date.now(), timeoutMs: timeoutSec * 1000 + 5000 };
+    return { h: Handle.of(r), started: Date.now(), timeoutMs: timeoutSec * 1000 + 5000 };
 }
 
 /** null = still running; otherwise {ok, ...}. Frees the request when finished. */

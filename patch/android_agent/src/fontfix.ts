@@ -2,6 +2,7 @@
 // Extracts bundled Ubuntu-Bold.ttf (libggxru-font.so) into persistentDataPath/ggxru/Ubuntu-Bold.ttf,
 // creates UnityEngine.Font, and cleanly rebuilds FOT-RODINNTLGPRO-B SDF in-place with zero glyphIndex collisions.
 import { ctx } from "./ctx.js";
+import { Handle } from "./gc.js";
 import * as fs from "./fs.js";
 import { alive, arrAt, arrLen, bound, cls, findMethod, iid, nameOf, tryCls } from "./game.js";
 import * as log from "./log.js";
@@ -30,14 +31,14 @@ const TEXTURE_FORMAT_ALPHA8 = 1;
 const patchedFonts = new Set<number>();   // RODIN / punct-strip fonts we changed
 const checkedFonts = new Set<number>();   // every font asset we already looked at
 const checkedMats = new Set<number>();    // materials already inspected by name
-const rodinMats = new Map<number, Il2Cpp.GCHandle>(); // RODIN materials (pinned): texture re-checked every time
-const pins: Il2Cpp.GCHandle[] = []; // keep our own Unity objects' managed wrappers alive
+const rodinMats = new Map<number, Handle>(); // RODIN materials (pinned): texture re-checked every time
+const pins: Handle[] = []; // keep our own Unity objects' managed wrappers alive
 const atlasRedirects = new Map<string, Il2Cpp.Object>();
 let ruFont: Il2Cpp.Object | null = null;
 let fontTried = false;
 
 function dontDestroy(obj: Il2Cpp.Object): void {
-    try { pins.push(obj.ref(false)); } catch { }
+    try { pins.push(Handle.of(obj)); } catch { }
     try {
         obj.method("set_hideFlags", 1).invoke(HIDE_AND_DONT_SAVE as any);
         cls("UnityEngine.CoreModule", "UnityEngine.Object").method("DontDestroyOnLoad", 1).invoke(obj);
@@ -178,7 +179,7 @@ function rebindMaterials(): void {
             if (checkedMats.has(id)) continue;
             checkedMats.add(id);
             const mat = new Il2Cpp.Object(mp);
-            if (!rodinMats.has(id) && nameOf(mat).toUpperCase().includes("RODIN")) rodinMats.set(id, mat.ref(false));
+            if (!rodinMats.has(id) && nameOf(mat).toUpperCase().includes("RODIN")) rodinMats.set(id, Handle.of(mat));
         }
         rebindRodin();
         if (checkedMats.size > 100000) checkedMats.clear();

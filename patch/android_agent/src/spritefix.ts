@@ -3,6 +3,7 @@
 // (lazy Texture2D/Sprite creation on first match to save mobile RAM & boot time)
 // + 32x16 -> 4x4 sRGB DirectCache banner fingerprint matcher.
 import { unzipSync } from "fflate/browser";
+import { Handle } from "./gc.js";
 import { ctx } from "./ctx.js";
 import * as fs from "./fs.js";
 import { alive, arrAt, arrLen, bound, classChecker, cls, fieldOffset, findMethod, iid, nameOf, nativeMethod, tryCls } from "./game.js";
@@ -20,8 +21,8 @@ interface SpriteEntry {
     spr: Il2Cpp.Object;
 }
 interface PinnedEntry {
-    tex: Il2Cpp.GCHandle; // strong GC handles: the managed wrappers can never be collected/moved under us
-    spr: Il2Cpp.GCHandle;
+    tex: Handle; // strong GC handles: the managed wrappers can never be collected/moved under us
+    spr: Handle;
 }
 
 const HIDE_AND_DONT_SAVE = 61;
@@ -171,7 +172,7 @@ function getOrCreate(keyLower: string): SpriteEntry | null {
         dontDestroy(spr);
 
         const entry = { tex, spr };
-        loaded.set(keyLower, { tex: tex.ref(false), spr: spr.ref(false) });
+        loaded.set(keyLower, { tex: Handle.of(tex), spr: Handle.of(spr) });
         log.info(`SpriteFix: created RU sprite '${keyLower}' (${w}x${h})`);
         return entry;
     } catch (e) {
@@ -428,7 +429,7 @@ let offSprite = -1;
 let offTexture = -1;
 let setSpriteFn: ((self: NativePointer, v: NativePointer) => void) | null = null;
 let setTextureFn: ((self: NativePointer, v: NativePointer) => void) | null = null;
-const pending: Il2Cpp.GCHandle[] = [];
+const pending: Handle[] = [];
 
 /** Runs every frame from the main-thread ticker: applies sprites for Images enabled since last frame. */
 export function flushPending(): void {
@@ -492,7 +493,7 @@ export function install(): void {
                     try {
                         const p = args[0];
                         if (!p.isNull() && isImage(p) && pending.length < 4096)
-                            pending.push(new Il2Cpp.Object(p).ref(false));
+                            pending.push(Handle.of(p));
                     } catch { }
                 },
             });
