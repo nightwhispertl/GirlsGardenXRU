@@ -75,7 +75,14 @@ namespace GGXLauncher
             ManifestError = null;
             try
             {
-                var d = Json.Obj(await Net.GetString(Cfg.ManifestUrl, ct));
+                string txt;
+                try { txt = await Net.GetString(Cfg.ManifestUrl, ct); }
+                catch (Exception e) when (Cfg.ManifestUrl == Config.DefaultManifest)
+                {
+                    Log.W("manifest api failed, using raw: " + e.Message);
+                    txt = await Net.GetString(Config.FallbackManifest, ct);
+                }
+                var d = Json.Obj(txt);
                 Man = new Manifest
                 {
                     Launcher = Package.From(Json.Obj(d, "launcher")),
@@ -130,6 +137,28 @@ namespace GGXLauncher
                 var warn = RemoteError != null ? " · не удалось проверить версию игры" : ManifestError != null ? " · не удалось проверить перевод" : "";
                 return "Всё готово к игре" + warn;
             }
+        }
+
+        /// <summary>Human-readable list of what UpdateAll is going to download.</summary>
+        public string DownloadPlan()
+        {
+            var lines = new System.Collections.Generic.List<string>();
+            long total = 0;
+            if (NeedGame && Remote != null)
+                lines.Add($"• Игра {Pretty(Remote.Build)}" + (Remote.SizeText != null ? $" — {Remote.SizeText.Replace("GB", "ГБ").Replace("MB", "МБ")}" : ""));
+            void pkg(Package pk, bool need, string name)
+            {
+                if (pk == null || !(need || NeedGame)) return;
+                var cached = File.Exists(Path.Combine(Paths.Cache, pk.Version + "_" + pk.FileName));
+                lines.Add($"• {name} {pk.Version}" + (cached ? " — уже загружено" : pk.Size > 0 ? $" — {Fmt.Size(pk.Size)}" : ""));
+                if (!cached) total += pk.Size;
+                if (need && !string.IsNullOrEmpty(pk.Notes)) lines.Add("   " + pk.Notes);
+            }
+            pkg(Man?.CoreP, NeedCore, "Компоненты BepInEx");
+            pkg(Man?.Translation, NeedTranslation, "Перевод");
+            var head = NeedGame && !GameInstalled ? "Будет загружено и установлено:" : "Будет загружено:";
+            var tail = NeedGame ? "\n\nНужно около 4 ГБ свободного места. Загрузку можно прервать —\nпри следующем запуске она продолжится с того же места." : "";
+            return head + "\n" + string.Join("\n", lines) + tail;
         }
 
         public static string Pretty(string build) => build?.Replace('_', '.');

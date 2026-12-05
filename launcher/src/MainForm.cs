@@ -31,7 +31,7 @@ namespace GGXLauncher
         string title = "Запуск…", detail = "", summary = "", versions = "";
         double frac = -1; float spin;
         MainAction action = MainAction.Busy;
-        bool busy = true, ageGate;
+        bool busy = true;
         string hover; bool pressed;
 
         readonly Dictionary<string, RectangleF> hit = new Dictionary<string, RectangleF>();
@@ -62,8 +62,16 @@ namespace GGXLauncher
             anim.Start();
             BuildMenu();
 
-            ageGate = !up.St.AgeConfirmed;
-            Shown += async (s, e) => { if (!ageGate) await Startup(); };
+            Shown += async (s, e) =>
+            {
+                if (!up.St.AgeConfirmed)
+                {
+                    var ok = await Ask("18+", "Игра содержит материалы для взрослых.\nПродолжая, вы подтверждаете, что вам исполнилось 18 лет\nи что это разрешено законами вашей страны.", "Мне есть 18 лет", "Выйти");
+                    if (!ok) { forceClose = true; Close(); return; }
+                    up.St.AgeConfirmed = true; try { up.St.Save(); } catch { }
+                }
+                await Startup();
+            };
             FormClosing += OnClosingGuard;
         }
 
@@ -90,7 +98,15 @@ namespace GGXLauncher
                 await up.Check(p, cts.Token);
                 if (allowSelfUpdate && up.LauncherUpdateAvailable)
                 {
-                    if (await up.SelfUpdate(p, cts.Token)) { forceClose = true; Close(); return; }
+                    var L = up.Man.Launcher;
+                    busy = false; Invalidate();
+                    if (await Ask("Новая версия лаунчера",
+                        $"Доступен лаунчер {L.Version} (у вас {Program.Version.ToString(3)})." + (L.Size > 0 ? $"\nРазмер загрузки: {Fmt.Size(L.Size)}." : "") +
+                        (string.IsNullOrEmpty(L.Notes) ? "" : "\n\n" + L.Notes) + "\n\nПосле обновления лаунчер перезапустится.", "Обновить", "Позже"))
+                    {
+                        SetBusy(true, "Обновление лаунчера…");
+                        if (await up.SelfUpdate(p, cts.Token)) { forceClose = true; Close(); return; }
+                    }
                 }
                 up.RecordAdoptedBuild();
                 up.Evaluate();
@@ -129,6 +145,7 @@ namespace GGXLauncher
                 case MainAction.Play: await Play(); return;
                 case MainAction.Install:
                 case MainAction.Update:
+                    if (!await Ask(action == MainAction.Install ? "Установка игры" : "Обновление", up.DownloadPlan(), "Скачать", "Отмена")) return;
                     SetBusy(true, "Подготовка…");
                     try
                     {
@@ -328,25 +345,43 @@ namespace GGXLauncher
             }
             using (var f = F(label.Length > 10 ? 26 : 34, FontStyle.Bold)) Center(g, label, f, Brushes.White, mb, shadow: true);
 
-            if (ageGate) DrawAgeGate(g);
+            if (dlg != null) DrawDialog(g);
         }
 
-        void DrawAgeGate(Graphics g)
+        // ------------------------------------------------------------- modal dialog
+        class Dlg { public string Title, Text, Yes, No; public TaskCompletionSource<bool> Tcs = new TaskCompletionSource<bool>(); }
+        Dlg dlg;
+
+        Task<bool> Ask(string title, string text, string yes, string no)
+        {
+            dlg?.Tcs.TrySetResult(false);
+            dlg = new Dlg { Title = title, Text = text, Yes = yes, No = no };
+            hover = null; Invalidate();
+            return dlg.Tcs.Task;
+        }
+
+        void Answer(bool v) { var d = dlg; dlg = null; Invalidate(); d?.Tcs.TrySetResult(v); }
+
+        void DrawDialog(Graphics g)
         {
             using (var b = new SolidBrush(Color.FromArgb(200, 12, 8, 28))) g.FillRectangle(b, 0, 0, W, H);
-            var box = new RectangleF(340, 190, 600, 340);
+            float tw = 560;
+            SizeF ts;
+            using (var f = F(18)) ts = g.MeasureString(dlg.Text, f, (int)tw);
+            float bh = 26 + 44 + 14 + ts.Height + 30 + 62 + 34;
+            var box = new RectangleF(340, Math.Max(40, (H - bh) / 2), 600, bh);
             using (var b = new SolidBrush(Color.FromArgb(245, 30, 24, 52))) FillRound(g, b, box, 14);
             using (var b = new LinearGradientBrush(box, Pink, Blue, 0f)) g.FillRectangle(b, box.X, box.Y, box.Width, 6);
-            using (var f = F(30, FontStyle.Bold)) Center(g, "18+", f, Brushes.White, new RectangleF(box.X, box.Y + 26, box.Width, 44));
-            using (var f = F(18))
-                Center(g, "Игра содержит материалы для взрослых.\nПродолжая, вы подтверждаете, что вам исполнилось 18 лет\nи что это разрешено законами вашей страны.", f,
-                    new SolidBrush(Color.FromArgb(230, 235, 230, 255)), new RectangleF(box.X + 30, box.Y + 84, box.Width - 60, 120));
-            var yes = new RectangleF(box.X + 48, box.Y + 236, 250, 62);
-            var no = new RectangleF(box.X + 318, box.Y + 236, 234, 62);
-            hit.Clear(); hit["age_yes"] = yes; hit["age_no"] = no; hit["close"] = new RectangleF(W - 46, 10, 36, 30);
-            using (var p = Skew(yes, 14)) using (var b = new LinearGradientBrush(yes, hover == "age_yes" ? Light(Pink, .15f) : Pink, hover == "age_yes" ? Light(Blue, .15f) : Blue, 0f)) g.FillPath(b, p);
-            using (var p = Skew(no, 14)) using (var b = new SolidBrush(hover == "age_no" ? Color.FromArgb(110, 100, 140) : Color.FromArgb(80, 74, 105))) g.FillPath(b, p);
-            using (var f = F(20, FontStyle.Bold)) { Center(g, "Мне есть 18 лет", f, Brushes.White, yes); Center(g, "Выйти", f, Brushes.White, no); }
+            using (var f = F(28, FontStyle.Bold)) Center(g, dlg.Title, f, Brushes.White, new RectangleF(box.X, box.Y + 26, box.Width, 44));
+            using (var f = F(18)) using (var br = new SolidBrush(Color.FromArgb(230, 235, 230, 255)))
+                Center(g, dlg.Text, f, br, new RectangleF(box.X + 20, box.Y + 84, box.Width - 40, ts.Height + 6));
+            float by = box.Bottom - 34 - 62;
+            var yes = new RectangleF(box.X + 48, by, 250, 62);
+            var no = new RectangleF(box.X + 318, by, 234, 62);
+            hit.Clear(); hit["dlg_yes"] = yes; hit["dlg_no"] = no; hit["close"] = new RectangleF(W - 46, 10, 36, 30);
+            using (var p = Skew(yes, 14)) using (var b = new LinearGradientBrush(yes, hover == "dlg_yes" ? Light(Pink, .15f) : Pink, hover == "dlg_yes" ? Light(Blue, .15f) : Blue, 0f)) g.FillPath(b, p);
+            using (var p = Skew(no, 14)) using (var b = new SolidBrush(hover == "dlg_no" ? Color.FromArgb(110, 100, 140) : Color.FromArgb(80, 74, 105))) g.FillPath(b, p);
+            using (var f = F(20, FontStyle.Bold)) { Center(g, dlg.Yes, f, Brushes.White, yes); Center(g, dlg.No, f, Brushes.White, no); }
         }
 
         void DrawWinBtn(Graphics g, string id, RectangleF r, string glyph)
@@ -453,10 +488,8 @@ namespace GGXLauncher
                 case "min": WindowState = FormWindowState.Minimized; break;
                 case "menu": menu.Show(this, new Point((int)((W - 126) * scale), (int)(44 * scale))); break;
                 case "main": await DoMain(); break;
-                case "age_yes":
-                    ageGate = false; up.St.AgeConfirmed = true; try { up.St.Save(); } catch { }
-                    Invalidate(); await Startup(); break;
-                case "age_no": forceClose = true; Close(); break;
+                case "dlg_yes": Answer(true); break;
+                case "dlg_no": Answer(false); break;
             }
         }
 

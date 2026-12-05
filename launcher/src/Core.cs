@@ -79,7 +79,8 @@ namespace GGXLauncher
     /// <summary>launcher.ini — key=value, optional.</summary>
     public class Config
     {
-        public const string DefaultManifest = "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/manifest.json";
+        public const string DefaultManifest = "https://api.github.com/repos/nightwhispertl/GirlsGardenXRU/contents/manifest.json?ref=main";
+        public const string FallbackManifest = "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/manifest.json";
         public const string ErolabsApi = "https://www.ero-labs.com/api/getSingleHGame";
         public const string ErolabsGameId = "283";
         public const string GameExe = "muv_luv_girlsgardenx_cl.exe";
@@ -216,7 +217,11 @@ namespace GGXLauncher
             {
                 cts.CancelAfter(TimeSpan.FromSeconds(timeoutSec));
                 var sep = url.Contains("?") ? "&" : "?";
-                using (var r = await Http.GetAsync(url + sep + "t=" + DateTime.UtcNow.Ticks / TimeSpan.TicksPerMinute, cts.Token))
+                var req = new HttpRequestMessage(HttpMethod.Get, url + sep + "t=" + DateTime.UtcNow.Ticks / TimeSpan.TicksPerMinute);
+                if (url.Contains("api.github.com")) req.Headers.Accept.ParseAdd("application/vnd.github.raw");
+                req.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
+                using (req)
+                using (var r = await Http.SendAsync(req, cts.Token))
                 {
                     r.EnsureSuccessStatusCode();
                     return await r.Content.ReadAsStringAsync();
