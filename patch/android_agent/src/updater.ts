@@ -2,13 +2,13 @@
 //  - new translation pack  -> download into <persistent>/ggxru/ru_pack.json.gz, hot-reload, no reinstall
 //  - new patch code (APK)  -> offer to open the APK download page
 // Networking goes through Unity's UnityWebRequest (polled on the Unity main thread, never blocks),
-// dialogs are native Android AlertDialogs via the Java bridge.
-import Java from "frida-java-bridge";
+// dialogs are drawn in-game with Unity UI (overlay.ts).
 import { PACK_VERSION, PAYLOAD_VERSION } from "./buildinfo.js";
 import { ctx } from "./ctx.js";
 import * as fs from "./fs.js";
 import { Handle } from "./gc.js";
 import * as log from "./log.js";
+import * as overlay from "./overlay.js";
 
 const MANIFEST_URLS = [
     "https://api.github.com/repos/nightwhispertl/GirlsGardenXRU/contents/manifest.json?ref=main",
@@ -95,55 +95,11 @@ function poll(q: Req, wantBytes: boolean): { ok: boolean; text?: string; bytes?:
     }
 }
 
-// ------------------------------------------------------------------ Android dialogs
-let clsSeq = 0;
-function jstr(s: string) { return Java.use("java.lang.String").$new(s); }
-
-function activity(): any {
-    const UP = Java.use("com.unity3d.player.UnityPlayer");
-    return UP.currentActivity.value;
-}
-
+// ------------------------------------------------------------------ dialogs (in-game Unity overlay)
 function dialog(title: string, message: string, yes: string, no: string | null, onYes: () => void, onNo?: () => void): void {
-    try {
-        Java.perform(() => {
-            Java.scheduleOnMainThread(() => {
-                try {
-                    const mk = (fn: () => void) => {
-                        const C = Java.registerClass({
-                            name: `ggxru.Click${++clsSeq}`,
-                            implements: [Java.use("android.content.DialogInterface$OnClickListener")],
-                            methods: { onClick: function (_d: any, _w: number) { try { fn(); } catch (e) { log.errorOf("updater click", e); } } },
-                        });
-                        return C.$new();
-                    };
-                    const B = Java.use("android.app.AlertDialog$Builder");
-                    const b = B.$new(activity());
-                    b.setTitle.overload("java.lang.CharSequence").call(b, jstr(title));
-                    b.setMessage.overload("java.lang.CharSequence").call(b, jstr(message));
-                    b.setCancelable(false);
-                    b.setPositiveButton.overload("java.lang.CharSequence", "android.content.DialogInterface$OnClickListener").call(b, jstr(yes), mk(onYes));
-                    if (no) b.setNegativeButton.overload("java.lang.CharSequence", "android.content.DialogInterface$OnClickListener").call(b, jstr(no), mk(onNo ?? (() => { })));
-                    b.show();
-                } catch (e) { log.errorOf("updater dialog", e); }
-            });
-        });
-    } catch (e) { log.errorOf("updater dialog", e); }
+    overlay.show({ title, text: message, yes, no, onYes, onNo });
 }
-
-function openUrl(url: string): void {
-    Java.perform(() => {
-        Java.scheduleOnMainThread(() => {
-            try {
-                const Intent = Java.use("android.content.Intent");
-                const Uri = Java.use("android.net.Uri");
-                const i = Intent.$new("android.intent.action.VIEW", Uri.parse(url));
-                i.addFlags(0x10000000); // FLAG_ACTIVITY_NEW_TASK
-                activity().startActivity(i);
-            } catch (e) { log.errorOf("updater openUrl", e); }
-        });
-    });
-}
+const openUrl = overlay.openUrl;
 
 const bullets = (a: any): string => Array.isArray(a) && a.length ? "\n\n" + a.map((x: any) => "• " + String(x)).join("\n") : "";
 const mb = (n: number) => n > 0 ? ` (${(n / 1048576).toFixed(1)} МБ)` : "";

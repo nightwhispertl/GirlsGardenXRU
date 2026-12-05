@@ -10,7 +10,6 @@
     "@types/frida-gum": "19.0.1",
     "fflate": "0.8.2",
     "frida-compile": "19.1.0",
-    "frida-il2cpp-bridge": "0.14.0",
-    "frida-java-bridge": "^7.1.0"
+    "frida-il2cpp-bridge": "0.14.0"
   }
 }

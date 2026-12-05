@@ -21,6 +21,7 @@ import * as spritefix from "./spritefix.js";
 import { RuStore } from "./store.js";
 import * as story from "./story.js";
 import * as ui from "./ui.js";
+import * as overlay from "./overlay.js";
 import * as updater from "./updater.js";
 
 // Look up native lib dir before entering Il2Cpp main thread (avoids linker deadlock)
@@ -82,6 +83,7 @@ Il2Cpp.perform(() => {
     every(0, "master", master.tick);
     step("updater", () => updater.schedule(25000));
     every(0.5, "updater", updater.tick);
+    every(0, "overlay", overlay.tick);
     if (ctx.settings.SpriteFix) {
         every(0, "sprites-pending", spritefix.flushPending);
         let nextSpr = 0;
