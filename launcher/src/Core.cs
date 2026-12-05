@@ -125,7 +125,7 @@ namespace GGXLauncher
 
     public class State
     {
-        public string GameBuild, CoreVersion, TranslationVersion;
+        public string GameBuild, CoreVersion, TranslationVersion, LauncherSeen;
         public bool AgeConfirmed;
 
         public static State Load()
@@ -138,6 +138,7 @@ namespace GGXLauncher
                 s.GameBuild = Json.Str(d, "gameBuild");
                 s.CoreVersion = Json.Str(d, "coreVersion");
                 s.TranslationVersion = Json.Str(d, "translationVersion");
+                s.LauncherSeen = Json.Str(d, "launcherSeen");
                 s.AgeConfirmed = Json.Str(d, "ageConfirmed") == "True" || Json.Str(d, "ageConfirmed") == "true";
             }
             catch (Exception e) { Log.W("state: " + e.Message); }
@@ -149,7 +150,7 @@ namespace GGXLauncher
             var d = new Dictionary<string, object>
             {
                 ["gameBuild"] = GameBuild, ["coreVersion"] = CoreVersion,
-                ["translationVersion"] = TranslationVersion, ["ageConfirmed"] = AgeConfirmed
+                ["translationVersion"] = TranslationVersion, ["ageConfirmed"] = AgeConfirmed, ["launcherSeen"] = LauncherSeen
             };
             var tmp = Paths.StateFile + ".tmp";
             File.WriteAllText(tmp, new JavaScriptSerializer().Serialize(d), Encoding.UTF8);
@@ -174,10 +175,12 @@ namespace GGXLauncher
     {
         public string Version, Url, Sha256, Notes;
         public long Size;
+        public List<string> Changes = new List<string>();
         public static Package From(Dictionary<string, object> d) => d == null ? null : new Package
         {
             Version = Json.Str(d, "version"), Url = Json.Str(d, "url"), Sha256 = Json.Str(d, "sha256"),
-            Notes = Json.Str(d, "notes"), Size = Json.Long(d, "size")
+            Notes = Json.Str(d, "notes"), Size = Json.Long(d, "size"),
+            Changes = d.TryGetValue("changes", out var c) && c is object[] arr ? arr.Select(x => Convert.ToString(x)).Where(x => !string.IsNullOrWhiteSpace(x)).ToList() : new List<string>()
         };
         public string FileName => Path.GetFileName(new Uri(Url, UriKind.RelativeOrAbsolute).IsAbsoluteUri ? new Uri(Url).LocalPath : Url);
     }
@@ -274,6 +277,8 @@ namespace GGXLauncher
         {
             Directory.CreateDirectory(Path.GetDirectoryName(dest));
             var part = dest + ".part";
+            var swAll = Stopwatch.StartNew();
+            Log.W($"download start: {url} -> {dest}" + (File.Exists(part) ? $" (resume from {Fmt.Size(new FileInfo(part).Length)})" : ""));
             if (IsLocal(url))
             {
                 await Task.Run(() => CopyWithProgress(LocalPath(url), part, title, p, ct), ct);
@@ -291,13 +296,15 @@ namespace GGXLauncher
                 catch (OperationCanceledException) { throw; }
                 catch (Exception e) when (attempt < 6 && !(e is InvalidDataException))
                 {
-                    Log.W($"download retry {attempt}: {e.Message}");
+                    Log.W($"download retry {attempt}: {e.GetType().Name}: {e.Message}");
                     p.Report(new Prog { Title = title, Fraction = -1, Detail = $"Связь прервалась, повтор через {attempt * 3} с…" });
                     await Task.Delay(attempt * 3000, ct);
                 }
             }
+            Log.W($"download done: {Path.GetFileName(dest)} {Fmt.Size(new FileInfo(part).Length)} in {swAll.Elapsed.TotalSeconds:0}s");
             if (expectedSize > 0 && new FileInfo(part).Length != expectedSize)
             {
+                Log.W($"size mismatch: got {new FileInfo(part).Length}, expected {expectedSize}");
                 File.Delete(part);
                 throw new InvalidDataException("размер файла не совпадает");
             }

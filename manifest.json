@@ -1,10 +1,17 @@
 {
   "launcher": {
-    "version": "1.0.5",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.5.exe",
-    "sha256": "6d1106509172492fab12a7f222e6d304155b03ad8df517d4dacdcdaee19ed56d",
-    "size": 3016192,
-    "notes": "Настройки: выбор и перенос папки игры. Кнопки «Поддержать» и Telegram."
+    "version": "1.0.6",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.6.exe",
+    "sha256": "2e5fd8ab72d1520ec492f761fe6caac514c08486492904aeb2751bb20533b465",
+    "size": 3026432,
+    "changes": [
+      "Новое окно настроек (кнопка ⚙ вверху справа)",
+      "Выбор и перенос папки игры прямо из настроек",
+      "Кнопка «Скопировать отчёт» — копирует подробный журнал в буфер обмена для отправки разработчику",
+      "Кнопки «Поддержать проект» (Boosty) и Telegram",
+      "Список изменений теперь показывается после каждого обновления лаунчера",
+      "Журнал стал подробнее: загрузки, проверки версий, запуск игры"
+    ]
   },
   "core": {
     "version": "6.0.0-be.793",
@@ -17,7 +24,10 @@
     "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.zip",
     "sha256": "1c45c8ea55a9605972113913ab9421060106152b817251b7547e9e4419fae815",
     "size": 37211335,
-    "notes": "Редактура перевода, исправления интерфейса"
+    "changes": [
+      "Редактура перевода",
+      "Исправления интерфейса: множители x1/x2/x3, кнопка «Смотреть сцену», бегущая строка миссий"
+    ]
   },
   "news": ""
 }

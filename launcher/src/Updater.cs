@@ -106,6 +106,57 @@ namespace GGXLauncher
             NeedGame = !GameInstalled || (Remote != null && LocalBuild != Remote.Build);
             NeedCore = Man?.CoreP != null && (!CoreInstalled || St.CoreVersion != Man.CoreP.Version);
             NeedTranslation = Man?.Translation != null && (!TranslationInstalled || St.TranslationVersion != Man.Translation.Version);
+            var line = $"eval: dir={GameDir} installed={GameInstalled} local={LocalBuild ?? "-"} remote={Remote?.Build ?? "-"} core={St.CoreVersion ?? "-"}/{Man?.CoreP?.Version ?? "-"} tr={St.TranslationVersion ?? "-"}/{Man?.Translation?.Version ?? "-"} need: game={NeedGame} core={NeedCore} tr={NeedTranslation}";
+            if (line != lastEval) { Log.W(line); lastEval = line; }
+        }
+        string lastEval;
+
+        /// <summary>Diagnostic report for the clipboard.</summary>
+        public string BuildReport()
+        {
+            var sb = new StringBuilder();
+            void kv(string k, object v) => sb.Append(k).Append(": ").Append(v ?? "—").Append('\n');
+            sb.Append("=== GGX RU — отчёт лаунчера ===\n");
+            kv("Время", DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss zzz"));
+            kv("Лаунчер", Program.Version.ToString(3));
+            kv("Windows", Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? " x64" : " x86"));
+            kv(".NET", Environment.Version);
+            kv("Папка лаунчера", Paths.Root);
+            kv("Папка игры", GameDir);
+            kv("Игра установлена", GameInstalled);
+            kv("Версия игры (локально)", LocalBuild);
+            kv("Версия игры (Ero Labs)", Remote?.Build ?? ("ошибка: " + RemoteError));
+            kv("BepInEx", (St.CoreVersion ?? "—") + " / сервер " + (Man?.CoreP?.Version ?? "—"));
+            kv("Перевод", (St.TranslationVersion ?? "—") + " / сервер " + (Man?.Translation?.Version ?? "—"));
+            if (ManifestError != null) kv("Ошибка manifest", ManifestError);
+            kv("Русификатор включён", TranslationEnabled);
+            kv("interop", Directory.Exists(Path.Combine(GameDir, "BepInEx", "interop")) ? "есть" : "нет");
+            kv("Игра запущена", GameRunning);
+            try { kv("Свободно на диске", Fmt.Size(FsUtil.FreeSpace(GameDir))); } catch { }
+            foreach (var rel in new[] { Config.GameExe, "GameAssembly.dll", "winhttp.dll", "doorstop_config.ini", @"BepInEx\core\BepInEx.Unity.IL2CPP.dll", @"BepInEx\plugins\GGXRuPatch\GGXRuPatch.dll", @"BepInEx\plugins\GGXRuPatch\ru_pack.json" })
+            {
+                var f = Path.Combine(GameDir, rel);
+                kv("  " + rel, File.Exists(f) ? $"{new FileInfo(f).Length} байт, {File.GetLastWriteTime(f):yyyy-MM-dd HH:mm}" : "НЕТ");
+            }
+            sb.Append("\n--- launcher.log (конец) ---\n").Append(Tail(Paths.LogFile, 150));
+            sb.Append("\n--- BepInEx/LogOutput.log (конец) ---\n").Append(Tail(Path.Combine(GameDir, "BepInEx", "LogOutput.log"), 120));
+            sb.Append("\n--- BepInEx/ErrorLog.log (конец) ---\n").Append(Tail(Path.Combine(GameDir, "BepInEx", "ErrorLog.log"), 60));
+            return sb.ToString();
+        }
+
+        static string Tail(string file, int lines)
+        {
+            try
+            {
+                if (!File.Exists(file)) return "(нет файла)\n";
+                using (var fs = new FileStream(file, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
+                using (var r = new StreamReader(fs, Encoding.UTF8))
+                {
+                    var all = r.ReadToEnd().Replace("\r", "").Split('\n');
+                    return string.Join("\n", all.Skip(Math.Max(0, all.Length - lines))) + "\n";
+                }
+            }
+            catch (Exception e) { return "(ошибка чтения: " + e.Message + ")\n"; }
         }
 
         public bool LauncherUpdateAvailable =>
@@ -152,7 +203,7 @@ namespace GGXLauncher
                 var cached = File.Exists(Path.Combine(Paths.Cache, pk.Version + "_" + pk.FileName));
                 lines.Add($"• {name} {pk.Version}" + (cached ? " — уже загружено" : pk.Size > 0 ? $" — {Fmt.Size(pk.Size)}" : ""));
                 if (!cached) total += pk.Size;
-                if (need && !string.IsNullOrEmpty(pk.Notes)) lines.Add("   " + pk.Notes);
+                if (need) foreach (var c in pk.Changes.Count > 0 ? pk.Changes : (string.IsNullOrEmpty(pk.Notes) ? new System.Collections.Generic.List<string>() : new System.Collections.Generic.List<string> { pk.Notes })) lines.Add("    – " + c);
             }
             pkg(Man?.CoreP, NeedCore, "Компоненты BepInEx");
             pkg(Man?.Translation, NeedTranslation, "Перевод");
@@ -192,6 +243,7 @@ namespace GGXLauncher
         // ---------------------------------------------------------------- update all
         public async Task UpdateAll(IProgress<Prog> p, CancellationToken ct)
         {
+            Log.W($"update start: game={NeedGame} core={NeedCore} tr={NeedTranslation}");
             if (GameRunning) throw new Exception("Закройте игру перед обновлением");
 
             string corePkg = null, trPkg = null;
@@ -235,6 +287,7 @@ namespace GGXLauncher
             }
             ApplyQuietConsole();
             CleanCache();
+            Log.W("update finished");
             Evaluate();
         }
 

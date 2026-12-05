@@ -8,6 +8,7 @@ namespace GGXLauncher
     static class Program
     {
         public static readonly Version Version = Assembly.GetExecutingAssembly().GetName().Version;
+        public static bool JustUpdated;
 
         [STAThread]
         static void Main(string[] args)
@@ -26,6 +27,7 @@ namespace GGXLauncher
                 Application.SetCompatibleTextRenderingDefault(false);
                 Application.ThreadException += (s, e) => Log.W("ui: " + e.Exception);
                 AppDomain.CurrentDomain.UnhandledException += (s, e) => Log.W("fatal: " + e.ExceptionObject);
+                JustUpdated = Array.IndexOf(args, "--updated") >= 0;
                 Paths.Prepare();
                 Log.W($"start {Version} args={string.Join(" ", args)}");
                 Application.Run(new MainForm());
