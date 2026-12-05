@@ -1,10 +1,10 @@
 {
   "launcher": {
-    "version": "1.0.3",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.3.exe",
-    "sha256": "156a4a33d9e00074378759e5f5c8aa2ff620b8398c3feaf0bab98289619c8346",
+    "version": "1.0.4",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.4.exe",
+    "sha256": "34af1a578f8f721461909d62b7fb413510d9f80b7e6996672b1554058b532856",
     "size": 3003904,
-    "notes": "Загрузки теперь начинаются только после подтверждения."
+    "notes": "Тестовое обновление: проверка самообновления лаунчера."
   },
   "core": {
     "version": "6.0.0-be.793",
