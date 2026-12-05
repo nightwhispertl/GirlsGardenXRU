@@ -19,13 +19,13 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.05",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.zip",
-    "sha256": "1c45c8ea55a9605972113913ab9421060106152b817251b7547e9e4419fae815",
-    "size": 37211335,
+    "version": "2026.12.05.2",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.2.zip",
+    "sha256": "3d51772fe8d450cf383ae51e01869ccb64437812574cf9d966a031a1cf59aa4e",
+    "size": 37213102,
     "changes": [
-      "Редактура перевода",
-      "Исправления интерфейса: множители x1/x2/x3, кнопка «Смотреть сцену», бегущая строка миссий"
+      "Короткие реплики вроде «W-what!?», «Hyah?!», «T-that is—...» теперь переводятся, даже если их нет в сцене пакета",
+      "Имена NPC, которые в официальном английском называются иначе (например, Scalar Building Student 1), теперь переводятся"
     ]
   },
   "news": ""
