@@ -2,81 +2,179 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muv-Luv Girls Garden X — русская версия для Android</title>
-<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muv-Luv Girls Garden X — русская версия · NightwhisperTL</title>
+<meta name="description" content="Русская версия Muv-Luv Girls Garden X для Android. Перевод NightwhisperTL.">
+<meta name="theme-color" content="#1c1630">
+<link rel="icon" href="assets/tl.webp">
 <style>
-  :root { --pink:#ff488c; --blue:#3a8cff; --ink:#1c1630; --card:#261e3e; --text:#ece8f8; --muted:#b4aacb; }
+  :root {
+    --pink:#ff488c; --blue:#3a8cff; --ink:#140f24; --card:#221a38; --card2:#2b2247;
+    --text:#f1edfb; --muted:#b7accf; --line:rgba(255,255,255,.08);
+  }
   * { box-sizing:border-box; }
-  body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text);
-         background:radial-gradient(1200px 600px at 20% -10%, #3b2a6b 0%, transparent 60%), radial-gradient(900px 500px at 110% 10%, #5a2350 0%, transparent 55%), var(--ink);
-         display:flex; align-items:flex-start; justify-content:center; padding:28px 16px; }
-  .card { width:100%; max-width:520px; background:var(--card); border-radius:18px; overflow:hidden; box-shadow:0 12px 40px rgba(0,0,0,.45); }
-  .strip { height:6px; background:linear-gradient(90deg,var(--pink),var(--blue)); }
-  .in { padding:24px 22px 26px; }
-  h1 { font-size:22px; line-height:1.25; margin:0 0 4px; }
-  .badge { display:inline-block; margin:6px 0 16px; padding:5px 12px; font-weight:700; font-size:14px; color:#fff; border-radius:6px;
-           background:linear-gradient(90deg,var(--pink),var(--blue)); transform:skewX(-12deg); }
-  .badge span { display:inline-block; transform:skewX(12deg); }
-  .meta { color:var(--muted); font-size:14px; margin:0 0 18px; }
-  .btn { display:block; text-align:center; text-decoration:none; color:#fff; font-weight:800; font-size:20px; letter-spacing:.3px;
-         padding:18px 12px; border-radius:12px; background:linear-gradient(90deg,var(--pink),var(--blue)); box-shadow:0 6px 18px rgba(255,72,140,.35); }
-  .btn:active { filter:brightness(.92); }
-  .alt { display:block; text-align:center; margin:14px 0 0; color:var(--muted); font-size:14px; }
-  .alt a { color:#9fc3ff; }
-  h2 { font-size:15px; margin:24px 0 8px; color:#fff; }
-  ol, ul { margin:0; padding-left:20px; color:var(--text); font-size:15px; line-height:1.5; }
-  li { margin:4px 0; }
-  .note { margin-top:20px; font-size:13px; color:var(--muted); line-height:1.45; }
-  .tl { margin-top:22px; font-size:13px; color:var(--muted); text-align:center; }
-  .tl a { color:#9fc3ff; text-decoration:none; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--ink); color:var(--text);
+         font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; line-height:1.5; }
+  a { color:inherit; }
+
+  /* ---------- hero ---------- */
+  .hero { position:relative; overflow:hidden; min-height:min(92vh, 760px); display:flex; align-items:flex-end;
+          background:#2a1c4a url(assets/bg.webp) center/cover no-repeat; }
+  .hero::after { content:""; position:absolute; inset:0;
+          background:linear-gradient(180deg, rgba(20,15,36,0) 30%, rgba(20,15,36,.78) 68%, var(--ink) 100%),
+                     linear-gradient(90deg, rgba(20,15,36,.55) 0%, rgba(20,15,36,0) 55%); }
+  .chara { position:absolute; bottom:0; height:96%; max-height:820px; right:-6%; z-index:1; pointer-events:none;
+           filter:drop-shadow(0 10px 30px rgba(0,0,0,.35)); }
+  .hero-in { position:relative; z-index:2; width:100%; max-width:1100px; margin:0 auto; padding:28px 22px 40px; }
+  .gamelogo { width:min(420px, 78vw); display:block; filter:drop-shadow(0 4px 14px rgba(0,0,0,.35));
+              background:rgba(255,255,255,.86); padding:12px 16px; border-radius:14px; }
+  .badges { display:flex; gap:10px; flex-wrap:wrap; margin:16px 0 18px; }
+  .badge { display:inline-block; padding:7px 14px; font-weight:800; font-size:15px; letter-spacing:.4px; color:#fff;
+           background:linear-gradient(90deg,var(--pink),var(--blue)); transform:skewX(-12deg); border-radius:4px; }
+  .badge > span { display:inline-block; transform:skewX(12deg); }
+  .badge.dark { background:#1d1733; border:1px solid rgba(255,255,255,.18); }
+  .lead { max-width:520px; font-size:17px; color:#e7e0f7; margin:0 0 22px; text-shadow:0 2px 8px rgba(0,0,0,.5); }
+
+  .dl { display:inline-flex; align-items:center; gap:14px; text-decoration:none; color:#fff;
+        padding:18px 30px 18px 24px; border-radius:16px; font-weight:800; font-size:22px; letter-spacing:.3px;
+        background:linear-gradient(90deg,var(--pink),var(--blue)); box-shadow:0 10px 30px rgba(255,72,140,.4), inset 0 1px 0 rgba(255,255,255,.35);
+        transition:transform .15s ease, filter .15s ease; }
+  .dl:hover { transform:translateY(-2px); filter:brightness(1.07); }
+  .dl:active { transform:translateY(0); filter:brightness(.95); }
+  .dl svg { width:30px; height:30px; flex:none; }
+  .dl small { display:block; font-size:13px; font-weight:600; opacity:.9; letter-spacing:0; }
+  .ver { margin:14px 0 0; font-size:14px; color:var(--muted); }
+  .fallback { margin:6px 0 0; font-size:14px; color:var(--muted); }
+  .fallback a { color:#a9c8ff; }
+
+  /* ---------- sections ---------- */
+  main { max-width:1100px; margin:0 auto; padding:8px 22px 40px; }
+  .grid { display:grid; grid-template-columns:1.2fr 1fr; gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; position:relative; overflow:hidden; }
+  .card h2 { margin:0 0 14px; font-size:19px; }
+  .card h2::before { content:""; display:inline-block; width:6px; height:18px; margin-right:10px; vertical-align:-2px; border-radius:3px;
+                     background:linear-gradient(180deg,var(--pink),var(--blue)); }
+
+  .steps { list-style:none; margin:0; padding:0; counter-reset:s; }
+  .steps li { counter-increment:s; position:relative; padding:10px 0 10px 50px; border-top:1px solid var(--line); color:#e9e3f6; }
+  .steps li:first-child { border-top:0; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:9px; width:34px; height:34px; border-radius:10px;
+                      display:flex; align-items:center; justify-content:center; font-weight:800; color:#fff;
+                      background:linear-gradient(135deg,var(--pink),var(--blue)); }
+  .hint { margin:14px 0 0; padding:12px 14px; border-radius:12px; background:var(--card2); color:var(--muted); font-size:14px; }
+
+  .tl { display:flex; gap:16px; align-items:center; }
+  .tl img { width:96px; height:96px; border-radius:50%; flex:none; box-shadow:0 0 0 3px rgba(58,140,255,.5), 0 8px 24px rgba(0,0,0,.4); }
+  .tl .k { font-size:12px; letter-spacing:1.5px; color:var(--muted); font-weight:700; }
+  .tl .n { font-size:26px; font-weight:800; line-height:1.15; }
+  .tl p { margin:6px 0 0; color:var(--muted); font-size:14px; }
+  .links { display:flex; flex-direction:column; gap:10px; margin-top:18px; }
+  .lnk { display:flex; align-items:center; gap:12px; text-decoration:none; padding:12px 16px; border-radius:12px;
+         background:#fff; color:#1c1630; font-weight:800; transition:transform .15s ease; }
+  .lnk:hover { transform:translateY(-1px); }
+  .lnk .ic { width:30px; height:30px; border-radius:50%; flex:none; display:flex; align-items:center; justify-content:center; }
+  .lnk.boosty .ic { background:#f15f2c; } .lnk.tg .ic { background:#2aabee; }
+  .lnk svg { width:17px; height:17px; fill:#fff; }
+
+  .changes { margin:0; padding-left:20px; } .changes li { margin:4px 0; }
+  footer { max-width:1100px; margin:0 auto; padding:0 22px 40px; color:var(--muted); font-size:13px; }
+  footer .age { display:inline-block; font-weight:800; color:#fff; background:#c2185b; border-radius:6px; padding:1px 8px; margin-right:8px; }
+
+  @media (max-width: 820px) {
+    .grid { grid-template-columns:1fr; }
+    .chara { right:-34%; top:0; bottom:auto; height:62%; opacity:.55; }
+    .hero { min-height:86vh; }
+    .hero::after { background:linear-gradient(180deg, rgba(20,15,36,.05) 0%, rgba(20,15,36,.55) 28%, rgba(20,15,36,.92) 48%, var(--ink) 100%); }
+    .dl { width:100%; justify-content:center; }
+  }
 </style>
 </head>
 <body>
-<div class="card">
-  <div class="strip"></div>
-  <div class="in">
-    <h1>Muv-Luv Girls Garden X</h1>
-    <div class="badge"><span>РУССКАЯ ВЕРСИЯ · ANDROID</span></div>
-    <p class="meta" id="meta">Загрузка сведений о версии…</p>
 
-    <a class="btn" id="dl" href="https://drive.usercontent.google.com/download?id=1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y&export=download&confirm=t">Скачать APK</a>
-    <span class="alt">Не скачивается? <a id="gd" href="https://drive.google.com/file/d/1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y/view">Открыть в Google Диске</a> → ⋮ → «Скачать»</span>
+<section class="hero">
+  <img class="chara" src="assets/chara2.webp" alt="" loading="eager">
+  <div class="hero-in">
+    <img class="gamelogo" src="assets/logo.webp" alt="Muv-Luv Girls Garden X">
+    <div class="badges">
+      <span class="badge"><span>РУССКАЯ ВЕРСИЯ</span></span>
+      <span class="badge dark"><span>ANDROID</span></span>
+    </div>
+    <p class="lead">Полностью переведённая игра: сюжет, интерфейс, задания и описания. Перевод обновляется прямо в игре.</p>
+    <a class="dl" id="dl" href="https://drive.usercontent.google.com/download?id=1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y&export=download&confirm=t">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>
+      <span>Скачать APK<small id="dlsize">≈ 290 МБ</small></span>
+    </a>
+    <p class="ver" id="ver">&nbsp;</p>
+    <p class="fallback">Не скачивается? <a href="https://drive.google.com/file/d/1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y/view">Открыть в Google Диске</a> → ⋮ → «Скачать»</p>
+  </div>
+</section>
 
-    <h2>Как установить</h2>
-    <ol>
-      <li>Дождитесь окончания загрузки (около 290 МБ).</li>
-      <li>Откройте скачанный файл из шторки уведомлений или из папки «Загрузки».</li>
-      <li>Если телефон спросит — разрешите установку из этого источника.</li>
-      <li>Нажмите «Обновить» / «Установить». Прогресс и аккаунт сохранятся.</li>
-    </ol>
+<main>
+  <div class="grid">
+    <div class="card">
+      <h2>Как установить</h2>
+      <ol class="steps">
+        <li>Нажмите «Скачать APK» и дождитесь окончания загрузки.</li>
+        <li>Откройте файл из шторки уведомлений или из папки «Загрузки».</li>
+        <li>Если телефон спросит — разрешите установку из этого источника.</li>
+        <li>Нажмите «Установить» или «Обновить». Прогресс и аккаунт сохранятся.</li>
+      </ol>
+      <p class="hint">Если на телефоне стоит игра из магазина или официальный APK, перед первой установкой его нужно удалить — у русской версии другая подпись. Дальнейшие обновления ставятся поверх.</p>
 
-    <div id="changesBox" style="display:none">
-      <h2>Что нового</h2>
-      <ul id="changes"></ul>
+      <div id="changesBox" style="display:none; margin-top:22px">
+        <h2>Что нового</h2>
+        <ul class="changes" id="changes"></ul>
+      </div>
     </div>
 
-    <p class="note">Если игра из Google Play или официальный APK уже установлены — их нужно один раз удалить перед первой установкой русской версии (другая подпись). Дальше русская версия ставится поверх сама.</p>
-    <p class="note">Игра содержит материалы для взрослых (18+).</p>
-    <div class="tl">Перевод: NightwhisperTL · <a href="https://t.me/NightwhisperTL">Telegram</a> · <a href="https://boosty.to/nightwhispertl/donate">Поддержать проект</a></div>
+    <div class="card">
+      <h2>Перевод</h2>
+      <div class="tl">
+        <img src="assets/tl.webp" alt="NightwhisperTL">
+        <div>
+          <div class="k">КОМАНДА ПЕРЕВОДА</div>
+          <div class="n">NightwhisperTL</div>
+          <p>Перевод, редактура, лаунчер и обновления.</p>
+        </div>
+      </div>
+      <div class="links">
+        <a class="lnk boosty" href="https://boosty.to/nightwhispertl/donate" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2 0 3.4 1.1 4.2 2.4.4.6 1.2.6 1.6 0 .8-1.3 2.2-2.4 4.2-2.4 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></span>
+          Поддержать проект
+        </a>
+        <a class="lnk tg" href="https://t.me/NightwhisperTL" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M21.5 3.6 2.9 10.8c-1 .4-1 1.8.1 2.1l4.6 1.4 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.5 4.8 3.5c.7.5 1.6.1 1.8-.7l3.2-15.2c.2-1-.8-1.8-1.7-1.4zM9.4 14l8.4-7.4-6.6 8.6-.3 3.1L9.4 14z"/></svg></span>
+          Telegram-канал
+        </a>
+      </div>
+      <p class="hint">На перевод уходит много сил, времени и денег. Если вам нравится наша работа — поддержите проект.</p>
+    </div>
   </div>
-</div>
+</main>
+
+<footer>
+  <span class="age">18+</span>Игра содержит материалы для взрослых. Muv-Luv Girls Garden X и все материалы игры принадлежат их правообладателям; это неофициальный фанатский перевод.
+</footer>
+
 <script>
 (async () => {
-  const meta = document.getElementById('meta');
   try {
     const r = await fetch('https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/manifest.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
     const m = await r.json();
-    const a = (m.android || {}).apk || {};
+    const a = (m.android || {}).apk || {}, p = (m.android || {}).pack || {};
     const b = (a.build || '').replace(/_/g, '.');
-    meta.textContent = (b ? 'Версия игры ' + b : 'Актуальная версия') + (a.payload ? ' · патч ' + a.payload : '');
+    const parts = [];
+    if (b) parts.push('Версия игры ' + b);
+    if (p.version) parts.push('перевод ' + p.version);
+    document.getElementById('ver').textContent = parts.join(' · ');
     const ch = Array.isArray(a.changes) ? a.changes : [];
     if (ch.length) {
       const ul = document.getElementById('changes');
       ch.forEach(c => { const li = document.createElement('li'); li.textContent = c; ul.appendChild(li); });
       document.getElementById('changesBox').style.display = '';
     }
-  } catch (e) { meta.textContent = 'Актуальная версия'; }
+  } catch (e) { }
 })();
 </script>
 </body>
