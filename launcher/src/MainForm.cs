@@ -418,7 +418,7 @@ namespace GGXLauncher
             }
             // translator credit
             {
-                var cr2 = new RectangleF(40, 236, 290, 52);
+                var cr2 = new RectangleF(40, 236, 212, 52);
                 using (var b = new SolidBrush(Color.FromArgb(150, 20, 14, 40))) FillRound(g, b, cr2, 26);
                 var lr = new RectangleF(cr2.X + 4, cr2.Y + 4, 44, 44);
                 if (tlLogo != null) g.DrawImage(tlLogo, lr);
@@ -430,8 +430,8 @@ namespace GGXLauncher
             DrawWinBtn(g, "close", new RectangleF(W - 46, 10, 36, 30), "✕");
             DrawWinBtn(g, "min", new RectangleF(W - 86, 10, 36, 30), "—");
             DrawWinBtn(g, "menu", new RectangleF(W - 126, 10, 36, 30), "⚙");
-            DrawLinkBtn(g, "tg", new RectangleF(250, 298, 132, 34), "Telegram", Color.FromArgb(42, 171, 238), icoTg, plane: true);
-            DrawLinkBtn(g, "boosty", new RectangleF(40, 298, 202, 34), "Поддержать проект", Color.FromArgb(241, 95, 44), icoBoosty, plane: false);
+            DrawLinkBtn(g, "tg", new RectangleF(40, 340, 212, 34), "Telegram-канал", Color.FromArgb(42, 171, 238), icoTg, plane: true);
+            DrawLinkBtn(g, "boosty", new RectangleF(40, 298, 212, 34), "Поддержать проект", Color.FromArgb(241, 95, 44), icoBoosty, plane: false);
 
             // status
             using (var f = F(20, FontStyle.Bold)) DrawShadowText(g, Ellipsize(g, title, f, 820), f, Brushes.White, 44, 598);

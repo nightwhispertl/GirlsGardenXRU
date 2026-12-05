@@ -2,7 +2,7 @@
   "launcher": {
     "version": "1.0.0",
     "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.0.exe",
-    "sha256": "8bf5efecca5f4bef76ef519662abbb9a61f997e45c472c3e60b1a1aa60341227",
+    "sha256": "8c627b8c2a91dc98ba7863ae91c5335cf21f5eeae11198d177652e3e0ebb5575",
     "size": 3598336,
     "changes": [
       "Первый публичный выпуск лаунчера",
