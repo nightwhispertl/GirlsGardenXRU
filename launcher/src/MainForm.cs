@@ -295,6 +295,12 @@ namespace GGXLauncher
                 var badge = new RectangleF(40, 52 + lh, 196, 34);
                 using (var bp = Skew(badge, 10)) using (var b = new LinearGradientBrush(badge, Pink, Blue, 0f)) g.FillPath(b, bp);
                 Center(g, "РУССКАЯ ВЕРСИЯ", f, Brushes.White, badge);
+                if (up.Cfg.IsDev)
+                {
+                    var dev = new RectangleF(badge.Right + 8, badge.Y, 70, 34);
+                    using (var bp = Skew(dev, 10)) using (var b = new SolidBrush(Color.FromArgb(255, 190, 40))) g.FillPath(b, bp);
+                    Center(g, "DEV", f, new SolidBrush(Ink), dev);
+                }
             }
 
             // window buttons
@@ -374,56 +380,103 @@ namespace GGXLauncher
             using (var f = F(16, FontStyle.Bold)) Center(g, text, f, Brushes.White, r);
         }
 
+        int settingsTab;
+        static readonly string[] SettingsTabs = { "Игра", "Русификатор", "Обновления", "Диагностика" };
+
         void DrawSettings(Graphics g)
         {
             using (var b = new SolidBrush(Color.FromArgb(190, 12, 8, 28))) g.FillRectangle(b, 0, 0, W, H);
-            var box = new RectangleF(220, 70, 840, 580);
+            var box = new RectangleF(200, 80, 880, 560);
             using (var b = new SolidBrush(Color.FromArgb(248, 30, 24, 52))) FillRound(g, b, box, 14);
             using (var b = new LinearGradientBrush(box, Pink, Blue, 0f)) g.FillRectangle(b, box.X, box.Y, box.Width, 6);
             hit.Clear();
             hit["close"] = new RectangleF(W - 46, 10, 36, 30);
-            using (var f = F(28, FontStyle.Bold)) g.DrawString("Настройки", f, Brushes.White, box.X + 36, box.Y + 26);
+            using (var f = F(26, FontStyle.Bold)) g.DrawString("Настройки", f, Brushes.White, box.X + 30, box.Y + 26);
             var xr = new RectangleF(box.Right - 54, box.Y + 22, 36, 36);
             hit["set_close"] = xr;
             using (var b = new SolidBrush(hover == "set_close" ? Color.FromArgb(220, 232, 60, 90) : Color.FromArgb(60, 255, 255, 255))) FillRound(g, b, xr, 8);
             using (var f = new Font("Segoe UI Symbol", 16, FontStyle.Bold, GraphicsUnit.Pixel)) Center(g, "✕", f, Brushes.White, xr);
 
-            float y = box.Y + 92, lx = box.X + 36, vw = 440, bx = box.Right - 36 - 320;
-            void row(string label, string value, string sub)
+            // tabs (left column)
+            float ty = box.Y + 86;
+            for (int i = 0; i < SettingsTabs.Length; i++)
             {
-                using (var f = F(13, FontStyle.Bold)) using (var b = new SolidBrush(Pink)) g.DrawString(label, f, b, lx, y);
-                using (var f = F(17)) g.DrawString(Ellipsize(g, value, f, vw), f, Brushes.White, lx, y + 20);
-                if (sub != null) using (var f = F(13)) using (var b = new SolidBrush(Color.FromArgb(170, 215, 210, 240))) g.DrawString(Ellipsize(g, sub, f, vw), f, b, lx, y + 46);
-                using (var pen = new Pen(Color.FromArgb(40, 255, 255, 255))) g.DrawLine(pen, lx, y + 92, box.Right - 36, y + 92);
+                var r = new RectangleF(box.X + 18, ty + i * 54, 200, 46);
+                var id = "set_tab" + i; hit[id] = r;
+                bool sel = settingsTab == i, h = hover == id;
+                if (sel) using (var b = new LinearGradientBrush(r, Color.FromArgb(200, Pink), Color.FromArgb(200, Blue), 0f)) FillRound(g, b, r, 8);
+                else if (h) using (var b = new SolidBrush(Color.FromArgb(40, 255, 255, 255))) FillRound(g, b, r, 8);
+                using (var f = F(17, FontStyle.Bold)) using (var b = new SolidBrush(sel || h ? Color.White : Color.FromArgb(190, 215, 210, 240)))
+                using (var sf = new StringFormat { LineAlignment = StringAlignment.Center })
+                    g.DrawString(SettingsTabs[i], f, b, new RectangleF(r.X + 16, r.Y, r.Width - 20, r.Height), sf);
             }
+            using (var pen = new Pen(Color.FromArgb(40, 255, 255, 255))) g.DrawLine(pen, box.X + 236, box.Y + 80, box.X + 236, box.Bottom - 24);
 
-            row("ПАПКА ИГРЫ", up.GameFolder, up.GameInstalled ? "Игра установлена" : "Игра здесь пока не установлена");
-            DrawBtn(g, "set_move", new RectangleF(bx, y + 14, 156, 46), "Изменить", true);
-            DrawBtn(g, "set_open", new RectangleF(bx + 164, y + 14, 156, 46), "Открыть", false);
-            y += 108;
-
-            bool on = up.TranslationEnabled;
-            row("РУСИФИКАТОР", up.GameInstalled ? (on ? "Включён" : "Выключен — игра запустится на английском") : "—",
-                "Версия перевода: " + (up.St.TranslationVersion ?? "—"));
-            if (up.GameInstalled)
+            // content
+            float lx = box.X + 262, cw = box.Right - 30 - lx, y = box.Y + 86;
+            void head(string text, string sub)
             {
-                DrawBtn(g, "set_toggle", new RectangleF(bx, y + 14, 156, 46), on ? "Выключить" : "Включить", false);
-                DrawBtn(g, "set_reinstall", new RectangleF(bx + 164, y + 14, 156, 46), "Переустановить", false);
+                using (var f = F(13, FontStyle.Bold)) using (var b = new SolidBrush(Pink)) g.DrawString(text, f, b, lx, y);
+                y += 22;
+                if (sub != null) { using (var f = F(17)) g.DrawString(Ellipsize(g, sub, f, cw), f, Brushes.White, lx, y); y += 28; }
             }
-            y += 108;
+            void line(string text)
+            {
+                using (var f = F(14)) using (var b = new SolidBrush(Color.FromArgb(185, 215, 210, 240))) g.DrawString(Ellipsize(g, text, f, cw), f, b, lx, y);
+                y += 22;
+            }
+            void gap(float d = 18) { y += d; }
+            void sep() { using (var pen = new Pen(Color.FromArgb(35, 255, 255, 255))) g.DrawLine(pen, lx, y, lx + cw, y); y += 18; }
 
-            row("ОБНОВЛЕНИЯ", $"Лаунчер {Program.Version.ToString(3)}  ·  Игра {Updater.Pretty(up.LocalBuild) ?? "—"}",
-                up.ManifestError != null ? "Сервер перевода недоступен" : up.RemoteError != null ? "Ero Labs недоступен" : "Проверяются при каждом запуске");
-            DrawBtn(g, "set_check", new RectangleF(bx, y + 14, 156, 46), "Проверить", false);
-            DrawBtn(g, "set_notes", new RectangleF(bx + 164, y + 14, 156, 46), "Что нового", false);
-            y += 108;
-
-            row("ДИАГНОСТИКА", "Если что-то не работает", "Скопируйте отчёт и отправьте его нам в Telegram");
-            DrawBtn(g, "set_report", new RectangleF(bx, y + 14, 320, 46), "Скопировать отчёт", true);
+            switch (settingsTab)
+            {
+                case 0:
+                    head("ПАПКА ИГРЫ", up.GameFolder);
+                    line(up.GameInstalled ? "Игра установлена" : "Игра здесь пока не установлена");
+                    gap(10);
+                    DrawBtn(g, "set_move", new RectangleF(lx, y, 190, 46), "Изменить папку", true);
+                    DrawBtn(g, "set_open", new RectangleF(lx + 200, y, 160, 46), "Открыть", false);
+                    y += 64; sep();
+                    line("При смене папки лаунчер предложит перенести уже установленную игру.");
+                    break;
+                case 1:
+                    bool on = up.TranslationEnabled;
+                    head("РУСИФИКАТОР", up.GameInstalled ? (on ? "Включён" : "Выключен — игра запустится на английском") : "Игра не установлена");
+                    line("Версия перевода: " + (up.St.TranslationVersion ?? "—"));
+                    line("Компоненты BepInEx: " + (up.St.CoreVersion ?? "—"));
+                    gap(10);
+                    if (up.GameInstalled)
+                    {
+                        DrawBtn(g, "set_toggle", new RectangleF(lx, y, 170, 46), on ? "Выключить" : "Включить", !on);
+                        DrawBtn(g, "set_reinstall", new RectangleF(lx + 180, y, 190, 46), "Переустановить", false);
+                        y += 64;
+                    }
+                    break;
+                case 2:
+                    head("ВЕРСИИ", null);
+                    line($"Лаунчер: {Program.Version.ToString(3)}" + (up.Cfg.IsDev ? "   (канал разработки)" : ""));
+                    line($"Игра: {Updater.Pretty(up.LocalBuild) ?? "—"}" + (up.Remote != null ? $"   ·   на Ero Labs: {Updater.Pretty(up.Remote.Build)}" : ""));
+                    line($"Перевод: {up.St.TranslationVersion ?? "—"}" + (up.Man?.Translation != null ? $"   ·   на сервере: {up.Man.Translation.Version}" : ""));
+                    if (up.ManifestError != null) line("Сервер перевода недоступен");
+                    if (up.RemoteError != null) line("Ero Labs недоступен");
+                    gap(10);
+                    DrawBtn(g, "set_check", new RectangleF(lx, y, 190, 46), "Проверить", true);
+                    DrawBtn(g, "set_notes", new RectangleF(lx + 200, y, 190, 46), "Что нового", false);
+                    y += 64;
+                    break;
+                case 3:
+                    head("ОТЧЁТ ДЛЯ РАЗРАБОТЧИКА", "Если что-то не работает");
+                    line("Нажмите кнопку — подробный отчёт скопируется в буфер обмена.");
+                    line("Вставьте его (Ctrl+V) в сообщение нам в Telegram.");
+                    gap(10);
+                    DrawBtn(g, "set_report", new RectangleF(lx, y, 260, 46), "Скопировать отчёт", true);
+                    y += 64;
+                    break;
+            }
 
             if (settingsNote != null && DateTime.Now < settingsNoteUntil)
                 using (var f = F(15, FontStyle.Bold)) using (var b = new SolidBrush(Color.FromArgb(120, 230, 160)))
-                    Center(g, settingsNote, f, b, new RectangleF(box.X, box.Bottom - 44, box.Width, 30));
+                    g.DrawString(Ellipsize(g, settingsNote, f, cw), f, b, lx, box.Bottom - 50);
         }
 
         // ------------------------------------------------------------- modal dialog
@@ -682,6 +735,8 @@ namespace GGXLauncher
                 case "min": WindowState = FormWindowState.Minimized; break;
                 case "menu": if (!busy) { settingsOpen = true; settingsNote = null; Invalidate(); } break;
                 case "set_close": settingsOpen = false; Invalidate(); break;
+                case "set_tab0": case "set_tab1": case "set_tab2": case "set_tab3":
+                    settingsTab = h[7] - '0'; settingsNote = null; Invalidate(); break;
                 case "set_move": settingsOpen = false; Invalidate(); await ChangeFolder(); break;
                 case "set_open": try { Process.Start("explorer.exe", "\"" + up.GameFolder + "\""); } catch { } break;
                 case "set_toggle":

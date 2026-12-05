@@ -77,10 +77,10 @@ namespace GGXLauncher
             {
                 string txt;
                 try { txt = await Net.GetString(Cfg.ManifestUrl, ct); }
-                catch (Exception e) when (Cfg.ManifestUrl == Config.DefaultManifest)
+                catch (Exception e) when (Cfg.ManifestUrl == Cfg.DefaultManifest)
                 {
                     Log.W("manifest api failed, using raw: " + e.Message);
-                    txt = await Net.GetString(Config.FallbackManifest, ct);
+                    txt = await Net.GetString(Cfg.FallbackManifest, ct);
                 }
                 var d = Json.Obj(txt);
                 Man = new Manifest
@@ -118,7 +118,7 @@ namespace GGXLauncher
             void kv(string k, object v) => sb.Append(k).Append(": ").Append(v ?? "—").Append('\n');
             sb.Append("=== GGX RU — отчёт лаунчера ===\n");
             kv("Время", DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss zzz"));
-            kv("Лаунчер", Program.Version.ToString(3));
+            kv("Лаунчер", Program.Version.ToString(3) + (Cfg.IsDev ? " (dev)" : ""));
             kv("Windows", Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? " x64" : " x86"));
             kv(".NET", Environment.Version);
             kv("Папка лаунчера", Paths.Root);

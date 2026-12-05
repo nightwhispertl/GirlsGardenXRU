@@ -6,7 +6,7 @@
     <AssemblyName>GGXLauncher</AssemblyName>
     <RootNamespace>GGXLauncher</RootNamespace>
     <ApplicationIcon>res\icon.ico</ApplicationIcon>
-    <Version>1.0.6</Version>
+    <Version>1.0.7</Version>
     <Product>Muv-Luv Girls Garden X — русская версия</Product>
     <Company>GGX RU</Company>
     <Copyright>Fan translation</Copyright>

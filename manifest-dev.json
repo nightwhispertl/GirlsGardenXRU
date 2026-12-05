@@ -1,0 +1,30 @@
+{
+  "launcher": {
+    "version": "1.0.7",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.7.exe",
+    "sha256": "811fbe317693a8dffe109c55b361104f6ed8308babb451770adaf751d90a42f6",
+    "size": 3484160,
+    "changes": [
+      "Настройки разбиты на вкладки: Игра, Русификатор, Обновления, Диагностика",
+      "Значок лаунчера как у игры",
+      "Канал разработки: тестовые версии приходят только в лаунчер разработчика (пометка DEV)"
+    ]
+  },
+  "core": {
+    "version": "6.0.0-be.793",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/core/ggx_core_6.0.0-be.793.zip",
+    "sha256": "e7c6c438fe3116287fb2f0871779c3151b923d59fb34657498bf67071e9557b9",
+    "size": 39222419
+  },
+  "translation": {
+    "version": "2026.12.05",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.zip",
+    "sha256": "1c45c8ea55a9605972113913ab9421060106152b817251b7547e9e4419fae815",
+    "size": 37211335,
+    "changes": [
+      "Редактура перевода",
+      "Исправления интерфейса: множители x1/x2/x3, кнопка «Смотреть сцену», бегущая строка миссий"
+    ]
+  },
+  "news": ""
+}

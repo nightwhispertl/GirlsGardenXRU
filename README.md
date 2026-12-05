@@ -33,6 +33,11 @@ Muv-Luv Girls Garden X\
 | `patch/pc_plugin/` | плагин BepInEx для ПК |
 | `patch/android_agent/` | агент для Android-версии |
 
+### Каналы
+- `manifest.json` — **публичный**: его читают лаунчеры игроков.
+- `manifest-dev.json` — **разработка**: его читает лаунчер с `Channel=dev` в `Launcher\launcher.ini` (на экране пометка DEV).
+Новые версии сначала выкладываются только в `manifest-dev.json`; после проверки нужные записи переносятся в `manifest.json`.
+
 ### Выпуск обновления перевода
 1. Положить новый `ggx_translation_<версия>.zip` в ветку `dist` (папка `translation/`).
 2. В `manifest.json` поменять `translation.version`, `url`, `sha256`, `size`.

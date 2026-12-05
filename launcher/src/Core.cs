@@ -79,13 +79,19 @@ namespace GGXLauncher
     /// <summary>launcher.ini — key=value, optional.</summary>
     public class Config
     {
-        public const string DefaultManifest = "https://api.github.com/repos/nightwhispertl/GirlsGardenXRU/contents/manifest.json?ref=main";
-        public const string FallbackManifest = "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/manifest.json";
+        const string Api = "https://api.github.com/repos/nightwhispertl/GirlsGardenXRU/contents/";
+        const string Raw = "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/";
+        public string ManifestName => IsDev ? "manifest-dev.json" : "manifest.json";
+        public string DefaultManifest => Api + ManifestName + "?ref=main";
+        public string FallbackManifest => Raw + ManifestName;
+        /// <summary>Channel=dev in launcher.ini → test builds (manifest-dev.json).</summary>
+        public string Channel = "public";
+        public bool IsDev => Channel == "dev";
         public const string ErolabsApi = "https://www.ero-labs.com/api/getSingleHGame";
         public const string ErolabsGameId = "283";
         public const string GameExe = "muv_luv_girlsgardenx_cl.exe";
 
-        public string ManifestUrl = DefaultManifest;
+        public string ManifestUrl;
         public string GamePath = Path.Combine(Paths.Root, "Game");
         public bool Debug;
 
@@ -115,10 +121,12 @@ namespace GGXLauncher
                         var v = line.Substring(i + 1).Trim();
                         if (k == "manifesturl" && v.Length > 0) c.ManifestUrl = v;
                         else if (k == "gamepath" && v.Length > 0) c.GamePath = Path.IsPathRooted(v) ? v : Path.Combine(Paths.Root, v);
+                        else if (k == "channel") c.Channel = v.ToLowerInvariant();
                         else if (k == "debug") c.Debug = v == "1" || v.Equals("true", StringComparison.OrdinalIgnoreCase);
                     }
             }
             catch (Exception e) { Log.W("ini: " + e.Message); }
+            if (string.IsNullOrEmpty(c.ManifestUrl) || c.ManifestUrl.Contains("nightwhispertl/GirlsGardenXRU")) c.ManifestUrl = c.DefaultManifest; // channel decides
             return c;
         }
     }
