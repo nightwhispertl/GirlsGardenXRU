@@ -87,6 +87,11 @@ namespace GGXLauncher
         /// <summary>Channel=dev in launcher.ini → test builds (manifest-dev.json).</summary>
         public string Channel = "public";
         public bool IsDev => Channel == "dev";
+        /// <summary>Edition=steam: patch the Steam game, never download the game itself.</summary>
+        public string Edition = "erolabs";
+        public bool IsSteam => Edition == "steam";
+        public bool AgeConfirmedByInstaller;
+        public bool GamePathFromIni;
         public const string ErolabsApi = "https://www.ero-labs.com/api/getSingleHGame";
         public const string ErolabsGameId = "283";
         public const string GameExe = "muv_luv_girlsgardenx_cl.exe";
@@ -101,8 +106,30 @@ namespace GGXLauncher
             var lines = File.Exists(Paths.Ini) ? File.ReadAllLines(Paths.Ini).ToList() : new List<string> { "# Настройки лаунчера" };
             lines.RemoveAll(l => l.TrimStart().StartsWith("GamePath", StringComparison.OrdinalIgnoreCase) && l.Contains("="));
             if (path != null) lines.Add("GamePath=" + path);
+            WriteUninstallInfo(null, path);
             Directory.CreateDirectory(Paths.Data);
             File.WriteAllLines(Paths.Ini, lines, new UTF8Encoding(false));
+        }
+
+        /// <summary>Launcher\\uninstall.ini — read by the NSIS uninstaller (needs a [section]).</summary>
+        public static void WriteUninstallInfo(string edition, string gamePath)
+        {
+            try
+            {
+                var f = Path.Combine(Paths.Data, "uninstall.ini");
+                string ed = edition, gp = gamePath;
+                if (File.Exists(f))
+                    foreach (var l in File.ReadAllLines(f))
+                    {
+                        if (ed == null && l.StartsWith("Edition=")) ed = l.Substring(8);
+                        if (gp == null && l.StartsWith("GamePath=")) gp = l.Substring(9);
+                    }
+                var lines = new[] { "[game]", "Edition=" + (ed ?? "erolabs"), "GamePath=" + (gp ?? Path.Combine(Paths.Root, "Game")) };
+                if (File.Exists(f) && File.ReadAllLines(f).SequenceEqual(lines)) return;
+                // UTF-16 with BOM: the NSIS uninstaller reads it through GetPrivateProfileStringW (Cyrillic paths)
+                File.WriteAllLines(f, lines, Encoding.Unicode);
+            }
+            catch { }
         }
 
         public static Config Load()
@@ -120,13 +147,20 @@ namespace GGXLauncher
                         var k = line.Substring(0, i).Trim().ToLowerInvariant();
                         var v = line.Substring(i + 1).Trim();
                         if (k == "manifesturl" && v.Length > 0) c.ManifestUrl = v;
-                        else if (k == "gamepath" && v.Length > 0) c.GamePath = Path.IsPathRooted(v) ? v : Path.Combine(Paths.Root, v);
+                        else if (k == "gamepath" && v.Length > 0) { c.GamePath = Path.IsPathRooted(v) ? v : Path.Combine(Paths.Root, v); c.GamePathFromIni = true; }
+                        else if (k == "edition") c.Edition = v.ToLowerInvariant() == "steam" ? "steam" : "erolabs";
+                        else if (k == "ageconfirmed") c.AgeConfirmedByInstaller = v == "1" || v.Equals("true", StringComparison.OrdinalIgnoreCase);
                         else if (k == "channel") c.Channel = v.ToLowerInvariant();
                         else if (k == "debug") c.Debug = v == "1" || v.Equals("true", StringComparison.OrdinalIgnoreCase);
                     }
             }
             catch (Exception e) { Log.W("ini: " + e.Message); }
             if (string.IsNullOrEmpty(c.ManifestUrl) || c.ManifestUrl.Contains("nightwhispertl/GirlsGardenXRU")) c.ManifestUrl = c.DefaultManifest; // channel decides
+            if (c.IsSteam && !c.GamePathFromIni)
+            {
+                var found = Steam.FindGame();
+                if (found != null) { c.GamePath = found; try { SaveGamePath(found); } catch { } Log.W("steam game found: " + found); }
+            }
             return c;
         }
     }

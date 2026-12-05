@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace GGXLauncher
 {
-    public enum MainAction { None, Install, Update, Play, Running, Busy, Retry }
+    public enum MainAction { None, Install, Update, Play, Running, Busy, Retry, Locate }
 
     public class Updater
     {
@@ -23,7 +23,8 @@ namespace GGXLauncher
         public bool Critical; // do not close while true
 
         string GameDir => Cfg.GamePath;
-        string GameExe => Path.Combine(GameDir, Config.GameExe);
+        string GameExe => Cfg.IsSteam ? (Steam.FindUnityExe(GameDir) ?? Path.Combine(GameDir, "?.exe")) : Path.Combine(GameDir, Config.GameExe);
+        public bool IsSteam => Cfg.IsSteam;
         public bool GameInstalled => File.Exists(GameExe);
         bool CoreInstalled => File.Exists(Path.Combine(GameDir, "winhttp.dll")) && File.Exists(Path.Combine(GameDir, "BepInEx", "core", "BepInEx.Unity.IL2CPP.dll"));
         bool TranslationInstalled => File.Exists(Path.Combine(GameDir, "BepInEx", "plugins", "GGXRuPatch", "GGXRuPatch.dll"));
@@ -40,7 +41,7 @@ namespace GGXLauncher
         }
 
         public bool GameRunning =>
-            Process.GetProcessesByName(Path.GetFileNameWithoutExtension(Config.GameExe))
+            Process.GetProcessesByName(Path.GetFileNameWithoutExtension(GameExe))
                 .Any(p => { try { return string.Equals(Path.GetFullPath(p.MainModule.FileName), Path.GetFullPath(GameExe), StringComparison.OrdinalIgnoreCase); } catch { return true; } });
 
         public bool TranslationEnabled
@@ -65,7 +66,7 @@ namespace GGXLauncher
         {
             p.Report(new Prog { Title = "Проверка обновлений…", Fraction = -1 });
             var tMan = LoadManifest(ct);
-            var tRem = LoadRemote(ct);
+            var tRem = Cfg.IsSteam ? Task.CompletedTask : LoadRemote(ct);
             await Task.WhenAll(tMan, tRem);
             Evaluate();
         }
@@ -103,7 +104,8 @@ namespace GGXLauncher
 
         public void Evaluate()
         {
-            NeedGame = !GameInstalled || (Remote != null && LocalBuild != Remote.Build);
+            NeedGame = !Cfg.IsSteam && (!GameInstalled || (Remote != null && LocalBuild != Remote.Build));
+            Config.WriteUninstallInfo(Cfg.Edition, GameDir);
             NeedCore = Man?.CoreP != null && (!CoreInstalled || St.CoreVersion != Man.CoreP.Version);
             NeedTranslation = Man?.Translation != null && (!TranslationInstalled || St.TranslationVersion != Man.Translation.Version);
             var line = $"eval: dir={GameDir} installed={GameInstalled} local={LocalBuild ?? "-"} remote={Remote?.Build ?? "-"} core={St.CoreVersion ?? "-"}/{Man?.CoreP?.Version ?? "-"} tr={St.TranslationVersion ?? "-"}/{Man?.Translation?.Version ?? "-"} need: game={NeedGame} core={NeedCore} tr={NeedTranslation}";
@@ -125,7 +127,8 @@ namespace GGXLauncher
             kv("Папка игры", GameDir);
             kv("Игра установлена", GameInstalled);
             kv("Версия игры (локально)", LocalBuild);
-            kv("Версия игры (Ero Labs)", Remote?.Build ?? ("ошибка: " + RemoteError));
+            kv("Издание", Cfg.IsSteam ? "Steam" : "Ero Labs");
+            kv("Версия игры (Ero Labs)", Cfg.IsSteam ? "— (Steam)" : Remote?.Build ?? ("ошибка: " + RemoteError));
             kv("BepInEx", (St.CoreVersion ?? "—") + " / сервер " + (Man?.CoreP?.Version ?? "—"));
             kv("Перевод", (St.TranslationVersion ?? "—") + " / сервер " + (Man?.Translation?.Version ?? "—"));
             if (ManifestError != null) kv("Ошибка manifest", ManifestError);
@@ -133,7 +136,7 @@ namespace GGXLauncher
             kv("interop", Directory.Exists(Path.Combine(GameDir, "BepInEx", "interop")) ? "есть" : "нет");
             kv("Игра запущена", GameRunning);
             try { kv("Свободно на диске", Fmt.Size(FsUtil.FreeSpace(GameDir))); } catch { }
-            foreach (var rel in new[] { Config.GameExe, "GameAssembly.dll", "winhttp.dll", "doorstop_config.ini", @"BepInEx\core\BepInEx.Unity.IL2CPP.dll", @"BepInEx\plugins\GGXRuPatch\GGXRuPatch.dll", @"BepInEx\plugins\GGXRuPatch\ru_pack.json" })
+            foreach (var rel in new[] { Path.GetFileName(GameExe), "GameAssembly.dll", "winhttp.dll", "doorstop_config.ini", @"BepInEx\core\BepInEx.Unity.IL2CPP.dll", @"BepInEx\plugins\GGXRuPatch\GGXRuPatch.dll", @"BepInEx\plugins\GGXRuPatch\ru_pack.json" })
             {
                 var f = Path.Combine(GameDir, rel);
                 kv("  " + rel, File.Exists(f) ? $"{new FileInfo(f).Length} байт, {File.GetLastWriteTime(f):yyyy-MM-dd HH:mm}" : "НЕТ");
@@ -167,6 +170,7 @@ namespace GGXLauncher
             get
             {
                 if (GameRunning) return MainAction.Running;
+                if (!GameInstalled && Cfg.IsSteam) return MainAction.Locate;
                 if (!GameInstalled) return Remote != null ? MainAction.Install : MainAction.Retry;
                 if (NeedGame || NeedCore || NeedTranslation) return MainAction.Update;
                 return MainAction.Play;
@@ -177,6 +181,8 @@ namespace GGXLauncher
         {
             get
             {
+                if (!GameInstalled && Cfg.IsSteam)
+                    return "Steam-версия игры не найдена — установите её в Steam или укажите папку вручную";
                 if (!GameInstalled)
                     return Remote != null ? $"Игра не установлена · версия {Pretty(Remote.Build)}" + (Remote.SizeText != null ? $" · {Remote.SizeText}" : "")
                                           : "Нет связи с Ero Labs — не удаётся получить игру";
@@ -403,6 +409,20 @@ namespace GGXLauncher
         public Process Launch()
         {
             ApplyQuietConsole();
+            if (Cfg.IsSteam)
+            {
+                Log.W("launch via steam://rungameid/" + Steam.AppId);
+                Steam.Run();
+                // Steam starts the exe itself: wait for its process to appear
+                var name = Path.GetFileNameWithoutExtension(GameExe);
+                for (int i = 0; i < 120; i++)
+                {
+                    var pr = Process.GetProcessesByName(name).FirstOrDefault();
+                    if (pr != null) return pr;
+                    Thread.Sleep(500);
+                }
+                throw new Exception("Steam не запустил игру за минуту");
+            }
             var psi = new ProcessStartInfo(GameExe) { WorkingDirectory = GameDir, UseShellExecute = false };
             Log.W("launch " + GameExe);
             return Process.Start(psi);
@@ -440,7 +460,7 @@ namespace GGXLauncher
         public static string ResolveTarget(string picked)
         {
             picked = Path.GetFullPath(picked).TrimEnd('\\');
-            if (File.Exists(Path.Combine(picked, Config.GameExe))) return picked;
+            if (File.Exists(Path.Combine(picked, Config.GameExe)) || Steam.FindUnityExe(picked) != null) return picked;
             if (!Directory.EnumerateFileSystemEntries(picked).Any()) return picked;
             return Path.Combine(picked, "Game");
         }
@@ -455,7 +475,7 @@ namespace GGXLauncher
             var src = Path.GetFullPath(GameDir).TrimEnd('\\');
             target = Path.GetFullPath(target).TrimEnd('\\');
             if (target.StartsWith(src + "\\", StringComparison.OrdinalIgnoreCase)) throw new Exception("Нельзя перенести игру внутрь её же папки");
-            bool adopting = File.Exists(Path.Combine(target, Config.GameExe));
+            bool adopting = File.Exists(Path.Combine(target, Config.GameExe)) || (Cfg.IsSteam && Steam.FindUnityExe(target) != null);
             if (move && GameInstalled && !adopting)
             {
                 Critical = true;

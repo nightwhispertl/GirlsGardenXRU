@@ -38,7 +38,7 @@ namespace GGXLauncher
         readonly Dictionary<string, RectangleF> hit = new Dictionary<string, RectangleF>();
         readonly System.Windows.Forms.Timer anim = new System.Windows.Forms.Timer { Interval = 33 };
         bool settingsOpen; string settingsNote; DateTime settingsNoteUntil;
-        Image icoBoosty, icoTg;
+        Image icoBoosty, icoTg, tlLogo;
 
         public MainForm()
         {
@@ -54,7 +54,7 @@ namespace GGXLauncher
             ClientSize = new Size((int)(W * scale), (int)(H * scale));
             Location = new Point(wa.X + (wa.Width - Width) / 2, wa.Y + (wa.Height - Height) / 2);
 
-            bg = Res.Img("bg.jpg"); logo = Res.Img("logo.png");
+            bg = Res.Img("bg.jpg"); logo = Res.Img("logo.png"); tlLogo = Res.Img("tl_logo.png");
             for (int i = 0; i < 5; i++) charas[i] = Res.Img($"chara{i + 1}.png");
             chara = new Random().Next(5);
             nextSwap = DateTime.Now.AddSeconds(9);
@@ -67,7 +67,8 @@ namespace GGXLauncher
 
             Shown += async (s, e) =>
             {
-                if (!up.St.AgeConfirmed)
+                if (up.Cfg.AgeConfirmedByInstaller && !up.St.AgeConfirmed) { up.St.AgeConfirmed = true; SaveState(); }
+                if (!up.St.AgeConfirmed && !up.IsSteam)
                 {
                     var ok = await Ask("18+", "Игра содержит материалы для взрослых.\nПродолжая, вы подтверждаете, что вам исполнилось 18 лет\nи что это разрешено законами вашей страны.", "Мне есть 18 лет", "Выйти");
                     if (!ok) { forceClose = true; Close(); return; }
@@ -172,6 +173,7 @@ namespace GGXLauncher
             switch (action)
             {
                 case MainAction.Retry: await Refresh(true); return;
+                case MainAction.Locate: await ChangeFolder(); return;
                 case MainAction.Running: return;
                 case MainAction.Play: await Play(); return;
                 case MainAction.Install:
@@ -201,7 +203,7 @@ namespace GGXLauncher
         {
             Process proc; var started = DateTime.Now.AddSeconds(-2);
             bool firstRun = up.InteropMissing;
-            try { proc = up.Launch(); }
+            try { SetBusy(true, up.IsSteam ? "Запуск через Steam…" : "Запуск игры…"); proc = await Task.Run(() => up.Launch()); }
             catch (Exception e) { title = "Не удалось запустить игру: " + e.Message; Invalidate(); return; }
             SetBusy(true, firstRun ? "Первый запуск после обновления: подготовка (несколько минут)…" : "Запуск игры…");
             action = MainAction.Running;
@@ -400,12 +402,28 @@ namespace GGXLauncher
                 var badge = new RectangleF(40, 52 + lh, 196, 34);
                 using (var bp = Skew(badge, 10)) using (var b = new LinearGradientBrush(badge, Pink, Blue, 0f)) g.FillPath(b, bp);
                 Center(g, "РУССКАЯ ВЕРСИЯ", f, Brushes.White, badge);
+                float bx2 = badge.Right + 8;
+                if (up.IsSteam)
+                {
+                    var st = new RectangleF(bx2, badge.Y, 92, 34); bx2 = st.Right + 8;
+                    using (var bp = Skew(st, 10)) using (var b = new SolidBrush(Color.FromArgb(27, 40, 56))) g.FillPath(b, bp);
+                    Center(g, "STEAM", f, Brushes.White, st);
+                }
                 if (up.Cfg.IsDev)
                 {
-                    var dev = new RectangleF(badge.Right + 8, badge.Y, 70, 34);
+                    var dev = new RectangleF(bx2, badge.Y, 70, 34);
                     using (var bp = Skew(dev, 10)) using (var b = new SolidBrush(Color.FromArgb(255, 190, 40))) g.FillPath(b, bp);
                     Center(g, "DEV", f, new SolidBrush(Ink), dev);
                 }
+            }
+            // translator credit
+            {
+                var cr2 = new RectangleF(40, 236, 290, 52);
+                using (var b = new SolidBrush(Color.FromArgb(150, 20, 14, 40))) FillRound(g, b, cr2, 26);
+                var lr = new RectangleF(cr2.X + 4, cr2.Y + 4, 44, 44);
+                if (tlLogo != null) g.DrawImage(tlLogo, lr);
+                using (var f = F(12, FontStyle.Bold)) using (var b = new SolidBrush(Color.FromArgb(200, 230, 225, 250))) g.DrawString("ПЕРЕВОД", f, b, lr.Right + 10, cr2.Y + 7);
+                using (var f = F(18, FontStyle.Bold)) g.DrawString("NightwhisperTL", f, Brushes.White, lr.Right + 9, cr2.Y + 22);
             }
 
             // window buttons
@@ -452,6 +470,7 @@ namespace GGXLauncher
                 MainAction.Play => "ИГРАТЬ",
                 MainAction.Running => "ИГРА ЗАПУЩЕНА",
                 MainAction.Retry => "ПОВТОРИТЬ",
+                MainAction.Locate => "УКАЗАТЬ ПАПКУ",
                 _ => "…"
             };
             using (var path = Skew(mb, 22))
@@ -536,13 +555,19 @@ namespace GGXLauncher
             switch (settingsTab)
             {
                 case 0:
-                    head("ПАПКА ИГРЫ", up.GameFolder);
-                    line(up.GameInstalled ? "Игра установлена" : "Игра здесь пока не установлена");
+                    head(up.IsSteam ? "ПАПКА ИГРЫ (STEAM)" : "ПАПКА ИГРЫ", up.GameFolder);
+                    line(up.GameInstalled ? "Игра найдена" : up.IsSteam ? "Игра в этой папке не найдена" : "Игра здесь пока не установлена");
                     gap(10);
-                    DrawBtn(g, "set_move", new RectangleF(lx, y, 190, 46), "Изменить папку", true);
+                    DrawBtn(g, "set_move", new RectangleF(lx, y, 190, 46), up.IsSteam ? "Указать папку" : "Изменить папку", true);
                     DrawBtn(g, "set_open", new RectangleF(lx + 200, y, 160, 46), "Открыть", false);
+                    if (up.IsSteam) DrawBtn(g, "set_steamfind", new RectangleF(lx + 370, y, 170, 46), "Найти в Steam", false);
                     y += 64; sep();
-                    line("При смене папки лаунчер предложит перенести уже установленную игру.");
+                    if (up.IsSteam)
+                    {
+                        line("Издание: Steam. Саму игру обновляет Steam, лаунчер ставит");
+                        line("и обновляет только русификатор.");
+                    }
+                    else line("При смене папки лаунчер предложит перенести уже установленную игру.");
                     break;
                 case 1:
                     bool on = up.TranslationEnabled;
@@ -582,7 +607,7 @@ namespace GGXLauncher
                 case 3:
                     head("ВЕРСИИ", null);
                     line($"Лаунчер: {Program.Version.ToString(3)}" + (up.Cfg.IsDev ? "   (канал разработки)" : ""));
-                    line($"Игра: {Updater.Pretty(up.LocalBuild) ?? "—"}" + (up.Remote != null ? $"   ·   на Ero Labs: {Updater.Pretty(up.Remote.Build)}" : ""));
+                    if (up.IsSteam) line("Игра: Steam-версия (обновляется через Steam)"); else line($"Игра: {Updater.Pretty(up.LocalBuild) ?? "—"}" + (up.Remote != null ? $"   ·   на Ero Labs: {Updater.Pretty(up.Remote.Build)}" : ""));
                     line($"Перевод: {up.St.TranslationVersion ?? "—"}" + (up.Man?.Translation != null ? $"   ·   на сервере: {up.Man.Translation.Version}" : ""));
                     if (up.ManifestError != null) line("Сервер перевода недоступен");
                     if (up.RemoteError != null) line("Ero Labs недоступен");
@@ -735,16 +760,18 @@ namespace GGXLauncher
             if (busy) return;
             var cur = up.GameFolder;
 
-            var picked = FolderPicker.Pick(this, "Выберите папку для игры", Directory.Exists(cur) ? Path.GetDirectoryName(cur.TrimEnd('\\')) : Paths.Root);
+            var picked = FolderPicker.Pick(this, up.IsSteam ? "Укажите папку Steam-версии игры" : "Выберите папку для игры", Directory.Exists(cur) ? Path.GetDirectoryName(cur.TrimEnd('\\')) : Paths.Root);
             if (picked == null) return;
             string target;
             try { target = Updater.ResolveTarget(picked); }
             catch (Exception e) { title = "Не удалось открыть папку: " + e.Message; Invalidate(); return; }
             if (Updater.SamePath(target, cur)) { title = "Игра уже находится в этой папке"; Invalidate(); return; }
 
-            bool adopting = File.Exists(Path.Combine(target, Config.GameExe));
+            bool adopting = File.Exists(Path.Combine(target, Config.GameExe)) || (up.IsSteam && Steam.FindUnityExe(target) != null);
             bool move = false;
-            if (adopting)
+            if (up.IsSteam && !adopting) { title = "В этой папке нет игры. Укажите папку Steam-версии игры"; Invalidate(); return; }
+            if (up.IsSteam) { }
+            else if (adopting)
             {
                 if (!await Ask("Папка игры", "В выбранной папке уже есть игра:\n" + target + "\n\nИспользовать её? Лаунчер проверит версию и перевод.", "Использовать", "Отмена")) return;
             }
@@ -763,7 +790,7 @@ namespace GGXLauncher
                 }
             }
             SetBusy(true, "Смена папки игры…");
-            try { await up.ChangeGameDir(target, move, new Progress<Prog>(OnProg), cts.Token); ShowIdle(); title = "Папка игры: " + target; }
+            try { await up.ChangeGameDir(target, move, new Progress<Prog>(OnProg), cts.Token); if (up.IsSteam) await Refresh(false); ShowIdle(); title = "Папка игры: " + target; }
             catch (Exception e) { Log.W("move: " + e); ShowIdle(); title = "Ошибка: " + e.Message; }
             Invalidate();
         }
@@ -879,6 +906,15 @@ namespace GGXLauncher
                 case "set_tab0": case "set_tab1": case "set_tab2": case "set_tab3": case "set_tab4":
                     settingsTab = h[7] - '0'; settingsNote = null; Invalidate(); break;
                 case "set_move": settingsOpen = false; Invalidate(); await ChangeFolder(); break;
+                case "set_steamfind":
+                    {
+                        var f = Steam.FindGame();
+                        if (f == null) { Note("Игра не найдена в библиотеках Steam"); break; }
+                        settingsOpen = false; SetBusy(true, "Смена папки игры…");
+                        try { await up.ChangeGameDir(f, false, new Progress<Prog>(OnProg), cts.Token); } catch (Exception ex) { Log.W("steamfind: " + ex); }
+                        await Refresh(false);
+                        break;
+                    }
                 case "set_open": try { Process.Start("explorer.exe", "\"" + up.GameFolder + "\""); } catch { } break;
                 case "set_toggle":
                     if (up.GameRunning) { Note("Закройте игру, чтобы переключить русификатор"); break; }

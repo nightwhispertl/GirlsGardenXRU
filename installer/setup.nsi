@@ -1,0 +1,313 @@
+; Muv-Luv Girls Garden X — русская версия: установщик лаунчера
+; makensis -DVERSION=1.0.0 setup.nsi
+Unicode true
+SetCompressor /SOLID lzma
+ManifestDPIAware true
+RequestExecutionLevel admin
+
+!ifndef VERSION
+  !define VERSION "1.0.0"
+!endif
+!define APPNAME "Muv-Luv Girls Garden X RU"
+!define DISPLAYNAME "Muv-Luv Girls Garden X — русская версия"
+!define PUBLISHER "NightwhisperTL"
+!define EXE "GGXLauncher.exe"
+!define UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\GGXRU"
+!define BOOSTY "https://boosty.to/nightwhispertl/donate"
+!define TELEGRAM "https://t.me/NightwhisperTL"
+
+Name "${DISPLAYNAME}"
+Caption "${DISPLAYNAME} — установка"
+!ifdef DEV
+OutFile "out\MuvLuvGGX_RU_Setup_${VERSION}_DEV.exe"
+!else
+OutFile "out\MuvLuvGGX_RU_Setup_${VERSION}.exe"
+!endif
+InstallDir "$PROGRAMFILES64\${APPNAME}"
+InstallDirRegKey HKLM "${UNINST_KEY}" "InstallLocation"
+BrandingText "Перевод: NightwhisperTL"
+VIProductVersion "${VERSION}.0"
+VIAddVersionKey "ProductName" "${DISPLAYNAME}"
+VIAddVersionKey "CompanyName" "${PUBLISHER}"
+VIAddVersionKey "FileDescription" "Установщик лаунчера русской версии"
+VIAddVersionKey "FileVersion" "${VERSION}"
+VIAddVersionKey "ProductVersion" "${VERSION}"
+VIAddVersionKey "LegalCopyright" "Фанатский перевод NightwhisperTL"
+
+!include "MUI2.nsh"
+!include "nsDialogs.nsh"
+!include "LogicLib.nsh"
+!include "FileFunc.nsh"
+!include "x64.nsh"
+
+!define MUI_ICON "icon.ico"
+!define MUI_UNICON "icon.ico"
+!define MUI_WELCOMEFINISHPAGE_BITMAP "sidebar.bmp"
+!define MUI_UNWELCOMEFINISHPAGE_BITMAP "sidebar.bmp"
+!define MUI_HEADERIMAGE
+!define MUI_HEADERIMAGE_RIGHT
+!define MUI_HEADERIMAGE_BITMAP "header.bmp"
+!define MUI_HEADERIMAGE_UNBITMAP "header.bmp"
+!define MUI_ABORTWARNING
+!define MUI_ABORTWARNING_TEXT "Прервать установку?"
+
+Var Edition        ; erolabs | steam
+Var RadioEro
+Var RadioSteam
+Var AgeCheck
+Var AgeOk
+
+; ---------------------------------------------------------------- pages
+!define MUI_WELCOMEPAGE_TITLE "Muv-Luv Girls Garden X$\r$\nрусская версия"
+!define MUI_WELCOMEPAGE_TEXT "Установщик поставит лаунчер русской версии игры.$\r$\n$\r$\nЛаунчер сам установит русификатор и будет обновлять его, а для версии Ero Labs — ещё и саму игру.$\r$\n$\r$\nПеревод: NightwhisperTL$\r$\n$\r$\nНажмите «Далее», чтобы продолжить."
+!insertmacro MUI_PAGE_WELCOME
+Page custom EditionPage EditionLeave
+Page custom AgePage AgeLeave
+!define MUI_PAGE_HEADER_TEXT "Папка установки"
+!define MUI_PAGE_HEADER_SUBTEXT "Куда установить лаунчер"
+!define MUI_DIRECTORYPAGE_TEXT_TOP "Лаунчер будет установлен в указанную папку. Для версии Ero Labs игра будет скачана в подпапку Game (около 3 ГБ). Папку игры можно поменять позже в настройках лаунчера."
+!insertmacro MUI_PAGE_DIRECTORY
+Page custom BoostyPage
+!insertmacro MUI_PAGE_INSTFILES
+!define MUI_FINISHPAGE_TITLE "Установка завершена"
+!define MUI_FINISHPAGE_TEXT "Лаунчер установлен.$\r$\n$\r$\nПри первом запуске он скачает русификатор$\r$\n(а для Ero Labs — и игру)."
+!define MUI_FINISHPAGE_RUN
+!define MUI_FINISHPAGE_RUN_TEXT "Запустить лаунчер"
+!define MUI_FINISHPAGE_RUN_FUNCTION RunLauncher
+!define MUI_FINISHPAGE_SHOWREADME
+!define MUI_FINISHPAGE_SHOWREADME_TEXT "Создать ярлык на рабочем столе"
+!define MUI_FINISHPAGE_SHOWREADME_FUNCTION DesktopShortcut
+!define MUI_FINISHPAGE_LINK "Наш Telegram: t.me/NightwhisperTL"
+!define MUI_FINISHPAGE_LINK_LOCATION "${TELEGRAM}"
+!insertmacro MUI_PAGE_FINISH
+
+!insertmacro MUI_UNPAGE_CONFIRM
+!insertmacro MUI_UNPAGE_INSTFILES
+
+!insertmacro MUI_LANGUAGE "Russian"
+
+; ---------------------------------------------------------------- init
+Function .onInit
+  ${IfNot} ${RunningX64}
+    MessageBox MB_ICONSTOP "Игра работает только на 64-битной Windows."
+    Abort
+  ${EndIf}
+  SetRegView 64
+  InitPluginsDir
+  File "/oname=$PLUGINSDIR\tl96.bmp" "tl96.bmp"
+  StrCpy $Edition "erolabs"
+  StrCpy $AgeOk "0"
+  ; previous install: keep its edition
+  ReadRegStr $0 HKLM "${UNINST_KEY}" "Edition"
+  ${If} $0 == "steam"
+    StrCpy $Edition "steam"
+  ${EndIf}
+FunctionEnd
+
+; ---------------------------------------------------------------- edition
+Function EditionPage
+  !insertmacro MUI_HEADER_TEXT "Версия игры" "Для какой версии игры ставим русификатор?"
+  nsDialogs::Create 1018
+  Pop $0
+  ${NSD_CreateRadioButton} 0 0 100% 14u "Ero Labs — полная версия (18+)"
+  Pop $RadioEro
+  ${NSD_CreateLabel} 14u 16u -14u 30u "Лаунчер сам скачает игру с Ero Labs, установит русификатор и будет обновлять и игру, и перевод."
+  Pop $0
+  ${NSD_CreateRadioButton} 0 56u 100% 14u "Steam — версия из Steam"
+  Pop $RadioSteam
+  ${NSD_CreateLabel} 14u 72u -14u 30u "Игру ставит и обновляет Steam. Лаунчер найдёт её, установит русификатор и будет обновлять только его."
+  Pop $0
+  ${If} $Edition == "steam"
+    ${NSD_Check} $RadioSteam
+  ${Else}
+    ${NSD_Check} $RadioEro
+  ${EndIf}
+  nsDialogs::Show
+FunctionEnd
+
+Function EditionLeave
+  ${NSD_GetState} $RadioSteam $0
+  ${If} $0 == ${BST_CHECKED}
+    StrCpy $Edition "steam"
+  ${Else}
+    StrCpy $Edition "erolabs"
+  ${EndIf}
+FunctionEnd
+
+; ---------------------------------------------------------------- 18+
+Function AgePage
+  ${If} $Edition == "steam"
+    Abort ; Steam edition is all-ages
+  ${EndIf}
+  !insertmacro MUI_HEADER_TEXT "Возрастное ограничение 18+" "Версия Ero Labs содержит материалы для взрослых"
+  nsDialogs::Create 1018
+  Pop $0
+  ${NSD_CreateLabel} 0 0 100% 50u "Игра Muv-Luv Girls Garden X (Ero Labs) содержит материалы для взрослых и предназначена только для лиц, достигших 18 лет.$\r$\n$\r$\nПродолжая установку, вы подтверждаете, что вам исполнилось 18 лет и что просмотр таких материалов разрешён законами вашей страны."
+  Pop $0
+  ${NSD_CreateCheckbox} 0 62u 100% 14u "Мне исполнилось 18 лет"
+  Pop $AgeCheck
+  ${If} $AgeOk == "1"
+    ${NSD_Check} $AgeCheck
+  ${EndIf}
+  nsDialogs::Show
+FunctionEnd
+
+Function AgeLeave
+  ${NSD_GetState} $AgeCheck $0
+  ${If} $0 != ${BST_CHECKED}
+    MessageBox MB_ICONEXCLAMATION "Чтобы установить версию Ero Labs, подтвердите, что вам исполнилось 18 лет.$\r$\nИли вернитесь назад и выберите версию Steam."
+    Abort
+  ${EndIf}
+  StrCpy $AgeOk "1"
+FunctionEnd
+
+; ---------------------------------------------------------------- Boosty
+Var BoostyImg
+Function BoostyPage
+  !insertmacro MUI_HEADER_TEXT "Поддержать проект" "Перевод делается на энтузиазме"
+  nsDialogs::Create 1018
+  Pop $0
+  ${NSD_CreateBitmap} 0 0 96 96 ""
+  Pop $1
+  ${NSD_SetBitmap} $1 "$PLUGINSDIR\tl96.bmp" $BoostyImg
+  ${NSD_CreateLabel} 72u 0 -72u 74u "Перевод, лаунчер и обновления делает команда NightwhisperTL. На это уходит много сил, времени и денег: перевод и редактура текста, тестирование, сервера.$\r$\n$\r$\nЕсли вам нравится наша работа — поддержите проект на Boosty. Каждая поддержка помогает выпускать обновления быстрее.$\r$\n$\r$\nЭто необязательно: просто нажмите «Установить», чтобы продолжить."
+  Pop $0
+  ${NSD_CreateButton} 72u 82u 150u 18u "♥  Поддержать на Boosty"
+  Pop $0
+  ${NSD_OnClick} $0 OpenBoosty
+  ${NSD_CreateLink} 72u 106u 150u 12u "Наш Telegram-канал"
+  Pop $0
+  ${NSD_OnClick} $0 OpenTelegram
+  nsDialogs::Show
+  ${NSD_FreeBitmap} $BoostyImg
+FunctionEnd
+
+Function OpenBoosty
+  Pop $0
+  ExecShell "open" "${BOOSTY}"
+FunctionEnd
+
+Function OpenTelegram
+  Pop $0
+  ExecShell "open" "${TELEGRAM}"
+FunctionEnd
+
+
+; ---------------------------------------------------------------- install
+Section "Лаунчер" SecMain
+  SectionIn RO
+  SetRegView 64
+  SetShellVarContext all
+  nsExec::Exec 'taskkill /IM ${EXE} /F'
+  Sleep 500
+
+  SetOutPath "$INSTDIR"
+  File "${EXE}"
+  CreateDirectory "$INSTDIR\Launcher"
+  ; settings for the launcher (keeps existing GamePath= lines from an earlier install)
+  WriteINIStr "$INSTDIR\Launcher\launcher.ini" "installer" "Edition" "$Edition"
+  ${If} $Edition == "erolabs"
+    WriteINIStr "$INSTDIR\Launcher\launcher.ini" "installer" "AgeConfirmed" "1"
+  ${EndIf}
+  WriteINIStr "$INSTDIR\Launcher\uninstall.ini" "game" "Edition" "$Edition"
+!ifdef DEV
+  WriteINIStr "$INSTDIR\Launcher\launcher.ini" "installer" "Channel" "dev"
+!endif
+
+  ; the launcher updates itself and the game without admin rights
+  DetailPrint "Настройка прав доступа к папке…"
+  nsExec::Exec 'icacls "$INSTDIR" /grant *S-1-5-32-545:(OI)(CI)M /T /C /Q'
+
+  CreateShortCut "$SMPROGRAMS\${DISPLAYNAME}.lnk" "$INSTDIR\${EXE}" "" "$INSTDIR\${EXE}" 0 SW_SHOWNORMAL "" "${DISPLAYNAME}"
+
+  WriteUninstaller "$INSTDIR\Uninstall.exe"
+  WriteRegStr HKLM "${UNINST_KEY}" "DisplayName" "${DISPLAYNAME}"
+  WriteRegStr HKLM "${UNINST_KEY}" "DisplayIcon" "$INSTDIR\${EXE},0"
+  WriteRegStr HKLM "${UNINST_KEY}" "DisplayVersion" "${VERSION}"
+  WriteRegStr HKLM "${UNINST_KEY}" "Publisher" "${PUBLISHER}"
+  WriteRegStr HKLM "${UNINST_KEY}" "URLInfoAbout" "${TELEGRAM}"
+  WriteRegStr HKLM "${UNINST_KEY}" "InstallLocation" "$INSTDIR"
+  WriteRegStr HKLM "${UNINST_KEY}" "UninstallString" '"$INSTDIR\Uninstall.exe"'
+  WriteRegStr HKLM "${UNINST_KEY}" "QuietUninstallString" '"$INSTDIR\Uninstall.exe" /S'
+  WriteRegStr HKLM "${UNINST_KEY}" "Edition" "$Edition"
+  WriteRegDWORD HKLM "${UNINST_KEY}" "NoModify" 1
+  WriteRegDWORD HKLM "${UNINST_KEY}" "NoRepair" 1
+  ${GetSize} "$INSTDIR" "/S=0K" $0 $1 $2
+  IntFmt $0 "0x%08X" $0
+  WriteRegDWORD HKLM "${UNINST_KEY}" "EstimatedSize" "$0"
+SectionEnd
+
+Function RunLauncher
+  ; start through Explorer so the launcher runs without admin rights
+  Exec '"$WINDIR\explorer.exe" "$INSTDIR\${EXE}"'
+FunctionEnd
+
+Function DesktopShortcut
+  SetShellVarContext all
+  CreateShortCut "$DESKTOP\${DISPLAYNAME}.lnk" "$INSTDIR\${EXE}" "" "$INSTDIR\${EXE}" 0 SW_SHOWNORMAL "" "${DISPLAYNAME}"
+  WriteRegDWORD HKLM "${UNINST_KEY}" "DesktopShortcut" 1
+FunctionEnd
+
+; ---------------------------------------------------------------- uninstall
+Var UEdition
+Var UGame
+
+Function un.onInit
+  SetRegView 64
+FunctionEnd
+
+Section "Uninstall"
+  SetRegView 64
+  nsExec::Exec 'taskkill /IM ${EXE} /F'
+  Sleep 800
+
+  ReadINIStr $UEdition "$INSTDIR\Launcher\uninstall.ini" "game" "Edition"
+  ReadINIStr $UGame "$INSTDIR\Launcher\uninstall.ini" "game" "GamePath"
+  ${If} $UEdition == ""
+    ReadRegStr $UEdition HKLM "${UNINST_KEY}" "Edition"
+  ${EndIf}
+
+  ${If} $UEdition == "steam"
+    ; remove only the mod from the Steam game folder, the game stays
+    ${If} $UGame != ""
+    ${AndIf} ${FileExists} "$UGame\BepInEx\core\*.*"
+      DetailPrint "Удаление русификатора из $UGame"
+      Delete "$UGame\winhttp.dll"
+      Delete "$UGame\doorstop_config.ini"
+      Delete "$UGame\.doorstop_version"
+      Delete "$UGame\changelog.txt"
+      RMDir /r "$UGame\BepInEx"
+      RMDir /r "$UGame\dotnet"
+    ${EndIf}
+  ${Else}
+    ; Ero Labs: the game was downloaded by the launcher
+    ${If} $UGame != ""
+    ${AndIf} $UGame != "$INSTDIR\Game"
+    ${AndIf} ${FileExists} "$UGame\muv_luv_girlsgardenx_cl.exe"
+      MessageBox MB_YESNO|MB_ICONQUESTION "Удалить также игру, скачанную лаунчером?$\r$\n$\r$\n$UGame" /SD IDYES IDNO skipgame
+        RMDir /r "$UGame"
+      skipgame:
+    ${EndIf}
+    RMDir /r "$INSTDIR\Game"
+    RMDir /r "$INSTDIR\_ggx_staging"
+    RMDir /r "$INSTDIR\Game_old"
+  ${EndIf}
+
+  ; launcher files (including whatever its self-updates left behind)
+  Delete "$INSTDIR\${EXE}"
+  Delete "$INSTDIR\${EXE}.old"
+  Delete "$INSTDIR\${EXE}.new"
+  Delete "$INSTDIR\${EXE}.new.part"
+  RMDir /r "$INSTDIR\Launcher"
+  Delete "$INSTDIR\Uninstall.exe"
+  RMDir "$INSTDIR"
+
+  SetShellVarContext all
+  Delete "$DESKTOP\${DISPLAYNAME}.lnk"
+  Delete "$SMPROGRAMS\${DISPLAYNAME}.lnk"
+  SetShellVarContext current
+  Delete "$DESKTOP\${DISPLAYNAME}.lnk"
+  Delete "$SMPROGRAMS\${DISPLAYNAME}.lnk"
+
+  DeleteRegKey HKLM "${UNINST_KEY}"
+SectionEnd
