@@ -133,7 +133,8 @@ namespace GGXLauncher
 
     public class State
     {
-        public string GameBuild, CoreVersion, TranslationVersion, LauncherSeen;
+        public string GameBuild, CoreVersion, TranslationVersion, LauncherSeen, CloseAction;
+        public bool TrayHintShown;
         public bool AgeConfirmed;
 
         public static State Load()
@@ -147,6 +148,8 @@ namespace GGXLauncher
                 s.CoreVersion = Json.Str(d, "coreVersion");
                 s.TranslationVersion = Json.Str(d, "translationVersion");
                 s.LauncherSeen = Json.Str(d, "launcherSeen");
+                s.CloseAction = Json.Str(d, "closeAction");
+                s.TrayHintShown = string.Equals(Json.Str(d, "trayHintShown"), "true", StringComparison.OrdinalIgnoreCase);
                 s.AgeConfirmed = Json.Str(d, "ageConfirmed") == "True" || Json.Str(d, "ageConfirmed") == "true";
             }
             catch (Exception e) { Log.W("state: " + e.Message); }
@@ -158,7 +161,7 @@ namespace GGXLauncher
             var d = new Dictionary<string, object>
             {
                 ["gameBuild"] = GameBuild, ["coreVersion"] = CoreVersion,
-                ["translationVersion"] = TranslationVersion, ["ageConfirmed"] = AgeConfirmed, ["launcherSeen"] = LauncherSeen
+                ["translationVersion"] = TranslationVersion, ["ageConfirmed"] = AgeConfirmed, ["launcherSeen"] = LauncherSeen, ["closeAction"] = CloseAction, ["trayHintShown"] = TrayHintShown
             };
             var tmp = Paths.StateFile + ".tmp";
             File.WriteAllText(tmp, new JavaScriptSerializer().Serialize(d), Encoding.UTF8);

@@ -7,6 +7,7 @@ namespace GGXLauncher
 {
     static class Program
     {
+        [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool PostMessage(IntPtr h, int msg, IntPtr w, IntPtr l);
         public static readonly Version Version = Assembly.GetExecutingAssembly().GetName().Version;
         public static bool JustUpdated;
 
@@ -18,7 +19,12 @@ namespace GGXLauncher
                 if (!first)
                 {
                     // just updated: the old process may still be exiting, give it a moment
-                    if (Array.IndexOf(args, "--updated") < 0) return;
+                    if (Array.IndexOf(args, "--updated") < 0)
+                    {
+                        // already running (maybe in tray): bring it to front
+                        PostMessage((IntPtr)0xFFFF, MainForm.WM_SHOWME, IntPtr.Zero, IntPtr.Zero);
+                        return;
+                    }
                     bool got;
                     try { got = mutex.WaitOne(8000); } catch (AbandonedMutexException) { got = true; }
                     if (!got) return;

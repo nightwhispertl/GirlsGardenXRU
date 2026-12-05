@@ -62,6 +62,7 @@ namespace GGXLauncher
 
             anim.Tick += (s, e) => Tick();
             anim.Start();
+            trayCheck.Tick += (s, e) => TrayCheckTick(); trayCheck.Start();
             LoadLinkIcons();
 
             Shown += async (s, e) =>
@@ -208,7 +209,11 @@ namespace GGXLauncher
             while (!proc.HasExited)
             {
                 proc.Refresh();
-                if (proc.MainWindowHandle != IntPtr.Zero && sw.Elapsed.TotalSeconds > 1.5) { Log.W($"game window shown after {sw.Elapsed.TotalSeconds:0}s (firstRun={firstRun})"); forceClose = true; Close(); return; }
+                if (proc.MainWindowHandle != IntPtr.Zero && sw.Elapsed.TotalSeconds > 1.5) {
+                    Log.W($"game window shown after {sw.Elapsed.TotalSeconds:0}s (firstRun={firstRun})");
+                    if (up.St.CloseAction == "tray") { HideToTray(); title = "Игра запущена"; detail = ""; busy = false; await WaitExit(proc); return; }
+                    forceClose = true; Close(); return;
+                }
                 if (firstRun)
                 {
                     var l = up.LastBepInExLine(started);
@@ -224,6 +229,13 @@ namespace GGXLauncher
             Invalidate();
         }
 
+        async Task WaitExit(Process proc)
+        {
+            while (!proc.HasExited) await Task.Delay(1000);
+            Log.W($"game exited code={proc.ExitCode}");
+            ShowIdle(); title = "Игра закрыта";
+        }
+
         void SetBusy(bool b, string t) { busy = b; title = t; detail = ""; frac = -1; action = b ? MainAction.Busy : action; Invalidate(); }
 
         void OnProg(Prog p)
@@ -237,9 +249,102 @@ namespace GGXLauncher
         bool forceClose;
         void OnClosingGuard(object s, FormClosingEventArgs e)
         {
-            if (forceClose) return;
+            if (forceClose) { tray?.Dispose(); return; }
+            if (e.CloseReason == CloseReason.UserClosing) { e.Cancel = true; BeginInvoke(new Action(async () => await RequestClose())); return; }
             if (up.Critical) { e.Cancel = true; title = "Подождите, идёт замена файлов игры…"; Invalidate(); return; }
             cts.Cancel();
+            tray?.Dispose();
+        }
+
+        void SaveState() { try { up.St.Save(); } catch { } }
+
+        /// <summary>Close button / Alt+F4: ask (or use the saved choice) whether to hide to tray or exit.</summary>
+        async Task RequestClose()
+        {
+            if (dlg != null && dlg.Title == "Закрыть лаунчер") return;
+            var act = up.St.CloseAction;
+            if (act != "tray" && act != "exit")
+            {
+                var d = Ask3("Закрыть лаунчер", "Свернуть лаунчер в трей (рядом с часами)?\nОн продолжит работу и сообщит о новых обновлениях.", "Свернуть в трей", "Выйти", "Отмена");
+                dlg.Check = "Запомнить выбор и больше не спрашивать";
+                var r = await d;
+                if (r == 0) return;
+                act = r == 1 ? "tray" : "exit";
+                if (lastCheck) { up.St.CloseAction = act; SaveState(); Log.W("close action saved: " + act); }
+            }
+            if (act == "tray") HideToTray();
+            else ExitApp();
+        }
+        bool lastCheck;
+
+        void ExitApp()
+        {
+            if (up.Critical) { RestoreFromTray(); title = "Подождите, идёт замена файлов игры…"; Invalidate(); return; }
+            forceClose = true; cts.Cancel(); tray?.Dispose(); Close();
+        }
+
+        // ------------------------------------------------------------- tray
+        NotifyIcon tray;
+        bool trayHintShown;
+
+        void EnsureTray()
+        {
+            if (tray != null) return;
+            var m = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false };
+            m.Items.Add("Открыть лаунчер", null, (s, e) => RestoreFromTray());
+            var play = new ToolStripMenuItem("Играть", null, async (s, e) => { RestoreFromTray(); await DoMain(); });
+            m.Items.Add(play);
+            m.Items.Add(new ToolStripSeparator());
+            m.Items.Add("Выход", null, (s, e) => ExitApp());
+            m.Opening += (s, e) => play.Visible = !busy && action == MainAction.Play;
+            tray = new NotifyIcon { Icon = Icon, Text = "Muv-Luv Girls Garden X — лаунчер", ContextMenuStrip = m };
+            tray.MouseClick += (s, e) => { if (e.Button == MouseButtons.Left) RestoreFromTray(); };
+            tray.BalloonTipClicked += (s, e) => RestoreFromTray();
+        }
+
+        public void HideToTray()
+        {
+            EnsureTray();
+            tray.Visible = true;
+            Hide();
+            Log.W("hidden to tray");
+            if (!trayHintShown && !up.St.TrayHintShown)
+            {
+                trayHintShown = true; up.St.TrayHintShown = true; SaveState();
+                tray.ShowBalloonTip(4000, "Лаунчер работает в трее", "Нажмите на значок, чтобы открыть его снова.", ToolTipIcon.Info);
+            }
+        }
+
+        public void RestoreFromTray()
+        {
+            Show();
+            if (WindowState == FormWindowState.Minimized) WindowState = FormWindowState.Normal;
+            Activate(); BringToFront();
+            if (tray != null) tray.Visible = false;
+        }
+
+        // second instance asks us to show up
+        public static readonly int WM_SHOWME = RegisterWindowMessage("GGXLauncher_ShowMe");
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)] static extern int RegisterWindowMessage(string s);
+        protected override void WndProc(ref Message m)
+        {
+            if (m.Msg == WM_SHOWME && WM_SHOWME != 0) { RestoreFromTray(); return; }
+            base.WndProc(ref m);
+        }
+
+        // periodic update check while hidden in tray
+        readonly System.Windows.Forms.Timer trayCheck = new System.Windows.Forms.Timer { Interval = 3 * 60 * 60 * 1000 };
+        async void TrayCheckTick()
+        {
+            if (Visible || busy || tray == null || !tray.Visible) return;
+            try
+            {
+                await up.Check(new Progress<Prog>(_ => { }), cts.Token);
+                ShowIdle();
+                if (up.LauncherUpdateAvailable || action == MainAction.Update)
+                    tray.ShowBalloonTip(6000, "Доступно обновление", up.LauncherUpdateAvailable ? "Вышла новая версия лаунчера." : up.Summary, ToolTipIcon.Info);
+            }
+            catch (Exception e) { Log.W("tray check: " + e.Message); }
         }
 
         // ------------------------------------------------------------- animation
@@ -381,7 +486,7 @@ namespace GGXLauncher
         }
 
         int settingsTab;
-        static readonly string[] SettingsTabs = { "Игра", "Русификатор", "Обновления", "Диагностика" };
+        static readonly string[] SettingsTabs = { "Игра", "Русификатор", "Лаунчер", "Обновления", "Диагностика" };
 
         void DrawSettings(Graphics g)
         {
@@ -453,6 +558,28 @@ namespace GGXLauncher
                     }
                     break;
                 case 2:
+                    head("ПРИ ЗАКРЫТИИ ОКНА", null);
+                    gap(4);
+                    void radio(string id, string text, bool sel)
+                    {
+                        var r = new RectangleF(lx, y, cw, 36); hit[id] = r;
+                        var c = new RectangleF(r.X, r.Y + 7, 22, 22);
+                        using (var pen = new Pen(sel ? Pink : Color.FromArgb(hover == id ? 220 : 140, 255, 255, 255), 2f)) g.DrawEllipse(pen, c);
+                        if (sel) using (var b = new SolidBrush(Pink)) g.FillEllipse(b, c.X + 5, c.Y + 5, 12, 12);
+                        using (var f = F(17)) using (var b = new SolidBrush(sel || hover == id ? Color.White : Color.FromArgb(200, 225, 220, 245)))
+                        using (var sf = new StringFormat { LineAlignment = StringAlignment.Center })
+                            g.DrawString(text, f, b, new RectangleF(c.Right + 12, r.Y, r.Width - 40, r.Height), sf);
+                        y += 40;
+                    }
+                    var ca = up.St.CloseAction;
+                    radio("set_close_ask", "Спрашивать каждый раз", ca != "tray" && ca != "exit");
+                    radio("set_close_tray", "Сворачивать в трей (рядом с часами)", ca == "tray");
+                    radio("set_close_exit", "Закрывать лаунчер", ca == "exit");
+                    gap(8); sep();
+                    line("В трее лаунчер раз в несколько часов проверяет обновления");
+                    line("и сообщает о них. При запуске игры он тоже сворачивается в трей.");
+                    break;
+                case 3:
                     head("ВЕРСИИ", null);
                     line($"Лаунчер: {Program.Version.ToString(3)}" + (up.Cfg.IsDev ? "   (канал разработки)" : ""));
                     line($"Игра: {Updater.Pretty(up.LocalBuild) ?? "—"}" + (up.Remote != null ? $"   ·   на Ero Labs: {Updater.Pretty(up.Remote.Build)}" : ""));
@@ -464,7 +591,7 @@ namespace GGXLauncher
                     DrawBtn(g, "set_notes", new RectangleF(lx + 200, y, 190, 46), "Что нового", false);
                     y += 64;
                     break;
-                case 3:
+                case 4:
                     head("ОТЧЁТ ДЛЯ РАЗРАБОТЧИКА", "Если что-то не работает");
                     line("Нажмите кнопку — подробный отчёт скопируется в буфер обмена.");
                     line("Вставьте его (Ctrl+V) в сообщение нам в Telegram.");
@@ -480,7 +607,7 @@ namespace GGXLauncher
         }
 
         // ------------------------------------------------------------- modal dialog
-        class Dlg { public string Title, Text, Yes, Alt, No; public TaskCompletionSource<int> Tcs = new TaskCompletionSource<int>(); }
+        class Dlg { public string Title, Text, Yes, Alt, No, Check; public bool Checked; public TaskCompletionSource<int> Tcs = new TaskCompletionSource<int>(); }
         Dlg dlg;
 
         async Task<bool> Ask(string title, string text, string yes, string no) => await Ask3(title, text, yes, null, no) == 1;
@@ -494,7 +621,7 @@ namespace GGXLauncher
             return dlg.Tcs.Task;
         }
 
-        void Answer(int v) { var d = dlg; dlg = null; Invalidate(); d?.Tcs.TrySetResult(v); }
+        void Answer(int v) { var d = dlg; dlg = null; lastCheck = d?.Checked ?? false; Invalidate(); d?.Tcs.TrySetResult(v); }
 
         void DrawDialog(Graphics g)
         {
@@ -502,7 +629,7 @@ namespace GGXLauncher
             float tw = 560;
             SizeF ts;
             using (var f = F(18)) ts = g.MeasureString(dlg.Text, f, (int)tw);
-            float bh = 26 + 44 + 14 + ts.Height + 30 + 62 + 34;
+            float bh = 26 + 44 + 14 + ts.Height + 30 + 62 + 34 + (dlg.Check != null ? 44 : 0);
             var box = new RectangleF(340, Math.Max(40, (H - bh) / 2), 600, bh);
             using (var b = new SolidBrush(Color.FromArgb(245, 30, 24, 52))) FillRound(g, b, box, 14);
             using (var b = new LinearGradientBrush(box, Pink, Blue, 0f)) g.FillRectangle(b, box.X, box.Y, box.Width, 6);
@@ -515,11 +642,21 @@ namespace GGXLauncher
                 else Center(g, dlg.Text, f, br, tr);
             }
             float by = box.Bottom - 34 - 62;
-            RectangleF yes, no, alt = RectangleF.Empty;
+            RectangleF yes, no, alt = RectangleF.Empty, chk = RectangleF.Empty;
+            if (dlg.Check != null) chk = new RectangleF(box.X + 40, by - 48, box.Width - 80, 32);
             if (dlg.No == null) { yes = new RectangleF(box.X + 175, by, 250, 62); no = RectangleF.Empty; }
             else if (dlg.Alt == null) { yes = new RectangleF(box.X + 48, by, 250, 62); no = new RectangleF(box.X + 318, by, 234, 62); }
             else { yes = new RectangleF(box.X + 30, by, 180, 62); alt = new RectangleF(box.X + 218, by, 180, 62); no = new RectangleF(box.X + 406, by, 164, 62); }
-            hit.Clear(); hit["dlg_yes"] = yes; if (dlg.No != null) hit["dlg_no"] = no; hit["close"] = new RectangleF(W - 46, 10, 36, 30);
+            hit.Clear(); hit["dlg_yes"] = yes; if (dlg.No != null) hit["dlg_no"] = no;
+            if (dlg.Check != null)
+            {
+                hit["dlg_check"] = chk;
+                var cb = new RectangleF(chk.X, chk.Y + 5, 22, 22);
+                using (var b = new SolidBrush(dlg.Checked ? Pink : Color.FromArgb(hover == "dlg_check" ? 90 : 50, 255, 255, 255))) FillRound(g, b, cb, 5);
+                if (dlg.Checked) using (var pen = new Pen(Color.White, 2.6f)) g.DrawLines(pen, new[] { new PointF(cb.X + 5, cb.Y + 11), new PointF(cb.X + 9.5f, cb.Y + 16), new PointF(cb.X + 17, cb.Y + 6) });
+                using (var f = F(16)) using (var b = new SolidBrush(Color.FromArgb(220, 235, 230, 255))) using (var sf = new StringFormat { LineAlignment = StringAlignment.Center })
+                    g.DrawString(dlg.Check, f, b, new RectangleF(cb.Right + 10, chk.Y, chk.Width - 40, chk.Height), sf);
+            }
             using (var p = Skew(yes, 14)) using (var b = new LinearGradientBrush(yes, hover == "dlg_yes" ? Light(Pink, .15f) : Pink, hover == "dlg_yes" ? Light(Blue, .15f) : Blue, 0f)) g.FillPath(b, p);
             if (dlg.No != null) using (var p = Skew(no, 14)) using (var b = new SolidBrush(hover == "dlg_no" ? Color.FromArgb(110, 100, 140) : Color.FromArgb(80, 74, 105))) g.FillPath(b, p);
             if (dlg.Alt != null)
@@ -731,11 +868,15 @@ namespace GGXLauncher
             Invalidate();
             switch (h)
             {
-                case "close": Close(); break;
+                case "close": await RequestClose(); break;
+                case "dlg_check": if (dlg != null) { dlg.Checked = !dlg.Checked; Invalidate(); } break;
+                case "set_close_ask": up.St.CloseAction = null; SaveState(); Invalidate(); break;
+                case "set_close_tray": up.St.CloseAction = "tray"; SaveState(); Invalidate(); break;
+                case "set_close_exit": up.St.CloseAction = "exit"; SaveState(); Invalidate(); break;
                 case "min": WindowState = FormWindowState.Minimized; break;
                 case "menu": if (!busy) { settingsOpen = true; settingsNote = null; Invalidate(); } break;
                 case "set_close": settingsOpen = false; Invalidate(); break;
-                case "set_tab0": case "set_tab1": case "set_tab2": case "set_tab3":
+                case "set_tab0": case "set_tab1": case "set_tab2": case "set_tab3": case "set_tab4":
                     settingsTab = h[7] - '0'; settingsNote = null; Invalidate(); break;
                 case "set_move": settingsOpen = false; Invalidate(); await ChangeFolder(); break;
                 case "set_open": try { Process.Start("explorer.exe", "\"" + up.GameFolder + "\""); } catch { } break;
