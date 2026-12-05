@@ -16,6 +16,7 @@ RequestExecutionLevel admin
 !define BOOSTY "https://boosty.to/nightwhispertl/donate"
 !define TELEGRAM "https://t.me/NightwhisperTL"
 
+SetFont "Segoe UI" 11
 Name "${DISPLAYNAME}"
 Caption "${DISPLAYNAME} — установка"
 !ifdef DEV
@@ -46,6 +47,10 @@ VIAddVersionKey "LegalCopyright" "Фанатский перевод Nightwhisper
 !define MUI_UNWELCOMEFINISHPAGE_BITMAP "sidebar.bmp"
 !define MUI_HEADERIMAGE
 !define MUI_HEADERIMAGE_RIGHT
+!define MUI_HEADERIMAGE_BITMAP_STRETCH "FitControl"
+!define MUI_HEADERIMAGE_UNBITMAP_STRETCH "FitControl"
+!define MUI_WELCOMEFINISHPAGE_BITMAP_STRETCH "FitControl"
+!define MUI_UNWELCOMEFINISHPAGE_BITMAP_STRETCH "FitControl"
 !define MUI_HEADERIMAGE_BITMAP "header.bmp"
 !define MUI_HEADERIMAGE_UNBITMAP "header.bmp"
 !define MUI_ABORTWARNING
@@ -202,7 +207,7 @@ Function BoostyPage
   !insertmacro MUI_HEADER_TEXT "Поддержать проект" "Перевод делается на энтузиазме"
   nsDialogs::Create 1018
   Pop $0
-  ${NSD_CreateBitmap} 0 0 96 96 ""
+  ${NSD_CreateBitmap} 0 0 62u 62u ""
   Pop $1
   ${NSD_SetBitmap} $1 "$PLUGINSDIR\tl96.bmp" $BoostyImg
   ${NSD_CreateLabel} 72u 0 -72u 74u "Перевод, лаунчер и обновления делает команда NightwhisperTL. На это уходит много сил, времени и денег: перевод и редактура текста, тестирование, сервера.$\r$\n$\r$\nЕсли вам нравится наша работа — поддержите проект на Boosty. Каждая поддержка помогает выпускать обновления быстрее.$\r$\n$\r$\nЭто необязательно: просто нажмите «Установить», чтобы продолжить."
