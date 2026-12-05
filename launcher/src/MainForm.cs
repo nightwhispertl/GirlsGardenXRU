@@ -430,8 +430,8 @@ namespace GGXLauncher
             DrawWinBtn(g, "close", new RectangleF(W - 46, 10, 36, 30), "✕");
             DrawWinBtn(g, "min", new RectangleF(W - 86, 10, 36, 30), "—");
             DrawWinBtn(g, "menu", new RectangleF(W - 126, 10, 36, 30), "⚙");
-            DrawLinkBtn(g, "tg", new RectangleF(W - 268, 8, 132, 34), "Telegram", Color.FromArgb(42, 171, 238), icoTg, plane: true);
-            DrawLinkBtn(g, "boosty", new RectangleF(W - 486, 8, 208, 34), "Поддержать проект", Color.FromArgb(241, 95, 44), icoBoosty, plane: false);
+            DrawLinkBtn(g, "tg", new RectangleF(250, 298, 132, 34), "Telegram", Color.FromArgb(42, 171, 238), icoTg, plane: true);
+            DrawLinkBtn(g, "boosty", new RectangleF(40, 298, 202, 34), "Поддержать проект", Color.FromArgb(241, 95, 44), icoBoosty, plane: false);
 
             // status
             using (var f = F(20, FontStyle.Bold)) DrawShadowText(g, Ellipsize(g, title, f, 820), f, Brushes.White, 44, 598);
