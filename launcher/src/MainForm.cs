@@ -42,7 +42,7 @@ namespace GGXLauncher
         {
             Text = "Muv-Luv Girls Garden X — русская версия";
             FormBorderStyle = FormBorderStyle.None;
-            StartPosition = FormStartPosition.CenterScreen;
+            StartPosition = FormStartPosition.Manual;
             DoubleBuffered = true;
             SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.UserPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.ResizeRedraw, true);
             try { Icon = Icon.ExtractAssociatedIcon(Paths.ExePath); } catch { }
@@ -50,6 +50,7 @@ namespace GGXLauncher
             var wa = Screen.PrimaryScreen.WorkingArea;
             scale = Math.Min(scale, Math.Min(wa.Width * 0.92f / W, wa.Height * 0.92f / H));
             ClientSize = new Size((int)(W * scale), (int)(H * scale));
+            Location = new Point(wa.X + (wa.Width - Width) / 2, wa.Y + (wa.Height - Height) / 2);
 
             bg = Res.Img("bg.jpg"); logo = Res.Img("logo.png");
             for (int i = 0; i < 5; i++) charas[i] = Res.Img($"chara{i + 1}.png");
@@ -142,7 +143,7 @@ namespace GGXLauncher
 
         async Task Play()
         {
-            Process proc;
+            Process proc; var started = DateTime.Now.AddSeconds(-2);
             bool firstRun = up.InteropMissing;
             try { proc = up.Launch(); }
             catch (Exception e) { title = "Не удалось запустить игру: " + e.Message; Invalidate(); return; }
@@ -155,9 +156,9 @@ namespace GGXLauncher
                 if (proc.MainWindowHandle != IntPtr.Zero && sw.Elapsed.TotalSeconds > 1.5) { forceClose = true; Close(); return; }
                 if (firstRun)
                 {
-                    var l = up.LastBepInExLine();
-                    detail = (l != null && l.Length > 110 ? l.Substring(0, 110) + "…" : l) ?? "";
-                    detail = $"{Fmt.Time(sw.Elapsed.TotalSeconds)} · " + detail;
+                    var l = up.LastBepInExLine(started);
+                    if (l != null && l.Length > 100) l = l.Substring(0, 100) + "…";
+                    detail = $"{Fmt.Time(sw.Elapsed.TotalSeconds)} · " + (l ?? "BepInEx подготавливает файлы под новую версию игры. Это нужно один раз.");
                 }
                 Invalidate();
                 await Task.Delay(500);

@@ -326,12 +326,12 @@ namespace GGXLauncher
             return Process.Start(psi);
         }
 
-        public string LastBepInExLine()
+        public string LastBepInExLine(DateTime since)
         {
             try
             {
                 var log = Path.Combine(GameDir, "BepInEx", "LogOutput.log");
-                if (!File.Exists(log)) return null;
+                if (!File.Exists(log) || File.GetLastWriteTime(log) < since) return null;
                 using (var fs = new FileStream(log, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
                 {
                     var len = fs.Length; var take = (int)Math.Min(len, 4096);
