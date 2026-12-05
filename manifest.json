@@ -31,11 +31,14 @@
   "news": "",
   "android": {
     "pack": {
-      "version": "2026.12.05.2",
-      "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/android/pack/ggx_android_pack_2026.12.05.2.gz",
+      "version": "2026.12.05.3",
+      "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/android/pack/ggx_android_pack_2026.12.05.3.gz",
       "sha256": "c42cbd5d142888861f9e83956f9d79811c8c46b00646760675ca74e21d41241b",
       "size": 15081258,
-      "changes": []
+      "changes": [
+        "Тестовое обновление: проверка загрузки перевода прямо в игре",
+        "Текст перевода не изменился"
+      ]
     },
     "apk": {
       "payload": "2026.12.05-u1",
