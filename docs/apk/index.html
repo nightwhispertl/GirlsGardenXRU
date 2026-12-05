@@ -83,11 +83,14 @@
 
   @media (max-width: 820px) {
     .grid { grid-template-columns:1fr; }
-    .chara { left:50%; right:auto; transform:translateX(-50%); top:auto; bottom:170px; height:auto; width:112vw; max-width:560px; max-height:none;
-             -webkit-mask-image:linear-gradient(180deg, transparent 0%, #000 14%, #000 70%, transparent 100%);
-                     mask-image:linear-gradient(180deg, transparent 0%, #000 14%, #000 70%, transparent 100%); }
-    .hero { min-height:100vh; min-height:100svh; }
-    .hero::after { background:linear-gradient(180deg, rgba(20,15,36,0) 0%, rgba(20,15,36,0) 55%, rgba(20,15,36,.85) 75%, var(--ink) 100%); }
+    .hero { min-height:0; justify-content:flex-start; }
+    .top { order:0; }
+    .chara { order:1; position:relative; left:auto; right:auto; bottom:auto; top:auto; display:block; align-self:center;
+             width:108vw; max-width:520px; height:auto; max-height:none; margin:-6px 0 -95px;
+             -webkit-mask-image:linear-gradient(180deg, transparent 0%, #000 12%, #000 72%, transparent 100%);
+                     mask-image:linear-gradient(180deg, transparent 0%, #000 12%, #000 72%, transparent 100%); }
+    .hero-in { order:2; padding-top:0; }
+    .hero::after { background:linear-gradient(180deg, rgba(20,15,36,0) 0%, rgba(20,15,36,0) 50%, rgba(20,15,36,.85) 72%, var(--ink) 100%); }
     .gamelogo { width:min(330px, 82vw); margin:0 auto; }
     .badges { justify-content:center; }
     .dl { width:100%; justify-content:center; }
