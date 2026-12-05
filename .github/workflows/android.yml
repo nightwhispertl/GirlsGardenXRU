@@ -1,0 +1,99 @@
+name: Android APK
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"     # every 3 hours
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Собрать даже если версия не изменилась"
+        type: boolean
+        default: false
+
+concurrency:
+  group: android-apk
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GDRIVE_FILE_ID: 1eppNvPL0yrwWpruFCT6svhiEHVX0hS9y
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Payload from dist branch
+        uses: actions/checkout@v4
+        with:
+          ref: dist
+          path: dist
+          sparse-checkout: android
+
+      - name: Check Ero Labs version
+        id: check
+        run: |
+          set -euo pipefail
+          json=$(curl -fsS --retry 3 -X POST https://www.ero-labs.com/api/getSingleHGame \
+                 -H 'Referer: https://www.ero-labs.com/en/game/muv-luv-girls-garden-x' \
+                 -A 'Mozilla/5.0 GGX-RU-builder' -d 'lang=en&id=283')
+          url=$(echo "$json" | jq -r '.data[0].android_url' | sed 's/?.*$//')
+          file=$(basename "$url")
+          build=$(echo "$file" | grep -oE '^[0-9]+_[0-9]+_[0-9]+')
+          [ -n "$build" ] || { echo "Не удалось определить версию: $url"; exit 1; }
+          hash=$(cat dist/android/payload/*.so | sha256sum | cut -c1-16)
+          old_build=$(jq -r .apkBuild android/build_state.json)
+          old_hash=$(jq -r .payloadHash android/build_state.json)
+          need=false
+          if [ "$build" != "$old_build" ] || [ "$hash" != "$old_hash" ] || [ "${{ inputs.force || false }}" = "true" ]; then need=true; fi
+          echo "Ero Labs: $build ($url) | собрано: $old_build | payload $hash (было $old_hash) | сборка: $need"
+          { echo "url=$url"; echo "build=$build"; echo "hash=$hash"; echo "need=$need"; } >> "$GITHUB_OUTPUT"
+
+      - name: Set up Python
+        if: steps.check.outputs.need == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build patched APK
+        if: steps.check.outputs.need == 'true'
+        env:
+          APK_SIGN_KEY: ${{ secrets.APK_SIGN_KEY }}
+          APK_SIGN_CERT: ${{ secrets.APK_SIGN_CERT }}
+        run: |
+          set -euo pipefail
+          [ -n "$APK_SIGN_KEY" ] && [ -n "$APK_SIGN_CERT" ] || { echo "Нет секретов APK_SIGN_KEY / APK_SIGN_CERT"; exit 1; }
+          pip install -q lief cryptography google-auth requests
+          W=$RUNNER_TEMP/w; mkdir -p $W/keys
+          cp android/patch_android_apk.py $W/
+          cp -r dist/android/payload $W/payload
+          printf '%s\n' "$APK_SIGN_KEY" > $W/keys/ggxru_signing.pem
+          printf '%s\n' "$APK_SIGN_CERT" > $W/keys/ggxru_signing.crt
+          curl -fSL --retry 5 -o $W/original.apk "${{ steps.check.outputs.url }}"
+          ls -la $W/original.apk
+          python $W/patch_android_apk.py $W/original.apk $W/out.apk
+          echo "OUT=$W/out.apk" >> "$GITHUB_ENV"
+
+      - name: Upload to Google Drive
+        if: steps.check.outputs.need == 'true'
+        env:
+          GDRIVE_SA_KEY: ${{ secrets.GDRIVE_SA_KEY }}
+        run: python android/drive_upload.py "$OUT" "MuvLuvGGX_${{ steps.check.outputs.build }}_RU.apk"
+
+      - name: Clean up
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/w"
+
+      - name: Save state
+        if: steps.check.outputs.need == 'true'
+        run: |
+          jq --arg b "${{ steps.check.outputs.build }}" --arg h "${{ steps.check.outputs.hash }}" --arg t "$(date -u +%FT%TZ)" \
+             '.apkBuild=$b | .payloadHash=$h | .builtAt=$t' android/build_state.json > s.tmp && mv s.tmp android/build_state.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add android/build_state.json
+          git commit -m "Android APK ${{ steps.check.outputs.build }} собран и загружен на Диск"
+          git push
