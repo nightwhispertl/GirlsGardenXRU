@@ -1,15 +1,12 @@
 {
   "launcher": {
-    "version": "1.0.0",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.0.exe",
-    "sha256": "8c627b8c2a91dc98ba7863ae91c5335cf21f5eeae11198d177652e3e0ebb5575",
-    "size": 3598336,
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.1.exe",
+    "sha256": "7233037797480d765079ad21e7b111011e565cf813d975f8a84d834f25c5f8a7",
+    "size": 3607552,
     "changes": [
-      "Первый публичный выпуск лаунчера",
-      "Поддержка Steam-версии игры: лаунчер ставит и обновляет только русификатор",
-      "Установщик с выбором версии игры (Ero Labs или Steam) и полноценным удалением",
-      "Работа в трее, настройки по вкладкам, отчёт для разработчика",
-      "Перевод: NightwhisperTL"
+      "Загрузка игры, компонентов и перевода теперь идёт в несколько потоков — заметно быстрее на медленных каналах",
+      "Прерванную загрузку можно продолжить с того же места"
     ]
   },
   "core": {
