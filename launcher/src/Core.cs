@@ -257,7 +257,7 @@ namespace GGXLauncher
             {
                 if (_http != null) return _http;
                 ServicePointManager.SecurityProtocol |= SecurityProtocolType.Tls12;
-                ServicePointManager.DefaultConnectionLimit = 8;
+                ServicePointManager.DefaultConnectionLimit = 32;
                 var h = new HttpClientHandler { AllowAutoRedirect = true, AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate };
                 _http = new HttpClient(h) { Timeout = Timeout.InfiniteTimeSpan };
                 _http.DefaultRequestHeaders.UserAgent.ParseAdd("Mozilla/5.0 (Windows NT 10.0; Win64; x64) GGXLauncher/" + Program.Version);
@@ -357,7 +357,162 @@ namespace GGXLauncher
             File.Move(part, dest);
         }
 
+        const int Streams = 8;
+        const long ChunkSize = 4L << 20;
+        const long MinSegmented = 12L << 20;
+
         static async Task DownloadOnce(string url, string part, string title, IProgress<Prog> p, CancellationToken ct)
+        {
+            // Probe: does the server support ranges, and how big is the file?
+            long total = -1;
+            try
+            {
+                using (var cts = CancellationTokenSource.CreateLinkedTokenSource(ct))
+                {
+                    cts.CancelAfter(TimeSpan.FromSeconds(20));
+                    using (var req = new HttpRequestMessage(HttpMethod.Get, url))
+                    {
+                        req.Headers.Range = new System.Net.Http.Headers.RangeHeaderValue(0, 0);
+                        using (var r = await Http.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, cts.Token))
+                            if (r.StatusCode == HttpStatusCode.PartialContent && r.Content.Headers.ContentRange?.Length is long len)
+                                total = len;
+                    }
+                }
+            }
+            catch (OperationCanceledException) when (!ct.IsCancellationRequested) { }
+            catch (HttpRequestException) { }
+            if (total >= MinSegmented)
+            {
+                await DownloadSegmented(url, part, total, title, p, ct);
+                return;
+            }
+            if (File.Exists(part + ".map")) { File.Delete(part + ".map"); if (File.Exists(part)) File.Delete(part); }
+            await DownloadSingle(url, part, title, p, ct);
+        }
+
+        /// <summary>Parallel ranged download: several connections, 4 MB chunks, resumable via .map file.</summary>
+        static async Task DownloadSegmented(string url, string part, long total, string title, IProgress<Prog> p, CancellationToken ct)
+        {
+            var mapPath = part + ".map";
+            int chunks = (int)((total + ChunkSize - 1) / ChunkSize);
+            var done = new bool[chunks];
+            long have = 0;
+            if (File.Exists(part))
+            {
+                long len = new FileInfo(part).Length;
+                if (File.Exists(mapPath) && len == total)
+                {
+                    foreach (var line in File.ReadAllLines(mapPath))
+                        if (int.TryParse(line.Trim(), out int i) && i >= 0 && i < chunks) done[i] = true;
+                }
+                else if (!File.Exists(mapPath) && len > 0 && len <= total)
+                {
+                    // partial file from a single-stream download: its prefix is valid
+                    for (int i = 0; i < chunks; i++)
+                        if (Math.Min((i + 1) * ChunkSize, total) <= len) done[i] = true;
+                    File.WriteAllLines(mapPath, Enumerable.Range(0, chunks).Where(i => done[i]).Select(i => i.ToString()));
+                }
+                else { File.Delete(part); if (File.Exists(mapPath)) File.Delete(mapPath); }
+            }
+            using (var f = new FileStream(part, FileMode.OpenOrCreate, FileAccess.Write, FileShare.ReadWrite)) f.SetLength(total);
+            for (int i = 0; i < chunks; i++) if (done[i]) have += Math.Min((i + 1) * ChunkSize, total) - i * ChunkSize;
+
+            var queue = new System.Collections.Concurrent.ConcurrentQueue<int>(Enumerable.Range(0, chunks).Where(i => !done[i]));
+            int streams = Math.Min(Streams, Math.Max(1, queue.Count));
+            Log.W($"segmented: {Fmt.Size(total)}, {chunks} chunks, {queue.Count} left, {streams} streams");
+            long received = have;
+            var mapLock = new object();
+            var mapWriter = new StreamWriter(new FileStream(mapPath, FileMode.Append, FileAccess.Write, FileShare.Read)) { AutoFlush = true };
+            using (var all = CancellationTokenSource.CreateLinkedTokenSource(ct))
+            {
+                async Task Worker()
+                {
+                    var buf = new byte[256 << 10];
+                    using (var fs = new FileStream(part, FileMode.Open, FileAccess.Write, FileShare.ReadWrite, 1 << 16, true))
+                    {
+                        while (queue.TryDequeue(out int idx))
+                        {
+                            long start = idx * ChunkSize, end = Math.Min(start + ChunkSize, total) - 1;
+                            for (int attempt = 1; ; attempt++)
+                            {
+                                long got = 0;
+                                try
+                                {
+                                    using (var cts = CancellationTokenSource.CreateLinkedTokenSource(all.Token))
+                                    {
+                                        cts.CancelAfter(TimeSpan.FromSeconds(30));
+                                        using (var req = new HttpRequestMessage(HttpMethod.Get, url))
+                                        {
+                                            req.Headers.Range = new System.Net.Http.Headers.RangeHeaderValue(start, end);
+                                            using (var r = await Http.SendAsync(req, HttpCompletionOption.ResponseHeadersRead, cts.Token))
+                                            {
+                                                if (r.StatusCode != HttpStatusCode.PartialContent) throw new HttpRequestException("range not honoured: " + (int)r.StatusCode);
+                                                using (var src = await r.Content.ReadAsStreamAsync())
+                                                {
+                                                    fs.Position = start;
+                                                    int n;
+                                                    while (got < end - start + 1 && (n = await src.ReadAsync(buf, 0, buf.Length, cts.Token)) > 0)
+                                                    {
+                                                        await fs.WriteAsync(buf, 0, n, cts.Token);
+                                                        got += n; Interlocked.Add(ref received, n);
+                                                        cts.CancelAfter(TimeSpan.FromSeconds(30)); // stall watchdog
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                    if (got != end - start + 1) throw new IOException($"chunk {idx} short: {got}");
+                                    await fs.FlushAsync();
+                                    lock (mapLock) mapWriter.WriteLine(idx);
+                                    break;
+                                }
+                                catch (Exception e) when (!ct.IsCancellationRequested && attempt < 8)
+                                {
+                                    Interlocked.Add(ref received, -got);
+                                    Log.W($"chunk {idx} retry {attempt}: {e.GetType().Name}: {e.Message}");
+                                    await Task.Delay(Math.Min(attempt, 5) * 1500, ct);
+                                }
+                            }
+                        }
+                    }
+                }
+
+                var workers = Enumerable.Range(0, streams).Select(_ => Task.Run(Worker)).ToArray();
+                var allDone = Task.WhenAll(workers);
+                var sw = Stopwatch.StartNew();
+                double lastT = 0, speed = 0; long lastBytes = Interlocked.Read(ref received);
+                try
+                {
+                    while (true)
+                    {
+                        var fin = await Task.WhenAny(allDone, Task.Delay(300, ct));
+                        double t = sw.Elapsed.TotalSeconds;
+                        long cur = Interlocked.Read(ref received);
+                        if (t - lastT >= 0.25)
+                        {
+                            double inst = Math.Max(0, (cur - lastBytes) / (t - lastT));
+                            speed = speed <= 0 ? inst : speed * 0.85 + inst * 0.15;
+                            lastBytes = cur; lastT = t;
+                        }
+                        string eta = speed > 1 ? " · осталось " + Fmt.Time((total - cur) / speed) : "";
+                        p.Report(new Prog { Title = title, Fraction = (double)cur / total,
+                            Detail = $"{Fmt.Size(cur)} из {Fmt.Size(total)} · {Fmt.Size((long)speed)}/с" + eta });
+                        if (fin == allDone) { await allDone; break; }
+                    }
+                }
+                catch (Exception e)
+                {
+                    all.Cancel(); try { await allDone; } catch { }
+                    if (e is OperationCanceledException && !ct.IsCancellationRequested) throw new IOException("соединение зависло", e);
+                    throw;
+                }
+                finally { mapWriter.Dispose(); }
+                Log.W($"segmented done in {sw.Elapsed.TotalSeconds:0}s, avg {Fmt.Size((long)((total - have) / Math.Max(0.1, sw.Elapsed.TotalSeconds)))}/s");
+            }
+            File.Delete(mapPath);
+        }
+
+        static async Task DownloadSingle(string url, string part, string title, IProgress<Prog> p, CancellationToken ct)
         {
             long have = File.Exists(part) ? new FileInfo(part).Length : 0;
             using (var req = new HttpRequestMessage(HttpMethod.Get, url))
