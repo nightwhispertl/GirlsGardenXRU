@@ -1,12 +1,13 @@
 {
   "launcher": {
-    "version": "1.0.4",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.4.exe",
-    "sha256": "d8ba7e5af72ab7955885cff688f469fb9210f9074c336b67b796353bd9911c45",
-    "size": 3608064,
+    "version": "1.0.5",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.5.exe",
+    "sha256": "c3345beb6063dc0123d9ea8018ab36b5dcb46a19e4e69da26cb974589bbfaa64",
+    "size": 3613184,
     "changes": [
+      "Перед запуском лаунчер проверяет компонент Microsoft WebView2, без которого не работает вход в аккаунт Ero Labs, и предлагает его установить",
       "Во время игры лаунчер ждёт в трее и открывается снова, когда вы из неё выходите",
-      "Загрузка игры, компонентов и перевода идёт в несколько потоков — заметно быстрее на медленных каналах"
+      "Загрузка игры, компонентов и перевода идёт в несколько потоков"
     ]
   },
   "core": {
