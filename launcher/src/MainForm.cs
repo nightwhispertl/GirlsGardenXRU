@@ -63,6 +63,8 @@ namespace GGXLauncher
             anim.Tick += (s, e) => Tick();
             anim.Start();
             trayCheck.Tick += (s, e) => TrayCheckTick(); trayCheck.Start();
+            statsTimer.Tick += (s, e) => StatsTick(); statsTimer.Start();
+            FormClosed += (s, e) => Stats.Bye(up);
             LoadLinkIcons();
 
             Shown += async (s, e) =>
@@ -114,6 +116,7 @@ namespace GGXLauncher
                 }
                 up.RecordAdoptedBuild();
                 up.Evaluate();
+                if (!Stats.Fresh) StatsTick();
             }
             catch (Exception e) { Log.W("check: " + e); }
             ShowIdle();
@@ -156,6 +159,13 @@ namespace GGXLauncher
             if (action == MainAction.Play && !up.TranslationEnabled) title = "Всё готово · русификатор выключен";
             UpdateVersions();
             Invalidate();
+        }
+
+        static string Plural(int n, string one, string few, string many)
+        {
+            int a = Math.Abs(n) % 100, b = a % 10;
+            if (a > 10 && a < 20) return many;
+            return b == 1 ? one : b >= 2 && b <= 4 ? few : many;
         }
 
         void UpdateVersions()
@@ -213,8 +223,7 @@ namespace GGXLauncher
                 proc.Refresh();
                 if (proc.MainWindowHandle != IntPtr.Zero && sw.Elapsed.TotalSeconds > 1.5) {
                     Log.W($"game window shown after {sw.Elapsed.TotalSeconds:0}s (firstRun={firstRun})");
-                    if (up.St.PlayAction != "exit") { HideToTray(); title = "Игра запущена"; detail = ""; busy = false; await WaitExit(proc); return; }
-                    forceClose = true; Close(); return;
+                    HideToTray(); title = "Игра запущена"; detail = ""; busy = false; await WaitExit(proc); return;
                 }
                 if (firstRun)
                 {
@@ -233,7 +242,8 @@ namespace GGXLauncher
 
         async Task WaitExit(Process proc)
         {
-            while (!proc.HasExited) await Task.Delay(1000);
+            inGame = true; StatsTick();
+            try { while (!proc.HasExited) await Task.Delay(1000); } finally { inGame = false; }
             int code = -1; try { code = proc.ExitCode; } catch { }
             Log.W($"game exited code={code}");
             ShowIdle(); title = "Игра закрыта";
@@ -288,6 +298,17 @@ namespace GGXLauncher
         {
             if (up.Critical) { RestoreFromTray(); title = "Подождите, идёт замена файлов игры…"; Invalidate(); return; }
             forceClose = true; cts.Cancel(); tray?.Dispose(); Close();
+        }
+
+        // ------------------------------------------------------------- online counter
+        readonly System.Windows.Forms.Timer statsTimer = new System.Windows.Forms.Timer { Interval = 2 * 60 * 1000 };
+        bool inGame, statsBusy;
+        async void StatsTick()
+        {
+            // count only people who have the launcher open or are playing (not idle in tray)
+            if (statsBusy || up.Man?.Stats == null || !(Visible || inGame)) return;
+            statsBusy = true;
+            try { if (await Stats.Ping(up, inGame)) UpdateVersions(); Invalidate(); } finally { statsBusy = false; }
         }
 
         // ------------------------------------------------------------- tray
@@ -463,6 +484,17 @@ namespace GGXLauncher
                 if (!string.IsNullOrEmpty(d)) g.DrawString(Ellipsize(g, d, f, 820), f, br, 44, 648);
             }
             using (var f = F(13)) using (var br = new SolidBrush(Color.FromArgb(150, 220, 215, 240))) g.DrawString(versions, f, br, 44, 688);
+            if (Stats.Fresh)
+            {
+                var txt = $"{Stats.Online} {Plural(Stats.Online, "игрок", "игрока", "игроков")} онлайн" + (Stats.Playing > 0 ? $"  ·  {Stats.Playing} в игре" : "");
+                using (var f = F(14, FontStyle.Bold))
+                {
+                    var sz = g.MeasureString(txt, f);
+                    float x = 1238 - sz.Width, yy = 688;
+                    using (var b = new SolidBrush(Color.FromArgb(70, 230, 120))) g.FillEllipse(b, x - 16, yy + sz.Height / 2 - 4, 9, 9);
+                    using (var b = new SolidBrush(Color.FromArgb(215, 235, 230, 255))) g.DrawString(txt, f, b, x, yy);
+                }
+            }
 
             // main button
             var mb = new RectangleF(908, 588, 330, 92);
@@ -605,15 +637,10 @@ namespace GGXLauncher
                     radio("set_close_ask", "Спрашивать каждый раз", ca != "tray" && ca != "exit");
                     radio("set_close_tray", "Сворачивать в трей (рядом с часами)", ca == "tray");
                     radio("set_close_exit", "Закрывать лаунчер", ca == "exit");
-                    gap(8);
-                    head("ПРИ ЗАПУСКЕ ИГРЫ", null);
-                    gap(4);
-                    var pa = up.St.PlayAction;
-                    radio("set_play_tray", "Сворачивать в трей и открываться после выхода из игры", pa != "exit");
-                    radio("set_play_exit", "Закрывать лаунчер", pa == "exit");
                     gap(8); sep();
                     line("В трее лаунчер раз в несколько часов проверяет обновления");
-                    line("и сообщает о них.");
+                    line("и сообщает о них. Во время игры он ждёт в трее и открывается");
+                    line("снова, когда вы из неё выходите.");
                     break;
                 case 3:
                     head("ВЕРСИИ", null);
@@ -911,8 +938,6 @@ namespace GGXLauncher
                 case "set_close_ask": up.St.CloseAction = null; SaveState(); Invalidate(); break;
                 case "set_close_tray": up.St.CloseAction = "tray"; SaveState(); Invalidate(); break;
                 case "set_close_exit": up.St.CloseAction = "exit"; SaveState(); Invalidate(); break;
-                case "set_play_tray": up.St.PlayAction = null; SaveState(); Invalidate(); break;
-                case "set_play_exit": up.St.PlayAction = "exit"; SaveState(); Invalidate(); break;
                 case "min": WindowState = FormWindowState.Minimized; break;
                 case "menu": if (!busy) { settingsOpen = true; settingsNote = null; Invalidate(); } break;
                 case "set_close": settingsOpen = false; Invalidate(); break;
