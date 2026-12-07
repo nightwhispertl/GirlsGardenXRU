@@ -175,7 +175,9 @@ namespace GGXLauncher
                 case MainAction.Retry: await Refresh(true); return;
                 case MainAction.Locate: await ChangeFolder(); return;
                 case MainAction.Running: return;
-                case MainAction.Play: await Play(); return;
+                case MainAction.Play:
+                    if (!await EnsureWebView2()) return;
+                    await Play(); return;
                 case MainAction.Install:
                 case MainAction.Update:
                     if (!await Ask(action == MainAction.Install ? "Установка игры" : "Обновление", up.DownloadPlan(), "Скачать", "Отмена")) { Log.W("update declined"); return; }
@@ -196,6 +198,39 @@ namespace GGXLauncher
                     }
                     Invalidate();
                     return;
+            }
+        }
+
+        /// <summary>Ero Labs build logs in through an embedded browser (WebView2). Offer to install it if missing.</summary>
+        async Task<bool> EnsureWebView2()
+        {
+            if (up.IsSteam || WebView2.Installed) return true;
+            Log.W("webview2 missing");
+            var r = await Ask3("Нужен компонент Microsoft WebView2",
+                "Для входа в аккаунт Ero Labs игре нужен компонент Microsoft Edge WebView2, а на этом компьютере его нет.\n\n" +
+                "Лаунчер скачает официальный установщик Microsoft (около 2 МБ) и поставит компонент. Windows может спросить разрешение на установку.",
+                "Установить", "Запустить без него", "Отмена");
+            if (r == 0) return false;
+            if (r == 2) { Log.W("webview2 install skipped"); return true; }
+            try
+            {
+                SetBusy(true, "Загрузка компонента WebView2…");
+                bool ok = await WebView2.Install(new Progress<Prog>(OnProg), cts.Token);
+                ShowIdle();
+                if (!ok)
+                {
+                    await Ask3("WebView2 не установлен", "Не удалось установить компонент автоматически.\n\nСкачайте его вручную с сайта Microsoft: «Microsoft Edge WebView2 Runtime», вариант Evergreen Bootstrapper.", "Понятно", null, null);
+                    return false;
+                }
+                title = "WebView2 установлен"; Invalidate();
+                return true;
+            }
+            catch (OperationCanceledException) { ShowIdle(); return false; }
+            catch (Exception e)
+            {
+                Log.W("webview2 install: " + e);
+                ShowIdle(); title = "Не удалось установить WebView2: " + e.Message; Invalidate();
+                return false;
             }
         }
 

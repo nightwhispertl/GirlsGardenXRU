@@ -123,6 +123,7 @@ namespace GGXLauncher
             kv("Лаунчер", Program.Version.ToString(3) + (Cfg.IsDev ? " (dev)" : ""));
             kv("Windows", Environment.OSVersion.VersionString + (Environment.Is64BitOperatingSystem ? " x64" : " x86"));
             kv(".NET", Environment.Version);
+            kv("WebView2", WebView2.Version);
             kv("Папка лаунчера", Paths.Root);
             kv("Папка игры", GameDir);
             kv("Игра установлена", GameInstalled);
