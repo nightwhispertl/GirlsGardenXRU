@@ -89,8 +89,7 @@ namespace GGXLauncher
                     Launcher = Package.From(Json.Obj(d, "launcher")),
                     CoreP = Package.From(Json.Obj(d, "core")),
                     Translation = Package.From(Json.Obj(d, "translation")),
-                    News = Json.Str(d, "news"),
-                    Stats = Json.Str(d, "stats")
+                    News = Json.Str(d, "news")
                 };
             }
             catch (Exception e) { ManifestError = e.Message; Log.W("manifest: " + e); }

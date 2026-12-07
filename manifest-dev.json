@@ -1,12 +1,11 @@
 {
   "launcher": {
-    "version": "1.0.3",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.3.exe",
-    "sha256": "b6e0120bce3cadeaf168709fa2247fa9da74a6ad4499f9cbef7d62a34d1862d7",
-    "size": 3612672,
+    "version": "1.0.4",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.4.exe",
+    "sha256": "d8ba7e5af72ab7955885cff688f469fb9210f9074c336b67b796353bd9911c45",
+    "size": 3608064,
     "changes": [
       "Во время игры лаунчер ждёт в трее и открывается снова, когда вы из неё выходите",
-      "Счётчик игроков онлайн в правом нижнем углу",
       "Загрузка игры, компонентов и перевода идёт в несколько потоков — заметно быстрее на медленных каналах"
     ]
   },
