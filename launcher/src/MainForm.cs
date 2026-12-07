@@ -213,7 +213,7 @@ namespace GGXLauncher
                 proc.Refresh();
                 if (proc.MainWindowHandle != IntPtr.Zero && sw.Elapsed.TotalSeconds > 1.5) {
                     Log.W($"game window shown after {sw.Elapsed.TotalSeconds:0}s (firstRun={firstRun})");
-                    if (up.St.CloseAction == "tray") { HideToTray(); title = "Игра запущена"; detail = ""; busy = false; await WaitExit(proc); return; }
+                    if (up.St.PlayAction != "exit") { HideToTray(); title = "Игра запущена"; detail = ""; busy = false; await WaitExit(proc); return; }
                     forceClose = true; Close(); return;
                 }
                 if (firstRun)
@@ -234,8 +234,13 @@ namespace GGXLauncher
         async Task WaitExit(Process proc)
         {
             while (!proc.HasExited) await Task.Delay(1000);
-            Log.W($"game exited code={proc.ExitCode}");
+            int code = -1; try { code = proc.ExitCode; } catch { }
+            Log.W($"game exited code={code}");
             ShowIdle(); title = "Игра закрыта";
+            if (!Visible) RestoreFromTray();
+            Invalidate();
+            // the game was running for a while: refresh update info
+            try { await Refresh(allowSelfUpdate: true); } catch (Exception e) { Log.W("recheck: " + e.Message); }
         }
 
         void SetBusy(bool b, string t) { busy = b; title = t; detail = ""; frac = -1; action = b ? MainAction.Busy : action; Invalidate(); }
@@ -600,9 +605,15 @@ namespace GGXLauncher
                     radio("set_close_ask", "Спрашивать каждый раз", ca != "tray" && ca != "exit");
                     radio("set_close_tray", "Сворачивать в трей (рядом с часами)", ca == "tray");
                     radio("set_close_exit", "Закрывать лаунчер", ca == "exit");
+                    gap(8);
+                    head("ПРИ ЗАПУСКЕ ИГРЫ", null);
+                    gap(4);
+                    var pa = up.St.PlayAction;
+                    radio("set_play_tray", "Сворачивать в трей и открываться после выхода из игры", pa != "exit");
+                    radio("set_play_exit", "Закрывать лаунчер", pa == "exit");
                     gap(8); sep();
                     line("В трее лаунчер раз в несколько часов проверяет обновления");
-                    line("и сообщает о них. При запуске игры он тоже сворачивается в трей.");
+                    line("и сообщает о них.");
                     break;
                 case 3:
                     head("ВЕРСИИ", null);
@@ -900,6 +911,8 @@ namespace GGXLauncher
                 case "set_close_ask": up.St.CloseAction = null; SaveState(); Invalidate(); break;
                 case "set_close_tray": up.St.CloseAction = "tray"; SaveState(); Invalidate(); break;
                 case "set_close_exit": up.St.CloseAction = "exit"; SaveState(); Invalidate(); break;
+                case "set_play_tray": up.St.PlayAction = null; SaveState(); Invalidate(); break;
+                case "set_play_exit": up.St.PlayAction = "exit"; SaveState(); Invalidate(); break;
                 case "min": WindowState = FormWindowState.Minimized; break;
                 case "menu": if (!busy) { settingsOpen = true; settingsNote = null; Invalidate(); } break;
                 case "set_close": settingsOpen = false; Invalidate(); break;
