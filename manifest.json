@@ -39,7 +39,7 @@
     },
     "apk": {
       "payload": "2026.12.05-u6",
-      "build": "1204_2_1",
+      "build": "1208_3_1",
       "url": "https://nightwhispertl.github.io/GirlsGardenXRU/apk/",
       "changes": [
         "Исправлены непереведённые имена и названия команд"
