@@ -81,7 +81,7 @@ Il2Cpp.perform(() => {
         }
     });
     every(0, "master", master.tick);
-    step("updater", () => updater.schedule(40000));
+    step("updater", () => updater.schedule(6000)); // early: the game's own "update available" popup shows right after start
     every(0.5, "updater", updater.tick);
     every(0, "overlay", overlay.tick);
     if (ctx.settings.SpriteFix) {

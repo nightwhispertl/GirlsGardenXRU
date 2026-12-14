@@ -15,6 +15,21 @@ const MANIFEST_URLS = [
     "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/main/manifest.json",
 ];
 
+/** Game build this APK was made from ("1208_3_1"), written by the patcher into libggxru-build.so. */
+let localBuildCache: string | null | undefined;
+export function localBuild(): string | null {
+    if (localBuildCache !== undefined) return localBuildCache;
+    localBuildCache = null;
+    try {
+        const p = `${ctx.libDir}/libggxru-build.so`;
+        if (ctx.libDir && fs.statFile(p)) {
+            const t = File.readAllText(p).trim();
+            if (/^\d+_\d+_\d+$/.test(t)) localBuildCache = t;
+        }
+    } catch (e) { log.errorOf("updater.localBuild", e); }
+    return localBuildCache;
+}
+
 export function cmpVersion(a: string, b: string): number {
     const pa = (a || "").split(/[.\-]/), pb = (b || "").split(/[.\-]/);
     for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
@@ -129,11 +144,16 @@ function onManifest(text: string): void {
     const a = m?.android;
     if (!a) { st = { k: "done" }; return; }
     const apk = a.apk, pack = a.pack;
-    if (apk?.payload && apk.payload !== PAYLOAD_VERSION && apk.url) {
-        log.info(`updater: new APK payload ${apk.payload} (have ${PAYLOAD_VERSION})`);
+    const lb = localBuild();
+    const newGame = !!(apk?.build && lb && cmpVersion(apk.build.replace(/_/g, "."), lb.replace(/_/g, ".")) > 0);
+    const newPayload = !!(apk?.payload && apk.payload !== PAYLOAD_VERSION);
+    if (apk?.url && (newGame || newPayload)) {
+        log.info(`updater: new APK build=${apk.build} payload=${apk.payload} (have build=${lb} payload=${PAYLOAD_VERSION})`);
         st = { k: "ask" };
-        dialog("Обновление русификатора",
-            "Вышла новая версия русской версии игры. Её нужно установить поверх текущей — прогресс и аккаунт сохранятся." + bullets(apk.changes),
+        dialog(newGame ? "Вышло обновление игры" : "Обновление русификатора",
+            (newGame
+                ? "Русская версия для нового обновления игры уже готова. Установите её поверх текущей — прогресс и аккаунт сохранятся.\nНе ставьте официальное обновление: оно уберёт перевод."
+                : "Вышла новая версия русской версии игры. Её нужно установить поверх текущей — прогресс и аккаунт сохранятся.") + bullets(apk.changes),
             "Скачать", "Позже",
             () => { openUrl(apk.url); st = { k: "done" }; },
             () => { st = { k: "done" }; });

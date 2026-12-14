@@ -291,6 +291,7 @@ def patch_single_apk(apk_bytes: bytes, priv: rsa.RSAPrivateKey, cert: x509.Certi
         LIB_PREFIX + "libggxru-pack.so",
         LIB_PREFIX + "libggxru-font.so",
         LIB_PREFIX + "libggxru-sprites.so",
+        LIB_PREFIX + "libggxru-build.so",
     }
 
     for info in zin.infolist():
@@ -337,6 +338,10 @@ def patch_single_apk(apk_bytes: bytes, priv: rsa.RSAPrivateKey, cert: x509.Certi
             (LIB_PREFIX + "libggxru-font.so", required_payloads["libggxru-font.so"].read_bytes()),
             (LIB_PREFIX + "libggxru-sprites.so", required_payloads["libggxru-sprites.so"].read_bytes()),
         ]
+        # Game build this APK is made from, so the in-game updater can tell when a newer game build is out
+        game_build = os.environ.get("GGX_GAME_BUILD", "").strip()
+        if game_build:
+            extra_blobs.append((LIB_PREFIX + "libggxru-build.so", game_build.encode("ascii")))
         for fname, data in extra_blobs:
             zi = zipfile.ZipInfo(fname, ref.date_time)
             # Match libmain.so compression (stored uncompressed when extractNativeLibs=false, or deflate when true)
