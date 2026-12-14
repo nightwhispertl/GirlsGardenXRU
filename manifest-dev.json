@@ -17,13 +17,14 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.05.4",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.05.4.zip",
-    "sha256": "01fbf7934bad3d397658a1baec234c995614ec8bd477a4a212fdf2511ca72450",
-    "size": 37213423,
+    "version": "2026.12.14",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.14.zip",
+    "sha256": "98b088f0be67e7d42adf44568790676d5f1ce664a869cbccfb657b55f425083d",
+    "size": 37734410,
     "changes": [
-      "Исправлены непереведённые имена и названия команд",
-      "Исправлены непереведённые короткие реплики"
+      "Обновлён и дополнен перевод сюжета и интерфейса",
+      "Исправлены реплики, оставшиеся на английском после обновления игры",
+      "Переведены новые имена персонажей"
     ]
   },
   "news": "",
