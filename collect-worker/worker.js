@@ -1,3 +1,4 @@
+// deploy: ggx-collect.nightwhispertl.workers.dev
 // Receives untranslated story scenes from GGX launchers and stores them in the GitHub repo
 // (branch "collect", folder scenes/). The GitHub token lives only here, as a Worker secret.
 //
