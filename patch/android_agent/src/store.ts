@@ -59,6 +59,11 @@ function readGzippedText(gzPath: string, cacheDir: string): string {
     return File.readAllText(cacheJson);
 }
 
+/** whitespace-insensitive key: "line\nbreak" == "line break" */
+export function flat(s: string): string {
+    return s ? normalize(s).replace(/\s+/g, " ") : s;
+}
+
 export function normalize(s: string): string {
     if (!s) return s;
     return s
@@ -342,6 +347,8 @@ export class RuStore {
                     if (en) {
                         const ne = normalize(en);
                         if (!exactIdx.has(ne)) exactIdx.set(ne, pos);
+                        const fe = flat(en);
+                        if (fe !== ne && !exactIdx.has(fe)) exactIdx.set(fe, pos);
                     }
                     if (ru) ruIdx.set(normalize(ru), pos);
                 }
@@ -351,7 +358,20 @@ export class RuStore {
             if (root.exactLines && typeof root.exactLines === "object") {
                 for (const k in root.exactLines) {
                     const v = root.exactLines[k];
-                    if (typeof v === "string") extra.set(normalize(k), v);
+                    if (typeof v === "string") {
+                        extra.set(normalize(k), v);
+                        const fk = flat(k);
+                        if (!extra.has(fk)) extra.set(fk, v);
+                    }
+                }
+            }
+            // official (developer-rewritten) EN lines pinned to story entries: {"en": idx}
+            if (root.officialEn && typeof root.officialEn === "object") {
+                for (const k in root.officialEn) {
+                    const i = root.officialEn[k];
+                    if (typeof i !== "number" || i < 0 || i >= ruArr.length) continue;
+                    exactIdx.set(normalize(k), i);
+                    exactIdx.set(flat(k), i);
                 }
             }
 
@@ -713,14 +733,24 @@ export class RuStore {
 
     // ---------------- story ----------------
 
-    private exactLookup(norm: string): string | undefined {
+    private idxOf(norm: string): number | undefined {
         const i = this.exactToIdx.get(norm);
+        return i !== undefined ? i : this.exactToIdx.get(flat(norm));
+    }
+
+    private extraOf(norm: string): string | undefined {
+        const v = this.exactExtra.get(norm);
+        return v !== undefined ? v : this.exactExtra.get(flat(norm));
+    }
+
+    private exactLookup(norm: string): string | undefined {
+        const i = this.idxOf(norm);
         if (i !== undefined) return this.storyRu[i];
-        return this.exactExtra.get(norm);
+        return this.extraOf(norm);
     }
 
     private hasExact(norm: string): boolean {
-        return this.exactToIdx.has(norm) || this.exactExtra.has(norm);
+        return this.idxOf(norm) !== undefined || this.extraOf(norm) !== undefined;
     }
 
     /** Exact-only lookup (no fuzzy guessing): story lines, exactLines, names, master, ui. */
@@ -742,12 +772,12 @@ export class RuStore {
         if (!raw || PUNCT_ONLY_RE.test(raw) || hasCyrillic(raw)) return raw;
         const norm = normalize(raw);
 
-        const ei = this.exactToIdx.get(norm);
+        const ei = this.idxOf(norm);
         if (ei !== undefined) {
             this.cursor = ei;
             return this.storyRu[ei];
         }
-        const ex = this.exactExtra.get(norm);
+        const ex = this.extraOf(norm);
         if (ex !== undefined) return ex;
 
         if (norm.length >= 4 && norm[0] === "(" && norm[norm.length - 1] === ")") {
@@ -900,7 +930,7 @@ export class RuStore {
                 if (ri !== undefined) addVote(k, ri, 1.2);
                 continue;
             }
-            const ei = this.exactToIdx.get(norm);
+            const ei = this.idxOf(norm);
             if (ei !== undefined) { addVote(k, ei, 1.2); continue; }
             const q = qs[k];
             if (q.ids.length === 0) continue;
@@ -959,7 +989,7 @@ export class RuStore {
             let v = simCache.get(key);
             if (v !== undefined) return v;
             if (isRu[k]) v = this.ruToIdx.get(norms[k]) === s ? 1 : 0;
-            else if (this.exactToIdx.get(norms[k]) === s) v = 1;
+            else if (this.idxOf(norms[k]) === s) v = 1;
             else v = this.sim(qs[k], s);
             simCache.set(key, v);
             return v;

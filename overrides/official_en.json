@@ -1,0 +1,391 @@
+{
+ "_comment": "Official Erolabs EN (re-translated by the developer) -> RU. Applied on top of ru_pack.json by apply_overrides.py",
+ "lines": {
+  "Let's rewind just a bit...": {
+   "ru": "Незадолго до этого—",
+   "ja": "少し前に時間は戻って――",
+   "idx": 7477
+  },
+  "I kinda figured she was winging it.": {
+   "ru": "Ну, я так и думала, что ты действуешь на одном порыве.",
+   "ja": "まあ、勢いでやってるんだろうなとは思ってたけどね。",
+   "idx": 7483
+  },
+  "I'm not! The heroic soul burning inside me is giving me a push in the right direction! I'm following my heart down the path of justice!": {
+   "ru": "Это не порыв! Это пылающая геройская душа Лили\nподтолкнула меня вперёд! Велела вершить справедливость по зову сердца!",
+   "ja": "勢いじゃないよ！　リリーの中の燃えたぎるヒーロー魂が、\n背中を押したんだってば！　心のままに正義をなせって！",
+   "idx": 7484
+  },
+  "That sure sounds like winging it!": {
+   "ru": "Это и называется порывом!",
+   "ja": "それを勢いっていうんだよ！",
+   "idx": 7485
+  },
+  "Geez. If you had no plan, you should've said so from the beginning.": {
+   "ru": "...Эх, если нет плана, так и говорила бы с самого начала.",
+   "ja": "……ったく無策なら無策って、最初から言えよな。",
+   "idx": 7489
+  },
+  "Well, I was thinking we could handle this by letting justice carry us where it may...": {
+   "ru": "Да я думала, что с праведным сердцем и на одном энтузиазме как-нибудь вывезем...",
+   "ja": "いやぁ、勢いでも正義の心でどーにかなるかなって……",
+   "idx": 7490
+  },
+  "So you admit you were just winging it...": {
+   "ru": "Всё-таки признала, что на одном энтузиазме...",
+   "ja": "結局勢いって認めちゃったよ……",
+   "idx": 7491
+  },
+  "Thank you. But Kotoha is strong. Take absolute caution.": {
+   "ru": "Спасибо вам. Только Котоха — серьёзный противник.\nПожалуйста, будьте предельно осторожны.",
+   "ja": "ありがとうございます。ただ、コトハは手強い。\nどうか、くれぐれも気をつけて。",
+   "idx": 7753
+  },
+  "I'm scared of what they'll demand of me... but if they just want to go out for sweets, I don't mind treating them.": {
+   "ru": "Даже страшно представить, чего с меня потом потребуют...\nХотя, если дело ограничится походом за сладостями, могу и угостить, так и быть.",
+   "ja": "あとで何請求されるんだろう、怖いなぁ……\nスイーツ食べ歩きぐらいなら、奢ってやらないこともないけど。",
+   "idx": 7580
+  },
+  "That just gives me a bad feeling.": {
+   "ru": "Уэ-э, что-то у меня нехорошее предчувствие...",
+   "ja": "うえぇ、なんか嫌な予感がするなぁ……",
+   "idx": 7907
+  },
+  "Let's raid AD!": {
+   "ru": "Вломимся прямо в компанию AD!!",
+   "ja": "ＡＤ社にカチコミかけるぞっ！！",
+   "idx": 8259
+  },
+  "A-are you serious?!": {
+   "ru": "В-вы серьёзно собираетесь это провернуть?!",
+   "ja": "ほ、本気で、そんなことするつもりですか！？",
+   "idx": 7875
+  },
+  "No way! Trying to pull off a movie heist is crazy talk!": {
+   "ru": "Да ну нет же?! Это же безумие какое-то, прямо как в кино!!",
+   "ja": "いやいや！？　そんな映画とかみたいな作戦無茶苦茶だよ！？",
+   "idx": 7886
+  },
+  "I was surprised when you suggested attacking them, but... this is necessary, isn't it? I'm in.": {
+   "ru": "Когда я услышала про налёт, то испугалась...\nНо раз это необходимо, значит, я с вами.",
+   "ja": "襲撃と聞いたときはびっくりしたけど……\nでもこれも必要なことなんだよね。だったら、やるよ。",
+   "idx": 7900
+  },
+  "And what trick would that be?": {
+   "ru": "И что ты задумал?",
+   "ja": "何するつもりなの？",
+   "idx": 7905
+  },
+  "Whaaaaaaaat?! No way! I have to do that?! Are you crazy?!": {
+   "ru": "Э-э-э-э-э-э-э?! Нет-нет-нет!\nЭто что, Лили должна делать?! Это же капец как опасно!!",
+   "ja": "ええええぇぇぇぇっ！？　いやいやいや！\nそれリリーがやるの！？　マズいって！！",
+   "idx": 7910
+  },
+  "Ugh... But I have to admit, it might work... Ngh...": {
+   "ru": "У-у-у... хотя вообще-то вариант...\nвполне себе рабочий... у-у...",
+   "ja": "うううう……でも確かにアリ……\nではあるんだよなぁ……うぅ……",
+   "idx": 7913
+  },
+  "The President welcomes us in even though it's a surprise visit. I try to get a read on her expression, but she doesn't seem shaken or alarmed.": {
+   "ru": "Хотя наш визит был внезапным, президент Студсовета нас приняла.\nЯ вгляделся в её лицо, но не заметил ни замешательства, ни настороженности.",
+   "ja": "突然の訪問ではあったが、生徒会長は俺達を迎え入れてくれた。\n表情を窺うが、動揺したり警戒した様子はない。",
+   "idx": 7639
+  },
+  "No, it's fine. I happened to be free right now myself.": {
+   "ru": "Ничего страшного, у меня как раз выдалось свободное время.",
+   "ja": "いえ、こちらもちょうど時間が空いたところでしたので。",
+   "idx": 7642
+  },
+  "PTSDbyKouki, are you...?": {
+   "ru": "Неужели, %usernameusernameuserna%...",
+   "ja": "もしかして、%usernameusernameuserna%……",
+   "idx": 8292
+  },
+  "The President looks slightly uncertain upon hearing Flute's question.": {
+   "ru": "От слов Флют на лице президента мелькнуло лёгкое колебание — словно она с трудом подбирала слова.",
+   "ja": "フルートの言葉に、少しだけ言葉に悩むような表情を浮かべる。",
+   "idx": 7679
+  },
+  "No, but... personally, I do not mind if you think of her as my younger sister.": {
+   "ru": "...Нет, хотя... пожалуй, да. Можете считать,\nчто она для меня как младшая сестра.",
+   "ja": "……いえ、ですが、そうですね……私にとって、\n妹のようなものと思っていただいて問題ありません。",
+   "idx": 7680
+  },
+  "If you have such a close relationship with Kotoha, then can't you do something about her? Like providing proof of Trinity Jewel's innocence...": {
+   "ru": "Раз вы настолько близки, разве ты, как президент Студсовета, не можешь вмешаться\nи как-то уладить это с Котохой? Чтобы доказать невиновность Рейвел и остальных...",
+   "ja": "そんなに近い関係なら、生徒会長から動いてコトハのやつを\nどうにかできないのか？　レイヴェルたちの無実を証明するような……",
+   "idx": 7692
+  },
+  "Overlooking Kotoha's many offenses, are we?": {
+   "ru": "То есть ты попросту закрываешь глаза на все её выходки?",
+   "ja": "コトハの数々の行為を、黙認しているのか？",
+   "idx": 7694
+  },
+  "(Looking at her now, she really looks like an older sister worried about family relations. But in reality, it's probably deeper than that...)": {
+   "ru": "(Если присмотреться, она выглядит как обычная старшая сестра, переживающая из-за семьи.\nХотя на деле всё наверняка куда глубже...)",
+   "ja": "（こうしてみると、まるで本当に家族関係に悩むひとりの姉のようだ。\n実際はもっと根深そうだけど……）",
+   "idx": 8310
+  },
+  "If that's the problem, you can rely on me.": {
+   "ru": "...Тогда можешь положиться на меня.",
+   "ja": "……なら、俺を頼っていいぞ。",
+   "idx": 7730
+  },
+  "I think it's a pretty good suggestion. He's surprisingly helpful, you know.": {
+   "ru": "По-моему, отличное предложение. Пусть с виду и не скажешь, но этот человек весьма полезен.",
+   "ja": "いい提案だと思うよ。こう見えて結構役に立つし、この人。",
+   "idx": 8311
+  },
+  "See? But you didn't have to add \"surprisingly,\" Evi.": {
+   "ru": "...Вот так вот. Хотя про «с виду не скажешь» было лишним.",
+   "ja": "――だそうだ。『こう見えて』は余計だけどな。",
+   "idx": 8312
+  },
+  "Th-the foundation of the world? That sounds pretty wild...": {
+   "ru": "О-основ мира?.. Звучит как какая-то грандиозная жесть...",
+   "ja": "せ、世界の根幹……？　なんか壮大にヤバたんな話ですね……",
+   "idx": 7741
+  },
+  "You're... not joking, are you?": {
+   "ru": "Это ведь... не шутка, верно?",
+   "ja": "冗談……ではないんですよね？",
+   "idx": 7742
+  },
+  "I can't provide details. I don't know who might be listening, and I can't afford for this information to be leaked.": {
+   "ru": "Потому я не могу посвятить в подробности даже вас.\nНеизвестно, кто и где может услышать этот разговор, так что допустить утечку нельзя.",
+   "ja": "ですので、詳しい事情はあなたたちにも伝えられない。\nどこで誰がこの話を聞いているかわからないので、漏らせないのです。",
+   "idx": 7744
+  },
+  "(Someone, somewhere... and something we aren't allowed to know about...)": {
+   "ru": "(Кто и где...\n«Нечто», чего мы ещё не знаем...)",
+   "ja": "（どこで誰が……\n俺たちの知らない『何か』……）",
+   "idx": 7745
+  },
+  "I am aware this is presumptuous of me to ask, but... could you stop Kotoha?": {
+   "ru": "...И всё же, сознавая всю дерзость своей просьбы, я прошу вас:\nпожалуйста... не могли бы вы остановить Котоху?",
+   "ja": "……そんな無礼を承知でお願いします。\nどうかコトハを……止めてはくれませんか？",
+   "idx": 7746
+  },
+  "Or perhaps I should say, could you save Kotoha?": {
+   "ru": "Или, если сможете... спасти её.",
+   "ja": "あるいは、助けてあげてほしいんです。",
+   "idx": 7748
+  },
+  "Aggghhhhh!": {
+   "ru": "А-а-а-а-а!!",
+   "ja": "うわぁああああ！！",
+   "idx": 7985
+  },
+  "The Labrys units are blasted away one after another with a loud bang, breaking up their formation.": {
+   "ru": "С оглушительным грохотом мехи «Двуглавого Топора» один за другим взлетели на воздух, и их строй рассыпался.",
+   "ja": "爆音とともに双頭の斧の機体が次々吹き飛ばされ、陣形が乱れる。",
+   "idx": 7986
+  },
+  "What?! More units?!": {
+   "ru": "Что за?! Подкрепление?!",
+   "ja": "なんだ！？　新手か！？",
+   "idx": 7987
+  },
+  "Who is that?!": {
+   "ru": "Кто это?!..",
+   "ja": "何者……！？",
+   "idx": 7988
+  },
+  "So... did I even the score a bit?": {
+   "ru": "Ну что — хоть немного долг мы вернули?",
+   "ja": "さて――少しは借りを返せたか？",
+   "idx": 7992
+  },
+  "Whaaat?! Reivel?! Wh-what are you doing here?!": {
+   "ru": "Э, э-э-э?! Рейвел-чан?!\nК-как ты здесь оказалась?!",
+   "ja": "えっ、えええ！？　レイヴェルちゃん！？\nど、どうしてここに！？",
+   "idx": 7993
+  },
+  "According to PTSDbyKouki and Lilly's briefing... we're meant to back you up if necessary.": {
+   "ru": "%usernameusernameuserna% и Лили всё устроили...\nСказали, что мы — резерв на крайний случай.",
+   "ja": "%usernameusernameuserna%とリリーの手引きでな……\nいざという時のための戦力だそうだ。",
+   "idx": 7994
+  },
+  "Well, color me shocked.": {
+   "ru": "...Вот уж удивили так удивили. Настоящий сюрприз.",
+   "ja": "……全く驚いたわ。とんだサプライズね。",
+   "idx": 7997
+  },
+  "Tch! So many reinforcements... But three units aren't enough to turn things in your favor!": {
+   "ru": "Тц, не думала, что они пойдут на такой ход!..\nНо подкрепление из трёх машин не переломит ход боя!",
+   "ja": "ちっ、まさかこんな手を取ってくるなんて……！\nだが、３機の増援程度で戦況は覆らない！",
+   "idx": 7998
+  },
+  "At her command, a huge swarm of auto drones flies out from behind Labrys.": {
+   "ru": "Одновременно с этими словами из-за спин «Двуглавого Топора»\nвылетает целая туча автономных дронов.",
+   "ja": "その言葉と共に、双頭の斧側の背後から\n大量の自律ドローンが飛来する。",
+   "idx": 8000
+  },
+  "Don't worry about damage! Push them back with our superior resources!": {
+   "ru": "На потери плевать! Просто задавите их числом!",
+   "ja": "損害は気にするな！　このまま物量で押しつぶせ！",
+   "idx": 8001
+  },
+  "Sorry for the wait! The heroes are here!": {
+   "ru": "Заждались?! Герой выходит на сцену!!",
+   "ja": "お待たせ！　ヒーロー見参だよ！！",
+   "idx": 8003
+  },
+  "Man, Operation: Break Out Trinity Jewel went well!": {
+   "ru": "Ух ты, всё прошло как по маслу!\nВеликая операция по побегу «Тринити Джуэл»!",
+   "ja": "いやー、うまくいったね！\nトリニティ・ジュエル、脱出大作戦！",
+   "idx": 8005
+  },
+  "But we were successful! Hard work does pay off!": {
+   "ru": "Зато Лили справилась на ура! Где есть воля, там и победа... вот!",
+   "ja": "でもリリーはちゃんと成功させたよ！　為せば成る……だね！",
+   "idx": 8009
+  },
+  "Jiang looked scary, though...": {
+   "ru": "Правда, потом от Сяохуа-сан тебе, похоже, влетит...",
+   "ja": "あとで小花さん、怖そうだけどね……",
+   "idx": 8010
+  },
+  "Hgh!": {
+   "ru": "Угх!!",
+   "ja": "うぐっ！！",
+   "idx": 8011
+  },
+  "Things are getting intense! A rival rushing in to save the hero! The thrilling development we all stand up and cheer for!": {
+   "ru": "Н-но ведь это так круто!! Соперники спешат на помощь в критический момент!..\nКлассика геройских историй — невероятно горячий поворот!!",
+   "ja": "こ、これは燃える展開だよね！！　ピンチに駆け付けるライバル……！\nヒーローモノならお約束な、チョー熱い展開だよ！！",
+   "idx": 8012
+  },
+  "Oh, she's trying to avoid the topic...": {
+   "ru": "А, перевела тему...",
+   "ja": "あ、誤魔化した……",
+   "idx": 8013
+  },
+  "But at this point, isn't it a bit tasteless to make such a fuss over the details?": {
+   "ru": "Да ладно, раз уж всё зашло так далеко,\nне глупо ли придираться к таким мелочам?",
+   "ja": "でももうここまでくれば、\nいちいち気にするのも野暮ってものじゃない？",
+   "idx": 8014
+  },
+  "(I couldn't involve Sirius Sugar, so I went with whoever I could find... but that turned out to be the better option.)": {
+   "ru": "(Втягивать Меру и остальных я никак не мог, поэтому\nметодом исключения пришлось положиться на них... но в итоге это оказалось лучшим решением.)",
+   "ja": "（さすがにめる達を巻き込むわけにはいかなかったから、\n消去法的にこいつらの力を借りたが……結果的に大正解だった）",
+   "idx": 8058
+  },
+  "Kotoha loses her balance but recovers quickly. Even so, it looks like she's taken a lot of damage from this chaotic fight.": {
+   "ru": "Котоха едва не теряет равновесие, но тут же выравнивает мех.\nОднако накопленный в свалке урон, похоже, уже немалый.",
+   "ja": "バランスを失いかけるもすぐに立て直すコトハ。\nだが乱戦で蓄積されたダメージは少なくないようだ。",
+   "idx": 8067
+  },
+  "You know how this'll end! Fighting anymore is pointless! Surrender, Kotoha!": {
+   "ru": "Исход решён! Дальнейший бой бессмыслен!\nКотоха, сдавайся!",
+   "ja": "大勢は決した！　これ以上の戦闘は無意味だ！\nコトハ、投降しろ！",
+   "idx": 8068
+  },
+  "My sister? Oh, right, her...": {
+   "ru": "Сестра?.. Вот как, значит, она...",
+   "ja": "姉妹……？　そうか、あいつ――",
+   "idx": 8074
+  },
+  "I know what she wants to say. Chasing after her in my Kakou with no weapons is crazy.": {
+   "ru": "Я понимаю, что ты хочешь сказать. Гнаться за врагом на безоружном «Како» —\nчистое безумие.",
+   "ja": "言いたいことはわかる。武装のない霞光で追いかけるなんて、\n正気じゃない。",
+   "idx": 8082
+  },
+  "Sorry... I got too heated.": {
+   "ru": "Прости... я и правда погорячился.",
+   "ja": "すまない……熱くなってしまった。",
+   "idx": 8083
+  },
+  "Plus, there's no way I can catch up now. I silently watch as the units turn into specks in the sky.": {
+   "ru": "К тому же догнать её уже вряд ли вышло бы.\nЯ молча проводил взглядом силуэт её меха, стремительно тающий вдали.",
+   "ja": "それにもう、追いつくことはできないだろう。\n遥か彼方へ向けて小さくなっていく機影を、俺は無言で見送った。",
+   "idx": 8087
+  },
+  "I glance up to see some MGs flying in the distant sky. That must be...": {
+   "ru": "Подняв взгляд, я замечаю в далёком небе несколько приближающихся MG.\nЭти силуэты, скорее всего —",
+   "ja": "ふと見ると、遠くの空から何機ものＭＧが飛んでくるのが見える。\nあの機影はおそらく――",
+   "idx": 8105
+  },
+  "The Disciplinary Committee.": {
+   "ru": "MG Дисциплинарного комитета.",
+   "ja": "風紀委員会のＭＧだ。",
+   "idx": 8106
+  },
+  "Thinking about it, how many times have I been taken to the Disciplinary Committee at this point?": {
+   "ru": "Кстати, интересно, который это уже раз, когда нас забирает Дисциплинарный комитет?",
+   "ja": "そういえば風紀委員会に連行されるの、これで何度目だろうか。",
+   "idx": 8111
+  },
+  "Ahaha... But I guess you're right... Eek!": {
+   "ru": "Аха-ха... Но хорошо, что всё вернулось на круги своя... Ай-ай?!",
+   "ja": "あはは……でも、これで普段通りに戻ったって感じで……きゃあっ！？",
+   "idx": 9312
+  },
+  "However, my countermeasures against them are proceeding without issue, as is your other plan, Kotoha.": {
+   "ru": "Но не переживай, я исправно готовлю контрмеры против них.\nИ к той самой операции, которую ты планируешь, тоже всё идёт по плану.",
+   "ja": "ただ、ちゃんと奴らへの対策は進めているから安心して。\nそれに、コトハが計画している例の作戦の準備もね。",
+   "idx": 9398
+  },
+  "A controversy?": {
+   "ru": "Козырь — это ты про...",
+   "ja": "ネタっていうと……",
+   "idx": 9400
+  },
+  "One of our plans failed. The client's actions didn't go as planned. It was a mistake to partner with him.": {
+   "ru": "Один из планов, который я собиралась пустить в ход, провалился.\nСтоило связаться с этим парнем — и всё пошло наперекосяк. Настоящее ходячее несчастье.",
+   "ja": "使おうと思ってた作戦の一つが不発に終わったのよ。\nあの男に関わってから予定外ばかり。厄病神じゃないかしら、あいつ。",
+   "idx": 9401
+  },
+  "You may cooperate as well, if you wish. Interference is permitted to make the event more exciting as a competition.": {
+   "ru": "Сотрудничество тоже не возбраняется.\nНо ради зрелищности и накала борьбы мы намеренно разрешили взаимные помехи.",
+   "ja": "協力をする形でも問題はありません。\n競技としての盛り上がりも考えて、あえて妨害を許可しています。",
+   "idx": 9430
+  }
+ },
+ "names": {
+  "Double-Headed Axe": "Двуглавый Топор",
+  "Labrys": "Двуглавый Топор",
+  "Double-Headed Axe Lieutenant": "Офицер «Двуглавого Топора»",
+  "Labrys Lieutenant": "Офицер «Двуглавого Топора»",
+  "Double-Headed Axe Henchman 1": "Рядовой «Двуглавого Топора» 1",
+  "Double-Headed Axe Grunt 1": "Рядовой «Двуглавого Топора» 1",
+  "Labrys Grunt 1": "Рядовой «Двуглавого Топора» 1",
+  "Double-Headed Axe Henchman 2": "Рядовой «Двуглавого Топора» 2",
+  "Double-Headed Axe Grunt 2": "Рядовой «Двуглавого Топора» 2",
+  "Labrys Grunt 2": "Рядовой «Двуглавого Топора» 2",
+  "Double-Headed Axe Leader": "Лидер «Двуглавого Топора»",
+  "Labrys Leader": "Лидер «Двуглавого Топора»",
+  "Double-Headed Axe Henchman 3": "Рядовой «Двуглавого Топора» 3",
+  "Double-Headed Axe Grunt 3": "Рядовой «Двуглавого Топора» 3",
+  "Labrys Grunt 3": "Рядовой «Двуглавого Топора» 3",
+  "Double-Headed Axe Henchman 5": "Рядовой «Двуглавого Топора» 5",
+  "Double-Headed Axe Grunt 5": "Рядовой «Двуглавого Топора» 5",
+  "Labrys Grunt 5": "Рядовой «Двуглавого Топора» 5",
+  "Double-Headed Axe Henchman 4": "Рядовой «Двуглавого Топора» 4",
+  "Double-Headed Axe Grunt 4": "Рядовой «Двуглавого Топора» 4",
+  "Labrys Grunt 4": "Рядовой «Двуглавого Топора» 4",
+  "Double-Headed Axe Pilot 2": "Пилот «Двуглавого Топора» 2",
+  "Labrys Pilot 2": "Пилот «Двуглавого Топора» 2",
+  "Double-Headed Axe Henchman 6": "Рядовой «Двуглавого Топора» 6",
+  "Double-Headed Axe Grunt 6": "Рядовой «Двуглавого Топора» 6",
+  "Labrys Grunt 6": "Рядовой «Двуглавого Топора» 6",
+  "Double-Headed Axe Pilot 1": "Пилот «Двуглавого Топора» 1",
+  "Labrys Pilot 1": "Пилот «Двуглавого Топора» 1",
+  "Double-Headed Axe Pilot 3": "Пилот «Двуглавого Топора» 3",
+  "Labrys Pilot 3": "Пилот «Двуглавого Топора» 3",
+  "Double-Headed Axe Pilot 4": "Пилот «Двуглавого Топора» 4",
+  "Labrys Pilot 4": "Пилот «Двуглавого Топора» 4",
+  "Double-Headed Axe Henchmans": "Все подручные «Двуглавого Топора»",
+  "Double-Headed Axe Grunts": "Все подручные «Двуглавого Топора»",
+  "Labrys Grunts": "Все подручные «Двуглавого Топора»",
+  "Double-Headed Axe Henchmans 1 & 2": "Подручные «Двуглавого Топора» 1 и 2",
+  "Double-Headed Axe Grunts 1 & 2": "Подручные «Двуглавого Топора» 1 и 2",
+  "Labrys Grunts 1 & 2": "Подручные «Двуглавого Топора» 1 и 2",
+  "Double-Headed Axe Member 1": "Боец «Двуглавого Топора» 1",
+  "Labrys Member 1": "Боец «Двуглавого Топора» 1",
+  "Double-Headed Axe Member 2": "Боец «Двуглавого Топора» 2",
+  "Labrys Member 2": "Боец «Двуглавого Топора» 2",
+  "Double-Headed Axe Member 3": "Боец «Двуглавого Топора» 3",
+  "Labrys Member 3": "Боец «Двуглавого Топора» 3"
+ }
+}

@@ -33,6 +33,11 @@ public sealed class RuStore
     public StoryEntry[] Story { get; private set; } = Array.Empty<StoryEntry>();
     public Dictionary<string, string> ExactLines { get; private set; } = new(StringComparer.Ordinal);
     public Dictionary<string, int> ExactToIdx { get; private set; } = new(StringComparer.Ordinal);
+    // whitespace-insensitive fallbacks ("line\nbreak" vs "line break")
+    public Dictionary<string, string> FlatExact { get; private set; } = new(StringComparer.Ordinal);
+    public Dictionary<string, int> FlatIdx { get; private set; } = new(StringComparer.Ordinal);
+    static readonly Regex WsRe = new Regex(@"\s+", RegexOptions.Compiled);
+    internal static string Flat(string s) => string.IsNullOrEmpty(s) ? s : WsRe.Replace(Normalize(s), " ");
     public Dictionary<string, int> RuToIdx { get; private set; } = new(StringComparer.Ordinal);
     public Dictionary<string, string> Names { get; private set; } = new(StringComparer.Ordinal);
     public Dictionary<string, string> Master { get; private set; } = new(StringComparer.Ordinal);
@@ -78,6 +83,8 @@ public sealed class RuStore
             var exact = new Dictionary<string, string>(StringComparer.Ordinal);
             var exactIdx = new Dictionary<string, int>(StringComparer.Ordinal);
             var ruIdx = new Dictionary<string, int>(StringComparer.Ordinal);
+            var flatExact = new Dictionary<string, string>(StringComparer.Ordinal);
+            var flatIdx = new Dictionary<string, int>(StringComparer.Ordinal);
 
             if (root.TryGetProperty("story", out var sArr))
             {
@@ -101,6 +108,9 @@ public sealed class RuStore
                         exact[en] = ru;
                         exact[Normalize(en)] = ru;
                         exactIdx[Normalize(en)] = pos;
+                        var fe = Flat(en);
+                        flatExact[fe] = ru;
+                        flatIdx[fe] = pos;
                     }
                     if (!string.IsNullOrEmpty(ru))
                     {
@@ -124,6 +134,22 @@ public sealed class RuStore
                         var val = p.Value.GetString();
                         exact[p.Name] = val;
                         exact[Normalize(p.Name)] = val;
+                        flatExact[Flat(p.Name)] = val;
+                    }
+
+            // Official (developer-rewritten) EN lines pinned to a story entry: {"en": idx}
+            if (root.TryGetProperty("officialEn", out var offObj))
+                foreach (var p in offObj.EnumerateObject())
+                    if (p.Value.ValueKind == JsonValueKind.Number && p.Value.TryGetInt32(out var oi) && oi >= 0 && oi < storyList.Count)
+                    {
+                        var ru = storyList[oi].Ru;
+                        if (string.IsNullOrEmpty(ru)) continue;
+                        exact[p.Name] = ru;
+                        exact[Normalize(p.Name)] = ru;
+                        exactIdx[Normalize(p.Name)] = oi;
+                        var f = Flat(p.Name);
+                        flatExact[f] = ru;
+                        flatIdx[f] = oi;
                     }
 
             // short interjections ("W-what!?") -> votes per loose key
@@ -154,6 +180,8 @@ public sealed class RuStore
                 invertedIndex = inv;
                 ExactLines = exact;
                 ExactToIdx = exactIdx;
+                FlatExact = flatExact;
+                FlatIdx = flatIdx;
                 RuToIdx = ruIdx;
                 Names = names;
                 ShortVotes = shortVotes;
@@ -577,6 +605,12 @@ public sealed class RuStore
                     cursor = ei;
                 return exactRu;
             }
+            var flat = Flat(norm);
+            if (FlatExact.TryGetValue(flat, out var flatRu))
+            {
+                if (FlatIdx.TryGetValue(flat, out var fi)) cursor = fi;
+                return flatRu;
+            }
 
             // 1b. Parenthesized short thoughts/exclamations: "(What?!)" -> "(Что?!)"
             if (norm.Length >= 4 && norm[0] == '(' && norm[^1] == ')')
@@ -740,7 +774,7 @@ public sealed class RuStore
                     continue;
                 }
 
-                if (ExactToIdx.TryGetValue(norm, out var ei))
+                if (ExactToIdx.TryGetValue(norm, out var ei) || FlatIdx.TryGetValue(Flat(norm), out ei))
                 {
                     AddVote(k, ei, 1.2);
                     continue;
@@ -838,7 +872,7 @@ public sealed class RuStore
                     double sim;
                     if (isRu)
                         sim = (RuToIdx.TryGetValue(norm, out var ri) && ri == s) ? 1.0 : 0.0;
-                    else if (ExactToIdx.TryGetValue(norm, out var ei) && ei == s)
+                    else if ((ExactToIdx.TryGetValue(norm, out var ei) || FlatIdx.TryGetValue(Flat(norm), out ei)) && ei == s)
                         sim = 1.0;
                     else if (toks[k].Count > 0)
                         sim = Similarity(toks[k], Story[s].Tokens);
@@ -983,7 +1017,7 @@ public sealed class RuStore
                 long key = (long)k * 100000000L + s;
                 if (simMemo.TryGetValue(key, out var v)) return v;
                 if (HasCyrillic(nm)) v = RuToIdx.TryGetValue(nm, out var ri) && ri == s ? 1.0 : 0.0;
-                else if (ExactToIdx.TryGetValue(nm, out var ei) && ei == s) v = 1.0;
+                else if ((ExactToIdx.TryGetValue(nm, out var ei) || FlatIdx.TryGetValue(Flat(nm), out ei)) && ei == s) v = 1.0;
                 else v = toks[k] != null && toks[k].Count > 0 ? Similarity(toks[k], Story[s].Tokens) : 0.0;
                 simMemo[key] = v;
                 return v;
