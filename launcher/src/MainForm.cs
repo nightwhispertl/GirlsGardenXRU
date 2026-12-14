@@ -91,6 +91,7 @@ namespace GGXLauncher
                 Invalidate(); return;
             }
             await Refresh(allowSelfUpdate: true);
+            _ = Collect.Upload(up, cts.Token);
         }
 
         async Task Refresh(bool allowSelfUpdate)
@@ -238,6 +239,7 @@ namespace GGXLauncher
         {
             Process proc; var started = DateTime.Now.AddSeconds(-2);
             bool firstRun = up.InteropMissing;
+            Collect.Apply(up);
             try { SetBusy(true, up.IsSteam ? "Запуск через Steam…" : "Запуск игры…"); proc = await Task.Run(() => up.Launch()); }
             catch (Exception e) { title = "Не удалось запустить игру: " + e.Message; Invalidate(); return; }
             SetBusy(true, firstRun ? "Первый запуск после обновления: подготовка (несколько минут)…" : "Запуск игры…");
@@ -271,6 +273,7 @@ namespace GGXLauncher
             int code = -1; try { code = proc.ExitCode; } catch { }
             Log.W($"game exited code={code}");
             ShowIdle(); title = "Игра закрыта";
+            _ = Collect.Upload(up, cts.Token);
             if (!Visible) RestoreFromTray();
             Invalidate();
             // the game was running for a while: refresh update info
@@ -620,6 +623,21 @@ namespace GGXLauncher
                         DrawBtn(g, "set_reinstall", new RectangleF(lx + 180, y, 190, 46), "Переустановить", false);
                         y += 64;
                     }
+                    {
+                        bool help = !up.St.CollectOff;
+                        var r = new RectangleF(lx, y, cw, 36); hit["set_collect"] = r;
+                        var c = new RectangleF(r.X, r.Y + 7, 22, 22);
+                        using (var pen = new Pen(help ? Pink : Color.FromArgb(hover == "set_collect" ? 220 : 140, 255, 255, 255), 2f)) g.DrawRectangle(pen, c.X, c.Y, c.Width, c.Height);
+                        if (help) using (var pen = new Pen(Pink, 3f)) g.DrawLines(pen, new[] { new PointF(c.X + 5, c.Y + 11), new PointF(c.X + 9, c.Y + 16), new PointF(c.X + 17, c.Y + 6) });
+                        using (var f = F(17)) using (var b = new SolidBrush(hover == "set_collect" ? Color.White : Color.FromArgb(225, 235, 230, 255)))
+                        using (var sf = new StringFormat { LineAlignment = StringAlignment.Center })
+                            g.DrawString("Помогать улучшать перевод", f, b, new RectangleF(c.Right + 12, r.Y, r.Width - 40, r.Height), sf);
+                        y += 40;
+                        line("Сцены, где остались реплики на английском, анонимно отправляются");
+                        line("переводчикам — так их быстрее исправят. Передаётся только текст игры.");
+                        int pend = Collect.Pending(up);
+                        if (pend > 0) line("Ждут отправки: " + pend);
+                    }
                     break;
                 case 2:
                     head("ПРИ ЗАКРЫТИИ ОКНА", null);
@@ -956,6 +974,9 @@ namespace GGXLauncher
                         break;
                     }
                 case "set_open": try { Process.Start("explorer.exe", "\"" + up.GameFolder + "\""); } catch { } break;
+                case "set_collect":
+                    up.St.CollectOff = !up.St.CollectOff; SaveState(); Collect.Apply(up);
+                    Log.W("collect " + (up.St.CollectOff ? "off" : "on")); Invalidate(); break;
                 case "set_toggle":
                     if (up.GameRunning) { Note("Закройте игру, чтобы переключить русификатор"); break; }
                     up.TranslationEnabled = !up.TranslationEnabled; Log.W("translation enabled = " + up.TranslationEnabled); ShowIdle(); break;

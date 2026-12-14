@@ -33,6 +33,7 @@ public sealed class RuStore
     public StoryEntry[] Story { get; private set; } = Array.Empty<StoryEntry>();
     public Dictionary<string, string> ExactLines { get; private set; } = new(StringComparer.Ordinal);
     public Dictionary<string, int> ExactToIdx { get; private set; } = new(StringComparer.Ordinal);
+    public string PackVersion { get; private set; } = "";
     // whitespace-insensitive fallbacks ("line\nbreak" vs "line break")
     public Dictionary<string, string> FlatExact { get; private set; } = new(StringComparer.Ordinal);
     public Dictionary<string, int> FlatIdx { get; private set; } = new(StringComparer.Ordinal);
@@ -75,6 +76,7 @@ public sealed class RuStore
         try
         {
             lastWriteUtc = File.GetLastWriteTimeUtc(packPath);
+            PackVersion = lastWriteUtc.ToString("yyyy-MM-dd HH:mm");
             using var doc = JsonDocument.Parse(File.ReadAllText(packPath));
             var root = doc.RootElement;
 

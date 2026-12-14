@@ -124,6 +124,8 @@ static class ScenarioScenePatches
             var frames = new List<ScenarioController.ScenarioFrameViewModel>();
             var phrases = new List<ScenarioPhraseConfiguration>();
             var rawTexts = new List<string>();
+            var speakers = new List<string>();
+            var missingNames = new List<string>();
 
             for (int i = 0; i < __result.Length; i++)
             {
@@ -131,6 +133,13 @@ static class ScenarioScenePatches
                 if (frame == null) continue;
                 var ph = frame.PhraseConfiguration;
                 var tv = frame.Text;
+                var spRaw = ph?.SpeakerName ?? tv?.Name;
+                if (Collector.Enabled)
+                {
+                    foreach (var nm in new[] { ph?.SpeakerName, ph?.TeamName, tv?.Name, tv?.Affiliation })
+                        if (!string.IsNullOrEmpty(nm) && Collector.LooksEnglish(nm) && ReferenceEquals(TranslateNameWithTags(store, nm), nm))
+                            missingNames.Add(nm);
+                }
 
                 // Always translate speaker & team names on BOTH PhraseConfiguration and TextViewModel
                 if (ph != null)
@@ -185,6 +194,7 @@ static class ScenarioScenePatches
                     frames.Add(frame);
                     phrases.Add(ph);
                     rawTexts.Add(t);
+                    speakers.Add(spRaw);
                 }
             }
 
@@ -194,6 +204,7 @@ static class ScenarioScenePatches
             int applied = 0;
             int updatedViewModels = 0;
             int missed = 0;
+            var outRu = new string[frames.Count];
 
             for (int i = 0; i < frames.Count; i++)
             {
@@ -216,6 +227,7 @@ static class ScenarioScenePatches
                     continue;
                 }
 
+                outRu[i] = ru;
                 var formatted = ScenarioPatches.FormatLine(ru);
                 var resolved = ResolveUserName(__instance, formatted);
 
@@ -239,6 +251,8 @@ static class ScenarioScenePatches
 
             Plugin.Logger.LogInfo(
                 $"ScenarioAlign: aligned {applied}/{rawTexts.Count} lines, untranslated={missed} (vm={updatedViewModels}, anchors={anchors}, gapFilled={gapFilled}, delta={delta})");
+            if (Collector.Enabled && (missed > 0 || missingNames.Count > 0))
+                Collector.RecordScene(rawTexts, outRu, speakers, missingNames, anchors, gapFilled, delta);
         }
         catch (Exception e)
         {

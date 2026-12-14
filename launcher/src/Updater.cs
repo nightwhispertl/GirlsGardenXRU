@@ -22,7 +22,7 @@ namespace GGXLauncher
         public bool NeedGame, NeedCore, NeedTranslation;
         public bool Critical; // do not close while true
 
-        string GameDir => Cfg.GamePath;
+        public string GameDir => Cfg.GamePath;
         string GameExe => Cfg.IsSteam ? (Steam.FindUnityExe(GameDir) ?? Path.Combine(GameDir, "?.exe")) : Path.Combine(GameDir, Config.GameExe);
         public bool IsSteam => Cfg.IsSteam;
         public bool GameInstalled => File.Exists(GameExe);
@@ -89,7 +89,8 @@ namespace GGXLauncher
                     Launcher = Package.From(Json.Obj(d, "launcher")),
                     CoreP = Package.From(Json.Obj(d, "core")),
                     Translation = Package.From(Json.Obj(d, "translation")),
-                    News = Json.Str(d, "news")
+                    News = Json.Str(d, "news"),
+                    Collect = Json.Str(d, "collect")
                 };
             }
             catch (Exception e) { ManifestError = e.Message; Log.W("manifest: " + e); }
@@ -134,6 +135,7 @@ namespace GGXLauncher
             kv("Перевод", (St.TranslationVersion ?? "—") + " / сервер " + (Man?.Translation?.Version ?? "—"));
             if (ManifestError != null) kv("Ошибка manifest", ManifestError);
             kv("Русификатор включён", TranslationEnabled);
+            kv("Помощь переводу", St.CollectOff ? "выкл" : $"вкл, ждут отправки: {Collect.Pending(this)}");
             kv("interop", Directory.Exists(Path.Combine(GameDir, "BepInEx", "interop")) ? "есть" : "нет");
             kv("Игра запущена", GameRunning);
             try { kv("Свободно на диске", Fmt.Size(FsUtil.FreeSpace(GameDir))); } catch { }

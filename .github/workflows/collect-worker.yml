@@ -1,0 +1,30 @@
+name: Deploy collect worker
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["collect-worker/**", ".github/workflows/collect-worker.yml"]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      READY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.COLLECT_GH_TOKEN != '' }}
+    steps:
+      - name: Secrets missing — skipping deploy
+        if: env.READY != 'true'
+        run: echo "Add CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID and COLLECT_GH_TOKEN secrets, then run this workflow."
+      - uses: actions/checkout@v4
+        if: env.READY == 'true'
+      - name: Deploy worker
+        if: env.READY == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: collect-worker
+          secrets: |
+            GH_TOKEN
+        env:
+          GH_TOKEN: ${{ secrets.COLLECT_GH_TOKEN }}

@@ -169,6 +169,7 @@ namespace GGXLauncher
     {
         public string GameBuild, CoreVersion, TranslationVersion, LauncherSeen, CloseAction;
         public bool TrayHintShown;
+        public bool CollectOff;
         public bool AgeConfirmed;
 
         public static State Load()
@@ -184,6 +185,7 @@ namespace GGXLauncher
                 s.LauncherSeen = Json.Str(d, "launcherSeen");
                 s.CloseAction = Json.Str(d, "closeAction");
                 s.TrayHintShown = string.Equals(Json.Str(d, "trayHintShown"), "true", StringComparison.OrdinalIgnoreCase);
+                s.CollectOff = string.Equals(Json.Str(d, "collectOff"), "true", StringComparison.OrdinalIgnoreCase);
                 s.AgeConfirmed = Json.Str(d, "ageConfirmed") == "True" || Json.Str(d, "ageConfirmed") == "true";
             }
             catch (Exception e) { Log.W("state: " + e.Message); }
@@ -195,7 +197,7 @@ namespace GGXLauncher
             var d = new Dictionary<string, object>
             {
                 ["gameBuild"] = GameBuild, ["coreVersion"] = CoreVersion,
-                ["translationVersion"] = TranslationVersion, ["ageConfirmed"] = AgeConfirmed, ["launcherSeen"] = LauncherSeen, ["closeAction"] = CloseAction, ["trayHintShown"] = TrayHintShown
+                ["translationVersion"] = TranslationVersion, ["ageConfirmed"] = AgeConfirmed, ["launcherSeen"] = LauncherSeen, ["closeAction"] = CloseAction, ["trayHintShown"] = TrayHintShown, ["collectOff"] = CollectOff
             };
             var tmp = Paths.StateFile + ".tmp";
             File.WriteAllText(tmp, new JavaScriptSerializer().Serialize(d), Encoding.UTF8);
@@ -233,7 +235,7 @@ namespace GGXLauncher
     public class Manifest
     {
         public Package Launcher, CoreP, Translation;
-        public string News;
+        public string News, Collect;
     }
 
     public class RemoteGame

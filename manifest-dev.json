@@ -1,13 +1,13 @@
 {
   "launcher": {
-    "version": "1.0.5",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.5.exe",
-    "sha256": "c3345beb6063dc0123d9ea8018ab36b5dcb46a19e4e69da26cb974589bbfaa64",
-    "size": 3613184,
+    "version": "1.0.6",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.6.exe",
+    "sha256": "13040a4398dce6060fd1ab64de1e6768b22de41c3bc29bec8c648bee72af03c2",
+    "size": 3619328,
     "changes": [
-      "Перед запуском лаунчер проверяет компонент Microsoft WebView2, без которого не работает вход в аккаунт Ero Labs, и предлагает его установить",
-      "Во время игры лаунчер ждёт в трее и открывается снова, когда вы из неё выходите",
-      "Загрузка игры, компонентов и перевода идёт в несколько потоков"
+      "Новая настройка «Помогать улучшать перевод»: сцены, где остались реплики на английском, анонимно отправляются переводчикам, чтобы их быстрее исправили",
+      "Перед запуском лаунчер проверяет компонент Microsoft WebView2 и предлагает его установить",
+      "Во время игры лаунчер ждёт в трее"
     ]
   },
   "core": {
@@ -17,10 +17,10 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.14",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.14.zip",
-    "sha256": "98b088f0be67e7d42adf44568790676d5f1ce664a869cbccfb657b55f425083d",
-    "size": 37734410,
+    "version": "2026.12.14.1",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.14.1.zip",
+    "sha256": "b3b9fc63a7c8f52ffe91d6c3d409a76dddfb6ded0ff6f76379df3625dcf95c8d",
+    "size": 37736244,
     "changes": [
       "Обновлён и дополнен перевод сюжета и интерфейса",
       "Исправлены реплики, оставшиеся на английском после обновления игры",

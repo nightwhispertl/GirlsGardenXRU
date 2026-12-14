@@ -18,13 +18,14 @@ public enum LineBreakMode
 public class Plugin : BasePlugin
 {
     public const string Guid = "ggx.rupatch";
-    public const string Version = "0.1.0";
+    public const string Version = "0.2.0";
 
     internal static ManualLogSource Logger;
     internal static ConfigEntry<LineBreakMode> LineBreaks;
     internal static ConfigEntry<bool> FitUi;
     internal static ConfigEntry<bool> Demosaic;
     internal static ConfigEntry<bool> UninterruptedVoice;
+    internal static ConfigEntry<bool> Collect;
     internal static RuStore Store;
 
     public override void Load()
@@ -38,6 +39,10 @@ public class Plugin : BasePlugin
             "Disable mosaic filter in R18 scenes (client-side only).");
         UninterruptedVoice = Config.Bind("QoL", "UninterruptedVoice", false,
             "Let voice lines finish when advancing story lines.");
+
+        Collect = Config.Bind("Feedback", "CollectUntranslated", true,
+            "Save story scenes with untranslated lines to BepInEx/ggx_collect (the launcher sends them to the translators).");
+        Collector.Init(Collect.Value);
 
         var dir = Path.Combine(Paths.PluginPath, "GGXRuPatch");
         Store = new RuStore(Path.Combine(dir, "ru_pack.json"));
