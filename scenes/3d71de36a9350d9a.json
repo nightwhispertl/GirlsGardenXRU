@@ -1,0 +1,343 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 07:21",
+ "time": "2026-12-15T13:02:49Z",
+ "anchors": 34,
+ "gapFilled": 15,
+ "delta": 4375,
+ "lines": [
+  {
+   "en": "Will you… go out with meeeee…?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Разумеется, только вдвоём♪"
+  },
+  {
+   "en": "Whaaaaat?!",
+   "sp": "Shirona",
+   "ru": "Э-э-э-э-э?!"
+  },
+  {
+   "en": "I've instinctively grabbed the hand of Shirona's\nunit, which was standing nearby, and made\nthe romantic confession of a lifetime--MG to MG.",
+   "ru": "Недолго думая, я схватил за руку стоявший рядом мех Широны\nи выдал главное в своей жизни признание в любви с помощью MG."
+  },
+  {
+   "en": "Wait, I reacted with everyone else, but…\nBy \"go out\" do you mean go out…\nto explore a route?",
+   "sp": "Shirona",
+   "ru": "...Постойте, я заодно со всеми удивилась, но «быть вместе»... это про разведку маршрута?"
+  },
+  {
+   "en": "That's right… I want to spend my life with you\ncharting this route called life.\nI need you, Shirona…!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно... Давай отныне и навсегда вместе прокладывать маршрут\nпод названием жизнь. Ты нужна мне... Широна!"
+  },
+  {
+   "en": "…",
+   "sp": "Shirona"
+  },
+  {
+   "en": "Ah. That… probably didn't\nget through to her at all.",
+   "ru": "Ой. Похоже, до неё вообще не дошёл смысл."
+  },
+  {
+   "en": "But this is the only way we're getting through this.\nPlease, Shirona…! Catch on to what I'm doing…!",
+   "ru": "Но сейчас остаётся только давить до конца.\nУмоляю, Широна!.. Улови мой намёк!.."
+  },
+  {
+   "en": "(W-was that… a proposal?!)",
+   "sp": "Rami",
+   "ru": "(Э-это же... предложение руки и сердца, да?!)"
+  },
+  {
+   "en": "(Why on earth is he proposing\nat a time like this…?!)",
+   "sp": "Nanairo",
+   "ru": "(С чего бы вдруг делать предложение прямо в таком месте?!..)"
+  },
+  {
+   "en": "(Ah, I get it. Hahaha…\nThat's actually pretty clever.)",
+   "sp": "Chiyuru",
+   "ru": "(А-а, вон оно что. Аха-ха, забавно придумано~.)"
+  },
+  {
+   "en": "(A p-proposal… Lucky…)",
+   "sp": "Meru",
+   "ru": "(П-предложение... как здорово...)"
+  },
+  {
+   "en": "Hmm… Okay.",
+   "sp": "Shirona",
+   "ru": "Хм... хорошо."
+  },
+  {
+   "en": "What?!",
+   "sp": "Rami",
+   "ru": "Что?!"
+  },
+  {
+   "en": "Who would've thought we'd end up with\na new couple down here?",
+   "sp": "Chiyuru",
+   "ru": "Надо же, кто бы мог подумать, что в таком месте сложится парочка."
+  },
+  {
+   "en": "U-um, uhh…",
+   "sp": "Meru",
+   "ru": "Ой-ой-ой..."
+  },
+  {
+   "en": "Good. The oppressive atmosphere\nfrom before is gone. Now I just\nhave to keep everyone laughing…!",
+   "ru": "Отлично, тяжёлую атмосферу как ветром сдуло.\nТеперь надо в том же шутливом тоне разрядить обстановку окончательно!.."
+  },
+  {
+   "en": "Phew… Then it's settled.\nNanairo, you can be witness.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Фух... Значит, союз заключён. Свидетельницей попросим быть Нанаиро."
+  },
+  {
+   "en": "What?! Um… y-yes?! Congratulations…?!",
+   "sp": "Nanairo",
+   "ru": "Аэ?! Э-э, то есть, д-да?!\nПоздравляю вас...?!"
+  },
+  {
+   "en": "Calm down, Nanairo. Why would you\nsay yes to something like that?",
+   "sp": "Rami",
+   "ru": "Успокойся, Нанаиро! Нельзя же вот так сразу соглашаться!"
+  },
+  {
+   "en": "And Shirona, do you even know what he meant?!",
+   "sp": "Rami",
+   "ru": "И вообще, Широна, ты точно поняла, что это значит?!"
+  },
+  {
+   "en": "Hm? Sure. He wants to have me\nwalking beside him for the rest of his life.",
+   "sp": "Shirona",
+   "ru": "? Конечно. Он ведь хочет, чтобы мы и дальше\nвсегда шли по одному пути вместе."
+  },
+  {
+   "en": "R-right… I mean… if you understand, then…",
+   "sp": "Rami",
+   "ru": "Э-э, ну... раз поняла, то ладно, конечно..."
+  },
+  {
+   "en": "Um, um… I-I'll perform at the wedding!\nI'll practice juggling! Or something…",
+   "sp": "Meru",
+   "ru": "Эм, эм... Я... я на свадьбе с номером выступлю!\nНадо заранее потренироваться в жонглировании, а то..."
+  },
+  {
+   "en": "Guess I'd better start working on\nthe slideshow for the wedding.",
+   "sp": "Chiyuru",
+   "miss": true
+  },
+  {
+   "en": "Huh?",
+   "sp": "Shirona",
+   "ru": "А?"
+  },
+  {
+   "en": "Hehe… hehehe.",
+   "sp": "Nanairo",
+   "ru": "Хи-хи, хи-хи-хи~♪"
+  },
+  {
+   "en": "Hehe, hehehe! Honestly, whatever\nare you doing at a time like this?",
+   "sp": "Nanairo",
+   "miss": true
+  },
+  {
+   "en": "I'm starting to feel stupid\nfor getting so worked up…",
+   "sp": "Chiyuru",
+   "ru": "Аж неловко стало, что я так бесилась..."
+  },
+  {
+   "en": "Conflict solves nothing.",
+   "sp": "Shirona",
+   "miss": true
+  },
+  {
+   "en": "Quite right. We should be working together,\nnot quarreling among ourselves.",
+   "sp": "Nanairo",
+   "ru": "...И правда.\nНам нужно держаться вместе — ссориться сейчас просто недопустимо."
+  },
+  {
+   "en": "(I'm sure %usernameusernameuserna% only said\nsuch a thing to lighten the mood.)",
+   "sp": "Nanairo",
+   "ru": "(Наверняка %usernameusernameuserna%-сан\nнарочно сказал это, чтобы разрядить обстановку.)"
+  },
+  {
+   "en": "(Honestly, I'm starting to come back to my senses.\nBut I guess the Maze Syndrome got me\npretty badly too…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Да уж, сейчас меня вроде потихоньку отпускает, но, честно говоря,\nсиндром Лабиринта и по мне неслабо ударил...)"
+  },
+  {
+   "en": "I spoke far too harshly earlier.\nPlease accept my apologies, everyone.",
+   "sp": "Nanairo",
+   "miss": true
+  },
+  {
+   "en": "I'm sorry too. I was way out of line.\nEspecially what I said to you, Nanairo and Meru…\nI'm really sorry.",
+   "sp": "Chiyuru",
+   "ru": "И я прошу прощения. Это уже правда был перебор.\nОсобенно перед Нанаиро-чан и Меру-чан... Простите меня."
+  },
+  {
+   "en": "No, don't worry about it… We were all affected.",
+   "sp": "Meru",
+   "ru": "Что вы, я совсем не обижаюсь... Все мы хороши."
+  },
+  {
+   "en": "Yes, that was the Maze Syndrome's doing.",
+   "sp": "Nanairo",
+   "ru": "Да, во всём виноват синдром Лабиринта."
+  },
+  {
+   "en": "I also… said a lot I shouldn't have. Sorry.",
+   "sp": "Rami",
+   "ru": "Рами тоже... ну, наговорила лишнего. Простите."
+  },
+  {
+   "en": "I have no idea why I was\nbeing so negative either…\nI'm sorry I said such strange things.",
+   "sp": "Shirona",
+   "ru": "Я сама не понимаю, что на меня тогда нашло...\nПростите, что несла всякую чушь."
+  },
+  {
+   "en": "You've got some nerve,\nmaking my girlfriend apologize.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй-эй, кто тут посмел довести мою девушку до извинений?"
+  },
+  {
+   "en": "Oh ho, your girlfriend?!",
+   "sp": "Rami",
+   "ru": "А ты-то вообще с какой стати это говоришь?!"
+  },
+  {
+   "en": "Girlfriend…?",
+   "sp": "Shirona",
+   "ru": "Возлюбленные?.."
+  },
+  {
+   "en": "Rami fires back, and laughter comes through\nthe comms. Looks like my plan worked.",
+   "ru": "После отповеди Рами по связи раздался дружный смех.\nПохоже, моя затея сработала."
+  },
+  {
+   "en": "The more desperate the situation, the more important\nit is to find some way to relax. I'm happy\nto joke around if it'll lighten the mood.",
+   "ru": "Именно в такой напряжённой обстановке нужно уметь выдохнуть.\nЕсли так удаётся сбить накал, то и подурачиться — не худший ход."
+  },
+  {
+   "en": "Let's put our future together aside for the moment.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но отложим пока планы на наше совместное будущее."
+  },
+  {
+   "en": "Literally no one was talking about that.",
+   "sp": "Rami",
+   "ru": "Да никто об этом и не говорил."
+  },
+  {
+   "en": "Right now, we need to figure out\nhow to get back to the surface.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Using the map data we recovered, we've pinned down\nour current location. But… as expected,\ngetting out of here isn't gonna be easy.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "По восстановленным данным карты мы определили текущее местоположение.\nНо... как ни крути, выбраться отсюда будет крайне непросто."
+  },
+  {
+   "en": "Hmm… I see. It would seem the route back\nvia the drift-and-hall route is simply too long.",
+   "sp": "Nanairo",
+   "ru": "Хм... понятно. Путь обратно через штольни и залы\nвыйдет уж слишком длинным, судя по всему."
+  },
+  {
+   "en": "With our ammo and fuel running this low…\nIt'll be game over before we ever make it out.",
+   "sp": "Chiyuru",
+   "ru": "С нашими-то остатками боеприпасов и топлива\nмы словим геймовер ещё до того, как выберемся~."
+  },
+  {
+   "en": "Forget making it out. I'm not convinced we're in any\nshape to fight another Maze Shifter. These aren't\nenemies we can bulldoze through with melee weapons.",
+   "sp": "Rami",
+   "ru": "Да и сможем ли мы вообще драться с мейз-шифтерами — большой вопрос.\nОдним ближним боем таких тварей не раскидаешь."
+  },
+  {
+   "en": "Yeah. To be honest, that route seems\nfar too reckless. Which leaves me wondering…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, честно говоря, это чистой воды безрассудство.\nВот я и ломаю голову, как нам поступить..."
+  },
+  {
+   "en": "Then we take another route.",
+   "sp": "Shirona",
+   "ru": "Тогда можно пойти другим маршрутом."
+  },
+  {
+   "en": "Another route?",
+   "sp": "Meru",
+   "ru": "Другим маршрутом?"
+  },
+  {
+   "en": "There's another route back to the surface.\nThere should be an entrance to the main shaft nearby.",
+   "sp": "Shirona",
+   "ru": "К поверхности ведёт ещё один путь.\nГде-то поблизости должен быть вход к главной шахте."
+  },
+  {
+   "en": "Oh… You're right. If we can reach the main shaft,\nwe can make a direct ascent to the surface.",
+   "sp": "Meru",
+   "ru": "А... и правда, если доберёмся до главной шахты, то сможем разом подняться прямо к поверхности."
+  },
+  {
+   "en": "Huh, then why don't we just\ntake this main shaft then?",
+   "sp": "Rami",
+   "ru": "Ого, ну так и пойдём через главную шахту, чего думать-то."
+  },
+  {
+   "en": "I don't think it'll be so simple.",
+   "sp": "Chiyuru",
+   "ru": "Всё ли пройдёт так гладко?"
+  },
+  {
+   "en": "Powerful Maze Shifters tend to live near\nthe main shaft. Even if we're able to reach it,\nare we gonna be able to force our way through?",
+   "sp": "Chiyuru",
+   "ru": "Вокруг главной шахты нередко водятся сильные мейз-шифтеры.\nДаже если дойдём туда, сможем ли благополучно прорваться?"
+  },
+  {
+   "en": "Hmm…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хм..."
+  },
+  {
+   "en": "If safety were all that mattered, we'd take\nthe drift route. But the main shaft comes with\ngreater risks… and greater rewards.",
+   "ru": "Если смотреть только на безопасность, стоило бы выбрать путь через штольни.\nНо главная шахта, при всём своём риске, даёт и куда больше преимуществ."
+  },
+  {
+   "en": "(Though, for Shirona to make such\na confident proposal is quite unusual…)",
+   "sp": "Nanairo",
+   "ru": "(Всё-таки это предложила сама Широна-сан, да ещё с такой редкой уверенностью...)"
+  },
+  {
+   "en": "(M-maybe we can manage it somehow…!)",
+   "sp": "Meru",
+   "ru": "(М-мне кажется, у нас всё получится!..)"
+  },
+  {
+   "en": "It seems like the others are starting to have faith\nin Shirona's plan. Maybe I should trust\nher judgment this time.",
+   "ru": "Похоже, в предложении Широны команда увидела реальную надежду.\nПожалуй, стоит принять её план?"
+  },
+  {
+   "en": "(I'm hungry… I just want to go home…)",
+   "sp": "Shirona",
+   "ru": "(Есть хочется... скорее бы домой...)"
+  },
+  {
+   "en": "Though Shirona herself seems\nto have something else on her mind.",
+   "ru": "...Хотя сама Широна, кажется, думает совсем о другом."
+  },
+  {
+   "en": "Let's go with Shirona's plan. We'll head for\nthe main shaft. Shirona, can I count on you\nto lead us and scout ahead?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Пойдём по плану Широны. Сейчас мы направляемся к главной шахте. Широна, возьмёшь на себя разведку и поведёшь отряд?"
+  },
+  {
+   "en": "Yes. If you give the order, I'll see it through.",
+   "sp": "Shirona",
+   "ru": "Положись на меня. Порученную задачу я выполню."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
