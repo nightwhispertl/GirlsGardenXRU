@@ -1,0 +1,589 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 03:21",
+ "time": "2026-12-15T09:29:10Z",
+ "anchors": 98,
+ "gapFilled": 18,
+ "delta": 55939,
+ "lines": [
+  {
+   "en": "(...I never thought I'd actually win the cosplay contest...\nI can't believe it...)",
+   "sp": "Kate",
+   "ru": "(...Не может быть, чтобы я смогла победить в конкурсе косплея...\nУ-у, просто не верится...)"
+  },
+  {
+   "en": "(Millie-chan and Hari-chan are tied too, so all three of us won...\nEhehe... what a coincidence...)",
+   "sp": "Kate",
+   "ru": "(И Милли-чан с Харри-чан набрали столько же баллов — победили все трое...\nЭхе-хе... Надо же, какое совпадение бывает...)"
+  },
+  {
+   "en": "Eyes this way, please!",
+   "sp": "Cameraman 1",
+   "ru": "Пожалуйста, посмотрите сюда!"
+  },
+  {
+   "en": "Y-Yeah?! Um... um... is this... like this?",
+   "sp": "Kate",
+   "ru": "Ай-яй?! Э-э, ну... в-вот так?.."
+  },
+  {
+   "en": "Could you look a little higher, please!",
+   "sp": "Cameraman 1",
+   "ru": "Взгляд чуть-чуть повыше, пожалуйста!"
+  },
+  {
+   "en": "(...I thought I'd grown up... but I still can't get used to being seen like this...)",
+   "sp": "Kate",
+   "ru": "(...У-у, я думала, что уже стала смелее... но всё-таки\nк такому вниманию я ещё совсем не привыкла...)"
+  },
+  {
+   "en": "(But, but Millie-chan and Hari-chan are here too...)",
+   "sp": "Kate",
+   "ru": "(Н-но рядом Харри-чан и Милли-чан...)"
+  },
+  {
+   "en": "U-Uh... um... is this... okay?",
+   "sp": "Harriet",
+   "ru": "...Э-э, значит, нужно вот так встать?"
+  },
+  {
+   "en": "\"Heheh! I'll burn you all to ash with my ultimate magic!\"\n...How's this?",
+   "sp": "Miriam",
+   "ru": "«Фу-ха-ха! Я испепелю тебя тайным искусством своей магии!»\n...Как вам такое!"
+  },
+  {
+   "en": "(Wow... Millie-chan is ally into it...)",
+   "sp": "Kate",
+   "ru": "(Ничего себе... Милли-чан так вошла во вкус...)"
+  },
+  {
+   "en": "(...But that's right. This is the cosplay from 'Cosmo Fantasia', the memory of us growing closer...)",
+   "sp": "Kate",
+   "ru": "(...Ну да, ведь это косплей по «Космо Фантазии» —\nнашему дорогому воспоминанию, которое так нас сблизило...)"
+  },
+  {
+   "en": "(Perhaps our memories... the feelings we put into it, came through, and that's why we won...?)",
+   "sp": "Kate",
+   "ru": "(Наверное, зрители почувствовали наши воспоминания...\nи ту душу, что мы в них вложили, поэтому мы и победили?..)"
+  },
+  {
+   "en": "(If that's the case, I can't keep hunching my shoulders like this...!)",
+   "sp": "Kate",
+   "ru": "(Тогда мне никак нельзя вот так сутулиться!..)"
+  },
+  {
+   "en": "U-Uh... um... 'I swear by this sword...!'",
+   "sp": "Kate",
+   "ru": "Э-э... «К-клянусь этим мечом!..»"
+  },
+  {
+   "en": "(Ugh... it's still really hard...)",
+   "sp": "Kate",
+   "ru": "(У-у... н-нет, всё равно тяжело...)"
+  },
+  {
+   "en": "(So many people are staring intently... the cameras are all over me...!\nAww... I was so focused during the contest, but I'm... I'm at my limit...)",
+   "sp": "Kate",
+   "ru": "(Столько взглядов устремлено прямо на меня... и камеры направлены!..\nОй-ой... Во время конкурса я ещё держалась, но сейчас... в-всё, я на пределе...)"
+  },
+  {
+   "en": "Excuse me, could you pose this way, please!",
+   "sp": "Cameraman 2",
+   "ru": "Извините, попозируйте в эту сторону, пожалуйста!"
+  },
+  {
+   "en": "E-Eh?! I-I'm almost at my limit...",
+   "sp": "Kate",
+   "ru": "А-а?! Н-но я уже правда на пределе..."
+  },
+  {
+   "en": "(Ugh... I... I can't... Huh?! Who's... over there...?)",
+   "sp": "Kate",
+   "ru": "(У-у... ещё чуть-чуть и... а?! Там же...)"
+  },
+  {
+   "en": "Hey! Keito!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Э-эй! Ке-ейт!"
+  },
+  {
+   "en": "(W-Wha?! Master?!\nI see... Master is watching me...!)",
+   "sp": "Kate",
+   "ru": "(А-а?! Хозяин?!\nТочно... Хозяин ведь смотрит на меня!..)"
+  },
+  {
+   "en": "(...Mm, with Millie-chan and Hari-chan... and Master too!\nIf everyone is here for me... I have to do my best!)",
+   "sp": "Kate",
+   "ru": "(...Да, рядом Милли-чан, Харри-чан... и Хозяин!\nРаз все они здесь... я должна постараться!)"
+  },
+  {
+   "en": "\"I swear by this sword, I will strike you down!\"",
+   "sp": "Kate",
+   "ru": "«Клянусь этим мечом — я сокрушу врага!»"
+  },
+  {
+   "en": "Oh, thank you!",
+   "sp": "Cameraman 2",
+   "ru": "О-о, спасибо огромное!"
+  },
+  {
+   "en": "(I should be more confident... so Master can see me...!)",
+   "sp": "Kate",
+   "ru": "(Чтобы Хозяин смотрел на меня, нужно держаться гордо и уверенно!..)"
+  },
+  {
+   "en": "Wow, Kei looks great too! Alright, I won't be left behind!",
+   "sp": "Miriam",
+   "ru": "Ого, Кей, как круто! Так, мне тоже нельзя отставать!"
+  },
+  {
+   "en": "Shy Kei is being so confident... I can't just keep hunching my shoulders...!",
+   "sp": "Harriet",
+   "ru": "...Даже застенчивая Кей держится так достойно,\nмне уж точно нельзя горбиться!.."
+  },
+  {
+   "en": "All three of you look amazing!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вам всем троим очень идёт!"
+  },
+  {
+   "en": "(...Master is complimenting me...!)",
+   "sp": "Kate",
+   "ru": "(...Хозяин меня похвалил!..)"
+  },
+  {
+   "en": "(Hehe... I'm happy...\nWith Master cheering me on, I feel truly brave from the bottom of my heart...)",
+   "sp": "Kate",
+   "ru": "(Хе-хе... Как приятно...\nКогда Хозяин меня поддерживает, смелость поднимается из самой глубины души...)"
+  },
+  {
+   "en": "...Please keep watching.",
+   "sp": "Kate",
+   "ru": "...Смотрите на меня."
+  },
+  {
+   "en": "(Someday, I want to be like the protagonist's Holy Knight in 'Cosmo Fantasia'...)",
+   "sp": "Kate",
+   "ru": "(Когда-нибудь я тоже стану, как главный герой —\nсвятой рыцарь из «Космо Фантазии»...)"
+  },
+  {
+   "en": "\"The outcome is already decided!\"",
+   "sp": "Kate",
+   "ru": "«Исход битвы уже решён!»"
+  },
+  {
+   "en": "(I'll become a faithful servant... a true knight who can stand proudly beside Master...!)",
+   "sp": "Kate",
+   "ru": "(Стану такой же достойной... настоящим рыцарем-слугой,\nспособным стоять плечом к плечу рядом с Хозяином!..)"
+  },
+  {
+   "en": "The day after the event ended,\nI was called by Keito and waited in town.",
+   "ru": "На следующий день после окончания фестиваля\nменя позвала Кейт, и я ждал её в городе."
+  },
+  {
+   "en": "(It's unusual for Keito to call me out like this...)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Удивительно, чтобы Кейт вот так сама меня позвала)"
+  },
+  {
+   "en": "Sorry to keep you waiting...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "No, I wasn't waiting that long...?\nWait, Keito? The event is over, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да не, я недолго ждал...\nПогоди, Кейт? Фестиваль ведь уже закончился, так?"
+  },
+  {
+   "en": "To my surprise, Keito had come wearing yesterday's cosplay outfit as-is.\nIt felt a little out of place in town.",
+   "ru": "Неожиданно пришедшая Кейт была всё в том же вчерашнем косплей-костюме.\nПосреди обычного города она, конечно, заметно выделялась."
+  },
+  {
+   "en": "T-That's... yes... Was it... no good...?",
+   "sp": "Kate",
+   "ru": "Н-ну... да... Н-нельзя было так приходить?.."
+  },
+  {
+   "en": "It's not that it was no good... I just thought it was unusual.\nYou must have been really embarrassed to come all this way, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нет, почему нельзя, просто удивился.\nТы, наверное, ужасно стеснялась, пока шла сюда?"
+  },
+  {
+   "en": "T-The stares were a bit distracting...\nBut I had something I really needed to do...",
+   "sp": "Kate",
+   "ru": "Н-немножко смущали чужие взгляды, но...\nпросто есть кое-что, что я очень хотела сделать..."
+  },
+  {
+   "en": "Something you wanted to do?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сделать?"
+  },
+  {
+   "en": "Yes... there's something I absolutely must do in this outfit...",
+   "sp": "Kate",
+   "ru": "Да... Это нужно сделать непременно в этом костюме..."
+  },
+  {
+   "en": "So it didn't work out yesterday?\nYou should have told me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А вчера нельзя было?\nПозвала бы меня, да и всё."
+  },
+  {
+   "en": "...Y-Yesterday there were too many people...\nSo today, after the cosplay contest ended, is my chance.",
+   "sp": "Kate",
+   "ru": "...В-вчера было слишком много людей...\nП-поэтому сегодня, когда конкурс косплея закончился — самый удачный момент."
+  },
+  {
+   "en": "Then let's go!",
+   "sp": "Kate",
+   "ru": "Ну, тогда пойдёмте!"
+  },
+  {
+   "en": "As Keito led me by the hand,\nwe walked down the street still buzzing with excitement from yesterday's cosplay contest.",
+   "ru": "Кейт взяла меня за руку, и мы пошли по улице,\nгде всё ещё витали отголоски вчерашнего конкурса косплея."
+  },
+  {
+   "en": "By the way, I saw you yesterday, Keito.\nYou really put in the effort, didn't you? Your outfit and poses were spot-on. You looked great.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Кстати, Кейт, я вчера на тебя смотрел.\nТы отлично постаралась. И костюм, и позы — всё было на высоте, выглядела очень круто."
+  },
+  {
+   "en": "Y-Yes! Thank you very much!",
+   "sp": "Kate",
+   "ru": "Д-да! Спасибо большое!"
+  },
+  {
+   "en": "By the way, I heard... Was the title of that cosplay 'Cosmo Fantasia'? It's a memory you three share, isn't it?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, я слышал... Название этого косплея —\n«Космо Фантазия», да? Ваше общее воспоминание на троих."
+  },
+  {
+   "en": "Y-yes. Originally, since we didn't really have much in common, we just put it together on a whim so we could spend time together...",
+   "sp": "Kate",
+   "ru": "Д-да. Изначально мы без всякой задней мысли выбрали её, чтобы играть вместе,\nпотому что у нас не было ничего общего..."
+  },
+  {
+   "en": "Thanks to 'Cosmo Fantasia,' we had something all three of us could get into and became really close... So it's also a work full of precious memories for us.",
+   "sp": "Kate",
+   "ru": "Но благодаря «Космо Фантазии» у нас появилась общая тема для разговоров,\nи мы очень сблизились... Так что это очень дорогое для нас произведение."
+  },
+  {
+   "en": "Huh, memories like that are pretty nice, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ого, такие воспоминания — это здорово."
+  },
+  {
+   "en": "Yeah. Harrie and Millie got really into it, and whenever we had time, we'd all gather and play for ages.",
+   "sp": "Kate",
+   "ru": "Да. И Харри-чан, и Милли-чан так увлеклись,\nчто в любую свободную минуту мы собирались и играли."
+  },
+  {
+   "en": "The three of us would talk things over, try different characters, read the books together, and discuss the setting and story...",
+   "sp": "Kate",
+   "ru": "Советовались втроём, пробовали играть за разных персонажей,\nвместе читали книги, обсуждали мир и сюжет..."
+  },
+  {
+   "en": "I see. Maybe that's why you were able to win the cosplay contest—because you truly felt that way.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понятно, наверное, именно из-за такой любви к игре\nвы и смогли победить в конкурсе."
+  },
+  {
+   "en": "...Yes. Ehehe... I'm happy because it feels like our memories were recognized.",
+   "sp": "Kate",
+   "ru": "...Наверное, да. Эхе-хе... Такое чувство,\nбудто наши воспоминания получили признание — мне очень радостно."
+  },
+  {
+   "en": "And with that, Kate stopped. The place was in front of a fountain set up in the streets.",
+   "ru": "И тут Кейт остановилась.\nМы оказались перед городским фонтаном."
+  },
+  {
+   "en": "Did you need to do something at the fountain?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Тебе зачем-то нужен фонтан?"
+  },
+  {
+   "en": "Well, yes, but not really... Um, would you mind standing over there?",
+   "sp": "Kate",
+   "ru": "И да, и нет...\nЭ-э, не могли бы вы встать вот здесь?"
+  },
+  {
+   "en": "Hm? ...Ah.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "М?\n...Ага."
+  },
+  {
+   "en": "With that, Kate, looking a little tense, stepped in front of me and put on a resolute expression.",
+   "ru": "Заметно волнуясь, Кейт встала передо мной\nи сделала серьёзное, собранное лицо."
+  },
+  {
+   "en": "Then... here I go.",
+   "sp": "Kate",
+   "ru": "Тогда... я начинаю."
+  },
+  {
+   "en": "I swear eternal loyalty.",
+   "sp": "Kate",
+   "ru": "«Я клянусь вам в вечной верности»"
+  },
+  {
+   "en": "By this sword, I shall strike down all that threatens you. By this heart, I shall remain by your side.",
+   "sp": "Kate",
+   "ru": "«Клянусь этим мечом, что сокрушу всё, что угрожает вам.\nКлянусь этим сердцем, что всегда буду рядом с вами»"
+  },
+  {
+   "en": "...K-Kate?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...К-Кейт?"
+  },
+  {
+   "en": "...U-uh, ehehe. This is the scene where the protagonist of 'Cosmo Fantasia' makes a knight's oath in front of the fountain at the royal castle.",
+   "sp": "Kate",
+   "ru": "...Э-эхе-хе. Это сцена из «Космо Фантазии», где главный герой\nприносит рыцарскую клятву у фонтана перед королевским замком."
+  },
+  {
+   "en": "I've wanted to try it... Recreating the scene I remember most.",
+   "sp": "Kate",
+   "ru": "Мне очень хотелось попробовать...\nвоспроизвести ту сцену, которая запомнилась мне больше всего."
+  },
+  {
+   "en": "Yes. It felt right because it was you, Master. Because it was you, just as you are...",
+   "sp": "Kate",
+   "ru": "Да. Именно потому, что это вы, Хозяин, всё получилось как надо.\nПотому что вы — такой, какой вы есть..."
+  },
+  {
+   "en": "No... I wanted it to be you, Master. Not the character... you, Master.",
+   "sp": "Kate",
+   "ru": "Нет... я хотела, чтобы это были именно вы, Хозяин.\nНе персонаж... а вы сами."
+  },
+  {
+   "en": "...Is that okay? Calling me that? It's only when we're alone, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...А ничего, что ты меня так называешь?\nТы ведь так обращаешься только когда мы вдвоём?"
+  },
+  {
+   "en": "...Um, since no one is around, it should be okay.",
+   "sp": "Kate",
+   "ru": "...Ну, вокруг никого нет, так что всё в порядке."
+  },
+  {
+   "en": "We're lucky it's just the two of us right now.",
+   "ru": "И правда, то ли нам повезло, но сейчас здесь были только мы вдвоём."
+  },
+  {
+   "en": "...Could I tell you a little about my past?",
+   "sp": "Kate",
+   "ru": "...Можно я немного расскажу о своём прошлом?"
+  },
+  {
+   "en": "Sure, I'll listen if it's about you, Kate.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, конечно, с удовольствием послушаю."
+  },
+  {
+   "en": "...When I was at home, I always lived according to my family's wishes.",
+   "sp": "Kate",
+   "ru": "...Когда я жила в отчем доме,\nя всегда во всём слушалась семью."
+  },
+  {
+   "en": "...You didn't have anything you wanted to do?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...А разве не было ничего, чего хотелось бы тебе самой?"
+  },
+  {
+   "en": "I didn't. My family always told me what I should do, and... I thought that was fine.",
+   "sp": "Kate",
+   "ru": "Не было. Родные всегда указывали мне, что нужно делать...\nи я сама считала, что так и должно быть."
+  },
+  {
+   "en": "That's not a bad thing at all. Some people find that following someone else, rather than themselves, is who they truly are.",
+   "ru": "В этом нет ничего плохого. Наверняка есть люди,\nдля которых жить не ради себя, а следуя за кем-то — самый естественный путь."
+  },
+  {
+   "en": "After I met Millie and Harrie... It was the same even after I started serving Ms.Dorothea...",
+   "sp": "Kate",
+   "ru": "Когда я встретила Милли-чан и Харри-чан...\nи когда стала служить Доротее-сама, всё оставалось точно так же..."
+  },
+  {
+   "en": "...For me, it felt much more comfortable to have someone give me instructions and simply follow them.",
+   "sp": "Kate",
+   "ru": "...Получать указания и следовать им\nвсегда было для меня самым спокойным и уютным образом жизни."
+  },
+  {
+   "en": "(...In a way, following someone must really be who Kate is.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...В каком-то смысле, Кейт по натуре действительно такая — ей подходит следовать за кем-то)"
+  },
+  {
+   "en": "...But it's different now, isn't it?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Но сейчас всё иначе, так ведь?"
+  },
+  {
+   "en": "Yes... I thought I'd stay the same, but I've changed.",
+   "sp": "Kate",
+   "ru": "Да... Я думала, что никогда не изменюсь, но я изменилась."
+  },
+  {
+   "en": "I like being given instructions. It feels good to accomplish them and be praised. But it's not just about that anymore.",
+   "sp": "Kate",
+   "ru": "Мне по-прежнему нравится получать поручения. И когда я их выполняю,\nа меня хвалят — мне тоже очень приятно. Но теперь дело не только в этом."
+  },
+  {
+   "en": "It's not about following just anyone... I realized that working for the one I truly ought to serve would make me happy.",
+   "sp": "Kate",
+   "ru": "Мне больше не всё равно, чьи указания выполнять... Я поняла,\nчто настоящее счастье — трудиться ради того человека, которому я сама хочу служить."
+  },
+  {
+   "en": "Kate, looking straight at me, said.",
+   "ru": "Говорит Кейт, глядя мне прямо в глаза."
+  },
+  {
+   "en": "The three of us—Millie and Harrie—worked hard to get into Arcturus...",
+   "sp": "Kate",
+   "ru": "Мы с Милли-чан и Харри-чан втроём\nочень старались, чтобы попасть в Арктурус..."
+  },
+  {
+   "en": "We worked hard to express our feelings to Ms.Dorothea and the others... That's when I realized.",
+   "sp": "Kate",
+   "ru": "Я старалась, чтобы донести свои чувства до Доротеи-сама и остальных...\nИ тогда я кое-что поняла."
+  },
+  {
+   "en": "If there's something you truly want... a wish you hold, you have to put it into words, act on it, and let it be known.",
+   "sp": "Kate",
+   "ru": "Если у тебя есть то, чего ты по-настоящему хочешь... если есть мечта,\nнужно говорить об этом вслух и действовать, иначе ничего не выйдет."
+  },
+  {
+   "en": "...You've really come a long way.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Ты совсем взрослой стала."
+  },
+  {
+   "en": "Ehehe... Thank you. I know I'm still a long way off... But I'm really happy...",
+   "sp": "Kate",
+   "ru": "Эхе-хе... Спасибо большое.\nМне ещё расти и расти... но всё равно очень приятно..."
+  },
+  {
+   "en": "Yeah, you're truly impressive, Kate. You really committed to the role this time and did great.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, ты правда молодец, Кейт.\nВ этот раз ты тоже так старалась и блестяще вжилась в роль."
+  },
+  {
+   "en": "...Hehe, I'm truly happy...",
+   "sp": "Kate",
+   "ru": "...Уф-фу, я так счастлива..."
+  },
+  {
+   "en": "With that, Kate relaxed her posture, looked at me with a smile, and said.",
+   "ru": "С этими словами Кейт расслабилась\nи, глядя на меня, с улыбкой добавила:"
+  },
+  {
+   "en": "I did this partly because I wanted to recreate a scene from the original... but really, I was thinking of it as a rehearsal.",
+   "sp": "Kate",
+   "ru": "Конечно, мне хотелось воссоздать сцену из оригинала, но...\nНа самом деле это была своего рода репетиция."
+  },
+  {
+   "en": "A rehearsal...?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Репетиция...?"
+  },
+  {
+   "en": "...Since enrolling in school, I never really thought about what would come after graduation.",
+   "sp": "Kate",
+   "ru": "...С тех пор как я поступила в академию,\nя совсем не задумывалась о том, что буду делать после выпуска."
+  },
+  {
+   "en": "......",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "I had been vaguely thinking that after graduating from the academy, I'd go home and help with the household.",
+   "sp": "Kate",
+   "ru": "Я просто смутно представляла, что после выпуска вернусь в родной дом\nи буду помогать семье по хозяйству."
+  },
+  {
+   "en": "But now I've figured it out! What I want to do!",
+   "sp": "Kate",
+   "ru": "Но теперь у меня появилась цель! То, чем я хочу заниматься!"
+  },
+  {
+   "en": "What I want to do is...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И чем же ты хочешь заниматься..."
+  },
+  {
+   "en": "Yes... it's becoming an aide for my Master!",
+   "sp": "Kate",
+   "ru": "Да... Я хочу стать вашей служанкой, хозяин!"
+  },
+  {
+   "en": "With a bright, sparkling expression, Kate looked at me.",
+   "ru": "Кейт смотрела на меня с сияющими от восторга глазами."
+  },
+  {
+   "en": "...a... aide...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...С-служанкой..."
+  },
+  {
+   "en": "Yes. I want to become an aide like Miss Lucie—someone who can look after my Master and be of help.",
+   "sp": "Kate",
+   "ru": "Да. Заботиться о вас, хозяин, и быть вам полезной.\nЯ хочу стать такой же преданной служанкой, как Люси-сама."
+  },
+  {
+   "en": "...N-no, I mean... I...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Нет, погоди... то есть..."
+  },
+  {
+   "en": "I half-expected something like this, but actually hearing it left me at a loss for what to say.",
+   "ru": "Судя по тому, куда шёл разговор, я немного подозревал, что она скажет нечто подобное.\nНо когда она произнесла это вслух, я растерялся и не знал, что ответить."
+  },
+  {
+   "en": "(I want to support Kate for finding what she wants to do. But...)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Мне хочется поддержать Кейт, раз она нашла свою мечту. Но...)"
+  },
+  {
+   "en": "...Sorry, Kate. Is it okay if I hold off on my answer for now?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Прости, Кейт.\nМожно я пока не буду давать ответ?"
+  },
+  {
+   "en": "In a situation like this, making a decision that carries the weight of Kate's life is far too much for me.",
+   "ru": "Всё-таки в нынешней ситуации\nбрать на себя ответственность за всю жизнь Кейт слишком тяжело."
+  },
+  {
+   "en": "Yes, that's enough! I didn't plan on giving up, even if my Master turns me down, though...",
+   "sp": "Kate",
+   "ru": "Да, мне этого более чем достаточно! Даже если бы вы отказали, хозяин,\nя всё равно не собиралась сдаваться..."
+  },
+  {
+   "en": "But just knowing you're considering it makes me happy! Hehe, I'll do my best to earn your approval!",
+   "sp": "Kate",
+   "ru": "Но я уже счастлива от того, что вы подумаете над этим!\nЭхе-хе, я буду стараться, чтобы вы признали меня!"
+  },
+  {
+   "en": "I've learned so much about the importance of working hard toward your goals!",
+   "sp": "Kate",
+   "ru": "Ведь мне столько раз объясняли,\nкак важно упорно трудиться ради своей мечты!"
+  },
+  {
+   "en": "(She's grown more than I expected. I didn't expect her to push this hard...)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Она выросла гораздо сильнее, чем я думал.\nНе ожидал, что она станет такой настойчивой...)"
+  },
+  {
+   "en": "From now on, please keep watching... Master♪",
+   "sp": "Kate",
+   "ru": "Пожалуйста, продолжайте присматривать за мной... хозяин♪"
+  },
+  {
+   "en": "Hearing Kate declare it with such a bright, sparkling expression left me at a loss.",
+   "ru": "Кейт заявила это с таким сияющим видом,\nчто я окончательно смешался."
+  }
+ ],
+ "launcher": "1.0.6",
+ "edition": "steam"
+}
