@@ -1,0 +1,244 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 07:21",
+ "time": "2026-12-15T13:11:26Z",
+ "anchors": 25,
+ "gapFilled": 15,
+ "delta": 4426,
+ "lines": [
+  {
+   "en": "The main shaft might be shorter than the drift route,\nbut I'm still worried about our fuel…",
+   "sp": "Rami",
+   "ru": "Пусть это и ближе, чем по штольням,\nно за топливо всё равно тревожно..."
+  },
+  {
+   "en": "We continue along the main shaft route,\nmaking our way toward the exit.",
+   "ru": "Мы двигались к выходу по маршруту главной шахты."
+  },
+  {
+   "en": "We've reduced all functions to the bare minimum\nand are traveling on foot, but I wonder\nhow much fuel that'll actually save us…",
+   "sp": "Meru",
+   "ru": "Мы перевели системы на минимальный режим и идём пешком,\nно насколько сильно это поможет сэкономить..."
+  },
+  {
+   "en": "It should be sufficient, given we've restricted\nboosted ground movement and jump thrusts.",
+   "sp": "Nanairo",
+   "ru": "Мы ограничили скольжение на двигателях и реактивные прыжки, так что всё должно быть нормально."
+  },
+  {
+   "en": "It isn't so bad to walk like this once in a while.\nWould be nicer under literally\nany other circumstances, though.",
+   "sp": "Chiyuru",
+   "ru": "Иногда и так пешком пройтись неплохо.\n...Если бы не нынешнее положение, конечно."
+  },
+  {
+   "en": "The scenery never changes…\nI'm getting sleepy…",
+   "sp": "Shirona",
+   "ru": "Пейзаж совсем не меняется, аж в сон клонит..."
+  },
+  {
+   "en": "Come on, fall asleep down here and you might\nnever wake up. We have no idea when or where\nsomething might attack us.",
+   "sp": "Chiyuru",
+   "ru": "Уснёшь в таком месте — и можешь больше не проснуться, знаешь ли?\nНикогда не знаешь, где и когда на нас нападут."
+  },
+  {
+   "en": "Everyone must be nearing their physical and\npsychological limits. We were already hanging\nby a thread to begin with, so I can't blame them.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "У всех уже и силы, и нервы на пределе.\nС самого начала мы висели на волоске, так что ничего удивительного."
+  },
+  {
+   "en": "I-I'm tired, but I'm all right!\nI can still keep going if it means\ngetting out of here!",
+   "sp": "Meru",
+   "ru": "Я, к-конечно, устала, но всё в порядке!\nРади того, чтобы выбраться, я ещё долго продержусь!"
+  },
+  {
+   "en": "Don't push yourself too hard.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Только не перенапрягайся."
+  },
+  {
+   "en": "Of course!",
+   "sp": "Meru",
+   "ru": "Конечно!"
+  },
+  {
+   "en": "No signs of enemies here either.\nEveryone, stay close.",
+   "sp": "Shirona",
+   "ru": "Здесь тоже врагов не засечено. Все за мной."
+  },
+  {
+   "en": "Shirona's usually so quiet, but…",
+   "sp": "Chiyuru",
+   "ru": "Широна-чан обычно такая молчаливая, но..."
+  },
+  {
+   "en": "When it matters, she's so dependable.",
+   "sp": "Meru",
+   "ru": "в решающий момент на неё всегда можно положиться."
+  },
+  {
+   "en": "That brings to mind an occasion some time ago…",
+   "sp": "Nanairo",
+   "ru": "Кстати говоря, однажды приключилась такая история."
+  },
+  {
+   "en": "Nanairo, you're the daughter of that\nNarutaki Heavy Industries family, aren't you?",
+   "sp": "Hiiragi Building Female Student",
+   "ru": "Говорят, Нанаиро-сан — наследница той самой «Нарутаки Джуко»."
+  },
+  {
+   "en": "Yes, that's correct… Is something the matter?",
+   "sp": "Nanairo",
+   "ru": "Да, это так... А в чём дело?"
+  },
+  {
+   "en": "Must be nice being rich. Used your family's\ninfluence to become leader, did you?\nGrease a few palms maybe?",
+   "sp": "Hiiragi Building Female Student",
+   "ru": "Хорошо быть богатенькой, да? Наверняка через связи пролезла в лидеры?\nИ дала кому надо на лапу?"
+  },
+  {
+   "en": "Wha… I did nothing of the sort!\nI earned this position through my own abilities…!",
+   "sp": "Nanairo",
+   "ru": "Ч-что... Я ничего подобного не делала!\nЯ добилась этого своими силами!.."
+  },
+  {
+   "en": "Yeah, sure. Spare me the act.\nNo way someone like you could've become\nleader through the proper channels.",
+   "sp": "Hiiragi Building Female Student",
+   "ru": "Ну-ну, можешь не заливать.\nПо-честному ты бы в жизни лидером не стала."
+  },
+  {
+   "en": "Excuse me.",
+   "sp": "Shirona",
+   "ru": "Разрешите войти."
+  },
+  {
+   "en": "Huh?! I-Ichijo…?!",
+   "sp": "Hiiragi Building Female Student",
+   "ru": "Ах?! И-Ичиджо-сан?!.."
+  },
+  {
+   "en": "What do you mean, \"grease a few palms\"?",
+   "sp": "Shirona",
+   "ru": "...А что значит «дать на лапу»?"
+  },
+  {
+   "en": "I-I didn't mean to make you mad…",
+   "sp": "Hiiragi Building Female Student",
+   "ru": "Ух... Н-нет, я вовсе не хотела злить Ичиджо-сан..."
+  },
+  {
+   "en": "What does that mean?",
+   "sp": "Shirona",
+   "ru": "Как это понимать?"
+  },
+  {
+   "en": "I-I have to go!",
+   "sp": "Hiiragi Building Female Student",
+   "ru": "П-прошу прощения, мне пора!"
+  },
+  {
+   "en": "Shirona… Thank you.",
+   "sp": "Nanairo",
+   "ru": "Широна-сан... благодарю тебя."
+  },
+  {
+   "en": "It's fine.\nSorry for interrupting your conversation.",
+   "sp": "Shirona",
+   "ru": "...Угу. Извините, если прервала ваш разговор."
+  },
+  {
+   "en": "No, I was in a bit of a predicament.\nYour help was welcome.",
+   "sp": "Nanairo",
+   "ru": "Нет, я сама была в растерянности, так что вы меня очень выручили."
+  },
+  {
+   "en": "Really?",
+   "sp": "Shirona",
+   "ru": "...Правда?"
+  },
+  {
+   "en": "Shirona was such a hero that day!",
+   "sp": "Nanairo",
+   "ru": "В тот момент Широна-сан была про-осто невероятно крута!"
+  },
+  {
+   "en": "She may not look it, but she really cares about\nher teammates, and she's a brilliant pilot too…",
+   "sp": "Nanairo",
+   "ru": "Широна-сан хоть и кажется такой, но она очень дорожит товарищами, а пилотирует просто блестяще..."
+  },
+  {
+   "en": "And she is indispensable to Sirius Sugar.\nA truly dependable teammate.",
+   "sp": "Nanairo",
+   "ru": "Она незаменима для «Сириус Шугар»,\nчеловек, на которого действительно можно положиться."
+  },
+  {
+   "en": "That does sound like Shirona!",
+   "sp": "Meru",
+   "ru": "Так похоже на Широну-сан!"
+  },
+  {
+   "en": "Huh. Didn't know she had that side to her.\nKinda surprising.",
+   "sp": "Rami",
+   "ru": "Ого. Вот уж не ожидала, что у неё есть и такая сторона."
+  },
+  {
+   "en": "Uh, I'm not gonna ruin the moment,\nbut I don't think that's what happened there…!",
+   "ru": "Не хочу портить вам восторги, но всё совсем не так!.."
+  },
+  {
+   "en": "Shirona comes across as cool and mysterious\nbecause of her looks and the way she talks, but…",
+   "ru": "Из-за внешности и манеры речи\nШирону считают загадочной и хладнокровной, но —"
+  },
+  {
+   "en": "To be honest, I think she's actually kind of…\nkind of a ditz.",
+   "ru": "на самом деле она, похоже, та ещё растяпа... просто глупышка."
+  },
+  {
+   "en": "So in that story, she likely wasn't trying\nto save Nanairo at all.",
+   "ru": "Так что и в той истории Широна,\nскорее всего, вовсе не собиралась заступаться за Нанаиро."
+  },
+  {
+   "en": "She just really didn't know it meant to\n\"grease a few palms.\"",
+   "ru": "Она просто-напросто не знала выражения «дать на лапу»."
+  },
+  {
+   "en": "True, Shirona's excellent at the fundamentals\nlike piloting, and has the skill to carry out\nthe instructions she's given with precision.",
+   "ru": "Да, базовые навыки пилотирования у Широны на высоте,\nи она умеет с точностью выполнять всё, что ей поручат."
+  },
+  {
+   "en": "But when it comes to anything she hasn't\nspecifically been told to do…\nshe's a complete ditz.",
+   "ru": "Но во всём, что выходит за рамки приказов,\nона совершенно бестолковая девчонка-растяпа."
+  },
+  {
+   "en": "Even now, she's just leading the team and scouting\nbecause I've given her instructions to.",
+   "ru": "Вот и сейчас она так чётко справляется лишь потому, что я попросил её вести разведку и группу."
+  },
+  {
+   "en": "With Shirona leading us,\nI'm certain we shall escape safely…!",
+   "sp": "Nanairo",
+   "ru": "Если положиться на Широну-сан, мы ведь точно выберемся!.."
+  },
+  {
+   "en": "Yeah.",
+   "sp": "Shirona",
+   "ru": "Ага."
+  },
+  {
+   "en": "Still, the dependable air she's giving off is\nwhat's keeping the team's morale up right now.",
+   "ru": "Но сейчас именно эта её уверенная аура поддерживает боевой дух команды."
+  },
+  {
+   "en": "Then I just gotta back her up completely and\nmake sure she can keep playing the part of\nour cool, mysterious, ever-dependable super-pilot!",
+   "ru": "Значит, мне остаётся лишь приложить все силы и помочь ей отыграть роль\nкрутого, загадочного и надёжного суперпилота!.."
+  },
+  {
+   "en": "Come on… Just let us get to the main shaft\nwithout anything else going wrong…!",
+   "ru": "Умоляю... пусть всё пройдёт без происшествий,\nи мы благополучно доберёмся до главной шахты!.."
+  }
+ ],
+ "names": [
+  "Hiiragi Building Female Student"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
