@@ -57,6 +57,7 @@ public class TextFitRunner : MonoBehaviour
     {
         if (Time.unscaledTime < nextAt) return;
         nextAt = Time.unscaledTime + Interval;
+        var t0 = Diag.Start();
         try
         {
             foreach (var type in Screens)
@@ -70,6 +71,7 @@ public class TextFitRunner : MonoBehaviour
                 var c = found.Cast<Component>();
                 if (Due(c)) FitBadge(c);
             }
+            Diag.End("TextFit.Tick", t0);
         }
         catch (Exception e)
         {

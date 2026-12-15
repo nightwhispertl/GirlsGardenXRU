@@ -54,9 +54,11 @@ public class FontFixRunner : MonoBehaviour
     {
         if (Time.unscaledTime < nextAt) return;
         nextAt = Time.unscaledTime + Interval;
+        var t0 = Diag.Start();
         try
         {
             Tick();
+            Diag.End("FontFix.Tick", t0);
         }
         catch (Exception e)
         {
@@ -185,7 +187,11 @@ public class FontFixRunner : MonoBehaviour
             if (font == null) return false; // retry later
             checkedFonts.Add(id);
             patchedFonts.Add(id);
+            Diag.Mark($"FontFix: rebuild start {nm} id={id} frame={UnityEngine.Time.frameCount} stack={Environment.StackTrace.Replace("\n", " | ").Substring(0, Math.Min(600, Environment.StackTrace.Length))}");
+            var t0 = Diag.Start();
             PatchRodinClean(fa, font);
+            Diag.End("FontFix.rebuild", t0, nm);
+            Diag.Mark("FontFix: rebuild end");
             return true;
         }
 
@@ -211,7 +217,9 @@ public class FontFixRunner : MonoBehaviour
         if (fa == null || checkedFonts.Contains(fa.GetInstanceID())) return;
         if (EnsurePatched(fa))
         {
+            Diag.Mark($"FontFix: ForceMeshUpdate on '{label.name}'");
             try { label.ForceMeshUpdate(true, true); } catch { }
+            Diag.Mark("FontFix: ForceMeshUpdate done");
         }
     }
 
@@ -293,6 +301,14 @@ public class FontFixRunner : MonoBehaviour
         fa.atlasPopulationMode = AtlasPopulationMode.Dynamic;
         fa.isMultiAtlasTexturesEnabled = true;
 
+        // RODIN ships with a slow high-quality SDF mode (SDF16/SDF32): rasterising our glyphs with it froze
+        // the game for 12-15 s on every new RODIN instance (and crashed it when that happened mid-scene).
+        // SDFAA is the mode TMP uses for dynamic fonts and is ~100x faster at the same atlas size.
+        var mode = fa.m_AtlasRenderMode;
+        Plugin.Logger.LogInfo($"FontFix: {fa.name} mode={mode} size={fa.faceInfo.pointSize} atlas={fa.atlasWidth}x{fa.atlasHeight} pad={fa.atlasPadding}");
+        if (mode != UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA && mode != UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA_HINTED)
+            fa.m_AtlasRenderMode = UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA;
+
         // Wipe ALL legacy FOT-RODIN character/glyph tables cleanly so zero glyphIndex collisions occur!
         fa.ClearFontAssetData(false);
 
@@ -323,7 +339,9 @@ public class FontFixRunner : MonoBehaviour
         }
 
         // Pre-populate core Cyrillic + Latin + digits + punctuation cleanly into the fresh atlas
+        var tAdd = Diag.Start();
         fa.TryAddCharacters(CoreChars);
+        Diag.End("FontFix.TryAddCharacters", tAdd);
         int populated = fa.characterTable != null ? fa.characterTable.Count : 0;
         Plugin.Logger.LogInfo($"FontFix: rebuilt {fa.name} cleanly from {font.name} ({populated} core glyphs, 0 collisions)");
     }

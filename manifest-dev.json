@@ -1,13 +1,11 @@
 {
   "launcher": {
-    "version": "1.0.6",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.6.exe",
-    "sha256": "13040a4398dce6060fd1ab64de1e6768b22de41c3bc29bec8c648bee72af03c2",
-    "size": 3619328,
+    "version": "1.0.7",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/launcher/GGXLauncher_1.0.7.exe",
+    "sha256": "a6defbda2d101f590280b9ec9215a2fee71c6e742ab0a014a8dcaeca8895f55c",
+    "size": 3619840,
     "changes": [
-      "Новая настройка «Помогать улучшать перевод»: сцены, где остались реплики на английском, анонимно отправляются переводчикам, чтобы их быстрее исправили",
-      "Перед запуском лаунчер проверяет компонент Microsoft WebView2 и предлагает его установить",
-      "Во время игры лаунчер ждёт в трее"
+      "Небольшие улучшения интерфейса"
     ]
   },
   "core": {
@@ -17,14 +15,13 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.14.1",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.14.1.zip",
-    "sha256": "b3b9fc63a7c8f52ffe91d6c3d409a76dddfb6ded0ff6f76379df3625dcf95c8d",
-    "size": 37736244,
+    "version": "2026.12.15",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.15.zip",
+    "sha256": "f8f287039ab3ec21c4613e52736be61a25efdee2f5c88a2849f2bc8ac364ae9d",
+    "size": 37737889,
     "changes": [
-      "Обновлён и дополнен перевод сюжета и интерфейса",
-      "Исправлены реплики, оставшиеся на английском после обновления игры",
-      "Переведены новые имена персонажей"
+      "Исправлены долгие подвисания при запуске и загрузке сцен",
+      "Исправлен вылет при входе в сюжет нового ивента"
     ]
   },
   "news": "",

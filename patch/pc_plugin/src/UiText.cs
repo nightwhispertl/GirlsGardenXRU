@@ -543,9 +543,12 @@ static class UiTextPatches
     [HarmonyPrefix]
     static void SetTextProperty(TMP_Text __instance, ref string value)
     {
+        var t0 = Diag.Start();
         try
         {
+            var src = value;
             value = UiText.TranslateFast(value, __instance);
+            Diag.End("TMP.text", t0, src);
         }
         catch (Exception e)
         {
@@ -557,9 +560,12 @@ static class UiTextPatches
     [HarmonyPrefix]
     static void SetText(TMP_Text __instance, ref string sourceText)
     {
+        var t0 = Diag.Start();
         try
         {
+            var src = sourceText;
             sourceText = UiText.TranslateFast(sourceText, __instance);
+            Diag.End("TMP.SetText", t0, src);
         }
         catch (Exception e)
         {
@@ -571,12 +577,14 @@ static class UiTextPatches
     [HarmonyPostfix]
     static void Enabled(TextMeshProUGUI __instance)
     {
+        var t0 = Diag.Start();
         try
         {
             var cur = __instance.text;
             var ru = UiText.TranslateFast(cur, __instance);
             if (!ReferenceEquals(ru, cur) && ru != cur)
                 __instance.text = ru;
+            Diag.End("TMP.OnEnable", t0, cur);
         }
         catch (Exception e)
         {

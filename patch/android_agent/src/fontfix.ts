@@ -186,6 +186,35 @@ function rebindMaterials(): void {
     } catch { }
 }
 
+/** RODIN ships in SDF32 mode: rasterising glyphs with it froze the game for 10+ s per new font instance
+ *  (and crashed it mid-scene). SDFAA is TMP's normal dynamic mode and ~100x faster. */
+let sdfaa: number | null | undefined;
+function enumNum(v: any): number {
+    if (typeof v === "number") return v;
+    try { const x = v?.field?.("value__")?.value; if (typeof x === "number") return x; } catch { }
+    return Number(v);
+}
+function useFastRenderMode(fa: Il2Cpp.Object, faName: string): void {
+    try {
+        if (sdfaa === undefined) {
+            sdfaa = null;
+            const img = Il2Cpp.domain.tryAssembly("UnityEngine.TextCoreFontEngineModule")?.image;
+            const cls = img?.tryClass("UnityEngine.TextCore.LowLevel.GlyphRenderMode");
+            const f = cls?.tryField<any>("SDFAA");
+            if (f) sdfaa = enumNum(f.value);
+        }
+        const fld = fa.tryField<any>("m_AtlasRenderMode");
+        if (fld == null || sdfaa == null) return;
+        const cur = enumNum(fld.value);
+        if (cur !== sdfaa) {
+            fld.value = sdfaa as any;
+            log.info(`FontFix: ${faName} render mode ${cur} -> SDFAA (${sdfaa})`);
+        }
+    } catch (e) {
+        log.warn(`FontFix render mode: ${e}`);
+    }
+}
+
 function patchRodinClean(fa: Il2Cpp.Object, font: Il2Cpp.Object): void {
     const faName = nameOf(fa);
     let oldAtlas: Il2Cpp.Object | null = null;
@@ -197,6 +226,7 @@ function patchRodinClean(fa: Il2Cpp.Object, font: Il2Cpp.Object): void {
     fa.method("set_sourceFontFile", 1).invoke(font);
     fa.method("set_atlasPopulationMode", 1).invoke(ATLAS_POPULATION_DYNAMIC as any);
     fa.tryMethod("set_isMultiAtlasTexturesEnabled", 1)?.invoke(true as any);
+    useFastRenderMode(fa, faName);
     fa.method("ClearFontAssetData", 1).invoke(false as any);
 
     let curAtlas: Il2Cpp.Object | null = null;

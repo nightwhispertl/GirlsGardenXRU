@@ -32,9 +32,11 @@ public class MasterTextRunner : MonoBehaviour
     {
         if (Time.unscaledTime < nextAt) return;
         nextAt = Time.unscaledTime + Interval;
+        var t0 = Diag.Start();
         try
         {
             Tick();
+            Diag.End("MasterText.Tick", t0);
         }
         catch (Exception e)
         {

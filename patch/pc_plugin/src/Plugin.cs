@@ -18,7 +18,7 @@ public enum LineBreakMode
 public class Plugin : BasePlugin
 {
     public const string Guid = "ggx.rupatch";
-    public const string Version = "0.2.0";
+    public const string Version = "0.2.2";
 
     internal static ManualLogSource Logger;
     internal static ConfigEntry<LineBreakMode> LineBreaks;
@@ -43,6 +43,8 @@ public class Plugin : BasePlugin
         Collect = Config.Bind("Feedback", "CollectUntranslated", true,
             "Save story scenes with untranslated lines to BepInEx/ggx_collect (the launcher sends them to the translators).");
         Collector.Init(Collect.Value);
+        Diag.On = Config.Bind("Debug", "Trace", false, "Log slow calls and hook call rates (diagnostics).").Value;
+        if (Diag.On) Logger.LogInfo("DIAG tracing enabled");
 
         var dir = Path.Combine(Paths.PluginPath, "GGXRuPatch");
         Store = new RuStore(Path.Combine(dir, "ru_pack.json"));

@@ -17,14 +17,13 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.14.1",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.14.1.zip",
-    "sha256": "b3b9fc63a7c8f52ffe91d6c3d409a76dddfb6ded0ff6f76379df3625dcf95c8d",
-    "size": 37736244,
+    "version": "2026.12.15",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.15.zip",
+    "sha256": "f8f287039ab3ec21c4613e52736be61a25efdee2f5c88a2849f2bc8ac364ae9d",
+    "size": 37737889,
     "changes": [
-      "Обновлён и дополнен перевод сюжета и интерфейса",
-      "Исправлены реплики, оставшиеся на английском после обновления игры",
-      "Переведены новые имена персонажей"
+      "Исправлены долгие подвисания при запуске и загрузке сцен",
+      "Исправлен вылет при входе в сюжет нового ивента"
     ]
   },
   "news": "",

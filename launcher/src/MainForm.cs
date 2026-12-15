@@ -460,20 +460,23 @@ namespace GGXLauncher
             }
             // translator credit
             {
-                var cr2 = new RectangleF(40, 236, 212, 52);
-                using (var b = new SolidBrush(Color.FromArgb(150, 20, 14, 40))) FillRound(g, b, cr2, 26);
-                var lr = new RectangleF(cr2.X + 4, cr2.Y + 4, 44, 44);
+                var cr2 = new RectangleF(40, 236, 212, 66);
+                bool hov = hover == "site";
+                hit["site"] = cr2;
+                using (var b = new SolidBrush(hov ? Color.FromArgb(185, 40, 28, 70) : Color.FromArgb(150, 20, 14, 40))) FillRound(g, b, cr2, 26);
+                var lr = new RectangleF(cr2.X + 5, cr2.Y + 10, 46, 46);
                 if (tlLogo != null) g.DrawImage(tlLogo, lr);
-                using (var f = F(12, FontStyle.Bold)) using (var b = new SolidBrush(Color.FromArgb(200, 230, 225, 250))) g.DrawString("ПЕРЕВОД", f, b, lr.Right + 10, cr2.Y + 7);
-                using (var f = F(18, FontStyle.Bold)) g.DrawString("NightwhisperTL", f, Brushes.White, lr.Right + 9, cr2.Y + 22);
+                using (var f = F(12, FontStyle.Bold)) using (var b = new SolidBrush(Color.FromArgb(200, 230, 225, 250))) g.DrawString("ПЕРЕВОД", f, b, lr.Right + 8, cr2.Y + 6);
+                using (var f = F(18, FontStyle.Bold)) g.DrawString("NightwhisperTL", f, Brushes.White, lr.Right + 7, cr2.Y + 20);
+                using (var f = F(12)) using (var b = new SolidBrush(hov ? Pink : Color.FromArgb(185, 210, 200, 240))) g.DrawString("nightwhisper.moe", f, b, lr.Right + 8, cr2.Y + 44);
             }
 
             // window buttons
             DrawWinBtn(g, "close", new RectangleF(W - 46, 10, 36, 30), "✕");
             DrawWinBtn(g, "min", new RectangleF(W - 86, 10, 36, 30), "—");
             DrawWinBtn(g, "menu", new RectangleF(W - 126, 10, 36, 30), "⚙");
-            DrawLinkBtn(g, "tg", new RectangleF(40, 340, 212, 34), "Telegram-канал", Color.FromArgb(42, 171, 238), icoTg, plane: true);
-            DrawLinkBtn(g, "boosty", new RectangleF(40, 298, 212, 34), "Поддержать проект", Color.FromArgb(241, 95, 44), icoBoosty, plane: false);
+            DrawLinkBtn(g, "tg", new RectangleF(40, 354, 212, 34), "Telegram-канал", Color.FromArgb(42, 171, 238), icoTg, plane: true);
+            DrawLinkBtn(g, "boosty", new RectangleF(40, 312, 212, 34), "Поддержать проект", Color.FromArgb(241, 95, 44), icoBoosty, plane: false);
 
             // status
             using (var f = F(20, FontStyle.Bold)) DrawShadowText(g, Ellipsize(g, title, f, 820), f, Brushes.White, 44, 598);
@@ -995,6 +998,7 @@ namespace GGXLauncher
                 case "dlg_no": Answer(0); break;
                 case "boosty": OpenUrl("https://boosty.to/nightwhispertl/donate"); break;
                 case "tg": OpenUrl("https://t.me/NightwhisperTL"); break;
+                case "site": OpenUrl("https://nightwhisper.moe"); break;
             }
         }
 

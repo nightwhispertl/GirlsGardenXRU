@@ -387,6 +387,7 @@ public class SpriteFixRunner : MonoBehaviour
     {
         if (Time.unscaledTime < nextAt) return;
         nextAt = Time.unscaledTime + (Time.unscaledTime < 20f ? 0.5f : 2.5f); // hooks do the real work; this is a safety net
+        var t0 = Diag.Start();
         try
         {
             foreach (var img in UnityEngine.Object.FindObjectsByType<Image>(FindObjectsSortMode.None))
@@ -407,6 +408,7 @@ public class SpriteFixRunner : MonoBehaviour
                 if (rep != null && rep != tex)
                     raw.texture = rep;
             }
+            Diag.End("SpriteFix.Tick", t0);
         }
         catch (Exception e)
         {
@@ -435,10 +437,13 @@ static class SpriteFixPatches
     [HarmonyPrefix]
     static void SetRawTexture(RawImage __instance, ref Texture value)
     {
+        var t0 = Diag.Start();
         try
         {
+            if (Diag.On && value != null) Diag.Mark($"RawImage.texture {value.name} {value.width}x{value.height} {value.GetType().Name}");
             var rep = SpriteFix.MatchTexture(value, __instance != null ? __instance.transform : null);
             if (rep != null) value = rep;
+            Diag.End("RawImage.texture", t0);
         }
         catch { }
     }

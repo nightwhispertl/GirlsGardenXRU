@@ -251,6 +251,7 @@ static class ScenarioScenePatches
 
             Plugin.Logger.LogInfo(
                 $"ScenarioAlign: aligned {applied}/{rawTexts.Count} lines, untranslated={missed} (vm={updatedViewModels}, anchors={anchors}, gapFilled={gapFilled}, delta={delta})");
+            Diag.Mark("GenerateFrames postfix done");
             if (Collector.Enabled && (missed > 0 || missingNames.Count > 0))
                 Collector.RecordScene(rawTexts, outRu, speakers, missingNames, anchors, gapFilled, delta);
         }
@@ -288,9 +289,11 @@ static class ScenarioTextComponentPatches
     [HarmonyPatch(nameof(ScenarioTextComponent.Apply))]
     static void BeforeApply(ScenarioController.TextViewModel __0)
     {
+        var t0 = Diag.Start();
         try
         {
             var model = __0;
+            Diag.Mark("Apply " + Diag.Short(model?.Sentence?.Text));
             if (model == null) return;
             var store = Plugin.Store;
             if (!string.IsNullOrEmpty(model.Name))
@@ -317,6 +320,7 @@ static class ScenarioTextComponentPatches
                     model.Sentence.ContainsRuby = false;
                 }
             }
+            Diag.End("Scenario.Apply", t0);
         }
         catch (Exception e)
         {
@@ -328,8 +332,10 @@ static class ScenarioTextComponentPatches
     [HarmonyPatch(nameof(ScenarioTextComponent.ApplySentence))]
     static void BeforeApplySentence(ScenarioTextComponent.SentenceViewModel __0)
     {
+        var t0 = Diag.Start();
         try
         {
+            Diag.Mark("ApplySentence " + Diag.Short(__0?.Text));
             var model = __0;
             if (model == null || string.IsNullOrEmpty(model.Text)) return;
             var cur = model.Text;
@@ -343,6 +349,7 @@ static class ScenarioTextComponentPatches
                 model.Text = next;
                 model.ContainsRuby = false;
             }
+            Diag.End("Scenario.ApplySentence", t0);
         }
         catch (Exception e)
         {
@@ -358,6 +365,7 @@ static class ScenarioPatches
     static void BeforeDisplay(ScenarioPhraseConfiguration __instance)
     {
         if (ScenarioScenePatches.InGenerateFrames) return;
+        var t0 = Diag.Start();
         try
         {
             var store = Plugin.Store;
@@ -380,6 +388,7 @@ static class ScenarioPatches
             var teamRu = store.TranslateName(team);
             if (!ReferenceEquals(team, teamRu))
                 __instance.TeamName = teamRu;
+            Diag.End("Phrase.ConvertStringToDisplay", t0, text);
         }
         catch (Exception e)
         {
