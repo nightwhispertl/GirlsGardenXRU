@@ -1,0 +1,647 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 03:21",
+ "time": "2026-12-15T09:52:26Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "One day, just before Christmas――",
+   "miss": true
+  },
+  {
+   "en": "The whole city is all decked out for Christmas, isn't it! So sparkly and exciting!\nFl∞ty's feeling extra poyo today, too～!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Huh, plans for Christmas?\nHehe, maybe I'll live-stream my date with Boyfriend…… just saying.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(I need to ask %usernameusernameuserna% to play Boyfriend for me again, huh.)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(It's a bummer that it's all just for show, but……\nYou've done a few streams with me before, so Christmas too…… hehe……)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, I'm really on track with prep for the Christmas stream, though!\nI've even scouted some spots…… I haven't told Boyfriend yet, but.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Aaaah, whyyy?\"",
+   "sp": "Listener 1",
+   "ru": "Интересно, почему это, а?"
+  },
+  {
+   "en": "Aha, thanks for the comment!\nWhy…… hmm, maybe I'm just way too worked up?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Since it's a Christmas date, I want to spend special time together…… the more I think about it, the harder it is to bring it up……",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Everyone's been looking forward to it, so just go ahead and ask him already!\"",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Ah, Nyago-chan! Thanks for the comment!\nI mean, I do get it, but～",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Nyago-chan, you finally came by……\nI'm the junior streamer, but you're already such a popular streamer—I really look up to you!)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"What if he's got other plans booked already?\"",
+   "sp": "Listener 2",
+   "miss": true
+  },
+  {
+   "en": "\"Boyfriend would definitely clear his schedule, right? He's just waiting for you to ask, isn't he?\"",
+   "sp": "Listener 3",
+   "miss": true
+  },
+  {
+   "en": "\"You two are always so close—Christmas means a date, obviously. Even we can tell, you know.\"",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "When you put it like that…… yeah.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I've been thinking I'd ask when the moment feels right, but……\nMaybe I can't afford to keep waiting like this!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "You guys just gave me a boost of courage! I'm so happy poyo～!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Why not just ask him right now, during the stream?\"",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Wha—! N-now? Ask him right now?! That would……",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(W-what if he says no…… no, even if he doesn't……\nOn stream like this, I'm gonna show everyone the real Flute, not Fl∞ty……)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "A-asking in front of everyone is a little embarrassing, so I'll reach out right after this stream ends, okay!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"I'm rooting for you!\"",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Hehe, thanks for the support!\nI hope I have some good news to share!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Alright, next up—so the other day I found this super cute, super poyo-poyo video and I was gonna share it with you all…… wait, huh?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "What's this, \"#XmasSoloGather\"……?\nIt's ranking high on the trends……",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"There's some weird hashtag trending today\"",
+   "sp": "Listener 4",
+   "miss": true
+  },
+  {
+   "en": "\"I noticed it creeping up the rankings, but I didn't realize it spread this much.\"",
+   "sp": "Listener 5",
+   "miss": true
+  },
+  {
+   "en": "Ah, I see.\nI totally missed that…… but what's it about?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"So... what's with this weird video?\"",
+   "sp": "Listener 6",
+   "miss": true
+  },
+  {
+   "en": "A weird video...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Um, is it the one at the top?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Ugh... I hope it's not anything too shocking. I'd rather not watch it during the stream...)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"I think this might be a crime announcement... There's footage and some weird code-like text...\"",
+   "sp": "Listener 7",
+   "miss": true
+  },
+  {
+   "en": "Wh-What? A crime announcement...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "That's such a bummer poyo! Everyone, please don't share it!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Wait, hold on!\nBy reacting to it like this, I'm actually helping it spread!?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Yeah.\"",
+   "sp": "Listener 1",
+   "ru": "Ага."
+  },
+  {
+   "en": "\"Fl∞ty's right.\"",
+   "sp": "Listener 2",
+   "miss": true
+  },
+  {
+   "en": "\"Let's calm down and talk about our favorite sushi toppings. I'm going with kohada!\"",
+   "sp": "Listener 3",
+   "miss": true
+  },
+  {
+   "en": "Ah... hehe, yeah. Everyone, let's calm down.\nThese things are usually just pranks, so don't worry too much!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "By the way, Fl∞ty loves the desserts at sushi restaurants!\nIt might sound surprising, but there are so many delicious ones!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Hmm, wasabi roll.\"",
+   "sp": "Listener 4",
+   "miss": true
+  },
+  {
+   "en": "\"Gyok.\"",
+   "sp": "Listener 5",
+   "miss": true
+  },
+  {
+   "en": "\"Hmm, aren't there a lot of people who prefer the obscure toppings?\"",
+   "sp": "Listener 6",
+   "miss": true
+  },
+  {
+   "en": "—Alright then, that's it for today's stream!\nThanks for watching, see ya!",
+   "sp": "Flute",
+   "ru": "Ну что ж, на сегодня стрим окончен!\nВсем спасибо за просмотр! Пока-поё~!"
+  },
+  {
+   "en": "...Phew. We really got into it talking about sushi.\nI didn't expect everyone to be such connoisseurs...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...But still, that trending video we saw earlier.\nIt's been bugging me... I guess I should just watch it.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Umm, this is the one, right? Playing it now.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hm? Is that the city's illumination?\nAnd... it's dark so I can't make it out, but there's some kind of building...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Huh? What is this string of symbols...\nSome kind of code...? Ah, the screen just changed—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"—The above are our targets this time, the objects we will destroy to wreck Christmas.\"",
+   "sp": "Mysterious Video",
+   "miss": true
+  },
+  {
+   "en": "...",
+   "sp": "Flute"
+  },
+  {
+   "en": "Wh-What... I have a feeling this is way, way bigger than I imagined...!?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Wh-What should we do? Is Christmas really going to be destroyed!?\nWhat's everyone online saying...!?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "[\"Time for the Disciplinary Committee to step up!\"][\"It's just a prank, right?\"][\"Can't crack the code...\"][\"As a lifelong Xmas Solo, I'm all for it\"][\"Who's going to believe this?\"]",
+   "sp": "Online Reaction",
+   "miss": true
+  },
+  {
+   "en": "[\"Even if Christmas is gone, it's not like I'd suddenly have something to do. I'm still alone either way.\"]",
+   "sp": "Online Reaction",
+   "miss": true
+  },
+  {
+   "en": "...Of course, once it hits the trending list, everyone's talking about it.\nBut it's kind of an anticlimactic topic...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Ah.",
+   "sp": "Flute",
+   "ru": "...А."
+  },
+  {
+   "en": "\"I was really looking forward to this event... I hope it's okay...\"",
+   "sp": "Online Reaction",
+   "miss": true
+  },
+  {
+   "en": "...!",
+   "sp": "Flute"
+  },
+  {
+   "en": "...That's true. I'm going on a Christmas date with %usernameusernameuserna% too, you know...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I'm worried about the video, though... There's nothing I can do about it, so...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Besides, I just promised my listeners that I'd try asking... so I have to...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Well, since it's settled, let's just get right to it—!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...",
+   "sp": "Flute"
+  },
+  {
+   "en": "U-um, asking in text somehow makes me even more nervous...! Tomorrow I'll meet up and ask in person about the date...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "—Last night, Flute suddenly sent me a message asking if we could meet. And so, here I am, in a city decked out for Christmas.",
+   "miss": true
+  },
+  {
+   "en": "Sorry, did I keep you waiting?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Прости, долго ждала?"
+  },
+  {
+   "en": "Oh, %usernameusernameuserna%! Thank you so much for coming! Don't worry, I just got here too!",
+   "sp": "Flute",
+   "ru": "Нет, я сама только что подошла."
+  },
+  {
+   "en": "Then that's good. So you said there was something to talk about... What is it?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes. The reason I asked you to come today is...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "The reason I... asked you to come...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Flute?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Флют?"
+  },
+  {
+   "en": "...E-excuse me! I mean, um, that is...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(She's fidgeting a lot... Is she okay? Does she need to use the restroom or something...?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "—So, um, yesterday there was this weird video that hit the trending, right?!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Eh, ah... I took a quick look. It's like a crime announcement or something.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Everyone's pretty concerned, or rather, making a fuss over it... But is it something to take seriously?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Huh?",
+   "sp": "Flute",
+   "ru": "............А?"
+  },
+  {
+   "en": "The footage was easy enough to make, and it's not actually destroying anything. For all we know, it's just a warning and some cryptic codes—there's no proof of any real capability to carry anything out.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "And yet it's become a major trending topic. Honestly, I find *that* part more puzzling.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...You're not scared at all?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "When the source of information is singular, the basic countermeasure against deception is to not take it at face value.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I-I see...?",
+   "sp": "Flute",
+   "ru": "В-вот оно как?.."
+  },
+  {
+   "en": "Hey, you're not getting it, are you... In other words, it simply means acknowledging the possibility that whoever put out that information might be trying to deceive everyone.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, so that's what you mean. I can definitely see how it feels deliberate, actually.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I mean, that video... it was well-crafted, in the sense that it was designed to be easily spread by people.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "They used some really shocking wording, and there was even this cryptic text like, \"What could it be?\" to hook people's interest...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Oh, wow, just like an influencer. Your IQ jumps right up when it comes to stuff like this, huh?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "How rude!! I'm actually mad right now! I'm a puffed-up angry ball, that's what I am!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Sorry, sorry, I was just kidding.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I'm a streamer too, you know! I have a pretty solid grasp on how the internet works!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "For example... the account that posted this video actually wasn't making their first post.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "What...?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что?.."
+  },
+  {
+   "en": "It does look like a throwaway account, but they'd been regularly venting their frustration toward Christmas for a while now.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Since then, they'd been hinting at, like, \"I'm going to do something...\" And this time it finally went massively viral.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Even the posts where people dug through their history and worried, \"Is this person serious?\" ended up helping that video spread.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...I see. So all that groundwork had already been laid.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I just got curious and went back to check their posts and referenced accounts. There were a lot of negative ones, so I felt a little down poyo...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "So you actually looked into all that for me.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It was really just a little bit though. Hehe...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Her words and actions sometimes make no sense at all, but she really is a successful influencer, huh...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(When it comes to internet stuff like this, I'd get faster results just asking her than doing my own research.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Anyway, I get that you've been investigating and analyzing. But what's the actual reason you called me here?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah... u-um, well, it's just that---",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Now that I think about it... I literally just said Christmas might be in danger, and now I'm about to ask him on a Christmas date... I'm a crazy one, aren't I!? )",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(H-how do I bring this up---)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Oh! Found you! Finally found you!",
+   "sp": "???",
+   "ru": "Вот они!\nХа-ха, наконец-то попались!"
+  },
+  {
+   "en": "Huh?",
+   "sp": "Flute",
+   "ru": "А?"
+  },
+  {
+   "en": "Hm, that voice...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хм? Этот голос..."
+  },
+  {
+   "en": "Yo. I've been looking for you, %usernameusernameuserna%.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "You searched? You actually walked around the whole city looking for me?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Nah, I used the Disciplinary Committee's contact chain and just asked around if anyone'd seen you.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "That's basically like a wanted poster at this point!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "If you'd just contacted me directly--- wait, I had my phone on silent, didn't I...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's fine, I found you in the end.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "So, there's something I'd like your help with on behalf of the Disciplinary Committee--- oh wait, sorry sorry, were you two in the middle of talking?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...",
+   "sp": "Flute"
+  },
+  {
+   "en": "Oh, just a moment. I'm with Flute right now... Hm? Hey Flute, what's wrong?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "H-Huh?!",
+   "sp": "Flute",
+   "ru": "А?!"
+  },
+  {
+   "en": "?",
+   "sp": "Carina"
+  },
+  {
+   "en": "Sh-She's a gyaru!?!?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "You're one too, right?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "This kid's hilarious.",
+   "sp": "Carina",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Listener 1",
+  "Nyago",
+  "Listener 2",
+  "Listener 3",
+  "Listener 4",
+  "Listener 5",
+  "Listener 6",
+  "Listener 7",
+  "Mysterious Video",
+  "Online Reaction"
+ ],
+ "launcher": "1.0.6",
+ "edition": "steam"
+}
