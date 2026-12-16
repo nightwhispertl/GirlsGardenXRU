@@ -1,0 +1,474 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 03:21",
+ "time": "2026-12-16T11:56:04Z",
+ "anchors": 41,
+ "gapFilled": 42,
+ "delta": 9561,
+ "lines": [
+  {
+   "en": "The tea ceremony continues, and the third one up\nis Liu. She looks nervous as she enters.",
+   "ru": "Чаепитие дошло до середины. Третьей пришла Суйран.\nОна выглядела слегка напряжённой и скованной."
+  },
+  {
+   "en": "…",
+   "sp": "Cuilan"
+  },
+  {
+   "en": "Liu doesn't touch her tea. She just stares at me.\nNot like she's in love with me, but like she's\nobserving me.",
+   "ru": "Суйран не прикасалась к чаше, пристально глядя на меня.\nВо взгляде её было не восхищение, а внимательное изучение."
+  },
+  {
+   "en": "What? It's embarrassing to be stared at like that.\nI didn't put anything sketchy in the tea, so relax.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что такое? Если так пристально смотреть, я и засмущаться могу...\nМожешь не переживать, ничего странного я туда не подсыпал."
+  },
+  {
+   "en": "I'm sorry. That wasn't my intent. But I'm wondering\nwhat the point of this is.",
+   "sp": "Cuilan",
+   "ru": "Прошу прощения. Я вовсе не это имела в виду.\nПросто задумалась, какой во всём этом смысл."
+  },
+  {
+   "en": "Don't overthink it. What you need right now\nis some time to relax and talk.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не забивай себе голову. Я просто решил, что вам сейчас нужно время,\nчтобы расслабиться и спокойно поговорить."
+  },
+  {
+   "en": "I'll try a sip…",
+   "sp": "Cuilan",
+   "miss": true
+  },
+  {
+   "en": "So, let me ask you, Liu. What do you think your\nrole in Chaos Maiden is?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Кстати, Суйран. Какую роль, по-твоему, ты должна играть в «Хаос Мейден»?"
+  },
+  {
+   "en": "To assist the others and put the brakes on when\nthey go off the rails?",
+   "sp": "Cuilan",
+   "ru": "...Наверное, роль тормоза и помощницы, которая сдерживает всех этих своенравных девчонок?"
+  },
+  {
+   "en": "That may have been true before. But now, I think\nit's holding you back.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Возможно, раньше так и было.\n...Но тебе не стоит загонять себя в эти рамки."
+  },
+  {
+   "en": "What do you mean?",
+   "sp": "Cuilan",
+   "ru": "Что именно?"
+  },
+  {
+   "en": "You're the brains of the team… the strategist.\nDoes that mean just putting the brakes on\nand acting like an assistant to the rest of the team?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ты — мозг этой команды... можно сказать, её стратег.\nНеужели такой человек должен ограничиваться ролью тормоза и помощницы?"
+  },
+  {
+   "en": "…!",
+   "sp": "Cuilan"
+  },
+  {
+   "en": "Is your job to wipe Julia's ass? To give Anis the\nattention she wants? Liu, you're not the team's\nbabysitter.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Разве твоя работа — подчищать за Юлией? Или развлекать Анис?\nСуйран, ты не нянька."
+  },
+  {
+   "en": "What you should be doing is coming up with\nstrategies to lead Chaos Maiden to victory.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "То, чем ты действительно должна заниматься —\nэто продумывать стратегию, которая приведёт нынешнюю «Хаос Мейден» к победе."
+  },
+  {
+   "en": "You can stop worrying about Julia's feelings. Think\nabout how you can play the hand you've been\ndealt to win.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не думай о том, будет ли довольна Юлия и вернётся ли к ней прежний настрой.\nДумать нужно о том, как победить с теми картами, что есть на руках сейчас."
+  },
+  {
+   "en": "What I should be doing… is coming up with\nwinning strategies…",
+   "sp": "Cuilan",
+   "ru": "...Продумывать стратегию для победы..."
+  },
+  {
+   "en": "You're probably right… I call myself the\nstrategist, but I've just been letting them run wild\nand filling in the gaps.",
+   "sp": "Cuilan",
+   "ru": "Пожалуй, вы правы...\nНазывая себя стратегом, я, возможно, слишком многое пустила на самотёк, полагаясь на них."
+  },
+  {
+   "en": "Let me handle Julia when she gets cranky.\nYou need to focus on doing your job.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если Юлия и остальные начнут ворчать или жаловаться — сваливай всё на меня.\nСуйран, просто делай всё, на что способна."
+  },
+  {
+   "en": "I'll consider it…",
+   "sp": "Cuilan",
+   "ru": "...Я подумаю над этим."
+  },
+  {
+   "en": "(Liu sees the situation most clearly, and she's\nbeen working the hardest. That makes\nher the key to getting them back on track.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Именно Суйран больше всех вкладывалась в «Хаос Мейден» и тащила команду...\nА значит, именно она станет ключом к её возрождению.)"
+  },
+  {
+   "en": "Next up is Anis. She seems excited to be alone\nwith me.",
+   "ru": "Следующей вошла Анис.\nОказавшись со мной наедине, она тут же принялась весело болтать."
+  },
+  {
+   "en": "Hehe, these tea cakes are good. Did you choose\nthem yourself, %usernameusernameuserna%?",
+   "sp": "Anis",
+   "ru": "Фу-фу, какие вкусные сладости.\nНеужели их выбрал сам %usernameusernameuserna%?"
+  },
+  {
+   "en": "She doesn't pay any mind to proper etiquette,\nunsurprisingly. But she's not doing anything outright\nimproper either. She knows how to ride that line.",
+   "ru": "Никакого этикета. В каком-то смысле — вполне в духе Анис.\nПричём держится ровно на грани, чтобы не нарушить приличия — прямо бесит."
+  },
+  {
+   "en": "Hehe, the tea you brewed is sooo tasty! Having\nyou treat me is pretty rare, so could I have\na refill?",
+   "sp": "Anis",
+   "ru": "Фу-фу, чай, который заварил %usernameusernameuserna%...\nО-очень вкусный♪ Может, попросить добавки, раз уж такой случай?"
+  },
+  {
+   "en": "Or… should I brew some tea for you to drink?\nBut normal tea would be boring…",
+   "sp": "Anis",
+   "ru": "И-ли... может, я заварю, а %usernameusernameuserna% выпьет?\nТогда простой чай будет скучноват, правда? Подмешать бы туда кое-чего..."
+  },
+  {
+   "en": "So, has it been exhausting looking after the\nothers lately?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Слушай, а ты в последнее время не устала подстраиваться под других?"
+  },
+  {
+   "en": "Huh? I haven't been looking after them…",
+   "sp": "Anis",
+   "ru": "Э... да я вовсе не подстраиваюсь..."
+  },
+  {
+   "en": "No, that's a lie. You caught me, %usernameusernameuserna%.\nHehe, it's true, I haven't been acting like myself\nlately.",
+   "sp": "Anis",
+   "ru": "...Нет, ну да. От тебя ведь ничего не скроешь.\nФу-фу, и правда, в последнее время я частенько веду себя не как обычно."
+  },
+  {
+   "en": "You're not in a slump yourself, but the other members\nare stretched thin, so you're holding yourself\nback out of consideration.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "У самой Анис спада нет, но, видя, как тяжело остальным,\nты ведь просто сдерживаешься, чтобы не мешать?"
+  },
+  {
+   "en": "You could tell that just by watching me?",
+   "sp": "Anis",
+   "ru": "...Неужели со стороны настолько заметно, что я сдерживаюсь?"
+  },
+  {
+   "en": "Well, I noticed that a certain attention-seeking\nbrat was acting unusually mature lately.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Настолько, что такая надоедливая любительница внимания вдруг показалась подозрительно тихой."
+  },
+  {
+   "en": "Wow, is that what you think of me? Girls are\ncuter when they act a little needy, you know.",
+   "sp": "Anis",
+   "ru": "Ну и грубиян же ты.\nДевушка ведь тем и мила, что с ней немного хлопотно, разве нет?"
+  },
+  {
+   "en": "But right now, whatever I do, the others are so\nfocused on their own stuff that no one pays any\nattention to me. I'm getting kind of lonely.",
+   "sp": "Anis",
+   "ru": "Просто сейчас, что бы я ни вытворила, Юлия и остальные слишком заняты своими проблемами\nи совсем не обращают на меня внимания — мне аж одиноко."
+  },
+  {
+   "en": "You know, you're surprisingly observant, Anis.\nYou always notice when someone's having a\ntough time.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А ведь в таких вещах Анис на удивление проницательна."
+  },
+  {
+   "en": "Hehe, it is surprising, huh? I tend to take on other\npeople's problems. If someone doesn't help take\nthe weight off, I might snap…",
+   "sp": "Anis",
+   "ru": "Фу-фу, неожиданно, да? Я вообще из тех, кто всё держит в себе.\nЕсли кое-кто не будет обо мне заботиться, я ведь и зачахнуть могу..."
+  },
+  {
+   "en": "Whoa, don't scare me like that.\nBut still, there is something you're lacking.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да ладно тебе пугать.\n...Но если серьёзно, кое-чего тебе всё-таки не хватает, Анис."
+  },
+  {
+   "en": "Something I'm lacking? What is it? Can you tell\nme?",
+   "sp": "Anis",
+   "ru": "Не хватает? И чего же... подскажешь?"
+  },
+  {
+   "en": "It's this.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Слушайте сюда."
+  },
+  {
+   "en": "I act like I'm pulling something out of my pocket,\nbut when I open my hand, I reveal that it's\nempty.",
+   "ru": "Я сделал вид, будто достаю что-то из кармана,\nи протянул Анис пустую ладонь."
+  },
+  {
+   "en": "Uh, there's nothing there.",
+   "sp": "Anis",
+   "ru": "...Там же ничего нет?"
+  },
+  {
+   "en": "No, there is. Go on, take it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нет, есть. Давай, бери."
+  },
+  {
+   "en": "Like this?",
+   "sp": "Anis",
+   "ru": "...Вот так?"
+  },
+  {
+   "en": "Anis mimes plucking something from my hand.",
+   "ru": "Анис сделала движение, будто двумя пальцами взяла «что-то» с моей ладони."
+  },
+  {
+   "en": "Good. Now throw it at me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Отлично. А теперь брось это в меня."
+  },
+  {
+   "en": "Huh? Uh… Like this?",
+   "sp": "Anis",
+   "ru": "Э? Э-э... вот так?"
+  },
+  {
+   "en": "Ow!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Гва-а-а-а?!"
+  },
+  {
+   "en": "I act as if she's hit me in the head and fall over.\nNaturally, Anis isn't sure how to react.",
+   "ru": "Я схватился за голову, изображая удар, и повалился на пол.\n...Разумеется, Анис просто растерялась."
+  },
+  {
+   "en": "…",
+   "sp": "Anis"
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "Ahaha, what are you doing?\nAre you the one who wants attention now, %usernameusernameuserna%?",
+   "sp": "Anis",
+   "ru": "Аха-ха, ты чего творишь?\nНеужели %usernameusernameuserna% тоже внимания захотелось?"
+  },
+  {
+   "en": "No, that's not what I'm getting at.\nAnis, just be yourself.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не в этом дело.\nАнис, я хочу сказать, что ты должна быть самой собой."
+  },
+  {
+   "en": "Be myself?",
+   "sp": "Anis",
+   "ru": "Самой собой?"
+  },
+  {
+   "en": "If you use too much restraint when you're throwing\na ball, you just make it harder for the other person\nto catch it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если такая, как ты, вдруг начнёт стесняться бросать мяч,\nто и те, кто его ловит, потеряют ритм."
+  },
+  {
+   "en": "…",
+   "sp": "Anis"
+  },
+  {
+   "en": "You're holding yourself back because you know\nthe others are struggling. Go back to your normal\nself and create chaos.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ты лучше всех чувствуешь людей, так что нечего церемониться.\nБудь прежней Анис — взбалмошной и невыносимой, тормоши их как следует."
+  },
+  {
+   "en": "Your teammates won't abandon you for causing them\na bit of trouble. And when they're feeling down,\nthat's exactly when you need to let loose.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Они ведь не отвернутся от тебя — на то они и «Хаос Мейден»... то есть твои подруги, верно?\nКак раз потому, что атмосфера сейчас мрачная, сдерживаться нельзя."
+  },
+  {
+   "en": "My teammates…",
+   "sp": "Anis",
+   "miss": true
+  },
+  {
+   "en": "Hehe… Yeah… Makes sense.\nI think I get it now.",
+   "sp": "Anis",
+   "ru": "Фу-фу, вот оно что... и правда.\nКажется, я чу-уточку поняла♪"
+  },
+  {
+   "en": "Last up is Saya, who's been helping me make the\ntea. Her face is tense as she sits down.",
+   "ru": "И последней была Сая, которая всё это время помогала мне заваривать чай.\nОна села напротив с немного напряжённым лицом."
+  },
+  {
+   "en": "(Still, despite her nerves, her manners are flawless,\nand her movements are elegant.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Но всё-таки впечатляет. Хоть и нервничает,\nдвижения как всегда изящны, а манера пить чай и этикет — безупречны.)"
+  },
+  {
+   "en": "I could tell Fee was acting, but there's not a trace\nof artificiality in Saya. Her movements are\ncompletely natural, the fruit of years of study.",
+   "ru": "Фи старалась «сыграть» роль, но с Саей всё иначе.\nВ ней эти движения въелись в плоть и кровь за долгие годы упорных тренировок."
+  },
+  {
+   "en": "…",
+   "sp": "Saya"
+  },
+  {
+   "en": "However, just before opening her mouth, she\nfreezes.",
+   "ru": "Однако, едва поднеся чашу к губам, Сая вдруг замерла."
+  },
+  {
+   "en": "Are you okay? I guess you are getting tea brewed\nby me, an amateur. If it's bad, I'll get you a sports\ndrink instead…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Всё в порядке? Ну, чай всё-таки заваривал любитель.\nЕсли хочешь, вместо чая могу предложить фирменный тренировочный напиток..."
+  },
+  {
+   "en": "My apologies… I will accept the tea with gratitude.\nI can't refuse after you so kindly prepared it for\nsomeone as unworthy as me…",
+   "sp": "Saya",
+   "ru": "Прошу прощения... Вы с таким душевным теплом заварили этот чай.\nИменно из-за вашего искреннего гостеприимства... такая, как я, его недостойна..."
+  },
+  {
+   "en": "Saya, why would you say that about yourself?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Что ты имеешь в виду?"
+  },
+  {
+   "en": "It's about the battle with the giant Maze Shifter.\nI did something I shouldn't have.",
+   "sp": "Saya",
+   "ru": "...Недавний бой с гигантским Мейзшифтером.\nТогда я совершила то, чего не должна была делать."
+  },
+  {
+   "en": "I was supposed to be protecting Liu and Julia…\nbut I got excited, forgot my objective, and took\na major risk.",
+   "sp": "Saya",
+   "ru": "В бою, где я должна была защищать Суйран-сан и Юлию-сан... я испытала наслаждение,\nзабыла о своей настоящей роли и бросилась вперёд, уловив момент."
+  },
+  {
+   "en": "Yeah, I saw. I was impressed, personally speaking.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Да, я видел.\nКак по мне, сработала ты блестяще."
+  },
+  {
+   "en": "I felt such ecstasy in that moment.",
+   "sp": "Saya",
+   "ru": "Но в тот миг я испытывала наслаждение."
+  },
+  {
+   "en": "In my time with you and the others, I have come\nto find joy in battle.",
+   "sp": "Saya",
+   "ru": "Проводя время с тобой, %usernameusernameuserna%-сан, и со всеми остальными,\nя думала, что научилась справляться со своей жаждой битвы..."
+  },
+  {
+   "en": "But… I took it too far.\nI forgot about my teammates in my excitement…",
+   "sp": "Saya",
+   "ru": "Но... я ошибалась.\nПодумать только, что в пылу удовольствия я снова забуду о собственных подругах...!"
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "I have always strived to keep my emotions and\nreason in balance. But now I think that was a\nmistake.",
+   "sp": "Saya",
+   "ru": "Я искала равновесие между своими порывами и разумом...\nНо теперь мне кажется, что это было ошибкой."
+  },
+  {
+   "en": "I let my emotions get the better of me…\nand I put Liu and Julia in danger!",
+   "sp": "Saya",
+   "ru": "Ведь в итоге... поддавшись собственному желанию,\nя поступила так, словно бросила Суйран-сан и Юлию-сан...!"
+  },
+  {
+   "en": "I'm no better than a beast!\nI never should have accepted these feelings!",
+   "sp": "Saya",
+   "ru": "Чем я тогда отличаюсь от дикого зверя?!\n— Нет, всё-таки эту жажду... нельзя было принимать...!"
+  },
+  {
+   "en": "But because of your decision, we were able to\ndefeat the giant Maze Shifter quickly, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Но ведь именно благодаря тому решению\nвам удалось так быстро прикончить крупного Мейзшифтера, разве нет?"
+  },
+  {
+   "en": "I don't know… I'm…!",
+   "sp": "Saya",
+   "ru": "Я не знаю... Я уже ничего не понимаю...!"
+  },
+  {
+   "en": "She must be too torn up to think straight. But I'm\nnot going to be able to solve her internal conflict\nwith just my words right now.",
+   "ru": "Должно быть, она запуталась и не может найти ответа.\nНо это не то, что я могу решить сейчас одними словами."
+  },
+  {
+   "en": "Okay. But… the answer you're looking for is\ninside you. You have to face yourself despite\nyour fears.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Я понял. Но ответ на твои терзания — только внутри тебя самой.\nКак бы страшно ни было, посмотри этому в лицо."
+  },
+  {
+   "en": "Right… But Saya, it's not all because of you.\nIt's important to take a step back and look at\nthose around you sometimes.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Вот как... Но, Сая, дело не только в тебе.\nВажно ещё и сохранять хладнокровие и видеть, что происходит вокруг."
+  },
+  {
+   "en": "…",
+   "sp": "All of Chaos Maiden"
+  },
+  {
+   "en": "All right, tea time is over. I now know what's on\neach of your minds.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Что ж, время чаепития подошло к концу.\nПоговорив с вами, я понял, что именно вас тревожит."
+  },
+  {
+   "en": "I've given you each some advice… but none of\nyour problems can be resolved just by talking\nto me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Некоторым из вас я дал совет.\n...Но, пожалуй, такие проблемы одними моими словами не решить."
+  },
+  {
+   "en": "Oh? Are you going to end on such a wimpy note?\nI thought you'd be more confident about fixing\nus, %usernameusernameuserna%.",
+   "sp": "Anis",
+   "ru": "Ой? Неужели ты так неуверен?\nОт %usernameusernameuserna% скорее ждёшь какой-нибудь безосновательной самоуверенности, разве нет?"
+  },
+  {
+   "en": "Hey, I pride myself on my sincerity. I'm not going\nto make promises I can't keep.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй, я вообще-то искренний человек, знаешь ли.\nКонечно, я не стану бросаться безответственными обещаниями."
+  },
+  {
+   "en": "Hehe, so what should we do, then?",
+   "sp": "Cuilan",
+   "ru": "— Фу-фу, и что же вы в итоге предлагаете?"
+  },
+  {
+   "en": "The Maze Rush.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "«Лабиринт-раш»."
+  },
+  {
+   "en": "Just do it, no rehearsal?",
+   "sp": "Fee",
+   "ru": "Прямо с места в карьер...?"
+  },
+  {
+   "en": "Yeah, you'll have to work your issues out on the\nbattlefield. Until the Maze Rush, take your time\nand think about what we discussed.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да. Именно в настоящем бою вы сможете встретиться со своими сомнениями лицом к лицу.\nТак что до самого «Лабиринт-раша» не торопитесь и хорошо всё обдумайте."
+  },
+  {
+   "en": "Aw, but I'm so bad at that.",
+   "sp": "Julia",
+   "ru": "...Э-э, вот думать-то я как раз не люблю-ю."
+  },
+  {
+   "en": "If you have any questions, or if you want to talk\nto me again, just ask. But the only one who can\nresolve your problems is you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если захотите что-то спросить или посоветоваться — обращайтесь.\nНо окончательный ответ вы должны найти сами."
+  },
+  {
+   "en": "You're Chaos Maiden, right? It'd be boring if I\njust handed you the answers.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы же «Хаос Мейден», в конце концов. Неужели хотите такой скучной развязки:\nподсмотрели ответ у меня и «всё, проблема решена»?"
+  },
+  {
+   "en": "Ahaha! That's right! Just watch, and we'll show you!\nOkay, everybody! Let's have the most fun\nMaze Rush ever!",
+   "sp": "Julia",
+   "ru": "...! Аха-ха, ну ты и загнул! Ладно, мы тебе покажем!\nНу что, девчонки, устроим самый весёлый «Лабиринт-раш» на свете♪"
+  },
+  {
+   "en": "Roger!",
+   "sp": "Saya & Cuilan & Fee & Anis",
+   "ru": "Принято!"
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
