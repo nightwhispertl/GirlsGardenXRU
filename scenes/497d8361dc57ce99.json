@@ -1,0 +1,616 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 03:21",
+ "time": "2026-12-16T02:28:32Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Led by Flute and Carina, we made our way to the shopping mall.",
+   "miss": true
+  },
+  {
+   "en": "So we're buying clothes, but... just exactly why?",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "We absolutely need new outfits!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Aren't we heading to an event venue where everyone's in cosplay?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "So if Flute and the rest of us don't cosplay too,\nwe might get kicked out!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(I mean, it's not like that's actually going to happen... but I guess wearing Disciplinary Committee uniforms would make people wary of us.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Kids up to no good would scatter the moment we get close, I bet~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I suppose... we should infiltrate in disguise, then.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Gathering a team, storming in, and restraining everyone... that'd be a bit much, right~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Taking away innocent people's enjoyment is not the Disciplinary Committee's duty.\nRather, we exist to protect it.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Ooooh~ you're so cool, President~!\nLike, 'The Disciplinary Committee is here!' vibes.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "You think so too! Tch!",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "No no, that kind of cool is more than enough from the President.\nI just stay in the shadows, quietly~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I-I see... So as a gal, sometimes you have to lurk in the shadows...! I need to write this down...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Flute has totally become Carina's little sister... or wait, more like... a protégé?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "As for Christmas cosplay, it usually means Santa, doesn't it?\nThe drawback is that red stands out too much for infiltration.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Well, we can figure it out once we actually see the clothes in the store, right?\nThere might be something we like.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "If all four of us go as Santas, it might be a bit too flashy.\nLet's try something different.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "In my case, the first question is whether there are even clothes that fit my size...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Oh... s-sorry, Chief Prefect!\nThere's definitely a perfect fit out there!",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Uu... Thank you, Sienna...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "……Flute-chan. Come here for a sec~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Y-Yes! ...What is it?",
+   "sp": "Flute",
+   "ru": "Д-да! Что такое?.."
+  },
+  {
+   "en": "Since we're doing Santa costumes anyway... why not go all out and surprise %usernameusernameuserna%?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "E-eh?! B-but this is an investigation, not...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Of course we'll do the investigation properly. But that aside, there's no harm in putting some real effort into our costumes, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "If anything, that'd help us blend in at a cosplay event, wouldn't it?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Y-you're right... I guess that makes sense...! I'll find the cutest Santa costume...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hehe, it was worth the trouble~♪",
+   "sp": "Carina",
+   "ru": "Определённо стоило подождать."
+  },
+  {
+   "en": "(I just hope she doesn't get scammed by some shady guy...)",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Before we knew it, we'd found our way to an apparel shop tucked into a corner of the shopping mall, specializing in seasonal costumes.",
+   "miss": true
+  },
+  {
+   "en": "Alright, let's make this our spot. Everyone find something that looks good, okay?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Understood!",
+   "sp": "Flute",
+   "ru": "Есть!"
+  },
+  {
+   "en": "I want something cute, but not too eye-catching... that's trickier than it sounds.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "An outfit for undercover work... what do they have?",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "While the four of them scattered throughout the store, I was left all by myself near the entrance.",
+   "miss": true
+  },
+  {
+   "en": "...",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "Are you looking for anything in particular for cosplay, sir?",
+   "sp": "Shop Clerk",
+   "miss": true
+  },
+  {
+   "en": "Ah, no, I'm just... maybe this reindeer one, hehe...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(I thought I didn't need to change either, but... now that I think about it, wouldn't it actually stand out more if I'm the only one in uniform? Hmph...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "After a while, I was called over from the fitting room. Mao said she wanted my opinion on an outfit, but...",
+   "miss": true
+  },
+  {
+   "en": "What... what kind of cosplay is this...?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's a tree.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "A tree.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I aimed for something as low-key as possible so I could blend into the streets. Unfortunately, there was no perfect tree costume, so I went with something in a similar color scheme...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Also, the clerk suggested I add ears and antlers since I'm already going all in. This should be perfect, right!",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "...Sorry, hold on a sec...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Погоди секунду!"
+  },
+  {
+   "en": "(Mao, are you trying to blend into the scenery instead of the crowd? That's not cosplay anymore, that's optical camouflage...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Um, is something wrong...?",
+   "sp": "Mao",
+   "ru": "Э-э-м... что-то случилось...?"
+  },
+  {
+   "en": "...No. If you like it, I think it's fine...?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(In a Santa costume, Mao would definitely stand out way too much. Setting aside how she sees it, this outfit actually might be the right call.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, thank you!",
+   "sp": "Mao",
+   "ru": "Хи-хи, большое спасибо!"
+  },
+  {
+   "en": "After Mao headed to the register, Sienna reappeared in her new outfit.",
+   "miss": true
+  },
+  {
+   "en": "Sorry, could you take a look for me? I'd love to know what it looks like.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Oh... wait, you're not in a Santa outfit either, huh.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yeah, the shop clerk really pushed this one on me... I figured I'd just leave it to their taste.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "They said it's for people who work at the church. It's different from a nun's habit, though... If it's a work uniform, the design must've been thought through, right?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...This is probably a choir motif, I'd say.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(There's no way a choir with that level of exposure actually exists, though. I had a similar feeling with Mao's outfit too... Maybe this shop is...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(...So I was right. Outfits that revealing are just sitting out on display. Did I maybe end up at some really questionable shop?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "A choir, huh... so that's what they look like. Now that you mention it, it's not very restrictive, so it might actually be easier to sing in.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "(Sienna would probably just accept it as a work uniform and not mind the exposure... a... a little bit... yeah, just a little bit...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Then I'll go with this one... Oh, by the way, do you think it suits me?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...You look good in anything, Sienna.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, thank you! Then I'll go get it—",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "The moment she said that, Sienna suddenly froze.",
+   "miss": true
+  },
+  {
+   "en": "Ah, it's coming undone...! I need to re-tie it...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "W-wait... what are you doing out here?!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hm? Why are you so worked up?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "(I'm standing right here, for goodness' sake...! What do you think you're doing...!)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, um... %usernameusernameuserna%, what's wrong? Are you... upset?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "No... I'm not angry at all. I just wanted to make sure you were being careful, that's all.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "U-um. Maybe I was a bit careless. I'm sorry?",
+   "sp": "Sienna",
+   "ru": "Угу... Пожалуй, это было легкомысленно. Прости."
+  },
+  {
+   "en": "Ah, no, there's no need for you to apologize, Sienna. That's right.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да нет, извиняться вовсе не за что.\nТолько от этой жутко подозрительной книжки давай избавимся."
+  },
+  {
+   "en": "There we go... Hm? What were you looking at?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Ah, I was just curious about how the outfit was constructed. I was doing a bit of research.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "%usernameusernameuserna%, you're into fashion... That's a little surprising.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "(...I should've been scolded for that, but I got away without it. The guilt is overwhelming... What am I even doing...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "While I sat there agonizing, Sienna hummed her way to the register to pick up the choir-style outfit.",
+   "miss": true
+  },
+  {
+   "en": "Ugh... which one should I pick...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(With something super cool... to surprise %usernameusernameuserna%...)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Carina-senpai's advice sounds simple but it's actually so hard...! As expected of a gyaru senpai, she's on a whole other level...!)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "But... what even counts as a 'surprising' outfit? Like, not a blood-soaked mummy thing, right...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, Carina-senpai... that's it! If I just see what she picked out...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Mm... how about this one?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "(E-eh?! S-senpai...?! That Santa outfit... the revealing level is way too high!)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(N-no, it's not the time for Flute to be shocked. A real gyaru would go all out like that... I need to learn from her!)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "E-excuse me!",
+   "sp": "Flute",
+   "ru": "Прошу прощения!"
+  },
+  {
+   "en": "Yes, what can I help you find?",
+   "sp": "Shop Clerk",
+   "miss": true
+  },
+  {
+   "en": "Which one is the boldest, most hype-pumping Santa outfit in this store?!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "A little while after Sienna, Carina, now in her Santa costume, came over.",
+   "miss": true
+  },
+  {
+   "en": "People usually think Santa means red, but... this kind of thing works too, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Pink leopard print, huh... that's very Carina. I think it looks good on you.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, well... I think I picked a pretty good one myself.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...So, %usernameusernameuserna%. You're complimenting me, but... aren't you kinda looking away?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "N-no... I can't just stare at you.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(I learned my lesson from the Sienna incident. Staring at a girl in a revealing outfit is... not a good thing...!)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's fine with me, though? Nothing's going to shrink, you know. Actually... I'd like you to look properly, ~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "H-hey, stop it! Don't come any closer!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "П-погоди! Не подходи ко мне!"
+  },
+  {
+   "en": "LMAO, that's hilarious. You're like a background extra in a movie.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Mao・Sienna"
+  },
+  {
+   "en": "Huh?! You're back, Mao and Sienna! Help me out! This gyaru is way too much!!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "N-no, before that, over there...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Gulp... she's being really bold, isn't she...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Hm? What do you mean—",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "S-sorry for keeping you waiting, everyone...",
+   "sp": "Flute",
+   "ru": "(Прости, что заставила ждать)"
+  },
+  {
+   "en": "Flute...?! Y-you, that outfit of yours is...?!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "H-how does it look? I think it's a really poyo outfit...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(More like 'poyo poyo'... or rather, is this even a costume? All I can see is a giant ribbon wrapped around her body.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Woah. Even I feel a bit hesitant about how bold this is... Flute, you're something else! I think it's super poyo!",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "R-Really?! I'm so happy to be praised by Carina-senpai!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "But like, the person you really want to praise you is someone else, right? Hey, Tactical Instructor-kun?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh, what...?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, чего-о?"
+  },
+  {
+   "en": "Haa... Flute, what do you say? How about we just get close and snap a photo together?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh!? Is it really okay to do something like that...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "It's fine, it's not like we're losing anything. Right, %usernameusernameuserna%?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "(My sanity is being shaved down to nothing, but somehow it just doesn't matter...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "T-Then I'll be honored to join you...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I'm not in a cosplay, though. Is that alright?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's perfectly fine! This works too! I can tell there's real demand for it!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(Even if I'm in my regular clothes in the photo, what kind of demand is there...?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "After that, I took a few photos with Flute, and then we finally made our way to the cosplay event venue――",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Shop Clerk",
+  "Mao・Sienna"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
