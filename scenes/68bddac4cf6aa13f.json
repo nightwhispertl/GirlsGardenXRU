@@ -1,0 +1,378 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 06:21",
+ "time": "2026-12-15T12:41:43Z",
+ "anchors": 46,
+ "gapFilled": 23,
+ "delta": 12137,
+ "lines": [
+  {
+   "en": "It's just before the Code 991 alarm started ringing.\nA Euro Tower team is heading to a portal to dive\ninto the Maze.",
+   "ru": "Незадолго до того, как прозвучала тревога «Код 991».\nОдна из команд, приписанных к Евротауэру, направлялась к порталу для исследования Лабиринта."
+  },
+  {
+   "en": "Our daily quota only takes us down to the Primal\nBelt. Let's finish up quickly and go out for cake\nonce we're done!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Сегодняшняя норма — до среднего яруса Первобытного пояса.\nБыстренько закончим и пойдём поедим сладостей!"
+  },
+  {
+   "en": "Sounds good!",
+   "sp": "Euro Tower Student 2",
+   "ru": "Я только за ♪"
+  },
+  {
+   "en": "You're paying, Leader!",
+   "sp": "Euro Tower Student 3",
+   "ru": "Угощает лидер ♪"
+  },
+  {
+   "en": "Mooching again?!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Опять вы за старое — лишь бы на мне повиснуть!"
+  },
+  {
+   "en": "We're at the portal!\nWhat should we get? Chocolate? Strawberry?",
+   "sp": "Euro Tower Student 2",
+   "ru": "Прибыли к порталу ♪\nЧто бы выбрать? Шоколадное или клубничное?"
+  },
+  {
+   "en": "Huh? Something's on the radar--",
+   "sp": "Euro Tower Student 3",
+   "ru": "А? Что-то на радаре..."
+  },
+  {
+   "en": "Ahhhhhhh!",
+   "sp": "Euro Tower Student 2",
+   "ru": "Кья-а-а-а?!"
+  },
+  {
+   "en": "The gate… has been blown off?!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Врата... разлетелись вдребезги...?!"
+  },
+  {
+   "en": "Maze Shifters spotted! I've got visual confirmation\non three! More may be present!",
+   "sp": "Euro Tower Student 3",
+   "ru": "Обнаружены мейз-шифтеры!\nВизуально подтверждено три особи! Точное число неизвестно!"
+  },
+  {
+   "en": "I think we're going to see way more before long…\nThis is an order! Retreat at once! Prioritize\nreporting back to the Student Council!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Да их же сейчас повалит ещё больше...!\nПриказ! Немедленное отступление! Приоритет — оценка обстановки и доклад!"
+  },
+  {
+   "en": "R-roger!",
+   "sp": "Euro Tower Student 2",
+   "ru": "П-принято!"
+  },
+  {
+   "en": "Euro Tower team Iris to Student Council! Large\nMaze Shifter stampede coming from the portal\ngate! I repeat…",
+   "sp": "Euro Tower Student 1",
+   "ru": "Команда «Айрис», приписанная к «Евротауэру», вызывает Студсовет!\nУ портальных врат зафиксирован масштабный стампид! Повторяю..."
+  },
+  {
+   "en": "Now there's more than I can even see at once…\nSo many different types too… What the heck is\ngoing on?",
+   "sp": "Euro Tower Student 3",
+   "ru": "Огромная орда вмиг заполнила всё поле зрения...\nДаже виды все вперемешку... Что это вообще такое..."
+  },
+  {
+   "en": "Is this a real stampede? I've never seen this many\nat once before…",
+   "sp": "Euro Tower Student 2",
+   "ru": "Это точно обычный стампид...?\nЧтобы их вырвалось столько сразу — такого ещё никогда не было..."
+  },
+  {
+   "en": "Leader! Don't you think something's off about this\nhorde? They're rushing straight for the center\nof the academy grounds like they're targeting it!",
+   "sp": "Euro Tower Student 3",
+   "ru": "Лидер! С этой стаей что-то не так...?!\nОни движутся прямо к центру Академии, словно у них есть конкретная цель!"
+  },
+  {
+   "en": "Argh! What the hell is going on?!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Да что же здесь, чёрт возьми, происходит?!"
+  },
+  {
+   "en": "In the Euro Tower hangar…",
+   "ru": "Ангар Евротауэра..."
+  },
+  {
+   "en": "Code 991! Repeat, Code 991!",
+   "sp": "Broadcast's voice",
+   "ru": "«Код 991»! Повторяю, объявлен «Код 991»!!"
+  },
+  {
+   "en": "The duel is called off, and the six units head to\nthe hangar to resupply. There, a ton of people\nare rushing back and forth.",
+   "ru": "Дуэль немедленно прервали, и шесть машин Доротеи вернулись в ангар на дозаправку.\nВнутри ангара суетливо сновали толпы людей."
+  },
+  {
+   "en": "This is a message from the Student Council to all\nstudents. Maze Shifter stampedes have been\ndetected from several portals.",
+   "sp": "Broadcast's voice",
+   "ru": "Студсовет — всем кампусам. В настоящий момент у нескольких порталов Лабиринта\nзафиксирован масштабный стампид."
+  },
+  {
+   "en": "They are heading for the center of Zar'tum Academy.\nAll pilots from all campuses are now under Council\ncontrol. Deploy at once and intercept them.",
+   "sp": "Broadcast's voice",
+   "ru": "Полчища мейз-шифтеров движутся к центру Академии Зартум.\nПилотам всех кампусов немедленно выдвигаться и под командованием Студсовета перехватить врага."
+  },
+  {
+   "en": "C'mon, check startup! Move, people, move!",
+   "sp": "Female Engineering Student 1",
+   "ru": "Запуск подтверждён, пошевеливайтесь, быстрее!"
+  },
+  {
+   "en": "Dock 7 launch prep complete! All staff, evacuate!",
+   "sp": "Female Engineering Student 2",
+   "ru": "Док семь, к вылету готов!\nТехникам уйти в укрытия!!"
+  },
+  {
+   "en": "It's a Maze Shifter stampede. A huge number of them\nhave gone berserk, and they're thundering out\nof the Maze onto the academy grounds.",
+   "ru": "Стампид — проще говоря, массовое нашествие мейз-шифтеров.\nОни вырываются из Лабиринта на поверхность и впадают в бешенство. Явление редкое, но известное."
+  },
+  {
+   "en": "Normally, Group Battles would keep the numbers\ndown… However…",
+   "ru": "Обычно такие прорывы без особого труда подавляются\nрегулярными академическими учениями — операциями по зачистке, но..."
+  },
+  {
+   "en": "There's no precedent for this, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Говоришь, такого масштаба ещё никогда не было?"
+  },
+  {
+   "en": "Yes… We've never seen so many at once since\nthe Maze was discovered. We're not calling it\na stampede for nothing.",
+   "sp": "Kagura",
+   "ru": "«Да... Похоже, это крупнейший случай с момента открытия Лабиринта.\nСомневаюсь даже, можно ли это вообще называть стампидом»."
+  },
+  {
+   "en": "Right now, I'm talking to the President on my smart\ndevice to confirm the situation.",
+   "ru": "Я позвонил президенту Студсовета по смарт-девайсу,\nчтобы уточнить обстановку."
+  },
+  {
+   "en": "The Disciplinary Committee and teams from each\ncampus are preparing for deployment as we speak.",
+   "sp": "Kagura",
+   "ru": "«Дисциплинарный комитет и команды всех кампусов уже\nготовятся к вылету на перехват»."
+  },
+  {
+   "en": "I hear Kakou will be delivered to me soon, so I'll\nhelp Dorothea and the others get ready and deploy\nwith them. Do you have a plan in mind?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я слышал, что «Како» тоже скоро прибудет, а я выдвинусь, как только Доротея и остальные будут готовы.\nЕсть уже конкретный план действий?"
+  },
+  {
+   "en": "Since this is unprecedented, there's no standard\noperating procedure in place.",
+   "sp": "Kagura",
+   "ru": "«В том-то и дело... Поскольку прецедентов не было,\nподходящих стандартных оперативных процедур просто не существует»."
+  },
+  {
+   "en": "Our top priority is to prevent them from reaching\nthe city, but it's chaos out there.",
+   "sp": "Kagura",
+   "ru": "«Главным приоритетом я приказала не допустить прорыва в жилые кварталы,\nно на местах царит неразбериха»."
+  },
+  {
+   "en": "So… I'd like to hear your opinion. As the Training\nCommander, what do you think our strategy\nshould be?",
+   "sp": "Kagura",
+   "ru": "«Поэтому... я хочу услышать ваше мнение.\nКак командир-инструктор, какую операцию вы считаете оптимальной в данной ситуации?»"
+  },
+  {
+   "en": "Let me think…",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I stare at the screen of my smart device. The battle\ndata is being updated constantly.",
+   "ru": "Я вглядываюсь в экран смарт-девайса.\nБоевая сводка на нём непрерывно и стремительно обновляется."
+  },
+  {
+   "en": "We need a quick strike to take out the core of\nthe enemy forces. That's our only option.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Сокрушить основные силы врага мобильным ударом.\nДругого выхода тут нет."
+  },
+  {
+   "en": "Get in and get out, hm?",
+   "sp": "Kagura",
+   "ru": "«Значит... идти в наступление первыми»."
+  },
+  {
+   "en": "We don't know how many there are, so a protracted\ndefensive battle is too risky.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Раз мы не можем оценить общую численность врага,\nполумеры вроде сдерживания или позиционной обороны слишком рискованны."
+  },
+  {
+   "en": "We need to get their numbers down quickly before\nthey overwhelm us. That's the only way to protect\nthe academy.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Пока враг не набрал полную мощь, мы должны ударить по нему всеми силами\nи сорвать его замысел. Иначе Академию не защитить."
+  },
+  {
+   "en": "…",
+   "sp": "Kagura"
+  },
+  {
+   "en": "Understood. I'll notify the campuses and use the\nfull force of the academy to strike down the Maze\nShifters.",
+   "sp": "Kagura",
+   "ru": "«...Поняла. Я оповещу все кампусы, и по приказу Студсовета\nмы начнём общий мобильный удар силами всей Академии»."
+  },
+  {
+   "en": "Got it, thanks.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, рассчитываю на тебя."
+  },
+  {
+   "en": "By the way, President, there's one thing I'd like\nto ask.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— И ещё, президент Студсовета, хочу уточнить одну вещь."
+  },
+  {
+   "en": "What is it?",
+   "sp": "Kagura",
+   "ru": "«Что именно?»"
+  },
+  {
+   "en": "It's about what we discussed before. How someone's\nprobably trying to use the Maze Shifters for their\nown ends.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "То дело, о котором мы говорили раньше.\nНасчёт тех, кто пытается использовать мейз-шифтеров в своих целях."
+  },
+  {
+   "en": "Have you figured anything else out since then?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "С тех пор появились какие-нибудь подвижки?"
+  },
+  {
+   "en": "No. We still haven't found any smoking guns.\nAre you suggesting that this stampede is part\nof that?",
+   "sp": "Kagura",
+   "ru": "«Нет. Надёжных улик пока не найдено.\nВы полагаете, что и нынешний стампид...»"
+  },
+  {
+   "en": "It seems likely.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Считаю, что вероятность этого очень велика."
+  },
+  {
+   "en": "The Maze Shifters clearly have a target in mind.\nThis isn't just a bunch of mindless monsters on\na rampage.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Мейз-шифтеры наступают с явным умыслом.\nЭто не просто слепая ярость зверей..."
+  },
+  {
+   "en": "So you think someone's controlling them?",
+   "sp": "Kagura",
+   "ru": "«Кто-то ими руководит и направляет их?»"
+  },
+  {
+   "en": "Remember how I told you that we encountered\nLabrys in the Crystal Belt?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я уже докладывал на днях... «Двуглавый Топор» действовал в Кристаллическом поясе."
+  },
+  {
+   "en": "This is just a guess, but don't you think they could\nbe involved? For instance… they might be provoking\nthe Maze Shifters and driving them to the surface.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это лишь догадка, но разве не могут они быть к этому причастны?\nНапример... провоцировать мейз-шифтеров и выводить их на поверхность."
+  },
+  {
+   "en": "If that's true, taking down the Shifters up here\nwon't be enough. We'll need to strike at the source.",
+   "sp": "Kagura",
+   "ru": "«...Если так, одного мобильного удара силами Академии будет недостаточно.\nЕсли вы правы, без уничтожения первопричины всё бессмысленно»."
+  },
+  {
+   "en": "That means a two-front battle. On one front, the\nacademy forces eliminating the attacking Maze\nShifters on the surface.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Поэтому нужна операция на два фронта. Сначала основные силы Академии\nмобильным ударом отбросят орду, приближающуюся к Академии."
+  },
+  {
+   "en": "On the other, we'd send a squad into the Maze\nto find and defeat whoever's driving the Maze\nShifters berserk…",
+   "sp": "Kagura",
+   "ru": "«А тем временем отдельный отряд войдёт в Лабиринт\nи уничтожит тех, кто направляет мейз-шифтеров — так?»"
+  },
+  {
+   "en": "Exactly.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно так."
+  },
+  {
+   "en": "What will you do?",
+   "sp": "Kagura",
+   "ru": "«А как поступите вы сами?»"
+  },
+  {
+   "en": "I'm going to put Dorothea and the other Pyxis\nMa Soeur members on the surface strike team\nand command them.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я поставлю Доротею и остальных из Пиксис Ма Сёр в мобильную ударную группу\nи сам приму командование."
+  },
+  {
+   "en": "There's something bugging me… If it turns out\nto be true, things will work out better if I'm there.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "У меня есть одно опасение... Если оно подтвердится,\nлучше, чтобы в этот момент я был там."
+  },
+  {
+   "en": "Very well. Permission granted.",
+   "sp": "Kagura",
+   "ru": "«Хорошо. Я распоряжусь именно так»."
+  },
+  {
+   "en": "Send Chaos Maiden into the Maze. They have\nexperience fighting Plasma Strains.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "В Лабиринт в качестве отдельного отряда отправь Хаос Мейден.\nУ них уже есть опыт боёв с плазменным видом."
+  },
+  {
+   "en": "It'll take some time until Dorothea and the others\ncan deploy. Until then, have the other squads\nhold the line.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Доротее и остальным понадобится время на подготовку к вылету.\nДо тех пор пусть другие отряды удерживают линию обороны."
+  },
+  {
+   "en": "I end the call and start thinking.",
+   "ru": "Отключив связь, я на мгновение задумался."
+  },
+  {
+   "en": "(Sirius Sugar also has experience with Plasma\nStrains, but if Labrys is involved, it'll be better\nto keep Chiyuru away.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Если говорить об опыте боёв с плазменным видом, он есть и у Сириус Шугар, но...\nраз тут замешан «Двуглавый Топор», Чиюру лучше держать от них подальше.)"
+  },
+  {
+   "en": "(And… how much does the President know about\nLabrys's activities anyway? I couldn't get a read\non her during our call just now…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(И всё же... насколько хорошо президент осведомлена о действиях «Двуглавого Топора»?\nПо голосу в трубке ничего не понять...)"
+  },
+  {
+   "en": "%usernameusernameuserna%…",
+   "sp": "Dorothea",
+   "ru": "%usernameusernameuserna%..."
+  },
+  {
+   "en": "Yeah, you heard right. You're going to be joining\nthe surface strike team.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, всё так, как вы слышали.\nПолноценный мобильный удар начнётся одновременно с вашим вылетом."
+  },
+  {
+   "en": "How frustrating it is to not be able to deploy at\nonce…",
+   "sp": "Dorothea",
+   "ru": "Как же досадно... что мы не можем вылететь немедленно..."
+  },
+  {
+   "en": "This should be our turn to protect everyone…",
+   "sp": "Miriam",
+   "ru": "Ведь именно в такие моменты наш черёд защищать всех..."
+  },
+  {
+   "en": "We don't have a choice. We used up most of our\nfuel and ammo during the duel…",
+   "sp": "Lucie",
+   "ru": "Ничего не поделаешь. В недавней дуэли вы почти полностью\nизрасходовали и топливо, и боезапас..."
+  },
+  {
+   "en": "Ms.Dorothea! Don't worry! We won't let them\nreach the center of the academy!",
+   "sp": "Euro Tower Student 4",
+   "ru": "Доротея-сама...! Не волнуйтесь!\nМы не позволим этим тварям сделать ни шагу к центру Академии!"
+  },
+  {
+   "en": "By the time we're done, there might not be anything\nleft for you, so forgive us if that happens!",
+   "sp": "Euro Tower Student 5",
+   "ru": "Возможно, для Доротеи-сама никого уже и не останется,\nно в таком случае просим нас великодушно простить."
+  },
+  {
+   "en": "Thank you, everyone.\nMay fortune favor you in battle.",
+   "sp": "Dorothea",
+   "ru": "Девочки... благодарю вас.\nДа сопутствует вам удача в бою."
+  }
+ ],
+ "names": [
+  "Female Engineering Student 1",
+  "Female Engineering Student 2"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
