@@ -1,0 +1,459 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 06:21",
+ "time": "2026-12-15T12:25:46Z",
+ "anchors": 48,
+ "gapFilled": 30,
+ "delta": 12002,
+ "lines": [
+  {
+   "en": "Claudia somehow escapes Miriam's fierce\nassault and regroups with Dorothea.",
+   "ru": "Машина Клаудии сумела увернуться от яростного натиска Мириам и её подруг\nи благополучно соединилась с машиной Доротеи."
+  },
+  {
+   "en": "I'm sorry, Dorothea!\nI was too slow to provide support!",
+   "sp": "Claudia",
+   "ru": "Прошу прощения, Доротея-семпай!\nЯ опоздала с поддержкой...!"
+  },
+  {
+   "en": "No, it's fine. I was just a bit surprised. I didn't\nknow they had improved this much.",
+   "sp": "Dorothea",
+   "ru": "Нет, всё в порядке. Я лишь немного удивлена.\nНе думала, что эти девочки научились так сражаться..."
+  },
+  {
+   "en": "I'll lead the counterattack. Once I advance,\ntrade off between supporting me and watching\nbehind you.",
+   "sp": "Dorothea",
+   "ru": "Переходим в контратаку. Когда я выйду вперёд,\nприкройте мой тыл и поддерживайте огнём, меняясь со мной местами."
+  },
+  {
+   "en": "Roger.\nI'll maintain distance.",
+   "sp": "Claudia",
+   "ru": "Поняла.\nПри этом сохраняя дистанцию, верно?"
+  },
+  {
+   "en": "That's right.\nNow, I ask for your support!",
+   "sp": "Dorothea",
+   "ru": "Именно так.\nТогда рассчитываю на вас!"
+  },
+  {
+   "en": "Okay, leave it to--ah!",
+   "sp": "Claudia",
+   "ru": "Да, положись на меня... Э-э?!"
+  },
+  {
+   "en": "You won't get past me!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "What?!",
+   "sp": "Dorothea",
+   "ru": "Что?!"
+  },
+  {
+   "en": "Miriam charges between them, interrupting their\nteamwork by force.",
+   "ru": "Незаметно приблизившись, машина Мириам вклинилась между ними\nи силой разорвала их взаимодействие."
+  },
+  {
+   "en": "Ngh! I thought I threw her off!",
+   "sp": "Claudia",
+   "ru": "Тск...! Я же только что отбросила её!"
+  },
+  {
+   "en": "They might be top pilots individually, but they're\nnot used to working together. We might stand\na chance against them right now…",
+   "sp": "Harriet",
+   "ru": "Пусть вы и в верхушке Академии, но ваша команда собрана наспех и ещё не сработалась.\nНам нынешним вполне по силам с вами справиться...!"
+  },
+  {
+   "en": "Dorothea and Claudia are too close together.",
+   "ru": "Дистанция между машинами Доротеи и Клаудии неосторожно увеличивается."
+  },
+  {
+   "en": "Harriet picks up on that and fires at them to hinder\nboth of their movements at once.",
+   "ru": "Не упустив этого момента, Харриет\nзанимает образовавшийся просвет и открывает сковывающий огонь."
+  },
+  {
+   "en": "Ngh… I'm going to end up separated from Dorothea\nagain!",
+   "sp": "Claudia",
+   "ru": "Кх... Так Доротея-семпай снова\nокажется в изоляции...!"
+  },
+  {
+   "en": "First, we have to limit their movements!",
+   "sp": "Kate",
+   "ru": "Для начала я лишу вас подвижности...!"
+  },
+  {
+   "en": "Kate aims a brutal attack at the legs of Claudia's\nMG. She can't quite land a direct strike, but the\ndamage she deals is nonetheless significant.",
+   "ru": "Целясь в ноги MG, Кейт наносит сокрушительный удар.\nПрямого попадания удалось избежать, но урон наверняка немалый."
+  },
+  {
+   "en": "(This is Dorothea and Claudia's first real battle\ntogether. They don't seem to be on the same\npage at all…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Для Доротеи и Клаудии это первый совместный реальный бой.\nНе то что слаженности — им даже взаимопонимания не хватает...)"
+  },
+  {
+   "en": "(Meanwhile, after all their practice together, the\nmaids have the advantage as far as teamwork\ngoes.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(А у вас есть преимущество — вы всё это время оттачивали командную работу.)"
+  },
+  {
+   "en": "Claudia!",
+   "sp": "Dorothea",
+   "ru": "Клаудия-сан!"
+  },
+  {
+   "en": "Ms.Dorothea, I'm your opponent!\nKeep your eyes on me!",
+   "sp": "Miriam",
+   "ru": "Противник Доротеи-сама — я!\nПо сторонам не глядеть!!"
+  },
+  {
+   "en": "…!",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "I'm sure that was what most of the audience thought.\nThat Dorothea's flunkies were rashly lashing out\nagainst her.",
+   "ru": "Наверное, большинство зрителей перед началом думало так:\nприхвостни Доротеи безрассудно вызвали на дуэль свою хозяйку — одну из сильнейших в Академии."
+  },
+  {
+   "en": "But now it's looking like those flunkies have the\nupper hand.",
+   "ru": "Однако стоило бою начаться, как перевес оказался именно на стороне этих самых прихвостней."
+  },
+  {
+   "en": "H-here I come, Ms.Dorothea… Take this!",
+   "sp": "Kate",
+   "ru": "Я... я иду, Доротея-сама... Вот так...!"
+  },
+  {
+   "en": "Ngh!",
+   "sp": "Dorothea",
+   "ru": "Нгх!"
+  },
+  {
+   "en": "Kate's longsword swings toward Dorothea…\nbut then…",
+   "ru": "Клинок длинного меча в руках машины Кейт\nуже устремился к машине Доротеи — и в этот самый миг..."
+  },
+  {
+   "en": "Out of nowhere, one more Cavalier drops down\nfrom above, knocking Kate's sword aside with\na swing of her weapon.",
+   "ru": "С неба внезапно спикировал ещё один Кавалер,\nвзмахнул своим оружием и мастерски отбил атаку Кейт."
+  },
+  {
+   "en": "Looks like she's finally shown up…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Похоже, она всё-таки явилась..."
+  },
+  {
+   "en": "Ah!",
+   "sp": "Kate",
+   "ru": "Ах!"
+  },
+  {
+   "en": "Is that…?",
+   "sp": "Dorothea",
+   "ru": "Эта машина... неужели..."
+  },
+  {
+   "en": "This is Lucie Moorcroft's Cavalier.",
+   "sp": "Lucie",
+   "ru": "— На связи Кавалер, машина Люси Муркрофт."
+  },
+  {
+   "en": "Lucie?!\nWhat are you doing here?!",
+   "sp": "Dorothea",
+   "ru": "Люси?!\nПочему ты здесь...?!"
+  },
+  {
+   "en": "Please allow me to fight and fulfill my duty to\nyou, milady!",
+   "sp": "Lucie",
+   "ru": "Чтобы исполнить свой долг верности перед моей госпожой Доротеей,\nпрошу дозволения вступить в этот благородный поединок!"
+  },
+  {
+   "en": "Is Lucie going to join Ms.Dorothea's side?\nNow all of Pyxis Ma Soeur is here.",
+   "sp": "Harriet",
+   "ru": "Люси-сама выступает на стороне Доротеи-сама.\nТеперь вся команда Пиксис Ма Сёр в сборе."
+  },
+  {
+   "en": "I thought Lucie would want to watch too.",
+   "sp": "Kate",
+   "ru": "Я как раз надеялась, что Люси-сама тоже это увидит."
+  },
+  {
+   "en": "Let's see whose convictions are stronger. I'm sure\nLucie's been doing a lot of thinking of her own.",
+   "sp": "Harriet",
+   "ru": "Давайте столкнём наши чувства в открытую.\nУверена, у Люси-сама тоже есть о чём подумать."
+  },
+  {
+   "en": "Hey, Ms. Overseer! We don't mind if she joins!",
+   "sp": "Miriam",
+   "ru": "Секундант-сан! Мы не против!"
+  },
+  {
+   "en": "Very well. Lucie Moorcroft is permitted to join\nthe battle.",
+   "sp": "Teacher with Sharp Eyes",
+   "ru": "...Хорошо.\nУчастие Люси Муркрофт в поединке разрешено."
+  },
+  {
+   "en": "What in the world are you doing?",
+   "sp": "Dorothea",
+   "ru": "Что здесь вообще происходит...?"
+  },
+  {
+   "en": "Lucie.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Люси."
+  },
+  {
+   "en": "Oh, it's you…",
+   "sp": "Lucie",
+   "ru": "...Это ты."
+  },
+  {
+   "en": "What are you doing moping around here?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Стоишь тут одна, погрузилась в раздумья...\nЧто ты здесь делаешь?"
+  },
+  {
+   "en": "What do you mean, what?",
+   "sp": "Lucie",
+   "ru": "Что значит «что»..."
+  },
+  {
+   "en": "They've finally gained some independence.\nNow what will you do?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Они уже собираются идти вперёд на своих ногах.\nА что будешь делать ты?"
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "Are you going to keep playing their guardian\nforever? You also need to think about what you\nshould do.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сколько ещё собираешься играть роль опекуна?\nМожет, и тебе пора подумать о том, что должна сделать сама?"
+  },
+  {
+   "en": "What I… should do?",
+   "sp": "Lucie",
+   "ru": "Что я... должна сделать..."
+  },
+  {
+   "en": "They're finally trying to fly the nest. Will you just\nsit back and watch them?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Те, кто раньше во всём на тебя полагался, вот-вот вылетят из гнезда.\nНеужели ты так и останешься просто смотреть?"
+  },
+  {
+   "en": "I…",
+   "sp": "Lucie",
+   "ru": "Я..."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "It's nearly time… for me to let them go…",
+   "sp": "Lucie",
+   "ru": "...Похоже... и правда пришло время отпустить их во взрослую жизнь."
+  },
+  {
+   "en": "I should have been the one to take the brunt of\nit all.",
+   "sp": "Lucie",
+   "ru": "На самом деле... именно я должна была первой принять их вызов."
+  },
+  {
+   "en": "Their anger, their resolve, their growth…",
+   "sp": "Lucie",
+   "ru": "Их гнев, их решимость, их рост..."
+  },
+  {
+   "en": "But I left all that to you, %usernameusernameuserna%.",
+   "sp": "Lucie",
+   "ru": "А вместо этого я всё переложила на %usernameusernameuserna%."
+  },
+  {
+   "en": "I wouldn't say that. I led the way and gave them\na little push when they needed it. It's your own\nconvictions that got you all to start walking.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вовсе нет. Я лишь направил их да слегка подтолкнул в спину.\nЧто они, что ты — в конце концов двигаться вперёд вас заставляют ваши собственные «чувства»."
+  },
+  {
+   "en": "Our convictions, huh?",
+   "sp": "Lucie",
+   "ru": "Собственные «чувства», значит..."
+  },
+  {
+   "en": "It's the power of conviction that creates the future.\nLucie, they're going to keep waiting until you\nshow up.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Желанное будущее всегда творит «сила человеческих чувств».\nЛюси, я буду ждать. Но встречать тебя не пойду."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "You get it, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понимаешь, что это значит?"
+  },
+  {
+   "en": "Yeah, I get it.",
+   "sp": "Lucie",
+   "ru": "...Ага, понимаю."
+  },
+  {
+   "en": "Now it's three on three. Lucie's evened up the\nnumbers.",
+   "ru": "Бой перешёл в формат три на три.\nПоявление Люси не просто устранило численное неравенство."
+  },
+  {
+   "en": "Milady, you can take the vanguard.\nClaudia, maintain your distance. I'll take the\nmiddle.",
+   "sp": "Lucie",
+   "ru": "Госпожа, можете выходить вперёд.\nКлаудия, держи ту же дистанцию. Я встану между вами."
+  },
+  {
+   "en": "Roger!",
+   "sp": "Claudia",
+   "ru": "Принято!"
+  },
+  {
+   "en": "Lucie, I've got your back!",
+   "sp": "Dorothea",
+   "ru": "Люси, тыл оставляю на тебя...!"
+  },
+  {
+   "en": "Miriam's team still has the advantage in terms of\ncoordination, but Lucie's addition has made\na huge difference.",
+   "ru": "В слаженности действий тройки перевес всё ещё на стороне Мириам и её подруг.\nНо прикрытие Люси было безупречно точным."
+  },
+  {
+   "en": "Haaah!",
+   "sp": "Dorothea",
+   "ru": "Ха-а-а!"
+  },
+  {
+   "en": "Ngh! Kate, now!",
+   "sp": "Miriam",
+   "ru": "Кх! Кей, сейчас!"
+  },
+  {
+   "en": "Hiyaaaaah!",
+   "sp": "Kate",
+   "ru": "Не позволю!"
+  },
+  {
+   "en": "I won't let you!",
+   "sp": "Lucie",
+   "ru": "Я этого не допущу!"
+  },
+  {
+   "en": "You're covering Dorothea's blind spot and matching\nher speed perfectly!",
+   "sp": "Claudia",
+   "ru": "Она безошибочно закрывает все слепые зоны Доротеи-семпай...!\nПодстраивается под такую скорость и бьёт точно в цель...!"
+  },
+  {
+   "en": "We've spent a long time together. I know what\nshe's going to do instinctively.",
+   "sp": "Lucie",
+   "ru": "Я с госпожой уже давно.\nЧто она сделает в следующий миг, я понимаю даже не задумываясь."
+  },
+  {
+   "en": "That's amazing!",
+   "sp": "Claudia",
+   "ru": "Как и следовало ожидать от вас...!"
+  },
+  {
+   "en": "It's dangerous to keep getting distracted.",
+   "sp": "Harriet",
+   "ru": "Если будете заглядываться на других, попадёте в беду."
+  },
+  {
+   "en": "I can see you perfectly!",
+   "sp": "Claudia",
+   "ru": "Я всё прекрасно вижу...!"
+  },
+  {
+   "en": "Claudia dodges Harriet's attack and adjusts her\nweapon to counterattack.",
+   "ru": "Увернувшись от выстрела Харриет, Клаудия перехватывает оружие,\nготовясь провести контратаку."
+  },
+  {
+   "en": "At that exact moment, Lucie provides cover fire.",
+   "ru": "И тут же вплотную к ней Люси даёт прикрывающий выстрел."
+  },
+  {
+   "en": "There!",
+   "sp": "Lucie",
+   "ru": "Туда!!"
+  },
+  {
+   "en": "Huh?!",
+   "sp": "Claudia",
+   "ru": "А?!"
+  },
+  {
+   "en": "Claudia has left herself open to Kate's attack,\nbut Lucie fires at her, fending her off.",
+   "ru": "Клаудия застигнута врасплох.\nТам, куда выстрелила Люси, оказалась машина Кейт."
+  },
+  {
+   "en": "Tch! Lucie read me… I should've known…",
+   "sp": "Kate",
+   "ru": "— Кх!\nКак и ожидалось от Люси-сама... Вы просчитали мой манёвр..."
+  },
+  {
+   "en": "She came at me so quickly…\nTh-thank you!",
+   "sp": "Claudia",
+   "ru": "Она подобралась так близко...\nС-спасибо большое!"
+  },
+  {
+   "en": "Claudia, when you chase a rapidly weaving\nenemy, you have the bad habit of changing the\nentire direction of your unit.",
+   "sp": "Lucie",
+   "ru": "Клаудия, когда преследуешь резко свернувшего противника,\nу тебя есть привычка разворачивать всю машину целиком."
+  },
+  {
+   "en": "…!",
+   "sp": "Claudia"
+  },
+  {
+   "en": "You won't be able to fix it now. I'll compensate\nfor you.",
+   "sp": "Lucie",
+   "ru": "Прямо сейчас это не исправить.\nЯ буду тебя страховать."
+  },
+  {
+   "en": "You'll support me too?",
+   "sp": "Claudia",
+   "ru": "Не только Доротею-семпай, но и меня тоже...!"
+  },
+  {
+   "en": "Hah, hah, Millie, Harri… This is really tough now\nthat they have Lucie…",
+   "sp": "Kate",
+   "ru": "Ха-а, ха-а... Милли-чан, Харри-чан.\nКогда вступила Люси-сама, стало и правда тяжело..."
+  },
+  {
+   "en": "But it'll all be for nothing if we back down now.",
+   "sp": "Harriet",
+   "ru": "Но если отступим сейчас, всё будет напрасно."
+  },
+  {
+   "en": "Yeah, agreed!\nWe fight to the end!",
+   "sp": "Kate",
+   "ru": "Да, конечно...!\nБудем сражаться... до самого конца...!"
+  },
+  {
+   "en": "Ms.Dorothea! Lucie! We're going to surpass\nyou! Just watch!",
+   "sp": "Miriam",
+   "ru": "Доротея-сама! Люси-сама!\nМы превзойдём вас, вложив всё, что у нас есть! Смотрите же!!"
+  },
+  {
+   "en": "The MGs collide with a loud clash. I might say\nthat's the sound of their convictions clashing.",
+   "ru": "Машины яростно сталкиваются друг с другом.\nНет — возможно, сталкиваются их чувства, а может быть, сами души."
+  },
+  {
+   "en": "Everyone watching falls silent, captivated.",
+   "ru": "Все зрители\nпотеряли дар речи и лишь заворожённо наблюдали за боем."
+  }
+ ],
+ "names": [
+  "Teacher with Sharp Eyes"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
