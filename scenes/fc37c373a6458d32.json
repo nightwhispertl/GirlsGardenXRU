@@ -1,0 +1,455 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 06:21",
+ "time": "2026-12-15T12:37:21Z",
+ "anchors": 39,
+ "gapFilled": 27,
+ "delta": 12065,
+ "lines": [
+  {
+   "en": "The battle is at its peak. The audience probably\nassumed Lucie's appearance would clinch it,\nbut the two teams are at a deadlock.",
+   "miss": true
+  },
+  {
+   "en": "But little by little…",
+   "ru": "Но постепенно..."
+  },
+  {
+   "en": "Haaaaaagh!",
+   "sp": "Miriam",
+   "ru": "Ха-а-а-а-а-а!!"
+  },
+  {
+   "en": "The balance has started to tip in a certain\ndirection. And that direction… is toward Miriam's\nteam.",
+   "ru": "Чаша весов начинает медленно склоняться в одну сторону.\nИ эта сторона — команда Мириам."
+  },
+  {
+   "en": "Dorothea is ending up on the back foot against\nMiriam's barrage more and more often.",
+   "ru": "Под яростным натиском Мириам и её подруг\nДоротее с напарницами всё чаще приходится уходить в глухую оборону."
+  },
+  {
+   "en": "(How? How did they reach this point?)",
+   "sp": "Dorothea",
+   "ru": "(Почему... почему эти девочки сражаются настолько самоотверженно...!)"
+  },
+  {
+   "en": "So sharp and dignified!",
+   "sp": "Dorothea",
+   "ru": "Какая благородная... и кристально чистая манера боя...!"
+  },
+  {
+   "en": "(I thought they were enraged at Euro Tower for\ntheir unfair decision and were lashing out, but…)",
+   "sp": "Dorothea",
+   "ru": "(Я-то думала, всё это от несправедливости Евротауэра,\nчто ими движет вспыхнувшая из-за этого ярость, но...)"
+  },
+  {
+   "en": "I've got you! Grrraaaaaaaah!",
+   "sp": "Miriam",
+   "ru": "Туда! Ха-а-а-а-а!!"
+  },
+  {
+   "en": "Miriam lunges at her opponent. It's a reckless\ntackle unlike anything she's done so far.",
+   "ru": "Мириам бросается в отчаянную атаку.\nНо это не прежний безрассудный наскок на одном порыве."
+  },
+  {
+   "en": "She's clinging to any chance she can get, no\nmatter how small. But Claudia completely\nstops her attack.",
+   "ru": "То было воплощение упорства, не желающего упускать ни малейшего шанса.\nЕё атака полностью сковала машину Клаудии."
+  },
+  {
+   "en": "Millie… don't let this chance go to waste.",
+   "sp": "Harriet",
+   "ru": "Милли... этот шанс, что ты создала,\nя ни за что не упущу."
+  },
+  {
+   "en": "All right, Lucie.\nDance with me!",
+   "sp": "Harriet",
+   "ru": "Что ж, Люси-сама.\nНе потанцуете ли со мной...?"
+  },
+  {
+   "en": "Tch! Dammit, Harriet…\nAt this rate, milady will…!",
+   "sp": "Lucie",
+   "ru": "Чёрт...! Эта Харриет...\nТак ведь госпожа окажется одна...!"
+  },
+  {
+   "en": "Here I come… Ms.Dorothea!",
+   "sp": "Kate",
+   "ru": "Иду... Доротея-сама!!"
+  },
+  {
+   "en": "Ngh!",
+   "sp": "Dorothea",
+   "ru": "Нгх!"
+  },
+  {
+   "en": "With Harriet occupying Lucie, Kate and Dorothea\nclash head-on.",
+   "ru": "Пока Харриет отвлекает на себя Люси,\nКейт и Доротея сходятся лицом к лицу один на один."
+  },
+  {
+   "en": "Dorothea's longsword blocks Kate's. The two\nare stuck, their blades locked together.",
+   "ru": "Доротея принимает выпад длинного меча Кейт на свой клинок,\nи мечи скрещиваются в жёстком клинче."
+  },
+  {
+   "en": "This… is what I learned from you, Ms.Dorothea!\nI will carry on your honor!",
+   "sp": "Kate",
+   "ru": "Вот то... что мы получили от вас, Доротея-сама,\nи то... какую гордость мы понесём дальше!!"
+  },
+  {
+   "en": "But the next part is crucial. I ask you again, what\ndo you want? No, let me rephrase that. What\nshould you do?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "What… should we do?",
+   "sp": "Harriet",
+   "ru": "Что мы... должны сделать..."
+  },
+  {
+   "en": "I'm not going to give you an answer. And you're\nnot allowed to ask Dorothea or Lucie either.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сразу предупреждаю: готового ответа я не дам.\nИ спрашивать решения у Доротеи или Люси тоже запрещено."
+  },
+  {
+   "en": "There's no point if you let someone else decide\nfor you. Think about it yourselves, find your\nanswers, and then get back up again.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "The time for devotion, dependence, and obsession\nis over.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Время слепого обожания, привязанности и зависимости закончилось."
+  },
+  {
+   "en": "…",
+   "sp": "Miriam, Harriet, & Kate"
+  },
+  {
+   "en": "After that, I simply wait silently for their answers.",
+   "ru": "После этого я просто молча стал ждать.\nПока они сами найдут свой ответ."
+  },
+  {
+   "en": "I intend to stay with them for as long as they're\nstill thinking about it.",
+   "miss": true
+  },
+  {
+   "en": "…",
+   "sp": "Miriam"
+  },
+  {
+   "en": "And then…",
+   "ru": "Ну и вот..."
+  },
+  {
+   "en": "After a while, Miriam opens her mouth.",
+   "miss": true
+  },
+  {
+   "en": "…",
+   "sp": "Miriam"
+  },
+  {
+   "en": "Uh… I think… I've thought of something…",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "I thought of something too…",
+   "sp": "Harriet",
+   "ru": "Как раз и мне пришла в голову одна мысль..."
+  },
+  {
+   "en": "Um, m-me too…",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Say it.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Okay, how about we all say it together?",
+   "sp": "Harriet",
+   "ru": "Тогда давайте скажем втроём одновременно.\nТо, что мы хотим и должны сделать."
+  },
+  {
+   "en": "Got it! Okay, on three!\nWe should…",
+   "sp": "Miriam",
+   "ru": "Хорошо! ...На счёт три!"
+  },
+  {
+   "en": "…show our gratitude!",
+   "sp": "Miriam, Harriet, & Kate",
+   "ru": "Такова наша благодарность вам!"
+  },
+  {
+   "en": "…",
+   "sp": "Miriam"
+  },
+  {
+   "en": "I want to treasure what I learned from Lady\nDorothea and hold on to the honor she gave me.\nAnd I want to tell her, \"Goodbye for now.\"",
+   "sp": "Miriam",
+   "ru": "Я хочу беречь всё, чему научилась у Доротеи-сама, и ту гордость, что почувствовала рядом с ней.\nИ хочу сказать ей: «Счастливого пути, Доротея-сама»."
+  },
+  {
+   "en": "It's not just you. We all want that. And I want to\nsend Ms.Dorothea off into the next phase of\nher life with no lingering regrets.",
+   "sp": "Harriet",
+   "ru": "Не «я», а «мы». Я тоже хочу, чтобы Доротея-сама\nсмогла со спокойным сердцем сделать шаг к «следующему» этапу."
+  },
+  {
+   "en": "Yeah. Even if we can't fight together anymore,\nthe honor we learned from her will live on inside\nus all.",
+   "sp": "Kate",
+   "ru": "Да, даже если мы больше не будем сражаться плечом к плечу,\nгордость, которой нас научила Доротея-сама, навсегда останется внутри нас..."
+  },
+  {
+   "en": "I see. So that's your answer.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Вот оно как. Значит, таков ваш ответ."
+  },
+  {
+   "en": "Ehehe! Who knew we'd all say the same thing?",
+   "sp": "Miriam",
+   "ru": "Ни-хи-хи, надо же, у всех оказались одни и те же чувства."
+  },
+  {
+   "en": "I mean, we have been together for so long.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Yeah. I guess we've come to think the same…\nEhehe.",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "After that, I talked with them for a while about\nhow to put their answer into action.",
+   "ru": "И после этого\nмы обсудили, как именно передать ей эти чувства."
+  },
+  {
+   "en": "And the conclusion we came to… was a duel.",
+   "ru": "Ответом стала — «дуэль»."
+  },
+  {
+   "en": "I heard that Nova Ceres used to have a culture\nof dueling. It could be the perfect way to convey\nyour feelings.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я слышал, что в старой культуре Нова Цереса есть обычай под названием «рыцарский поединок на машинах».\nИ правда... лучшего способа показать свои чувства не придумать."
+  },
+  {
+   "en": "A-a duel? That makes me… kind of nervous…",
+   "sp": "Kate",
+   "ru": "Д-дуэль... говорите? Как-то... волнительно..."
+  },
+  {
+   "en": "I've only read about that in books, but you think\nwe should do it in real life, and against Lady\nDorothea on top of that?!",
+   "sp": "Harriet",
+   "ru": "То, о чём мы только в книгах читали,\nи мы сами устроим это против Доротеи-сама...!"
+  },
+  {
+   "en": "There's no other way to get Ms.Dorothea to\ngo all out against us.",
+   "sp": "Miriam",
+   "ru": "Иначе Доротея-сама точно\nне станет сражаться с нами в полную силу."
+  },
+  {
+   "en": "Exactly. To her, you're her adorable little sisters.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Верно. Для неё вы\nкак любимые младшие сестрёнки."
+  },
+  {
+   "en": "But Ms.Dorothea's honor as a noble is stronger\nthan that. If she's challenged to a public duel, she\nwon't hold back.",
+   "sp": "Harriet",
+   "ru": "Но гордость Доротеи-сама как аристократки должна быть сильнее.\nЕсли вызвать её на дуэль у всех на виду, она ни за что не станет поддаваться."
+  },
+  {
+   "en": "It'll be the ultimate arena for the ultimate battle\nagainst Ms.Dorothea…",
+   "sp": "Kate",
+   "ru": "Значит, мы сразимся с величайшей Доротеей-сама на величайшей сцене..."
+  },
+  {
+   "en": "Yep! Then we can show her how we really feel,\nno holding back!",
+   "sp": "Miriam",
+   "ru": "Угу! Там-то мы и выложим ей все наши чувства без остатка!"
+  },
+  {
+   "en": "B-but… what if Ms.Dorothea doesn't accept\nour challenge?",
+   "sp": "Kate",
+   "ru": "Н-но... а вдруг... что, если Доротея-сама\nоткажется принять вызов...?"
+  },
+  {
+   "en": "Don't worry about that. I don't think it'll play out\nthat way, but I've recruited an accomplice just\nin case.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "На этот счёт не переживайте. Я, конечно, не ожидал такого поворота,\nно на всякий случай позвал кое-кого для разговора."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Harriet",
+   "ru": "А?"
+  },
+  {
+   "en": "Come on in.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Прошу, заходи."
+  },
+  {
+   "en": "I've already heard everything.",
+   "sp": "Claudia",
+   "ru": "Я слышала весь ваш разговор."
+  },
+  {
+   "en": "Claudia?!",
+   "sp": "Kate",
+   "ru": "Клаудия-сан...?!"
+  },
+  {
+   "en": "A selection competition where the results are rigged\nfor political reasons just isn't fair.",
+   "sp": "Claudia",
+   "ru": "Отбор, исход которого решён политическими интригами...\nэто нечестно."
+  },
+  {
+   "en": "So… I'm also invested in making this duel happen.",
+   "sp": "Claudia",
+   "ru": "Поэтому — раз речь о дуэли, давайте обязательно её устроим."
+  },
+  {
+   "en": "I want to beat you fair and square… Only then\ncan I truly call myself a member of Arcturus.",
+   "sp": "Claudia",
+   "ru": "Я хочу сразиться по всем правилам, победить...\nи только тогда с гордостью носить имя Арктуруса."
+  },
+  {
+   "en": "Dorothea and Kate's longswords remain locked\ntogether for only a few seconds, but it feels like\nan eternity.",
+   "ru": "Доротея и Кейт продолжают держать мечи в клинче.\nСчитаные секунды кажутся вечностью."
+  },
+  {
+   "en": "(I see… They wanted a serious battle with me…\nThat's why they used such a roundabout method…)",
+   "sp": "Dorothea",
+   "ru": "(Вот оно что... Вы хотели, чтобы я сражалась всерьёз...\nи ради этого пошли на такую хитрость...)"
+  },
+  {
+   "en": "(None of it was to keep clinging to the back of\nmy skirt. It was to forge a new path forward…)",
+   "sp": "Dorothea",
+   "ru": "(Всё ради того... чтобы я ни о чём не жалея\nсмогла смело шагнуть на новый путь...)"
+  },
+  {
+   "en": "(They're so reckless…\nI doubt they even know what punishment might\nawait them…)",
+   "sp": "Dorothea",
+   "ru": "(Ах вы... несносные девчонки...\nВедь даже не знаете, какое наказание вам может грозить...)"
+  },
+  {
+   "en": "Before she knows it, tears are streaming down\nDorothea's cheeks.",
+   "ru": "Незаметно для неё самой по щекам Доротеи покатились слёзы."
+  },
+  {
+   "en": "Ah…",
+   "sp": "Dorothea",
+   "ru": "А..."
+  },
+  {
+   "en": "…",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "(They don't need my protection anymore…\nThey've grown into noble knights all on their\nown…)",
+   "sp": "Dorothea",
+   "ru": "(Эти девочки больше не нуждаются в моей опеке...\nНастоящие, гордые рыцари...)"
+  },
+  {
+   "en": "(It looks like they've finally left the nest…)",
+   "sp": "Dorothea",
+   "ru": "(Наконец-то вы покидаете гнездо...)"
+  },
+  {
+   "en": "I feel it now. The deep sense of honor you each\ncarry with you.",
+   "sp": "Dorothea",
+   "ru": "...Да, я всё услышала.\nТу гордую решимость, что пустила корни в ваших сердцах."
+  },
+  {
+   "en": "Ms.Dorothea!",
+   "sp": "Miriam",
+   "ru": "Доротея-сама...!"
+  },
+  {
+   "en": "This is to show our gratitude!",
+   "sp": "Harriet",
+   "ru": "Такова наша благодарность вам!"
+  },
+  {
+   "en": "As a knight, I am grateful to you as well. Now…\nas fellow knights, shall we bring this duel to\na close?",
+   "sp": "Dorothea",
+   "ru": "— Что ж, и я отвечу вам как рыцарь со всей учтивостью.\nКак насчёт того, чтобы завершить дуэль... поединком один на один между командирами?"
+  },
+  {
+   "en": "Gladly!",
+   "sp": "Kate",
+   "ru": "Мы только этого и желали...!"
+  },
+  {
+   "en": "The battle is nearing its end. Dorothea and Kate,\nthe two leaders, ready their swords.",
+   "ru": "Наконец настаёт время решающего удара.\nОба лидера — машина Доротеи и машина Кейт — заносят длинные мечи."
+  },
+  {
+   "en": "Here I come!",
+   "sp": "Dorothea",
+   "ru": "Я начинаю!"
+  },
+  {
+   "en": "Me too!",
+   "sp": "Kate",
+   "ru": "И я с вами!"
+  },
+  {
+   "en": "But just then…",
+   "ru": "— Но в следующее мгновение."
+  },
+  {
+   "en": "A sudden emergency alert blares throughout Euro\nTower… No, the entire academy.",
+   "ru": "Внезапно пронзительный вой сирены разносится по всему Евротауэру\n— нет, по всей Академии."
+  },
+  {
+   "en": "Huh?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А?!"
+  },
+  {
+   "en": "Wh-what?",
+   "sp": "Euro Tower Student 1",
+   "ru": "Ч-что такое?"
+  },
+  {
+   "en": "Wait, is that the emergency alarm? I think I heard\nit during training…",
+   "sp": "Euro Tower Student 2",
+   "ru": "Эй, эта тревога... кажется, я слышала её на учениях..."
+  },
+  {
+   "en": "The alarm makes all the duelists stop where\nthey are.",
+   "ru": "Услышав внезапную сирену, Мириам и остальные прервали дуэль."
+  },
+  {
+   "en": "I stand up, my legs trembling. I've definitely heard\nthis alarm before.",
+   "ru": "Тем временем я поднялся на ноги, с трудом унимая дрожь в коленях.\nЭтот сигнал тревоги мне точно знаком."
+  },
+  {
+   "en": "This is…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это же..."
+  },
+  {
+   "en": "Then, as the alarm continues to sound, an\nemergency broadcast plays.",
+   "ru": "В тот же миг, словно вторя сирене,\nпрозвучало экстренное оповещение о надвигающейся угрозе."
+  },
+  {
+   "en": "Code 991! Repeat, Code 991!",
+   "sp": "Broadcast's voice",
+   "ru": "«Код 991»! Повторяю, объявлен «Код 991»!!"
+  },
+  {
+   "en": "That phrase stirs something deep in my lost\nmemories. This should be the first time I'm hearing\nit, but the words are ingrained in me.",
+   "ru": "Мои утраченные, казалось бы, воспоминания внезапно обострили все чувства.\nХотя я впервые слышал такое сочетание слов, оно показалось мне до боли знакомым."
+  },
+  {
+   "en": "Code 991… That's the code for a large-scale\nenemy attack…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Код... 991... Появление... крупной враждебной... угрозы..."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
