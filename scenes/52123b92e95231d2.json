@@ -1,0 +1,407 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 06:21",
+ "time": "2026-12-15T12:57:23Z",
+ "anchors": 53,
+ "gapFilled": 17,
+ "delta": 12220,
+ "lines": [
+  {
+   "en": "Argh!\nIt's all your fault we can't go out for cake now!",
+   "sp": "Euro Tower Student 2",
+   "ru": "У-ня-ан!\nИз-за вас я теперь не смогу поесть сладостей!"
+  },
+  {
+   "en": "Don't just attack randomly. Sure, you'll probably\nhit an enemy no matter where you shoot, but…",
+   "sp": "Euro Tower Student 1",
+   "ru": "Эй, не пали наугад.\nХотя куда ни выстрели — всё равно попадёшь во врага..."
+  },
+  {
+   "en": "Unlike in the Maze, we can escape into the air\nif things get rocky! This is no problem! We're\ninvincible in the skies!",
+   "sp": "Euro Tower Student 2",
+   "ru": "В отличие от Лабиринта, тут, если прижмёт, можно улететь в небо!\nПроще просто-ого! Я с воздуха всех разнесу, я — имба!!"
+  },
+  {
+   "en": "Yeah… With this many MGs, the enemy numbers\ndo seem to be steadily decreasing…",
+   "sp": "Euro Tower Student 3",
+   "ru": "Ну... раз уж вывели столько MG,\nчисло врагов и правда заметно убывает..."
+  },
+  {
+   "en": "Whoa! Its tail nearly hit me!",
+   "sp": "Euro Tower Student 2",
+   "ru": "Ой! Чуть хвостом не задело!"
+  },
+  {
+   "en": "Hey, are you okay?!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Эй, ты в порядке?!"
+  },
+  {
+   "en": "No problem! I can just escape up into the skies, so--",
+   "sp": "Euro Tower Student 2",
+   "ru": "Да всё путём! Я ведь могу вот так уйти вверх..."
+  },
+  {
+   "en": "Hgh!",
+   "sp": "Euro Tower Student 2",
+   "ru": "Угх!!"
+  },
+  {
+   "en": "Are you okay?!",
+   "sp": "Euro Tower Student 3",
+   "ru": "Ты как, жива?!"
+  },
+  {
+   "en": "No way! What was that beam?! It only grazed me,\nbut it took my left arm straight off!",
+   "sp": "Euro Tower Student 2",
+   "ru": "Да ладно?! Что это за луч был сейчас?!\nТолько задело, а левую руку уже снесло...?!"
+  },
+  {
+   "en": "Wait, is that one of those Plasma Strains we\nlearned about in class?!",
+   "sp": "Euro Tower Student 1",
+   "ru": "Неужели это...\nте самые плазменные особи, про которых нам рассказывали на уроках...?!"
+  },
+  {
+   "en": "The first defensive line is broken!\nAll units, retreat!",
+   "sp": "Broadcast's voice",
+   "ru": "Первая линия обороны прорвана!\nМашины отступают!"
+  },
+  {
+   "en": "What?! That was way too fast!",
+   "sp": "Lucie",
+   "ru": "Что?! Слишком быстро...!"
+  },
+  {
+   "en": "N-no way… How was the line broken so quickly\nwith that many MGs fighting?!",
+   "sp": "Kate",
+   "ru": "Н-не может быть... Выдвинулось столько MG,\nи всё равно линию прорвали...!"
+  },
+  {
+   "en": "We are now broadcasting footage from the front\nline. All pilots, check your devices!",
+   "sp": "Broadcast's voice",
+   "ru": "Поступила видеосвязь с передовой.\nВсем проверить на своих терминалах!"
+  },
+  {
+   "en": "Those are…!",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Plasma Strains?! And this many of them?! Did\nthey climb up from the Crystal Belt?",
+   "sp": "Dorothea",
+   "ru": "Плазменный вид...?! Да ещё и не один...!\nОни что, поднялись из самого Кристаллического пояса?!"
+  },
+  {
+   "en": "There's a giant one in the center too!",
+   "sp": "Miriam",
+   "ru": "А в центре ещё и огромная особь...!"
+  },
+  {
+   "en": "I knew they'd show up!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так и знал, что они вылезут...!"
+  },
+  {
+   "en": "The second defensive line is in a state of panic!\nSome pilots are ignoring orders and fleeing!",
+   "sp": "Announcement",
+   "ru": "На второй линии обороны тоже паника...!\nНекоторые покидают строй без приказа!"
+  },
+  {
+   "en": "The operator's voice echoes through the hangar, thick with desperation.",
+   "ru": "Даже в голосе оператора, звучавшем под сводами ангара,\nотчётливо слышалось отчаяние."
+  },
+  {
+   "en": "It's no wonder.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Неудивительно."
+  },
+  {
+   "en": "Most of the pilots have never fought a Plasma\nStrain before…",
+   "sp": "Claudia",
+   "ru": "Да и вообще, почти никто из пилотов ни разу не сталкивался в бою\nс плазменным видом..."
+  },
+  {
+   "en": "And it's even more dangerous on the surface than\nin the cramped Maze. There's no cover, so their\nattacks hit a wider range.",
+   "sp": "Harriet",
+   "ru": "К тому же, в отличие от тесного Лабиринта, на поверхности опаснее.\nУкрытий нет, поэтому атаки врага накрывают огромную площадь."
+  },
+  {
+   "en": "Even I'm still scared of the Plasma Strains…\nIt's crazy to have to suddenly fight an enemy you've\nnever even seen before.",
+   "sp": "Miriam",
+   "ru": "Даже мне... до сих пор всё равно страшно.\nПоднять по тревоге и бросить против незнакомого врага — это перебор."
+  },
+  {
+   "en": "Not to mention, our main duty as pilots is to mine\nfor Tatsumiya Ore. Most students aren't used to\ndefensive battles.",
+   "sp": "Lucie",
+   "ru": "К тому же главная задача академических пилотов — добыча руды Тацумия.\nК оборонительным операциям они попросту не привыкли."
+  },
+  {
+   "en": "But… you're not most students, are you?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но... с тобой-то всё иначе, верно?"
+  },
+  {
+   "en": "Hmph, don't get your hopes up too high.",
+   "sp": "Lucie",
+   "ru": "...Хмык, ну и тяжеленные же надежды вы на меня взваливаете."
+  },
+  {
+   "en": "But we'll fight them if we have to.",
+   "sp": "Harriet",
+   "ru": "Ну, раз приказали сделать — сделаю, куда деваться."
+  },
+  {
+   "en": "Y-yeah… Thanks to our training, we're used to\ndealing with them, in a sense…",
+   "sp": "Kate",
+   "ru": "Д-да... Мы-то благодаря тренировкам...\nболее-менее привыкли, но..."
+  },
+  {
+   "en": "You'll be fine too, right, Ms.Dorothea? We've\nexplored the Crystal Belt and defeated Maze\nShifters lots of times in the past!",
+   "sp": "Miriam",
+   "ru": "Доротея-сама тоже справится! Давным-давно, когда она спускалась в Кристаллический пояс,\nона же сразилась с таким и победила!"
+  },
+  {
+   "en": "…!",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "Yes, of course.",
+   "sp": "Dorothea",
+   "ru": "...Да, конечно."
+  },
+  {
+   "en": "I am a noblewoman. Even as times change, I will\nsee the duties that are my birthright through to\nthe end.",
+   "sp": "Dorothea",
+   "ru": "Ведь я аристократка. Даже в меняющуюся эпоху\nя исполню долг, возложенный на меня с рождения."
+  },
+  {
+   "en": "Ms.Dorothea!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "If you've made up your mind, milady, all that's left\nfor us to do is follow you, no matter where that\ntakes us.",
+   "sp": "Lucie",
+   "ru": "Если барышня приняла решение,\nнам остаётся только следовать за ней до самого конца."
+  },
+  {
+   "en": "…!",
+   "sp": "Claudia"
+  },
+  {
+   "en": "%usernameusernameuserna%, do you have a plan?",
+   "sp": "Dorothea",
+   "ru": "%usernameusernameuserna%-сан.\nКаков план?"
+  },
+  {
+   "en": "The giant one they showed on the broadcast is\nour target. Once we eliminate it, we retake\ncontrol of the skies.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Наша цель — крупная особь, та самая, что мелькнула на записи.\nПрикончим её и вернём себе господство в воздухе над полем боя."
+  },
+  {
+   "en": "But how are we supposed to dodge those plasma\nbeams? One hit and we're done for…",
+   "sp": "Claudia",
+   "ru": "Но как мы увернёмся от этих плазменных лучей?\nТут никаких жизней не напасёшься."
+  },
+  {
+   "en": "I've got a way.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я уже всё продумал."
+  },
+  {
+   "en": "You do?",
+   "sp": "Kate",
+   "ru": "Продумали... как именно?"
+  },
+  {
+   "en": "We use the other Maze Shifters as a shield.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Использовать других мейзшифтеров как живой щит."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Claudia",
+   "ru": "А?"
+  },
+  {
+   "en": "Fly as low as you can and weave through the\nMaze Shifters.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Снизимся до самого предела и пойдём,\nбуквально лавируя между скоплениями мейзшифтеров."
+  },
+  {
+   "en": "Th-that's so reckless! We'll just get swallowed up\nby the smaller ones!",
+   "sp": "Claudia",
+   "ru": "Э-это же безумие!\nНас просто поглотит вражеская орда!"
+  },
+  {
+   "en": "Claudia and the other former Unity Edge members,\nnow under the Arcturus name, all turn pale.",
+   "ru": "Бывшие участницы Юнити Эдж во главе с Клаудией,\nсостоящие в Арктурус, тоже меняются в лице."
+  },
+  {
+   "en": "Will the other Maze Shifters even hold out against\nthe plasma beams for more than a few seconds?!",
+   "sp": "Arcturus Member 1",
+   "ru": "Да и вообще, сколько секунд протянет щит из мейзшифтеров\nпротив такого плазменного обстрела?!"
+  },
+  {
+   "en": "There's no way that'll work… I think we should\nprioritize staking out a defensive position…",
+   "sp": "Arcturus Member 2",
+   "ru": "Ничего из этого не выйдет...\nМожет, ещё не поздно сосредоточиться на обороне позиций..."
+  },
+  {
+   "en": "There's no other way, is there?",
+   "sp": "Arcturus Member 3",
+   "ru": "Другого выхода ведь нет, верно?"
+  },
+  {
+   "en": "Nope.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, нет."
+  },
+  {
+   "en": "Understood.",
+   "sp": "Dorothea",
+   "ru": "Поняла."
+  },
+  {
+   "en": "Dorothea?! If we move out now, we can stake out\na frontline base and establish a defensive line…",
+   "sp": "Claudia",
+   "ru": "Доротея-семпай...?!\nНе может быть... Может, всё-таки займём рубежи для обороны позиций —"
+  },
+  {
+   "en": "Leave that to the other squads. If we join in, it\nwill just give the Maze Shifters more time to reach\nthe academy center.",
+   "sp": "Dorothea",
+   "ru": "Предоставим это другим отрядам. Если ещё и мы\nпотратим на это время... враг дойдёт до самого центра Академии."
+  },
+  {
+   "en": "…!",
+   "sp": "Claudia"
+  },
+  {
+   "en": "My honor as a noblewoman means defending the\nweak… If I don't go now, how shall I retain that\nhonor?",
+   "sp": "Dorothea",
+   "ru": "Гордость аристократии в том, чтобы своей силой защищать слабых...\nЕсли я не пойду сейчас, как я смогу сберечь свою гордость?"
+  },
+  {
+   "en": "But as the team leader… I will not force anyone\nto participate.",
+   "sp": "Dorothea",
+   "ru": "...Впрочем, как лидер команды...\nя не принуждаю вас участвовать в этой операции."
+  },
+  {
+   "en": "It's a dangerous plan, and I cannot guarantee your\nsurvival. I will not criticize anyone who wishes to\ndrop out.",
+   "sp": "Dorothea",
+   "ru": "Это действительно опасная вылазка, где никто не гарантирует нам жизнь.\nЯ никого не стану винить."
+  },
+  {
+   "en": "L-Ms.Dorothea! Your unit is ready!",
+   "sp": "Female Engineering Student 1",
+   "ru": "Д-Доротея-сама...\nОбслуживание машины завершено...!"
+  },
+  {
+   "en": "Thank you.",
+   "sp": "Dorothea",
+   "ru": "Спасибо."
+  },
+  {
+   "en": "The others are ready too, aren't they?",
+   "sp": "Lucie",
+   "ru": "С остальными машинами так же, верно?"
+  },
+  {
+   "en": "Y-yes…",
+   "sp": "Female Engineering Student 1",
+   "ru": "Д-да..."
+  },
+  {
+   "en": "Thanks. Everyone, prepare for deployment\nat once.",
+   "sp": "Lucie",
+   "ru": "Отличная работа. Тогда немедленно начинаем подготовку к вылету."
+  },
+  {
+   "en": "Lucie…",
+   "sp": "Dorothea",
+   "ru": "Люси..."
+  },
+  {
+   "en": "I'll go too! I have to prove I wasn't all talk during\nthe duel!",
+   "sp": "Miriam",
+   "ru": "Я тоже полечу!\nНужно доказать, что всё показанное на дуэли было по-настоящему."
+  },
+  {
+   "en": "M-me too… I'm ready for this!",
+   "sp": "Kate",
+   "ru": "Я... я тоже... готова ко всему...!"
+  },
+  {
+   "en": "I'll protect your back, Ms.Dorothea.\nYou can trust me.",
+   "sp": "Harriet",
+   "ru": "Вашу спину, Доротея-сама, прикрою я.\nПоложитесь на меня."
+  },
+  {
+   "en": "Everyone…\nUnderstood. Just don't do anything reckless.",
+   "sp": "Dorothea",
+   "ru": "Девочки...\nХорошо, но, пожалуйста, не переусердствуйте."
+  },
+  {
+   "en": "…!",
+   "sp": "Claudia"
+  },
+  {
+   "en": "I'll go too!",
+   "sp": "Claudia",
+   "ru": "...Я тоже лечу!"
+  },
+  {
+   "en": "Claudia and the other three former Unity Edge\nmembers call after Dorothea and the maids as\nthey walk toward their units.",
+   "ru": "Вслед Доротее и остальным, шагавшим к своим машинам,\nкрикнули Клаудия и трое девушек из бывшего Юнити Эдж."
+  },
+  {
+   "en": "Protecting others with your life isn't just\nfor nobles… We have that honor too!",
+   "sp": "Claudia",
+   "ru": "Рисковать жизнью, защищая тех, кто дорог... Эта гордость\nпринадлежит не только аристократам... Она доступна и нам!"
+  },
+  {
+   "en": "Honor and conviction make people stronger\nregardless of class. That's what we've learned\nfrom watching you.",
+   "sp": "Claudia",
+   "ru": "Не происхождение, а гордость — сила чувств делает человека сильным.\nЯ поняла это, глядя на вас, семпай."
+  },
+  {
+   "en": "And most importantly of all, you're the leader of\nArcturus! We can't let you go alone!",
+   "sp": "Claudia",
+   "ru": "И главное — Доротея-семпай лидер Арктурус!\nМы не отпустим тебя одну!"
+  },
+  {
+   "en": "Claudia's courage reaches the other members,\nand they each volunteer to join in as well.",
+   "ru": "Храбрость Клаудии передаётся и остальным.\nУчастницы Арктурус одна за другой поднимают руки."
+  },
+  {
+   "en": "Th-that's right! We're Arcturus!",
+   "sp": "Arcturus Member 1",
+   "ru": "Д-да...! Ведь мы же Арктурус!"
+  },
+  {
+   "en": "The new era is one where commoners will stand\nup and fight with courage too! That's the vision\nwe need to show to people!",
+   "sp": "Arcturus Member 3",
+   "ru": "Простолюдины тоже смело поднимаются на борьбу — вот облик новой эпохи!\nДокажем это на собственном примере!"
+  },
+  {
+   "en": "If only the nobles go off to fight, that's not true\nharmony at all! We'll join you!",
+   "sp": "Arcturus Member 2",
+   "ru": "Какое же это единение, если мы отправим в бой одних аристократок?!\nМы тоже идём!"
+  },
+  {
+   "en": "At their shared declaration, Dorothea turns back\nto them with a smile and gives them a nod before\nheading for her unit.",
+   "ru": "Услышав их решение, Доротея обернулась с улыбкой,\nглубоко кивнула и вновь зашагала к своей машине."
+  },
+  {
+   "en": "(Morale is important… I need to make sure my\nresolve is up to the task too.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Боевой дух на высоте... Что ж, пора и мне настроиться как следует)"
+  }
+ ],
+ "names": [
+  "Female Engineering Student 1"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
