@@ -1,0 +1,495 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 06:21",
+ "time": "2026-12-15T13:10:38Z",
+ "anchors": 49,
+ "gapFilled": 41,
+ "delta": 12291,
+ "lines": [
+  {
+   "en": "Ten MGs, including me, fly toward the giant\nPlasma Strain.",
+   "ru": "Десять MG, включая мой,\nлетели в сторону крупной особи плазменного подвида."
+  },
+  {
+   "en": "Once we leave the Euro Tower hangar, the\nMaze Shifter horde stretches out before us like\na writhing, squirming shadow.",
+   "ru": "Вскоре после вылета из ангара Евротауэра\nмы засекли копошащуюся тень стаи мейзшифтеров."
+  },
+  {
+   "en": "From the sky, the horde is so vast, it looks like\na single pockmarked blob. It'd be enough to drive\na trypophobic insane.",
+   "ru": "Сверху их было так много, что они сливались почти в сплошную «поверхность».\nЧеловек с трипофобией от такого зрелища наверняка сошёл бы с ума."
+  },
+  {
+   "en": "Whoa… There are so many of them… They look\nlike one giant mass.",
+   "sp": "Miriam",
+   "ru": "Ух... Их так много, что...\nони уже кажутся одной огромной массой."
+  },
+  {
+   "en": "We're going to fly straight in there…\nThis is a crazy plan…",
+   "sp": "Lucie",
+   "ru": "И вот в эту гущу мы сейчас собираемся врезаться...\nДовольно безумный план, если вдуматься..."
+  },
+  {
+   "en": "Something like that. We'll put ourselves in danger\nif we hesitate at all, so we need to be a little\ncrazy.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно так. Малейшее колебание — и мы под ударом.\nБыть немного безумным тут даже кстати."
+  },
+  {
+   "en": "You scare me sometimes, you know that?\nThis is reminding me of training all over again.",
+   "sp": "Harriet",
+   "ru": "Ещё со времён тренировок мне порой становится от тебя жутковато."
+  },
+  {
+   "en": "All right… This is where our plan kicks into\naction! All units, reduce altitude as much\nas possible!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну что ж... Начинаем операцию!\nВсем машинам снизиться до предела!"
+  },
+  {
+   "en": "I have to push myself… ngh, hff… to the limit!",
+   "sp": "Kate",
+   "ru": "До предела... Кх, фух...!\nНужно обострить чувства до максимума..."
+  },
+  {
+   "en": "We'll crash if we get distracted for even a second…\nEveryone, stay focused!",
+   "sp": "Claudia",
+   "ru": "Стоит на миг потерять бдительность — и разобьёмся о землю...\nДевочки, не теряйте концентрации!"
+  },
+  {
+   "en": "Roger!",
+   "sp": "Arcturus Member 3",
+   "ru": "Принято!"
+  },
+  {
+   "en": "All of the units fly like an arrow into the horde\nof Maze Shifters.",
+   "ru": "Весь отряд, словно единая стрела,\nворвался в самую гущу мейзшифтеров."
+  },
+  {
+   "en": "My strategy is validated right away.",
+   "ru": "Смысл этого плана подтвердился мгновенно."
+  },
+  {
+   "en": "We're not getting hit by the plasma beams!",
+   "sp": "Kate",
+   "ru": "Плазмы и правда нет...!"
+  },
+  {
+   "en": "The enemies are concealing us from the Plasma\nStrain's attacks!",
+   "sp": "Harriet",
+   "ru": "Вражеская стая скрывает нас от плазменного подвида."
+  },
+  {
+   "en": "However… there are risks.",
+   "sp": "Dorothea",
+   "ru": "Но... есть и риск."
+  },
+  {
+   "en": "Incoming on the right!\nShoot it down!",
+   "sp": "Lucie",
+   "ru": "Идут!\nПравый фланг, огонь на подавление!"
+  },
+  {
+   "en": "There are enough of them to hide the ground\ncompletely, and they leap at us one after another.",
+   "ru": "Мейзшифтеры, заполонившие землю,\nодин за другим бросаются на нас."
+  },
+  {
+   "en": "Flying this close to the ground to hide ourselves\namongst the horde leaves us more vulnerable\nto attacks from the ground.",
+   "ru": "То, что мы прячемся в их толпе, означает лишь одно:\nснизу нас теперь легко достать."
+  },
+  {
+   "en": "Roger! Haaaahhh!",
+   "sp": "Miriam",
+   "ru": "Есть! Ха-а-а-а-а!!"
+  },
+  {
+   "en": "I won't let them touch you, Ms.Dorothea!",
+   "sp": "Kate",
+   "ru": "К Доротее-сама... и пальцем прикоснуться не дам...!"
+  },
+  {
+   "en": "They fly forward, maintaining a buffer of space\nfor safety while staying alert for any incoming\ndanger.",
+   "ru": "Постоянно следя за обстановкой и при малейшей угрозе сметая врагов,\nмы прокладываем безопасный коридор и продолжаем полёт."
+  },
+  {
+   "en": "They're all afraid, naturally. But no one utters the\nslightest word of complaint as they play their roles.",
+   "ru": "Разумеется, страшно всем.\nНо никто не жалуется — каждая чётко выполняет свою роль."
+  },
+  {
+   "en": "That's because what's driving them is a sense of\nduty that's stronger than fear. It's what allows them\nto shoulder such an immense burden.",
+   "ru": "Движет ими чувство долга, которое сильнее любого страха.\nСлишком многое лежит сейчас на их плечах."
+  },
+  {
+   "en": "Look, everyone… There are still many MGs\nfighting on the front line!",
+   "sp": "Dorothea",
+   "ru": "Смотрите... На передовой всё ещё сражается множество MG!"
+  },
+  {
+   "en": "They're still giving it their all! We can't chicken\nout now!",
+   "sp": "Lucie",
+   "ru": "Они всё ещё держатся...!\nЗначит, и нам тем более нельзя падать духом."
+  },
+  {
+   "en": "To give them hope, we have to take out the big\none.",
+   "sp": "Claudia",
+   "ru": "Чтобы стать для них надеждой,\nмы во что бы то ни стало должны сразить крупную особь."
+  },
+  {
+   "en": "What are you talking about? They're all part of\nthe plan too. Starting now, at least.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что за разговоры?\nОни тоже станут участниками этого боя. Прямо сейчас."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Claudia",
+   "ru": "А?"
+  },
+  {
+   "en": "This is a message for all pilots on the front line!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Всем пилотам на передовой!"
+  },
+  {
+   "en": "I switch to the open channel and start giving\ndirections to all of the pilots.",
+   "ru": "Переключившись на открытый канал,\nя передаю приказ девушкам, развёрнутым по всему периметру."
+  },
+  {
+   "en": "We're going to take down the giant Plasma Strain!\nI need you to support us as best you can and\nsecure a path for us!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Мы идём на штурм крупной особи плазменного подвида!\nПоддержите нас всеми силами и расчистите коридор для прорыва!"
+  },
+  {
+   "en": "The frontline pilots are doing their best, but\nthere's almost no cooperation between them.\nThey're completely disorganized.",
+   "ru": "Даже если они всё ещё отчаянно сражаются на передовой,\nслаженности у них почти нет. По сути, это просто разрозненная толпа."
+  },
+  {
+   "en": "So I give them an objective.",
+   "ru": "И я дал им приказ — дал цель."
+  },
+  {
+   "en": "What?! You're going to attack the big one?!\nAre you crazy?!",
+   "sp": "Hiiragi Building Student",
+   "ru": "...!! Штурм крупной особи плазменного подвида?!\nЧто у них на уме?!"
+  },
+  {
+   "en": "Even the normal-sized Plasma Strains are tough…",
+   "sp": "Euro Tower Student",
+   "ru": "Даже с обычным плазменным подвидом сладить нелегко...!"
+  },
+  {
+   "en": "Dorothea.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Доротея."
+  },
+  {
+   "en": "Hm? Y-yes?",
+   "sp": "Dorothea",
+   "ru": "А? Д-да."
+  },
+  {
+   "en": "Sorry, but could you lend me a hand here? It\nlooks like I'm not charismatic enough to convince\nthem.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Выручай.\nБоюсь, моей харизмы тут не хватит."
+  },
+  {
+   "en": "Me…?",
+   "sp": "Dorothea",
+   "ru": "Моей...?"
+  },
+  {
+   "en": "Who else is there? I need you to show your honor\nand conviction as a noble to the other pilots.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А чьей же ещё? Покажи им то, что называешь гордостью аристократии —\nсвои «чувства» — тем, кто о них и понятия не имеет."
+  },
+  {
+   "en": "Inspire them, just like how you inspired your\nmaids!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Как ты зажгла сердца Мириам и остальных,\nзажги теперь и их!"
+  },
+  {
+   "en": "I'll do my best!",
+   "sp": "Dorothea",
+   "ru": "Я постараюсь!"
+  },
+  {
+   "en": "The rest of you, I'm counting on you too!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Мириам и остальные, рассчитываю на вас!"
+  },
+  {
+   "en": "No problem! We'll show the honor we learned\nfrom Ms.Dorothea!",
+   "sp": "Miriam",
+   "ru": "Положись на нас! Покажем всем гордость, которой научились у Доротеи-сама!"
+  },
+  {
+   "en": "That's right! Now it's our turn to pass it on!",
+   "sp": "Harriet",
+   "ru": "Угу, точно...!\nДоротея-сама показала её нам, теперь наш черёд!"
+  },
+  {
+   "en": "Y-yeah! We'll show a noble's honor to everyone!",
+   "sp": "Kate",
+   "ru": "Д-да...! Покажем всем гордость аристократии...!"
+  },
+  {
+   "en": "Lucie, you help out too!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Люси, прикрой их тоже!"
+  },
+  {
+   "en": "Like I need to be told!",
+   "sp": "Lucie",
+   "ru": "Без тебя знаю!!"
+  },
+  {
+   "en": "At my orders, all of the units direct their attention\ntoward us. At the same time, Dorothea leads\neveryone in a single-file line at a low altitude.",
+   "ru": "После моего приказа внимание всех машин обратилось к нам. И тогда, с Доротеей во главе,\nвесь строй вытянулся в одну линию и понёсся на сверхмалой высоте."
+  },
+  {
+   "en": "Huh? Euro Tower units? They're flying so low,\nbut they're not getting shot down!",
+   "sp": "Scalar Building Student",
+   "ru": "Это же... машины из Евротауэра...?\nЛетят так низко и не падают...?!"
+  },
+  {
+   "en": "They're using the Maze Shifters as shields to\nguard against the Plasma Strains' attacks!",
+   "sp": "LOC Student",
+   "ru": "Невероятно... Они прикрываются другими мейзшифтерами,\nблокируя атаки плазменного подвида...!"
+  },
+  {
+   "en": "Are they actually going to pull it off?\nAre they going to get us out of this situation?",
+   "sp": "Euro Tower Student",
+   "ru": "Неужели... у них получится?\nОни и правда переломят этот бой...?"
+  },
+  {
+   "en": "All right! This is a message to all teams! Follow the\nTraining Commander's orders and support the strike\nteam! Hold on to hope!",
+   "sp": "Hiiragi Building Student",
+   "ru": "Есть...! Всем в отряде! Следуйте указаниям командира-наставника,\nподдержите штурмовую группу всеми силами! Не дайте надежде угаснуть!!"
+  },
+  {
+   "en": "Roger!",
+   "sp": "Hiiragi Building Team",
+   "ru": "Принято!"
+  },
+  {
+   "en": "We've got your backs!",
+   "sp": "LOC Student",
+   "ru": "Мы тоже не отстаём-м-м!"
+  },
+  {
+   "en": "We'll clear a path to the big one!",
+   "sp": "Scalar Building Student",
+   "ru": "Прорубим им дорогу к крупной особи!!"
+  },
+  {
+   "en": "Inspired by Dorothea's squad's fearless flying, the\npilots from the other campuses start working\ntogether to provide support.",
+   "ru": "Заворожённые бесстрашным полётом Доротеи, Мириам и остальных,\nпилоты из всех кампусов открыли слаженный заградительный огонь."
+  },
+  {
+   "en": "They find reassurance in Miriam, heroism in\nHarriet…",
+   "ru": "Кто-то почувствовал уверенность под защитой Мириам,\nкто-то увидел в Харриет образ настоящей героини,"
+  },
+  {
+   "en": "…confidence in Kate, and courage in Dorothea.",
+   "ru": "кому-то передалась непоколебимая решимость Кейт,\nа кто-то обрёл мужество благодаря Доротее."
+  },
+  {
+   "en": "You're all amazing…",
+   "sp": "Lucie",
+   "ru": "Ну вы даёте... девчонки."
+  },
+  {
+   "en": "The support from the other students makes our\nroute much less dangerous.",
+   "ru": "Благодаря огневой поддержке угроза на нашем маршруте стремительно тает."
+  },
+  {
+   "en": "Everyone…!",
+   "sp": "Dorothea",
+   "ru": "Девочки...!"
+  },
+  {
+   "en": "(Yes, that's right…)",
+   "sp": "Dorothea",
+   "ru": "Да, именно так."
+  },
+  {
+   "en": "(Our former class-based society is coming to an\nend… so I must continue my duties as a noblewoman\nuntil then…)",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "(I am prepared for life to change. But is this\nreally what my new duty ought to be?)",
+   "sp": "Dorothea",
+   "ru": "(Ах, вот оно что —)"
+  },
+  {
+   "en": "(My honor as a noble: to serve as a sword and\nshield to protect the weak…)",
+   "sp": "Dorothea",
+   "ru": "(Гордость аристократии — это готовность, не щадя себя, стать мечом\nи щитом для тех, кто слаб...)"
+  },
+  {
+   "en": "It was on that day, back during childhood,\nwhen she snuck out of her home as usual to\nplay with the children in town…",
+   "ru": "В тот далёкий день из детства, когда я, как обычно, тайком сбежала из дома\nпоиграть с городскими ребятами —"
+  },
+  {
+   "en": "You'd better not fall into the river and drown again.\nI won't save you next time.",
+   "sp": "Lucie (Past)",
+   "ru": "Смотри больше не падай в реку, а то утонешь.\nВ следующий раз спасать не стану."
+  },
+  {
+   "en": "Wait!",
+   "sp": "Dorothea (Young)",
+   "ru": "Подожди!"
+  },
+  {
+   "en": "…?",
+   "sp": "Lucie (Past)"
+  },
+  {
+   "en": "Why did you save me?",
+   "sp": "Dorothea (Young)",
+   "ru": "Почему ты меня спасла?"
+  },
+  {
+   "en": "Huh? Because protecting the weak is what you're\nsupposed to do.",
+   "sp": "Lucie (Past)",
+   "ru": "А?.. Разве не естественно спасать того, кто слабее?"
+  },
+  {
+   "en": "I'm… weak?",
+   "sp": "Dorothea (Young)",
+   "ru": "Я... слабая?"
+  },
+  {
+   "en": "You wouldn't call someone who nearly died of\ndrowning in a river strong, would you? I could\nswim across easily.",
+   "sp": "Lucie (Past)",
+   "ru": "Того, кто чуть не утонул в реке, «сильным» точно не назовёшь, верно?\nЯ бы её влёгкую переплыла."
+  },
+  {
+   "en": "Or what? Do you think an orphan like me is\nautomatically weaker than a fancy noble like\nyou?",
+   "sp": "Lucie (Past)",
+   "ru": "Или что? Бездомную сироту вроде меня\nты без раздумий считаешь слабее себя, благородной барышни?"
+  },
+  {
+   "en": "N-no, that's not what I meant… It's just… no one\nhas ever seen me as weak before…",
+   "sp": "Dorothea (Young)",
+   "ru": "Н-нет, я вовсе не это хотела сказать...\nЯ... просто впервые поняла, что на самом деле слаба..."
+  },
+  {
+   "en": "Hmm… Well, okay. Anyway, bye--",
+   "sp": "Lucie (Past)",
+   "ru": "Хм... Вот как. Ну, тогда я пошла —"
+  },
+  {
+   "en": "Wait!",
+   "sp": "Dorothea (Young)",
+   "ru": "Постой!"
+  },
+  {
+   "en": "What? Is there something else?",
+   "sp": "Lucie (Past)",
+   "ru": "Тебе ещё что-то нужно...?"
+  },
+  {
+   "en": "I think you're amazing for helping those weaker\nthan yourself without thinking twice!",
+   "sp": "Dorothea (Young)",
+   "ru": "Безо всяких условий протянуть руку слабому, кем бы он ни был...\nТы потрясающая!"
+  },
+  {
+   "en": "Oh… uh… th-thanks…",
+   "sp": "Lucie (Past)",
+   "ru": "Э... а... ну, спасибо..."
+  },
+  {
+   "en": "I want to be noble and heroic like you… As a\nnoblewoman in training, I need an example to\naspire to!",
+   "sp": "Dorothea (Young)",
+   "ru": "Я тоже хочу стать таким же благородным человеком, как ты...\nНаверняка именно это и нужно аристократу, чтобы оставаться аристократом..."
+  },
+  {
+   "en": "Oh, uh…",
+   "sp": "Lucie (Past)",
+   "ru": "А, эм..."
+  },
+  {
+   "en": "So please!",
+   "sp": "Dorothea (Young)",
+   "ru": "Поэтому!!"
+  },
+  {
+   "en": "Be my friend! I want you beside me as my special\ncompanion at all times!",
+   "sp": "Dorothea (Young)",
+   "ru": "Прошу, стань отныне моей подругой — «особенной» для меня —\nи останься рядом навсегда?!"
+  },
+  {
+   "en": "Huh?",
+   "sp": "Lucie (Past)",
+   "ru": "А?"
+  },
+  {
+   "en": "What kind of request is that?!",
+   "sp": "Lucie (Past)",
+   "ru": "Ты что такое несёшь...?!"
+  },
+  {
+   "en": "Oh dear, I haven't even introduced myself yet!\nI am Dorothea Kirkland! It's my pleasure to make\nyour acquaintance!",
+   "sp": "Dorothea (Young)",
+   "ru": "Кстати, я ведь даже не представилась! Меня зовут\nДоротея Киркленд! Я ещё многого не умею, но прошу любить и жаловать!"
+  },
+  {
+   "en": "The duty I must fulfill now is…",
+   "sp": "Dorothea",
+   "ru": "Долг, который я должна исполнить —"
+  },
+  {
+   "en": "(To bring an end to the era of class divisions\nmyself. And to that end, I must pass on my honor\nand conviction to those around me.)",
+   "sp": "Dorothea",
+   "ru": "(То, что я обязана совершить в эту эпоху, когда сословие аристократии уходит в прошлое.\nПередать всем эту гордость, эти чувства)"
+  },
+  {
+   "en": "(I must pass on to the others what Lucie once\npassed on to me!)",
+   "sp": "Dorothea",
+   "ru": "(Передать всем те драгоценные чувства, которым меня когда-то научила Люси...!)"
+  },
+  {
+   "en": "(The maids, Claudia and the other Arcturus members,\nand even the other academy pilots…\nThey all carry this honor with them!)",
+   "sp": "Dorothea",
+   "ru": "(Как их приняли Мириам и остальные, так же и Клаудия-сан,\nи вся Академия... обязательно примут эту гордость...!)"
+  },
+  {
+   "en": "(I need to embody that honor and show the way\nforward with my own actions!)",
+   "sp": "Dorothea",
+   "ru": "(Для этого я должна продолжать воплощать её в себе.\nПоказать на собственном примере, доказать делом — и передать...!)"
+  },
+  {
+   "en": "Then, I see it up ahead.",
+   "ru": "И вот в конце маршрута наконец показалась цель."
+  },
+  {
+   "en": "In the throng of Maze Shifters…",
+   "ru": "Сверхплотное скопление мейзшифтеров —"
+  },
+  {
+   "en": "A giant Plasma Strain towers above the normal\nPlasma Strains as well as several other varieties\nof Maze Shifter.",
+   "ru": "Во главе с крупной особью и обычными особями плазменного подвида\nперед нами предстала целая свита из самых разных мейзшифтеров."
+  },
+  {
+   "en": "This is the moment of truth! Go straight for the\none in the middle!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот он, решающий момент! Прорываемся прямо по центру!"
+  },
+  {
+   "en": "All units, follow me!",
+   "sp": "Dorothea",
+   "ru": "Всем машинам, следуйте за мной!!"
+  },
+  {
+   "en": "Roger!",
+   "sp": "Everyone Else",
+   "ru": "Принято!"
+  }
+ ],
+ "names": [
+  "Hiiragi Building Team",
+  "Lucie (Past)",
+  "Dorothea (Young)"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
