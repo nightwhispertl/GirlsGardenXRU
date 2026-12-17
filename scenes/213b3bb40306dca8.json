@@ -1,0 +1,275 @@
+{
+ "v": 1,
+ "plugin": "0.2.0",
+ "pack": "2026-12-14 06:21",
+ "time": "2026-12-15T12:03:35Z",
+ "anchors": 33,
+ "gapFilled": 18,
+ "delta": 11949,
+ "lines": [
+  {
+   "en": "And so, the day of the duel arrives…",
+   "ru": "День дуэли..."
+  },
+  {
+   "en": "In the training facility, three units face down two.\nAs they surround Dorothea and Claudia, the\naudience gulps.",
+   "ru": "На тренировочной арене друг напротив друга стояли три MG и два MG.\nНа расстоянии, затаив дыхание, за ними наблюдала огромная толпа зрителей."
+  },
+  {
+   "en": "(This duel is a serious battle with full combat\narmaments and real ammo. The tension is\nnext-level.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Рыцарский поединок на MG — это настоящий бой на реальных машинах и с боевыми снарядами...\nНапряжение тут совсем иное.)"
+  },
+  {
+   "en": "(Last night, \"Duel\" was trending…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Говорят, вчера слова «дуэль» и «Рыцарский поединок на MG»\nдаже вышли в тренды поиска...)"
+  },
+  {
+   "en": "(That's both evidence that everyone's eyes are\non this duel, but also that everyone had nearly\nforgotten the tradition of duelling…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Это доказывает и то, как пристально все следят за этим боем,\nи то, насколько забытой стала сама традиция «дуэли»...)"
+  },
+  {
+   "en": "The maids have the numerical advantage, but\nmost people anticipate Dorothea and Claudia\nwinning.",
+   "ru": "По количеству машин перевес вроде бы на стороне Мириам,\nно большинство ставит на победу команды Доротеи."
+  },
+  {
+   "en": "Dorothea is one of the top pilots at the academy,\nand Claudia isn't far behind.",
+   "ru": "Доротея — одна из сильнейших во всей академии,\nа Клаудия — пилот, чью силу признаёт даже она."
+  },
+  {
+   "en": "Being one unit down is barely a handicap--that\nseems to be the consensus, at least.",
+   "ru": "При таком раскладе разница в одну машину даже форой не считается —\nтак думали почти все."
+  },
+  {
+   "en": "The duel between Team A, consisting of the leader,\nDorothea Kirkland, plus Claudia Wagner…",
+   "sp": "Teacher with Sharp Eyes",
+   "ru": "со стороны лидера Кейт Фурнье, а также Мириам Хейворд\nи Харриет Миллс."
+  },
+  {
+   "en": "…and Team B, consisting of Kate Fournier, the\nleader, plus Miriam Hayward and Harriet Mills,\nwill now commence.",
+   "sp": "Teacher with Sharp Eyes",
+   "ru": "Объявляется начало дуэли за восстановление чести —\nпротив лидера Доротеи Киркленд и Клаудии Вагнер..."
+  },
+  {
+   "en": "According to the traditional rules, the first team\nto incapacitate the opposing team's leader\nis the victor.",
+   "sp": "Teacher with Sharp Eyes",
+   "ru": "По старинным правилам побеждает та сторона,\nкоторая первой выведет из строя машину лидера противника."
+  },
+  {
+   "en": "Incidentally, in this duel, their MGs are outfitted\nfor actual combat with Maze Shifters, not\ntraining or exhibition armaments.",
+   "ru": "К слову, всё вооружение, используемое в этом «Рыцарском поединке на MG»,\nне учебное, а настоящее боевое снаряжение против Мейзшифтеров."
+  },
+  {
+   "en": "In other words, one wrong move could mean death.\nIn that way, this duel differs significantly from\nnormal MG competitions.",
+   "ru": "Иными словами, одна ошибка может стоить жизни.\nИменно этим дуэль принципиально отличается от обычных соревнований на MG."
+  },
+  {
+   "en": "That's why a certain degree of resolve is required.",
+   "ru": "Именно поэтому от участниц требуется соответствующая решимость."
+  },
+  {
+   "en": "Both teams, salute!",
+   "sp": "Teacher with Sharp Eyes",
+   "ru": "Обе стороны — салют!"
+  },
+  {
+   "en": "All five MGs perform a salute.",
+   "ru": "Все пять MG синхронно склонили корпуса в поклоне."
+  },
+  {
+   "en": "I will take everything you have!",
+   "sp": "Dorothea",
+   "ru": "...Я приму всё, на что вы способны, в полную силу!"
+  },
+  {
+   "en": "Here we come, Ms.Dorothea!",
+   "sp": "Miriam",
+   "ru": "Вперёд, Доротея-сама!"
+  },
+  {
+   "en": "At the starting signal, the three maids make the\nfirst move.",
+   "ru": "...И с сигналом к началу дуэли тройка первой рванула вперёд."
+  },
+  {
+   "en": "Haaaahhh!",
+   "sp": "Miriam",
+   "ru": "Ха-а-а-а!!"
+  },
+  {
+   "en": "Miriam leads the charge. Despite her battle cry,\nher charge isn't reckless at all.",
+   "ru": "В авангарде пошла Мириам,\nно, вопреки боевому кличу, она не стала безрассудно бросаться в атаку."
+  },
+  {
+   "en": "Ngh, they're keeping their distance! Maintaining\ntheir formation at this speed… I'm impressed!",
+   "sp": "Claudia",
+   "ru": "Кх, какая быстрая...!\nИ при такой скорости такая устойчивость... Впечатляет!"
+  },
+  {
+   "en": "But… aren't they going to close in?",
+   "sp": "Claudia",
+   "ru": "Но... она не идёт на сближение?.."
+  },
+  {
+   "en": "Her eyes are on Millie…\nThis is our chance.",
+   "sp": "Harriet",
+   "ru": "Внимание переключилось на Милли...\nВот... мой шанс."
+  },
+  {
+   "en": "While Miriam draws Claudia's attention, Harriet\nmoves into Dorothea's blind spot.",
+   "ru": "Пока Мириам отвлекала на себя Клаудию,\nХарриет зашла в слепую зону Доротеи."
+  },
+  {
+   "en": "Now!",
+   "sp": "Harriet",
+   "ru": "Сейчас...!"
+  },
+  {
+   "en": "It won't be that easy!",
+   "sp": "Dorothea",
+   "ru": "Наивно...!"
+  },
+  {
+   "en": "But Dorothea has caught on to their strategy.\nShe calmly strikes back at Harriet.",
+   "ru": "Похоже, Доротея просчитала и этот манёвр,\nхладнокровно парировав атаку Харриет."
+  },
+  {
+   "en": "But just then…",
+   "ru": "Но в то же мгновение..."
+  },
+  {
+   "en": "Just as planned!",
+   "sp": "Kate",
+   "ru": "Всё... по плану...!!"
+  },
+  {
+   "en": "Huh?!",
+   "sp": "Dorothea",
+   "ru": "А?!"
+  },
+  {
+   "en": "In that instant, Kate flies in from the side with a\nbold slash.",
+   "ru": "Воспользовавшись этой крошечной брешью,\nКейт отчаянно бросилась вплотную к Доротее и нанесла рубящий удар."
+  },
+  {
+   "en": "In this battle, don't think about winning.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Слушайте внимательно. В этом бою даже не думайте о победе."
+  },
+  {
+   "en": "Huh?!",
+   "sp": "Miriam",
+   "ru": "А?!"
+  },
+  {
+   "en": "Your opponents are Dorothea and Claudia. If you\nplay their game, you won't stand a chance.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ваши противники — Доротея и Клаудия.\nВ честном бою шансов победить у вас нет."
+  },
+  {
+   "en": "You don't mince words, do you? \nBut I was thinking the same thing.",
+   "sp": "Harriet",
+   "ru": "Как вы прямолинейны.\nНу, я тоже так думаю."
+  },
+  {
+   "en": "Th-then what should we do?",
+   "sp": "Kate",
+   "ru": "Т-тогда... что же нам делать?.."
+  },
+  {
+   "en": "You have only one goal: land the perfect attack\non Dorothea.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Цель вашей операции ровно одна.\nВложить всю душу и нанести Доротее ваш лучший удар."
+  },
+  {
+   "en": "The perfect attack?",
+   "sp": "Miriam",
+   "ru": "Лучший удар?.."
+  },
+  {
+   "en": "That's right. Your entire strategy revolves around\nsetting up that one attack.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да. Потратьте все силы ради того, чтобы обрушить его на неё!"
+  },
+  {
+   "en": "I'll do my best to distract Claudia…",
+   "sp": "Miriam",
+   "ru": "Я изо всех сил отвлеку Клаудию-сан..."
+  },
+  {
+   "en": "I'll create an opening by startling Ms.Dorothea…",
+   "sp": "Harriet",
+   "ru": "Я заставлю Доротею-сама пошатнуться и создам брешь."
+  },
+  {
+   "en": "And I'll use that opening to strike!",
+   "sp": "Kate",
+   "ru": "А я...!\nЯ воспользуюсь шансом, который вы мне дадите, и пробью её...!"
+  },
+  {
+   "en": "Nghhhhh!",
+   "sp": "Dorothea",
+   "ru": "Кх-у-у-у...!!"
+  },
+  {
+   "en": "Kate's strike cleaves through the armor of Dorothea's\nunit.",
+   "ru": "Удар Кейт рассёк броню машины Доротеи."
+  },
+  {
+   "en": "(It's not a critical blow… It's too shallow. But it\nwas still a brilliant strike.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Не смертельный... поверхностный. Но удар великолепный.)"
+  },
+  {
+   "en": "(I didn't know they had gotten this much stronger!\nThis must be the result of %usernameusernameuserna%'s\ntraining…)",
+   "sp": "Dorothea",
+   "ru": "(Мириам и остальные стали настолько сильными...!\nВот она — сила наставничества %usernameusernameuserna%-сана...!)"
+  },
+  {
+   "en": "(He took them to a level I never could…)",
+   "sp": "Dorothea",
+   "ru": "(Уровень, до которого я никогда не смогла бы их довести...)"
+  },
+  {
+   "en": "(Ahh… The one limiting them was me all along…)",
+   "sp": "Dorothea",
+   "ru": "(Ах... значит, потолок для этих девочек\nсоздавала не кто иная, как я сама...)"
+  },
+  {
+   "en": "Dorothea!\nNgh, I have to provide cover!",
+   "sp": "Claudia",
+   "ru": "Доротея-семпай!\nКх, нужно её прикрыть...!"
+  },
+  {
+   "en": "Not happening!",
+   "sp": "Miriam",
+   "ru": "Не позволю!"
+  },
+  {
+   "en": "Ngh!",
+   "sp": "Claudia",
+   "ru": "Нгх!"
+  },
+  {
+   "en": "We're too far apart to provide support!\nWe have to fight on our own!",
+   "sp": "Claudia",
+   "ru": "Расстояние между нами слишком велико,\nмы оказались изолированы друг от друга...!"
+  },
+  {
+   "en": "Kate, don't rest on your laurels after one attack.\nKeep pushing.",
+   "sp": "Harriet",
+   "ru": "Кей, не останавливайся на одном ударе.\nПродолжаем в том же духе!"
+  },
+  {
+   "en": "Yep! Of course!",
+   "sp": "Kate",
+   "ru": "Угу...! Конечно!"
+  }
+ ],
+ "names": [
+  "Teacher with Sharp Eyes"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
