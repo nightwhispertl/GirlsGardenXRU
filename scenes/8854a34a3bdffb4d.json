@@ -1,0 +1,135 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 07:21",
+ "time": "2026-12-19T16:53:03Z",
+ "anchors": 21,
+ "gapFilled": 3,
+ "delta": 73152,
+ "lines": [
+  {
+   "en": "While I was tidying the field,\nI saw Rosie running over to me.",
+   "ru": "Когда я приводил площадку в порядок,\nко мне подбежала Рози."
+  },
+  {
+   "en": "Hey, junior! You're tidying up right now, aren't you?",
+   "sp": "Rosie",
+   "ru": "Э-эй, кохай-кун! Ты сейчас убираешься?"
+  },
+  {
+   "en": "Yeah, I am... Why are you on the field in that outfit?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага, вроде того... а зачем ты в таком виде на площадку пришла?"
+  },
+  {
+   "en": "...This is an absolute secret, okay?\nYou can't tell anyone, alright?",
+   "sp": "Rosie",
+   "ru": "...Только это строжайший секрет, ладно?\nНикому больше ни слова!"
+  },
+  {
+   "en": "Y-Yeah... Got it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, д-да... понял."
+  },
+  {
+   "en": "(Serious expression... This seems like a serious topic.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Такое серьёзное лицо... видимо, речь о чём-то важном.)"
+  },
+  {
+   "en": "...Lately I've been overeating and my stomach's gotten a bit bigger... Just now,\nI tried on this outfit and noticed it, so I'm here to slim down...!",
+   "sp": "Rosie",
+   "ru": "...Последнее время я слишком много ела, и животик чуть выпирает...\nНедавно надела этот наряд, заметила и прибежала худеть!.."
+  },
+  {
+   "en": "...R-Really?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...В-вот оно что."
+  },
+  {
+   "en": "That's right! It's all so squishy...\nThis kind of outfit is embarrassing if you're not slim...",
+   "sp": "Rosie",
+   "ru": "Да-а! Прямо мягенький такой стал...\nА в таком костюме без стройной талии стыдно показываться..."
+  },
+  {
+   "en": "(Taking it seriously was a mistake... Still, looking at senpai,\nshe doesn't seem chubby at all.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Зря я воспринял всё так серьёзно... Да и если присмотреться,\nя бы не сказал, что семпай поправилась.)"
+  },
+  {
+   "en": "Maybe it's a matter of how you carry yourself?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Может, дело просто в том, как ты держишь осанку?"
+  },
+  {
+   "en": "Carry yourself?",
+   "sp": "Rosie",
+   "ru": "В осанке?"
+  },
+  {
+   "en": "Ah, since the outfit emphasizes your body lines,\nyou might improve it by focusing on your posture instead of just dieting.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну да, наряд обтягивающий, линии тела сразу видны.\nВозможно, правильная стойка поможет лучше обычной диеты."
+  },
+  {
+   "en": "Really?! I just assumed I'd gained weight\nand my stomach was sticking out...",
+   "sp": "Rosie",
+   "ru": "Правда, что ли?! А я-то думала, что просто растолстела,\nвот живот и вылез..."
+  },
+  {
+   "en": "Hey hey, please teach me the method!\nHonestly, dieting with meal restrictions is hard...!",
+   "sp": "Rosie",
+   "ru": "Слушай, расскажи, как это сделать!\nНа самом деле сидеть на диете и ограничивать себя в еде так тяжело!.."
+  },
+  {
+   "en": "Ah, if now works, I'll teach you.\nExtreme dieting is bad for your body, after all.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ладно, если прямо сейчас — покажу.\nЧрезмерные диеты всё равно вредят здоровью."
+  },
+  {
+   "en": "Yay! Thanks, junior!\nHehe, I really do have the best junior!",
+   "sp": "Rosie",
+   "ru": "Ура-а! Спасибо, кохай-кун!\nХи-хи, всё-таки лучший кохай на свете — это бесценно!"
+  },
+  {
+   "en": "And so, I taught senpai a few ways\nto make her body lines look slimmer.",
+   "ru": "И я показал семпай несколько приёмов,\nблагодаря которым фигура выглядит заметно стройнее."
+  },
+  {
+   "en": "You don't really look that chubby, you know?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "По-моему, ты совсем не выглядишь полной?"
+  },
+  {
+   "en": "No... I'm happy you say that,\nbut this kind of outfit makes it stand out, doesn't it?",
+   "sp": "Rosie",
+   "ru": "Не-а... приятно, конечно, что ты так говоришь,\nно в таком костюме всё сразу бросается в глаза, понимаешь?"
+  },
+  {
+   "en": "I guess so...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "So, I was shocked in front of the mirror!\nNo way! Did I have this much on me...?!",
+   "sp": "Rosie",
+   "ru": "Я как глянула в зеркало — чуть в обморок не упала!\nНеужели у меня тут столько лишнего наросло?!.."
+  },
+  {
+   "en": "Working out can't hurt, so until I can pull off this outfit,\nI'm going to train hard!",
+   "sp": "Rosie",
+   "ru": "Тренировки лишними не бывают, так что пока не стану идеально\nсмотреться в этом наряде, буду заниматься вовсю!"
+  },
+  {
+   "en": "...I see. Do your best.\nI'll keep tidying the field for now.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Понятно, удачи.\nА я пока продолжу приводить площадку в порядок."
+  },
+  {
+   "en": "After seeing off senpai, all pumped up to diet,\nI continued tidying the field.",
+   "ru": "Проводив взглядом воодушевлённую предстоящим похудением семпай,\nя вернулся к уборке площадки."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
