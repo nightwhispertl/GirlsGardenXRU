@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 03:21",
+ "time": "2026-12-19T08:08:14Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Alright everyone, catch ya later~♪\r\nThis has been Fl∞ty~♪ Thanks for tuning in~!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "When I entered the cafe, Flute, who had just finished streaming, caught my eye.",
+   "miss": true
+  },
+  {
+   "en": "Phew, time for a little break~",
+   "sp": "Flute",
+   "ru": "Фух, устала! Давайте немного передохнём."
+  },
+  {
+   "en": "You were streaming? Good work.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, %usernameusernameuserna%. Good work to you too!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, good work.\nSo what were you doing in that stream earlier?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes, I was asked to promote this shop's Christmas Fair!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "There's a collab menu too!\nＦｌ∞ｔｙ Special Boppy Snow-Viewing Parfait! Isn't it super cute!?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Flute brought out a parfait with a snowman-shaped water mochi base, decorated with fruit and cream made to look like snow.",
+   "miss": true
+  },
+  {
+   "en": "Just like Flute says, it's incredibly cute.\nAnd it looks delicious.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, right!\nDon't you think this is the most boppy thing ever?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, ah... I guess so. I think so too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...А-а, угу.\nНу, вообще-то да."
+  },
+  {
+   "en": "There are still parts of 'boppy' I don't quite understand, but for now, I just nodded along.",
+   "miss": true
+  },
+  {
+   "en": "So then, %usernameusernameuserna%,\nahn!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Oh, yeah...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Д-да, конечно."
+  },
+  {
+   "en": "And so, I ended up eating the special parfait, served by a beaming, delighted Flute.",
+   "miss": true
+  },
+  {
+   "en": "It really has a boppy-cute vibe.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Boppy-cute...?\nUm, what are you saying...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Eh, uh, was I wrong? Sorry.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А?! П-прошу прощения!"
+  },
+  {
+   "en": "Hehe, 'boppy' can't be mastered in a day, you know!\n%usernameusernameuserna%!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "It seems like the day I'll be able to use 'boppy' naturally is still far off...",
+   "miss": true
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
