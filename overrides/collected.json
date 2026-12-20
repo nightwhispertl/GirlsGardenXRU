@@ -1,0 +1,1065 @@
+{
+ "_comment": "auto-aligned from collected scenes",
+ "lines": {
+  "Led by Flute and Carina, we made our way to the shopping mall.": {
+   "idx": 98135,
+   "ja": "フルートとカリナに率いられる形で、\n俺達はショッピングモールへと向かっていた。",
+   "sim": 0.9
+  },
+  "So we're buying clothes, but... just exactly why?": {
+   "idx": 98136,
+   "ja": "服を買うということですが……一体全体、なぜ……？",
+   "sim": 0.79
+  },
+  "We absolutely need new outfits!": {
+   "idx": 98137,
+   "ja": "新しいお洋服が絶対に必要です！",
+   "sim": 1.0
+  },
+  "Aren't we heading to an event venue where everyone's in cosplay?": {
+   "idx": 98138,
+   "ja": "だってこれから行くのは、\n皆がコスプレしているイベント会場なんですよね？",
+   "sim": 0.57
+  },
+  "So if Flute and the rest of us don't cosplay too,\nwe might get kicked out!": {
+   "idx": 98139,
+   "ja": "なら、フルート達もコスプレしなければ、\n追い出されてしまうかもしれません！",
+   "sim": 0.82
+  },
+  "(I mean, it's not like that's actually going to happen... but I guess wearing Disciplinary Committee uniforms would make people wary of us.)": {
+   "idx": 98140,
+   "ja": "いやさすがにそんなことはないだろうけど……\nまあ、風紀委員の制服だと警戒されるってのはあるな。",
+   "sim": 0.28
+  },
+  "Kids up to no good would scatter the moment we get close, I bet~": {
+   "idx": 98141,
+   "ja": "やましいことをしてる子なんか、\n近づく前に、即で退散しちゃうだろうねー。",
+   "sim": 0.26
+  },
+  "I suppose... we should infiltrate in disguise, then.": {
+   "idx": 98142,
+   "ja": "確かに、それならコスプレして潜入するべきかも。",
+   "sim": 0.23
+  },
+  "Gathering a team, storming in, and restraining everyone... that'd be a bit much, right~?": {
+   "idx": 98143,
+   "ja": "さすがに、人数集めて突入して全員拘束するってのは、\nちょっとやりすぎな感じあるしー。",
+   "sim": 0.22
+  },
+  "Taking away innocent people's enjoyment is not the Disciplinary Committee's duty.\nRather, we exist to protect it.": {
+   "idx": 98144,
+   "ja": "罪のない人々の楽しみを奪うのは風紀委員の本懐ではありません。\nむしろ、それを防ぐために私達はいます。",
+   "sim": 0.18
+  },
+  "Ooooh~ you're so cool, President~!\nLike, 'The Disciplinary Committee is here!' vibes.": {
+   "idx": 98145,
+   "ja": "おお～～、かっくいーねいいんちょ♪\n風紀委員会ここにアリ、ってカンジで。",
+   "sim": 0.28
+  },
+  "You think so too! Tch!": {
+   "idx": 98146,
+   "ja": "貴方もそうなんです！　まったく！",
+   "sim": 0.19
+  },
+  "No no, that kind of cool is more than enough from the President.\nI just stay in the shadows, quietly~": {
+   "idx": 98147,
+   "ja": "いやいや、そういうかっこいいのはいいんちょで十分でしょ。\nウチはその陰でひっそり過ごしてるからさー。",
+   "sim": 0.1
+  },
+  "I-I see... So as a gal, sometimes you have to lurk in the shadows...! I need to write this down...!": {
+   "idx": 98148,
+   "ja": "な、なるほど……ギャルたるもの、\n時には闇に潜む必要もあるんですね……！　メモしなきゃ……！",
+   "sim": 0.65
+  },
+  "(Flute has totally become Carina's little sister... or wait, more like... a protégé?)": {
+   "idx": 98149,
+   "ja": "（フルート、すっかりカリナの妹分というか……\nいや……なんというかこれは、あれだな、舎弟……？）",
+   "sim": 0.34
+  },
+  "As for Christmas cosplay, it usually means Santa, doesn't it?\nThe drawback is that red stands out too much for infiltration.": {
+   "idx": 98150,
+   "ja": "しかし、クリスマスのコスプレというと、やはりサンタさんですか。\n赤色は目立つので潜入に適していないのが難点ですね。",
+   "sim": 0.52
+  },
+  "Well, we can figure it out once we actually see the clothes in the store, right?\nThere might be something we like.": {
+   "idx": 98151,
+   "ja": "ま、それは実際にお店で服見てから考えればいいじゃん？\n気に入るのがあるかもしれないし。",
+   "sim": 0.7
+  },
+  "If all four of us go as Santas, it might be a bit too flashy.\nLet's try something different.": {
+   "idx": 98152,
+   "ja": "４人ともサンタとかだと、派手すぎるかもしれないね。\nちょっと別のにしようかな。",
+   "sim": 0.58
+  },
+  "In my case, the first question is whether there are even clothes that fit my size...": {
+   "idx": 98153,
+   "ja": "私の場合は、まずその、サイズの合う服があるかどうか……",
+   "sim": 0.71
+  },
+  "Oh... s-sorry, Chief Prefect!\nThere's definitely a perfect fit out there!": {
+   "idx": 98154,
+   "ja": "あっ……ご、ごめんね風紀委員長！\nきっとあるよ、ぴったりの服が！",
+   "sim": 0.28
+  },
+  "Uu... Thank you, Sienna...": {
+   "idx": 98155,
+   "ja": "うぅ……シエナさん、ありがとうございます……",
+   "sim": 0.9
+  },
+  "……Flute-chan. Come here for a sec~": {
+   "idx": 98156,
+   "ja": "……フルートちゃーん。ちょい耳貸してー。",
+   "sim": 0.39
+  },
+  "Since we're doing Santa costumes anyway... why not go all out and surprise %usernameusernameuserna%?": {
+   "idx": 98157,
+   "ja": "せっかくサンタコスするんだし……とびっきりイケてるやつにして、\n%usernameusernameuserna%を驚かせてあげたら？",
+   "sim": 0.65
+  },
+  "E-eh?! B-but this is an investigation, not...": {
+   "idx": 98158,
+   "ja": "えっ、えええっ！　で、でもこれは捜査であって……",
+   "sim": 0.58
+  },
+  "Of course we'll do the investigation properly. But that aside, there's no harm in putting some real effort into our costumes, right?": {
+   "idx": 98159,
+   "ja": "もちろん捜査はガチでやるよ。でもそれはそれとして、\n気合入ったコスしたってバチは当たらないでしょ？",
+   "sim": 0.45
+  },
+  "If anything, that'd help us blend in at a cosplay event, wouldn't it?": {
+   "idx": 98160,
+   "ja": "むしろその方が、コスプレ会場には溶け込めそうじゃん？",
+   "sim": 0.73
+  },
+  "Y-you're right... I guess that makes sense...! I'll find the cutest Santa costume...!": {
+   "idx": 98161,
+   "ja": "た、確かに……そうかもしれません……！\n超カワなサンタコス、探しちゃいます……！",
+   "sim": 0.38
+  },
+  "(I just hope she doesn't get scammed by some shady guy...)": {
+   "idx": 98163,
+   "ja": "（まあ、悪い奴に騙されないかだけは心配だけど……）",
+   "sim": 0.34
+  },
+  "Before we knew it, we'd found our way to an apparel shop tucked into a corner of the shopping mall, specializing in seasonal costumes.": {
+   "idx": 98164,
+   "ja": "そうこうしているうちに、俺達はショッピングモールの一角にある、\nシーズンごとの衣装を取り扱うアパレルにたどり着いた。",
+   "sim": 0.39
+  },
+  "Alright, let's make this our spot. Everyone find something that looks good, okay?": {
+   "idx": 98165,
+   "ja": "んじゃここにしよっか。\n各自で、いい感じのやつを探す感じでよろー。",
+   "sim": 0.39
+  },
+  "I want something cute, but not too eye-catching... that's trickier than it sounds.": {
+   "idx": 98167,
+   "ja": "可愛いのがいいけど、目立ちすぎないやつ……結構難しいな。",
+   "sim": 0.69
+  },
+  "An outfit for undercover work... what do they have?": {
+   "idx": 98168,
+   "ja": "潜入用の衣装……どんなのがあるんでしょう？",
+   "sim": 0.58
+  },
+  "While the four of them scattered throughout the store, I was left all by myself near the entrance.": {
+   "idx": 98169,
+   "ja": "４人が店内に散らばる中、\n俺はひとり、入り口近くに取り残されてしまった。",
+   "sim": 0.69
+  },
+  "Are you looking for anything in particular for cosplay, sir?": {
+   "idx": 98170,
+   "ja": "お客様も、何かコスプレをお探しですか？",
+   "sim": 0.67
+  },
+  "Ah, no, I'm just... maybe this reindeer one, hehe...": {
+   "idx": 98171,
+   "ja": "あ、いや俺は……このトナカイとかですかね、ははは……",
+   "sim": 0.58
+  },
+  "(I thought I didn't need to change either, but... now that I think about it, wouldn't it actually stand out more if I'm the only one in uniform? Hmph...)": {
+   "idx": 98172,
+   "ja": "（……俺まで着替える必要はないと思っていたが、\nよく考えたら俺だけ制服なのも悪目立ちするか？　うーむ……）",
+   "sim": 0.54
+  },
+  "After a while, I was called over from the fitting room. Mao said she wanted my opinion on an outfit, but...": {
+   "idx": 98173,
+   "ja": "しばし待っていると、試着室の方から呼ばれた。\n真桜が、衣装を見てほしいとのことだったが……",
+   "sim": 0.7
+  },
+  "What... what kind of cosplay is this...?": {
+   "idx": 98174,
+   "ja": "これは……何のコスプレなんだ……？",
+   "sim": 0.0
+  },
+  "It's a tree.": {
+   "idx": 98175,
+   "ja": "木です。",
+   "sim": 0.85
+  },
+  "A tree.": {
+   "idx": 98176,
+   "ja": "木。",
+   "sim": 1.0
+  },
+  "I aimed for something as low-key as possible so I could blend into the streets. Unfortunately, there was no perfect tree costume, so I went with something in a similar color scheme...": {
+   "idx": 98177,
+   "ja": "街中に溶け込むことを目的に、なるべく地味なものを選んでみました。\nただ、完璧な木の服はなく、似た配色の物を……",
+   "sim": 0.53
+  },
+  "Also, the clerk suggested I add ears and antlers since I'm already going all in. This should be perfect, right!": {
+   "idx": 98178,
+   "ja": "あと、店員さんから、せっかくならと耳と角もいただきました。\nこれなら、完璧ですね！",
+   "sim": 0.46
+  },
+  "(Mao, are you trying to blend into the scenery instead of the crowd? That's not cosplay anymore, that's optical camouflage...)": {
+   "idx": 98180,
+   "ja": "（真桜、人々じゃなくて風景に紛れようとしてるのか？\nそれはもうコスプレじゃなくて光学迷彩とかの話だろ）",
+   "sim": 0.88
+  },
+  "...No. If you like it, I think it's fine...?": {
+   "idx": 98182,
+   "ja": "……いや。お前が気に入ってるなら、いいと思うぞ……？",
+   "sim": 1.0
+  },
+  "(In a Santa costume, Mao would definitely stand out way too much. Setting aside how she sees it, this outfit actually might be the right call.)": {
+   "idx": 98183,
+   "ja": "（サンタコスだと、それこそ真桜は目立ちすぎるだろう。\n本人の認識はともかく、確かにこの服がちょうどいいのかもな）",
+   "sim": 0.59
+  },
+  "After Mao headed to the register, Sienna reappeared in her new outfit.": {
+   "idx": 98185,
+   "ja": "真桜がレジに向かった後、\n衣装を着替えたシエナが姿を現した。",
+   "sim": 0.71
+  },
+  "Sorry, could you take a look for me? I'd love to know what it looks like.": {
+   "idx": 98186,
+   "ja": "ごめんね、ちょっと見てもらってもいい？\nどう見えるのか、感想が聞きたくて。",
+   "sim": 0.6
+  },
+  "Oh... wait, you're not in a Santa outfit either, huh.": {
+   "idx": 98187,
+   "ja": "おう……って、シエナもサンタじゃないんだな。",
+   "sim": 0.55
+  },
+  "Yeah, the shop clerk really pushed this one on me... I figured I'd just leave it to their taste.": {
+   "idx": 98188,
+   "ja": "うん、お店の人からすごくこれを推されて……\nお店の人のセンスに任せようかなって。",
+   "sim": 0.85
+  },
+  "They said it's for people who work at the church. It's different from a nun's habit, though... If it's a work uniform, the design must've been thought through, right?": {
+   "idx": 98189,
+   "ja": "教会で働く人の服なんだって。シスターとは違うみたいだけど……\n仕事着っていうなら、デザインとかもきっと考えられてるんだね。",
+   "sim": 0.44
+  },
+  "...This is probably a choir motif, I'd say.": {
+   "idx": 98190,
+   "ja": "……これは多分、聖歌隊モチーフだな。",
+   "sim": 0.27
+  },
+  "(There's no way a choir with that level of exposure actually exists, though. I had a similar feeling with Mao's outfit too... Maybe this shop is...)": {
+   "idx": 98191,
+   "ja": "（いやこんな露出度の聖歌隊なんかいるわけないけど。\n真桜の時も少し思ったが、もしかしてこの店……）",
+   "sim": 0.29
+  },
+  "(...So I was right. Outfits that revealing are just sitting out on display. Did I maybe end up at some really questionable shop?)": {
+   "idx": 98192,
+   "ja": "（……やっぱり、露出度の高すぎる服が平然と陳列されてるな。\nもしかしてとんでもない店に来ちまったんじゃないか？）",
+   "sim": 0.43
+  },
+  "A choir, huh... so that's what they look like. Now that you mention it, it's not very restrictive, so it might actually be easier to sing in.": {
+   "idx": 98193,
+   "ja": "聖歌隊、か……こんな感じなんだね。\n言われてみると、締め付けが少なくて声を出しやすいかも。",
+   "sim": 0.68
+  },
+  "(Sienna would probably just accept it as a work uniform and not mind the exposure... a... a little bit... yeah, just a little bit...)": {
+   "idx": 98194,
+   "ja": "（シエナは多分だが、これが仕事の制服だと言われたら納得し、\n多少の露出は気にならないのだろう……た、多少……うん、多少……）",
+   "sim": 0.45
+  },
+  "Then I'll go with this one... Oh, by the way, do you think it suits me?": {
+   "idx": 98195,
+   "ja": "それじゃあ、私はこれにしようかな。\n……ところで、似合ってる？",
+   "sim": 0.67
+  },
+  "...You look good in anything, Sienna.": {
+   "idx": 98196,
+   "ja": "……シエナなら何を着たって似合うよ。",
+   "sim": 0.87
+  },
+  "Hehe, thank you! Then I'll go get it—": {
+   "idx": 98197,
+   "ja": "えへへ、ありがとう。\nそれじゃあこれ、買ってくるね――",
+   "sim": 0.41
+  },
+  "The moment she said that, Sienna suddenly froze.": {
+   "idx": 98198,
+   "ja": "そう言った瞬間、シエナが不意に硬直した。",
+   "sim": 1.0
+  },
+  "Ah, it's coming undone...! I need to re-tie it...": {
+   "idx": 98199,
+   "ja": "あっ、落ちちゃう……！　結び直さないと……",
+   "sim": 0.28
+  },
+  "W-wait... what are you doing out here?!": {
+   "idx": 98200,
+   "ja": "お、おい……こんなとこで何してるんだ！？",
+   "sim": 0.34
+  },
+  "Hm? Why are you so worked up?": {
+   "idx": 98201,
+   "ja": "ん？　どうしてそんなに慌ててるの？",
+   "sim": 0.53
+  },
+  "(I'm standing right here, for goodness' sake...! What do you think you're doing...!)": {
+   "idx": 98202,
+   "ja": "（いやいや、目の前に俺がいるんだが……！？\n何をしてるんだよ……！？）",
+   "sim": 0.47
+  },
+  "Ah, um... %usernameusernameuserna%, what's wrong? Are you... upset?": {
+   "idx": 98203,
+   "ja": "あ、あれ……%usernameusernameuserna%、\nどうしたの？　なんか怒ってない？",
+   "sim": 0.54
+  },
+  "No... I'm not angry at all. I just wanted to make sure you were being careful, that's all.": {
+   "idx": 98204,
+   "ja": "いや……怒ってなんかないぞ。\nただ、気を付けてほしいとは思って、見ていただけだ。",
+   "sim": 0.67
+  },
+  "There we go... Hm? What were you looking at?": {
+   "idx": 98207,
+   "ja": "これでよし……うん？　何見てたの？",
+   "sim": 1.0
+  },
+  "Ah, I was just curious about how the outfit was constructed. I was doing a bit of research.": {
+   "idx": 98208,
+   "ja": "いや、服の構造が気になってな。\n少し勉強させてもらっていたんだ。",
+   "sim": 0.35
+  },
+  "%usernameusernameuserna%, you're into fashion... That's a little surprising.": {
+   "idx": 98209,
+   "ja": "%usernameusernameuserna%、服飾に興味あったんだ……\nちょっと意外かも。",
+   "sim": 0.86
+  },
+  "(...I should've been scolded for that, but I got away without it. The guilt is overwhelming... What am I even doing...)": {
+   "idx": 98210,
+   "ja": "（……本来は怒られるべきところを怒られずに済んで、\n罪悪感が凄まじいな……俺は何をやっているんだ……）",
+   "sim": 0.49
+  },
+  "While I sat there agonizing, Sienna hummed her way to the register to pick up the choir-style outfit.": {
+   "idx": 98211,
+   "ja": "懊悩する俺をしり目に、シエナは鼻歌交じりに、\n聖歌隊風衣装を買いにレジへ向かうのだった。",
+   "sim": 0.67
+  },
+  "Ugh... which one should I pick...": {
+   "idx": 98212,
+   "ja": "ううう……どの衣装にすれば……",
+   "sim": 0.43
+  },
+  "(With something super cool... to surprise %usernameusernameuserna%...)": {
+   "idx": 98213,
+   "ja": "（とびきりイケてるやつで\n%usernameusernameuserna%さんを驚かせる……）",
+   "sim": 0.51
+  },
+  "(Carina-senpai's advice sounds simple but it's actually so hard...! As expected of a gyaru senpai, she's on a whole other level...!)": {
+   "idx": 98214,
+   "ja": "（カリナ先輩のアドバイス、簡単なようで難しいです……！\nさすがはギャルの先輩、レベルが高いですね……！）",
+   "sim": 0.79
+  },
+  "But... what even counts as a 'surprising' outfit? Like, not a blood-soaked mummy thing, right...?": {
+   "idx": 98215,
+   "ja": "でも……驚いてもらえる衣装って、そもそもどういうものでしょう？\n血みどろミイラとか、そういうのじゃないですよね……？",
+   "sim": 0.63
+  },
+  "Ah, Carina-senpai... that's it! If I just see what she picked out...": {
+   "idx": 98216,
+   "ja": "あっ、カリナ先輩……そうだ。\n先輩はどんなのを選んでるのかを見れば……",
+   "sim": 0.65
+  },
+  "Mm... how about this one?": {
+   "idx": 98217,
+   "ja": "んー……これかな。",
+   "sim": 0.29
+  },
+  "(E-eh?! S-senpai...?! That Santa outfit... the revealing level is way too high!)": {
+   "idx": 98218,
+   "ja": "（ええっ！？　せ、先輩……！？\nそのサンタ服、あまりにも露出度が高すぎます！）",
+   "sim": 0.47
+  },
+  "(N-no, it's not the time for Flute to be shocked. A real gyaru would go all out like that... I need to learn from her!)": {
+   "idx": 98219,
+   "ja": "（……いや、フルートがびっくりしてる場合じゃないですよね。\n本物のギャルは、あれぐらい攻める……見習わなきゃですっ！）",
+   "sim": 0.41
+  },
+  "Yes, what can I help you find?": {
+   "idx": 98221,
+   "ja": "はい、何かお探しですか？",
+   "sim": 0.88
+  },
+  "Which one is the boldest, most hype-pumping Santa outfit in this store?!": {
+   "idx": 98222,
+   "ja": "――このお店で、一番攻めてるテンアゲサンタ服はどれですか！？",
+   "sim": 0.76
+  },
+  "A little while after Sienna, Carina, now in her Santa costume, came over.": {
+   "idx": 98223,
+   "ja": "シエナから間をおいて、\nサンタ衣装に着替えたカリナがやって来た。",
+   "sim": 0.92
+  },
+  "People usually think Santa means red, but... this kind of thing works too, right?": {
+   "idx": 98224,
+   "ja": "サンタといえば赤色ってイメージだけど、\nこーゆーのもアリっしょ？",
+   "sim": 0.68
+  },
+  "Pink leopard print, huh... that's very Carina. I think it looks good on you.": {
+   "idx": 98225,
+   "ja": "ピンクのヒョウ柄か……カリナらしいな。似合ってると思うぞ。",
+   "sim": 0.78
+  },
+  "Hehe, well... I think I picked a pretty good one myself.": {
+   "idx": 98226,
+   "ja": "ふふん、まーね♪\n自分でも、結構いいの選んだと思ってるんだー。",
+   "sim": 0.68
+  },
+  "...So, %usernameusernameuserna%. You're complimenting me, but... aren't you kinda looking away?": {
+   "idx": 98227,
+   "ja": "……で、%usernameusernameuserna%さー。\n褒めてくれてる割には、ビミョーに目を逸らしてない～？",
+   "sim": 0.89
+  },
+  "N-no... I can't just stare at you.": {
+   "idx": 98228,
+   "ja": "いや……凝視するわけにもいかないだろ。",
+   "sim": 0.62
+  },
+  "(I learned my lesson from the Sienna incident. Staring at a girl in a revealing outfit is... not a good thing...!)": {
+   "idx": 98229,
+   "ja": "（シエナの件で、俺も学んだ。\n露出度の高い女の子を凝視するのは、良くないことだ……！）",
+   "sim": 0.51
+  },
+  "It's fine with me, though? Nothing's going to shrink, you know. Actually... I'd like you to look properly, ~?": {
+   "idx": 98230,
+   "ja": "ウチならいいよー？　別に減るもんじゃないし。\nてゆーか、ちゃんと見てほしいんだけど～？",
+   "sim": 0.17
+  },
+  "Huh?! You're back, Mao and Sienna! Help me out! This gyaru is way too much!!": {
+   "idx": 98233,
+   "ja": "ハッ！？　戻ってたのか、真桜、シエナ！\n助けてくれ！　このギャル強すぎる！！",
+   "sim": 0.61
+  },
+  "N-no, before that, over there...": {
+   "idx": 98234,
+   "ja": "い、いえそれよりも向こうに……",
+   "sim": 0.38
+  },
+  "Gulp... she's being really bold, isn't she...": {
+   "idx": 98235,
+   "ja": "ごくっ……す、すごい攻め方してるね……",
+   "sim": 0.53
+  },
+  "Flute...?! Y-you, that outfit of yours is...?!": {
+   "idx": 98237,
+   "ja": "フルート……！？　お、お前、お前その服は……！？",
+   "sim": 0.53
+  },
+  "H-how does it look? I think it's a really poyo outfit...!": {
+   "idx": 98238,
+   "ja": "ど、どうでしょうかっ？　ぽよな服だと思うんですけど……！",
+   "sim": 0.65
+  },
+  "(More like 'poyo poyo'... or rather, is this even a costume? All I can see is a giant ribbon wrapped around her body.)": {
+   "idx": 98239,
+   "ja": "（ぽよというかぽよんぽよんというか、そもそもこれ、服なのか？\nデカいリボンを身体に巻いているようにしか見えないんだが？）",
+   "sim": 0.56
+  },
+  "Woah. Even I feel a bit hesitant about how bold this is... Flute, you're something else! I think it's super poyo!": {
+   "idx": 98240,
+   "ja": "わーお。ウチでもちょっと気が引けるぐらい大胆……\nフルートちゃんやるねー。すっごいぽよだと思うよ！",
+   "sim": 0.44
+  },
+  "R-Really?! I'm so happy to be praised by Carina-senpai!": {
+   "idx": 98241,
+   "ja": "ほ、本当ですかっ！？\nカリナ先輩に褒めてもらえると嬉しいですっ！",
+   "sim": 0.65
+  },
+  "But like, the person you really want to praise you is someone else, right? Hey, Tactical Instructor-kun?": {
+   "idx": 98242,
+   "ja": "でもさ～、本当に褒めてほしい相手は別っしょ？\nねえ、教導指揮官クン？",
+   "sim": 0.68
+  },
+  "Haa... Flute, what do you say? How about we just get close and snap a photo together?": {
+   "idx": 98244,
+   "ja": "はぁ……フルートちゃん、どーする？\nとりあえず、くっついてツーショでも撮っとく～？",
+   "sim": 0.16
+  },
+  "Huh!? Is it really okay to do something like that...?": {
+   "idx": 98245,
+   "ja": "ふえっ！？　そ、そんなことをして、いいんでしょうか……？",
+   "sim": 0.51
+  },
+  "It's fine, it's not like we're losing anything. Right, %usernameusernameuserna%?": {
+   "idx": 98246,
+   "ja": "別にいいっしょ、減るもんでもないしさー。\nね、%usernameusernameuserna%？",
+   "sim": 0.48
+  },
+  "(My sanity is being shaved down to nothing, but somehow it just doesn't matter...)": {
+   "idx": 98247,
+   "ja": "（俺の理性はガリガリと減らされているんだが、\n不思議なことにノーカンなんだよなあ）",
+   "sim": 0.18
+  },
+  "T-Then I'll be honored to join you...!": {
+   "idx": 98248,
+   "ja": "で、ではご一緒させていただきます……！",
+   "sim": 0.41
+  },
+  "I'm not in a cosplay, though. Is that alright?": {
+   "idx": 98249,
+   "ja": "こっちはコスプレじゃないけど、いいのか？",
+   "sim": 0.73
+  },
+  "It's perfectly fine! This works too! I can tell there's real demand for it!": {
+   "idx": 98250,
+   "ja": "いいんです！　これはこれで！　確かな需要を感じますから！",
+   "sim": 0.81
+  },
+  "(Even if I'm in my regular clothes in the photo, what kind of demand is there...?)": {
+   "idx": 98251,
+   "ja": "（いつも通りの服装の俺が写真に写ったところで、\nどんな需要があるって言うんだ……？）",
+   "sim": 0.32
+  },
+  "After that, I took a few photos with Flute, and then we finally made our way to the cosplay event venue――": {
+   "idx": 98252,
+   "ja": "その後、俺はフルートと写真を何枚か撮った後、\nついにコスプレイベント会場へと向かうのだった――",
+   "sim": 0.58
+  },
+  "One day, just before Christmas――": {
+   "idx": 97779,
+   "ja": "クリスマスを前にしたある日のこと――",
+   "sim": 0.81
+  },
+  "The whole city is all decked out for Christmas, isn't it! So sparkly and exciting!\nFl∞ty's feeling extra poyo today, too～!": {
+   "idx": 97780,
+   "ja": "街もすっかりクリスマス仕様だねっ！　キラキラでワクワク！\nＦｌ∞ｔｙも、いつにも増してアゲぽよだよ～！",
+   "sim": 0.44
+  },
+  "Huh, plans for Christmas?\nHehe, maybe I'll live-stream my date with Boyfriend…… just saying.": {
+   "idx": 97781,
+   "ja": "えっ、クリスマスの予定？\nえへへ、彼ピとのデートを生配信しちゃおうかなぁ……なんて。",
+   "sim": 0.47
+  },
+  "(I need to ask %usernameusernameuserna% to play Boyfriend for me again, huh.)": {
+   "idx": 97782,
+   "ja": "（%usernameusernameuserna%さんに、\nまた彼ピ役をお願いしなきゃですね）",
+   "sim": 0.57
+  },
+  "(It's a bummer that it's all just for show, but……\nYou've done a few streams with me before, so Christmas too…… hehe……)": {
+   "idx": 97783,
+   "ja": "（あくまでフリなのは残念ですけど……\n今まで何度か配信に出てもらってますし、クリスマスも……えへへ……）",
+   "sim": 0.39
+  },
+  "Ah, I'm really on track with prep for the Christmas stream, though!\nI've even scouted some spots…… I haven't told Boyfriend yet, but.": {
+   "idx": 97784,
+   "ja": "あっ、クリスマス配信の準備はちゃんと進めてるよ～！\nちょっと下見したり……彼ピには、まだ言ってないけどね。",
+   "sim": 0.43
+  },
+  "Aha, thanks for the comment!\nWhy…… hmm, maybe I'm just way too worked up?": {
+   "idx": 97786,
+   "ja": "あはは、コメントありがと～！\nどうして……うーん、気合が入りすぎちゃってるかも？",
+   "sim": 0.59
+  },
+  "Since it's a Christmas date, I want to spend special time together…… the more I think about it, the harder it is to bring it up……": {
+   "idx": 97787,
+   "ja": "せっかくのクリスマスデートだし、ふたりで特別な時間を\n過ごしたい……とか考えてたら、なかなか切り出す勇気が……",
+   "sim": 0.63
+  },
+  "\"Everyone's been looking forward to it, so just go ahead and ask him already!\"": {
+   "idx": 97788,
+   "ja": "『皆楽しみにしてるんだから、早く誘っちゃいなよ！』",
+   "sim": 0.66
+  },
+  "Ah, Nyago-chan! Thanks for the comment!\nI mean, I do get it, but～": {
+   "idx": 97789,
+   "ja": "あっ、ニャーゴちゃん！　コメントありがとっ！\nいやあ、分かってはいるんだけどね～",
+   "sim": 0.78
+  },
+  "(Nyago-chan, you finally came by……\nI'm the junior streamer, but you're already such a popular streamer—I really look up to you!)": {
+   "idx": 97790,
+   "ja": "（ニャーゴちゃん、久しぶりに来てくれたなあ……\n配信者としては後輩だけど、すっかり人気配信者でリスペクトですっ！）",
+   "sim": 0.5
+  },
+  "\"What if he's got other plans booked already?\"": {
+   "idx": 97791,
+   "ja": "『ほかの予定入れられちゃったらどうするの！』",
+   "sim": 0.44
+  },
+  "\"Boyfriend would definitely clear his schedule, right? He's just waiting for you to ask, isn't he?\"": {
+   "idx": 97792,
+   "ja": "『彼ピなら空けてくれてるでしょ。誘われ待ちじゃない？』",
+   "sim": 0.26
+  },
+  "\"You two are always so close—Christmas means a date, obviously. Even we can tell, you know.\"": {
+   "idx": 97793,
+   "ja": "『いつも仲良しだし、クリスマスも当然デートするって、\nあたし達だって分かってるぐらいだよ』",
+   "sim": 0.84
+  },
+  "When you put it like that…… yeah.": {
+   "idx": 97794,
+   "ja": "そう言われると……うん。",
+   "sim": 1.0
+  },
+  "I've been thinking I'd ask when the moment feels right, but……\nMaybe I can't afford to keep waiting like this!": {
+   "idx": 97795,
+   "ja": "いいタイミングが来たら今度こそって思ってたけど……\nそんな風に考えてる場合じゃないかも！",
+   "sim": 0.43
+  },
+  "You guys just gave me a boost of courage! I'm so happy poyo～!": {
+   "idx": 97796,
+   "ja": "皆に勇気もらっちゃった！　嬉ぽよだよ～！",
+   "sim": 0.75
+  },
+  "\"Why not just ask him right now, during the stream?\"": {
+   "idx": 97797,
+   "ja": "『なんなら今、配信中に誘ったら？』",
+   "sim": 0.9
+  },
+  "Wha—! N-now? Ask him right now?! That would……": {
+   "idx": 97798,
+   "ja": "ええっ！　い、今？　今誘うの！？　それは……",
+   "sim": 0.52
+  },
+  "(W-what if he says no…… no, even if he doesn't……\nOn stream like this, I'm gonna show everyone the real Flute, not Fl∞ty……)": {
+   "idx": 97799,
+   "ja": "（も、もし断られたら……ううん、断られなくても……\n配信で、Ｆｌ∞ｔｙじゃなくフルートを見せてしまいそうです……）",
+   "sim": 0.45
+  },
+  "A-asking in front of everyone is a little embarrassing, so I'll reach out right after this stream ends, okay!": {
+   "idx": 97800,
+   "ja": "み、皆が見てる前で誘うのはちょっと恥ずかしいから、\nこの配信が終わったらすぐ連絡してみるねー！",
+   "sim": 0.63
+  },
+  "\"I'm rooting for you!\"": {
+   "idx": 97801,
+   "ja": "『応援してるね！』",
+   "sim": 0.7
+  },
+  "Hehe, thanks for the support!\nI hope I have some good news to share!": {
+   "idx": 97802,
+   "ja": "えへへ、応援ありがと～！　いい報告ができるといいな！",
+   "sim": 0.64
+  },
+  "Alright, next up—so the other day I found this super cute, super poyo-poyo video and I was gonna share it with you all…… wait, huh?": {
+   "idx": 97803,
+   "ja": "じゃあじゃあ、次はねー、実はこの間、\n激カワでぽよぽよな動画見つけちゃって、皆にも……って、あれ？",
+   "sim": 0.61
+  },
+  "What's this, \"#XmasSoloGather\"……?\nIt's ranking high on the trends……": {
+   "idx": 97804,
+   "ja": "何これ、『＃クリぼっち集まれ』……？\nトレンドの上位に入ってるけど……",
+   "sim": 0.41
+  },
+  "\"There's some weird hashtag trending today\"": {
+   "idx": 97805,
+   "ja": "『なんか今日トレンド入りしてる変なタグ』",
+   "sim": 0.66
+  },
+  "\"I noticed it creeping up the rankings, but I didn't realize it spread this much.\"": {
+   "idx": 97806,
+   "ja": "『じわじわ伸びてるのは見かけたけど、こんなに拡散されてたんだ』",
+   "sim": 0.38
+  },
+  "Ah, I see.\nI totally missed that…… but what's it about?": {
+   "idx": 97807,
+   "ja": "あ、そうなんだね。\n気づかなかったなぁ……でも、どんな話なの？",
+   "sim": 0.32
+  },
+  "\"So... what's with this weird video?\"": {
+   "idx": 97808,
+   "ja": "『なんか……変な動画？』",
+   "sim": 0.72
+  },
+  "A weird video...?": {
+   "idx": 97809,
+   "ja": "変な動画……？",
+   "sim": 1.0
+  },
+  "Um, is it the one at the top?": {
+   "idx": 97810,
+   "ja": "えーっと、一番上に来てるこれかな？",
+   "sim": 0.79
+  },
+  "(Ugh... I hope it's not anything too shocking. I'd rather not watch it during the stream...)": {
+   "idx": 97811,
+   "ja": "（うーん……ショッキングな映像だったらいやだから、\n配信中に見るのはちょっと避けたいですね……）",
+   "sim": 0.63
+  },
+  "\"I think this might be a crime announcement... There's footage and some weird code-like text...\"": {
+   "idx": 97812,
+   "ja": "『多分これ、犯行予告？　だと思うんだよね。\n映像と、暗号みたいな変な文字が出てて……』",
+   "sim": 0.71
+  },
+  "Wh-What? A crime announcement...?": {
+   "idx": 97813,
+   "ja": "えっ？　は、犯行予告……？",
+   "sim": 0.41
+  },
+  "That's such a bummer poyo! Everyone, please don't share it!": {
+   "idx": 97814,
+   "ja": "そんなのサゲぽよだよ！　皆、拡散しちゃだめ！",
+   "sim": 0.78
+  },
+  "...Wait, hold on!\nBy reacting to it like this, I'm actually helping it spread!?": {
+   "idx": 97815,
+   "ja": "……って、はっ！\nＦｌ∞ｔｙが反応することで拡散を手伝っちゃってる！？",
+   "sim": 0.66
+  },
+  "\"Fl∞ty's right.\"": {
+   "idx": 97817,
+   "ja": "『Ｆｌ∞ｔｙの言う通りだね』",
+   "sim": 1.0
+  },
+  "\"Let's calm down and talk about our favorite sushi toppings. I'm going with kohada!\"": {
+   "idx": 97818,
+   "ja": "『好きな寿司のネタの話とかして落ち着こう。あたしコハダ』",
+   "sim": 0.6
+  },
+  "Ah... hehe, yeah. Everyone, let's calm down.\nThese things are usually just pranks, so don't worry too much!": {
+   "idx": 97819,
+   "ja": "あ……ふふっ、そうだね。皆落ち着こう。\nこういうのって大抵悪戯だから、気にしすぎないように！",
+   "sim": 0.52
+  },
+  "By the way, Fl∞ty loves the desserts at sushi restaurants!\nIt might sound surprising, but there are so many delicious ones!": {
+   "idx": 97820,
+   "ja": "ちなみにＦｌ∞ｔｙは、お寿司屋さんのスイーツが好きだよ！\n意外かもだけど、美味しいのが多いんだよね！",
+   "sim": 0.6
+  },
+  "\"Hmm, wasabi roll.\"": {
+   "idx": 97821,
+   "ja": "『うーん、わさび巻き』",
+   "sim": 0.55
+  },
+  "\"Gyok.\"": {
+   "idx": 97822,
+   "ja": "『ギョク』",
+   "sim": 0.0
+  },
+  "\"Hmm, aren't there a lot of people who prefer the obscure toppings?\"": {
+   "idx": 97823,
+   "ja": "『なんかさっきから渋いネタ好きな人多くない？』",
+   "sim": 0.09
+  },
+  "...Phew. We really got into it talking about sushi.\nI didn't expect everyone to be such connoisseurs...!": {
+   "idx": 97825,
+   "ja": "……ふぅ。お寿司の話で盛り上がっちゃいました。\n意外と皆さん、通な食べ方をするんですね……！",
+   "sim": 0.46
+  },
+  "...But still, that trending video we saw earlier.\nIt's been bugging me... I guess I should just watch it.": {
+   "idx": 97826,
+   "ja": "……でも、途中にあった、あのトレンドの動画。\n気になっちゃいますし……やっぱり、見てみましょうか。",
+   "sim": 0.35
+  },
+  "Umm, this is the one, right? Playing it now.": {
+   "idx": 97827,
+   "ja": "ええと、これですよね？　再生っと。",
+   "sim": 0.34
+  },
+  "Hm? Is that the city's illumination?\nAnd... it's dark so I can't make it out, but there's some kind of building...": {
+   "idx": 97828,
+   "ja": "ん？　映ってるのは、シティのイルミネーション？\nあと……暗くてよく分かりませんが、何かの建物……",
+   "sim": 0.64
+  },
+  "Huh? What is this string of symbols...\nSome kind of code...? Ah, the screen just changed—": {
+   "idx": 97829,
+   "ja": "うん？　この記号の文字列は……なんでしょう。\n何かの暗号……？　あっ、画面変わっちゃいました――",
+   "sim": 0.95
+  },
+  "\"—The above are our targets this time, the objects we will destroy to wreck Christmas.\"": {
+   "idx": 97830,
+   "ja": "『――以上が、今回の目標であり、\n我々がクリスマスをぶっ壊すための破壊対象である』",
+   "sim": 0.73
+  },
+  "Wh-What... I have a feeling this is way, way bigger than I imagined...!?": {
+   "idx": 97831,
+   "ja": "えっ……なんだか想像の百倍ぐらい大ごとの予感です……っ！？",
+   "sim": 0.64
+  },
+  "Wh-What should we do? Is Christmas really going to be destroyed!?\nWhat's everyone online saying...!?": {
+   "idx": 97832,
+   "ja": "ど、どうしましょう。クリスマス、ぶっ壊されちゃうんですか！？\nネットの皆の反応は……！？",
+   "sim": 0.74
+  },
+  "[\"Time for the Disciplinary Committee to step up!\"][\"It's just a prank, right?\"][\"Can't crack the code...\"][\"As a lifelong Xmas Solo, I'm all for it\"][\"Who's going to believe this?\"]": {
+   "idx": 97833,
+   "ja": "『風紀委員さん出番ですよ』『悪戯でしょ』『暗号解けない……』\n『生来のクリぼっちとしては大歓迎』『誰が信じるのこれ？』",
+   "sim": 0.66
+  },
+  "[\"Even if Christmas is gone, it's not like I'd suddenly have something to do. I'm still alone either way.\"]": {
+   "idx": 97834,
+   "ja": "『クリスマスがなくなったところで、\n別にぼっちにやることが生える訳じゃねェだろうがよ』",
+   "sim": 0.47
+  },
+  "...Of course, once it hits the trending list, everyone's talking about it.\nBut it's kind of an anticlimactic topic...": {
+   "idx": 97835,
+   "ja": "……さすがにトレンドに上がると、皆が話題にしてるのです。\nでも、ちょっとテンサゲな話題です……",
+   "sim": 0.6
+  },
+  "\"I was really looking forward to this event... I hope it's okay...\"": {
+   "idx": 97836,
+   "ja": "『楽しみにしてたイベントあったんだけど、大丈夫かな……』",
+   "sim": 0.66
+  },
+  "...That's true. I'm going on a Christmas date with %usernameusernameuserna% too, you know...!": {
+   "idx": 97837,
+   "ja": "……確かにそうです。フルートも、%usernameusernameuserna%さんと\nクリスマスデートをするんです……！",
+   "sim": 0.9
+  },
+  "I'm worried about the video, though... There's nothing I can do about it, so...": {
+   "idx": 97838,
+   "ja": "動画のことは不安ですけど……フルートにできることはないですし……",
+   "sim": 0.59
+  },
+  "Besides, I just promised my listeners that I'd try asking... so I have to...!": {
+   "idx": 97839,
+   "ja": "それに、さっきリスナーの皆と、\n誘ってみるって約束しましたから……！",
+   "sim": 0.69
+  },
+  "U-um, asking in text somehow makes me even more nervous...! Tomorrow I'll meet up and ask in person about the date...!": {
+   "idx": 97841,
+   "ja": "な、なんだか文章で誘う方が、変に緊張しちゃいます……！\n明日直接会って、デートを申し込みましょう……！",
+   "sim": 0.78
+  },
+  "—Last night, Flute suddenly sent me a message asking if we could meet. And so, here I am, in a city decked out for Christmas.": {
+   "idx": 97842,
+   "ja": "――昨晩、フルートから突然『会えませんか？』とお誘いを受け、\n俺はクリスマス模様のシティへとやって来ていた。",
+   "sim": 0.7
+  },
+  "Then that's good. So you said there was something to talk about... What is it?": {
+   "idx": 97845,
+   "ja": "なら良かったよ。\nそれで話があるって言ってたけど……どうしたんだ？",
+   "sim": 0.64
+  },
+  "Yes. The reason I asked you to come today is...": {
+   "idx": 97846,
+   "ja": "はい。今日来てもらったのは……",
+   "sim": 0.84
+  },
+  "The reason I... asked you to come...": {
+   "idx": 97847,
+   "ja": "来て、もらったのは……",
+   "sim": 0.74
+  },
+  "...E-excuse me! I mean, um, that is...": {
+   "idx": 97849,
+   "ja": "…………え、えっと！　そのぉ、あの……",
+   "sim": 0.0
+  },
+  "(She's fidgeting a lot... Is she okay? Does she need to use the restroom or something...?)": {
+   "idx": 97850,
+   "ja": "（やたらモジモジしてるけど、大丈夫か？\nトイレに行きたいのか……？）",
+   "sim": 0.55
+  },
+  "—So, um, yesterday there was this weird video that hit the trending, right?!": {
+   "idx": 97851,
+   "ja": "――そ、そういえば昨日、変な動画がトレンドに上がってましたね！",
+   "sim": 0.69
+  },
+  "Eh, ah... I took a quick look. It's like a crime announcement or something.": {
+   "idx": 97852,
+   "ja": "え、ああ……ちらっと見たぞ。犯行予告みたいな動画だよな。",
+   "sim": 0.39
+  },
+  "Everyone's pretty concerned, or rather, making a fuss over it... But is it something to take seriously?": {
+   "idx": 97853,
+   "ja": "皆、結構気にしてるっていうか、騒いでたけど……\nあれって真に受けるようなものなのか？",
+   "sim": 0.72
+  },
+  "The footage was easy enough to make, and it's not actually destroying anything. For all we know, it's just a warning and some cryptic codes—there's no proof of any real capability to carry anything out.": {
+   "idx": 97854,
+   "ja": "簡単に作れる映像だったし、何かを壊してるわけでもない。\nそもそも予告と変な暗号だけで、実行能力は何も保証されてない。",
+   "sim": 0.43
+  },
+  "And yet it's become a major trending topic. Honestly, I find *that* part more puzzling.": {
+   "idx": 97855,
+   "ja": "それなのに、大きなトレンドになってる。\nどっちかっていうとそれが不思議だと思ってな。",
+   "sim": 0.32
+  },
+  "...You're not scared at all?": {
+   "idx": 97856,
+   "ja": "……怖くなったり、しないんですね？",
+   "sim": 0.0
+  },
+  "When the source of information is singular, the basic countermeasure against deception is to not take it at face value.": {
+   "idx": 97857,
+   "ja": "情報源が単一である場合は鵜呑みにしないのが、\n欺瞞作戦への基本的な対策だからな。",
+   "sim": 0.48
+  },
+  "Hey, you're not getting it, are you... In other words, it simply means acknowledging the possibility that whoever put out that information might be trying to deceive everyone.": {
+   "idx": 97858,
+   "ja": "おい、分かってないだろ……要するに、その情報を流したやつは、\n皆を騙したがっているかもしれないって認識を持つことだな。",
+   "sim": 0.41
+  },
+  "Ah, so that's what you mean. I can definitely see how it feels deliberate, actually.": {
+   "idx": 97859,
+   "ja": "あ、そういうことですか。\n確かに、わざとらしいなっていう感じはしますよね。",
+   "sim": 0.21
+  },
+  "I mean, that video... it was well-crafted, in the sense that it was designed to be easily spread by people.": {
+   "idx": 97860,
+   "ja": "なんていうか、あの動画……\n皆に拡散されやすそうって意味で、よくできてたと思います。",
+   "sim": 0.42
+  },
+  "They used some really shocking wording, and there was even this cryptic text like, \"What could it be?\" to hook people's interest...": {
+   "idx": 97861,
+   "ja": "ショッキングな言葉を使ったり、『何だろう？』って興味を引く\n暗号文みたいなのもありましたし……",
+   "sim": 0.41
+  },
+  "Oh, wow, just like an influencer. Your IQ jumps right up when it comes to stuff like this, huh?": {
+   "idx": 97862,
+   "ja": "おっ、さすがはインフルエンサー。\nこういうことになると知能が跳ね上がるな。",
+   "sim": 0.66
+  },
+  "How rude!! I'm actually mad right now! I'm a puffed-up angry ball, that's what I am!": {
+   "idx": 97863,
+   "ja": "ひどいですよっ！　さすがにおこです！　ぷんすこぷんぷん丸です！",
+   "sim": 0.31
+  },
+  "Sorry, sorry, I was just kidding.": {
+   "idx": 97864,
+   "ja": "悪い悪い、冗談だよ。",
+   "sim": 0.88
+  },
+  "I'm a streamer too, you know! I have a pretty solid grasp on how the internet works!": {
+   "idx": 97865,
+   "ja": "フルートだって、イチ配信者として、\nインターネットの事情にはある程度詳しいんですから！",
+   "sim": 0.63
+  },
+  "For example... the account that posted this video actually wasn't making their first post.": {
+   "idx": 97866,
+   "ja": "例えばですね……今回の動画を投稿したアカウントは、\n実は初めての予告ではありませんでした。",
+   "sim": 0.76
+  },
+  "It does look like a throwaway account, but they'd been regularly venting their frustration toward Christmas for a while now.": {
+   "idx": 97867,
+   "ja": "捨てアカっぽいのは確かですけど、クリスマスへの怨嗟を\n少し前から定期的に吐き出していたんです。",
+   "sim": 0.64
+  },
+  "Since then, they'd been hinting at, like, \"I'm going to do something...\" And this time it finally went massively viral.": {
+   "idx": 97868,
+   "ja": "そのころから、何かしてやるぞーってほのめかしていて……\n今回ついに、派手に拡散されました。",
+   "sim": 0.43
+  },
+  "Even the posts where people dug through their history and worried, \"Is this person serious?\" ended up helping that video spread.": {
+   "idx": 97869,
+   "ja": "過去の投稿も掘った上で『本気じゃないか』って懸念する投稿も、\nあの動画が拡散されるのを手伝ってました。",
+   "sim": 0.63
+  },
+  "...I see. So all that groundwork had already been laid.": {
+   "idx": 97870,
+   "ja": "……なるほど、それだけの下地があったってことか。",
+   "sim": 0.45
+  },
+  "I just got curious and went back to check their posts and referenced accounts. There were a lot of negative ones, so I felt a little down poyo...": {
+   "idx": 97871,
+   "ja": "どうしても気になっちゃって、遡ったり引用先を見たりしたぐらいです。\nネガティブな投稿も多くて、ちょっとサゲぽよでした……",
+   "sim": 0.37
+  },
+  "So you actually looked into all that for me.": {
+   "idx": 97872,
+   "ja": "そうか……色々と調べてくれてたんだな。",
+   "sim": 0.56
+  },
+  "It was really just a little bit though. Hehe...": {
+   "idx": 97873,
+   "ja": "本当にちょっとだけなんですけどね。えへへ……",
+   "sim": 0.39
+  },
+  "(Her words and actions sometimes make no sense at all, but she really is a successful influencer, huh...)": {
+   "idx": 97874,
+   "ja": "（言動でどうしても分からなくなる時があるけど、\nしっかり成功してるインフルエンサーだもんな……）",
+   "sim": 0.53
+  },
+  "(When it comes to internet stuff like this, I'd get faster results just asking her than doing my own research.)": {
+   "idx": 97875,
+   "ja": "（こういうネット上の事情については、\n俺があれこれ調べるより、フルートの意見を聞いた方が早そうだ）",
+   "sim": 0.45
+  },
+  "...Anyway, I get that you've been investigating and analyzing. But what's the actual reason you called me here?": {
+   "idx": 97876,
+   "ja": "……で、お前が調べたり、分析したりしてきたのは分かったけど。\n俺を呼んだのは、結局どういう理由なんだ？",
+   "sim": 0.43
+  },
+  "Ah... u-um, well, it's just that---": {
+   "idx": 97877,
+   "ja": "あっ……え、えっとですね、その――――",
+   "sim": 0.72
+  },
+  "(Now that I think about it... I literally just said Christmas might be in danger, and now I'm about to ask him on a Christmas date... I'm a crazy one, aren't I!? )": {
+   "idx": 97878,
+   "ja": "（……よく考えたらクリスマスが危ないかもって話をした直後に、\nクリスマスデートしてくださいって……やばい子ですよねっ！？）",
+   "sim": 0.45
+  },
+  "(H-how do I bring this up---)": {
+   "idx": 97879,
+   "ja": "（ど、どう切り出せば――）",
+   "sim": 1.0
+  },
+  "Yo. I've been looking for you, %usernameusernameuserna%.": {
+   "idx": 97883,
+   "ja": "よっす～。捜したよ%usernameusernameuserna%。",
+   "sim": 0.91
+  },
+  "You searched? You actually walked around the whole city looking for me?": {
+   "idx": 97884,
+   "ja": "捜したって……まさか俺を見つけるために、\nシティの中を歩き回ってたのか？",
+   "sim": 0.47
+  },
+  "Nah, I used the Disciplinary Committee's contact chain and just asked around if anyone'd seen you.": {
+   "idx": 97885,
+   "ja": "ううん、風紀委員の連絡網使って、\n%usernameusernameuserna%を見てないか聞いてた。",
+   "sim": 0.63
+  },
+  "That's basically like a wanted poster at this point!": {
+   "idx": 97886,
+   "ja": "それもう指名手配か何かじゃないか！？",
+   "sim": 0.57
+  },
+  "If you'd just contacted me directly--- wait, I had my phone on silent, didn't I...": {
+   "idx": 97887,
+   "ja": "俺に直接連絡してくれたら――って、\nマナーモードにしてたわすまん……",
+   "sim": 0.49
+  },
+  "It's fine, I found you in the end.": {
+   "idx": 97888,
+   "ja": "まあいいよ。こうして見つけられたし。",
+   "sim": 0.29
+  },
+  "So, there's something I'd like your help with on behalf of the Disciplinary Committee--- oh wait, sorry sorry, were you two in the middle of talking?": {
+   "idx": 97889,
+   "ja": "でね、風紀委員会としてちょっと協力してほしいことがあってさー。\n……って、ごめんごめん、お話し中だった？",
+   "sim": 0.67
+  },
+  "Oh, just a moment. I'm with Flute right now... Hm? Hey Flute, what's wrong?": {
+   "idx": 97890,
+   "ja": "ああ、ちょっとな。今はフルートと……ん？\nおいフルート、どうした？",
+   "sim": 0.62
+  },
+  "Sh-She's a gyaru!?!?": {
+   "idx": 97892,
+   "ja": "ギャ、ギャ――ギャルですっ！？！？",
+   "sim": 0.43
+  },
+  "You're one too, right?": {
+   "idx": 97893,
+   "ja": "お前もだが？",
+   "sim": 0.0
+  },
+  "This kid's hilarious.": {
+   "idx": 97894,
+   "ja": "何この子、オモロ。",
+   "sim": 0.43
+  },
+  "The battle is at its peak. The audience probably\nassumed Lucie's appearance would clinch it,\nbut the two teams are at a deadlock.": {
+   "idx": 12084,
+   "ja": "戦いは、頂点に達する。リュシーの参戦によって今度こそ結果が見えた\nという観衆の予想も見事外れ、両者は一歩も譲らない。",
+   "sim": 0.27
+  }
+ }
+}

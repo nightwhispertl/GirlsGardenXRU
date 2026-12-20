@@ -15,26 +15,27 @@
     "size": 39222419
   },
   "translation": {
-    "version": "2026.12.15",
-    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.15.zip",
-    "sha256": "f8f287039ab3ec21c4613e52736be61a25efdee2f5c88a2849f2bc8ac364ae9d",
-    "size": 37737889,
+    "version": "2026.12.20",
+    "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/translation/ggx_translation_2026.12.20.zip",
+    "sha256": "99ea7ab7943cd43f667eb4aeafd9f912ebb391b50738ba75bc11d0acc663b8b4",
+    "size": 38121937,
     "changes": [
-      "Исправлены долгие подвисания при запуске и загрузке сцен",
-      "Исправлен вылет при входе в сюжет нового ивента"
+      "Переведён сюжет рождественского ивента",
+      "Дополнен перевод интерфейса и описаний",
+      "Исправлены реплики, оставшиеся на английском"
     ]
   },
   "news": "",
   "android": {
     "pack": {
-      "version": "2026.12.14",
-      "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/android/pack/ggx_android_pack_2026.12.14.gz",
-      "sha256": "9ebf82cc8c78130accaed0256d32432c117251e5e7715cc3913b10c99cad1b82",
-      "size": 14992789,
+      "version": "2026.12.20",
+      "url": "https://raw.githubusercontent.com/nightwhispertl/GirlsGardenXRU/dist/android/pack/ggx_android_pack_2026.12.20.gz",
+      "sha256": "ca72e7e3c44cc1f4724b5eca19b077d4925f5be4d0360f87db26d97264b6e593",
+      "size": 15214148,
       "changes": [
-        "Обновлён и дополнен перевод",
-        "Исправлены реплики, оставшиеся на английском после обновления игры",
-        "Переведены новые имена персонажей"
+        "Переведён сюжет рождественского ивента",
+        "Дополнен перевод интерфейса и описаний",
+        "Исправлены реплики, оставшиеся на английском"
       ]
     },
     "apk": {
