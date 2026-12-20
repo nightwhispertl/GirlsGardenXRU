@@ -1,0 +1,158 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-14 03:21",
+ "time": "2026-12-20T06:07:44Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "When I entered the classroom, Flute was wearing a Christmas-themed outfit,\nstriking a pose while looking into her hand mirror.",
+   "miss": true
+  },
+  {
+   "en": "A-ge poyo~! And, Merry Christ-mas!\nP... Presents are f-Flu—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hey, Flute.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "—Tu? W-what—?!\n%usernameusernameuserna%?!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Sorry, did I scare you?\nBy the way, were you doing a dry run for Christmas?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Y-Yeah, that's about it... but it's more than that, um...\nAnyway, please don't worry about it! Forget it!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "O-Okay.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "? Т-так точно."
+  },
+  {
+   "en": "(Ugh, I can't say I was rehearsing a Christmas\njust the two of us with %usernameusernameuserna%...)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Perhaps it was too embarrassing that her dry run was seen,\nFlute's cheeks flushed as she looked down.",
+   "miss": true
+  },
+  {
+   "en": "Are you having some kind of Christmas event at LOC?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "There's nothing for the whole building. But as Fl∞ty,\nI really think we can't miss this kind of seasonal event!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, of course, besides Flute,\nit seems some students are planning something individually or in groups.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I see. It is Christmas after all.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes, because it's Christmas! Everyone is in a super-hype,\nFinal Ultimate Poyo Poyo Dream!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Um, what?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Huh? So the super-hype, Final Ultimate—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "And so, I ended up learning from Flute\nher incomprehensible superlative of poyo.",
+   "miss": true
+  },
+  {
+   "en": "...By the way, when I asked again later, the name had changed.",
+   "miss": true
+  },
+  {
+   "en": "You know, you looked cute.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Cu-cute—?!\nU-Ugh... R-Really?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yeah, I'd like to celebrate Christmas that way, myself.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "If-If it's okay with %usernameusernameuserna%, Flute will—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "So, I'm looking forward to the Christmas stream.\nI'll definitely watch it.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Um, a stream?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, you are, right?\nWasn't that a dry run for the stream?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I am doing a stream... but that earlier one was different—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hm? Not a stream? Then what was it...?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's not different! It's a stream!\nAnyway, please look forward to it too, %usernameusernameuserna%!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "A-ah...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А..."
+  },
+  {
+   "en": "I still had doubts, but swept along by Flute's momentum, I ended up nodding before I knew it.",
+   "miss": true
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
