@@ -1,0 +1,857 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T10:41:21Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "...This is the Special Duties Unit. A pervert who covered a civilian in cream has been spotted. All units, maintain alert status and relay information immediately. We'll lead the pursuit.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "\"Roger!\"",
+   "sp": "Disciplinary Committee Members",
+   "ru": "Есть!!"
+  },
+  {
+   "en": "Maybe it's someone who got inspired by that teaser video.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "That's highly likely. The place where those kids from the tag are gathering is nearby too, you know.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "For all I know, they might have calculated the exact distance so the scream would be audible on Fl∞ty's stream... all to disrupt it...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Anyway, let's chase them down.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Together with the disciplinary committee members, we head in the direction the culprit fled. Before long, we spot a student who is clearly acting suspiciously.",
+   "miss": true
+  },
+  {
+   "en": "Hey, you there! Could you please stop?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...! Santa, and that one's... a choir member and a reindeer!? What kind of combo is this!",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Ah, they ran! But... isn't that alley a dead end?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Got panicked doing something you're not used to, huh? You made a big mistake. You can't run anymore.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Grrr... Fu fu, hahahaha!",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "You're the one who's cornered—how can you still laugh?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "That's because you know absolutely nothing! Trap—activated!",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Eh—! Hyaah!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Woah, out of the way!",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Above the heads of Flute and Carina, who had rushed toward the culprit, something suddenly exploded—and a torrent of cream came crashing down——",
+   "miss": true
+  },
+  {
+   "en": "Awww... I'm completely covered in cream...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "What is this? You set this up to lure us in from the start, didn't you? This is the absolute worst...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Looks like they set it up in advance and led us right into it... Are you two okay?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I need to go grab something to wipe with...!",
+   "sp": "Sienna",
+   "ru": "Вот беда, надо чем-нибудь вытереть..."
+  },
+  {
+   "en": "Oh, don't worry about me—go subdue that person over there, quick!",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Hah!",
+   "sp": "Disciplinary Committee Members",
+   "ru": "...Ах!"
+  },
+  {
+   "en": "The Disciplinary Committee members who came along quickly seized the culprit.",
+   "miss": true
+  },
+  {
+   "en": "Trying to slip away now? It's not that simple.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "I'm not trying to run or anything.\nJust because I got caught doesn't mean it's over...!",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Last-ditch effort, huh.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ugh, I'm a complete mess... No one's hurt, but both me and Carina-senpai are covered in cream...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I've never experienced anything like this in my entire life.\nIs this what cake batter feels like?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "(Is now really the time to be saying that?\nI mean... how do I put this... the sight is a bit... stimulating...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...We need to change our clothes.\nBefore that, let's at least wipe off what we can.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Here, I brought something to wipe with.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Thanks, Sienna.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ugh... could you wipe the cream off for me?",
+   "sp": "Carina",
+   "ru": "Не могли бы вы... вытереть меня...?"
+  },
+  {
+   "en": "...Come on, it's fine to at least be a little... aware, right?\nOr are you trying not to show it on your face?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh? What?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А? Что такое?"
+  },
+  {
+   "en": "...Haa, oh my... Never mind. Just wipe it off, quick.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh? You seem a little tense, don't you?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Well, of course I'd be a little... mindful...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Oh? Hm... Well then, if you accidentally touch a... questionable spot while wiping the cream, I won't hold it against you.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "You wipe the... risky spots yourself, got it...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I'll help Flute with hers.",
+   "sp": "Sienna",
+   "ru": "Флют!! Сейчас помогу!"
+  },
+  {
+   "en": "Thank you, Sienna.\nUgh, my outfit is ruined...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "After finishing wiping the cream, the two of them stood up, but...",
+   "miss": true
+  },
+  {
+   "en": "Huh, that's... surprisingly clean, actually...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Yeah. The cream just slid right off the clothes too.\nLooks like there's barely any residue.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Eh? O-oh, it really is!\nThere was so much of it on me, yet it isn't even sticky at all.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I can feel it's a bit damp, though.\nAt this level, it should dry up pretty fast, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "What do you mean? It's not a regular cream, is it?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...Phew, that was close. If it was actually covered in real cream,\nthe dry cleaning bill would've been a nightmare.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "So it was just a... gentle prank?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "It's just less bad than the worst case.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Even good cream can be dangerous if it gets in your eyes or mouth, right...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "The mouth's fine. It's edible, after all.",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Hm, but it's not just any edible cream, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "It doesn't get sticky, does it.\nMaybe they're using a special prank cream with unique ingredients.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "That's right! On top of that, it's properly sweet and totally edible!",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "It's not exactly something to be proud of, but...\nAre you saying it's a cream specifically designed for pranks?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Going out of their way to prepare such a special cream,\nand setting a trap for pursuers...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "We caught them, sure, but looks like they had an escape route ready too.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "If we weren't this many people,\nthey might've escaped while we were dealing with the trap.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "For someone who just piggybacked on the commotion to let off steam,\nthey're way too efficient.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Shady Student"
+  },
+  {
+   "en": "They must've prepared thoroughly in advance.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "That's... well...",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "(...This person has only been responding to Sienna's remarks.\nAnd they keep glancing at her. So it must be...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Could it be... you're a fan of Sienna?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Eh!? H-How could you possibly know that...!",
+   "sp": "Shady Student",
+   "ru": "О-откуда вы..."
+  },
+  {
+   "en": "I mean, it's way too obvious. Were you even trying to hide it?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "So you are a fan after all... Would you mind telling us your story?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Ugh... Even if it's Sienna, this one's just... too much...",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "If you could tell us a little more about what led to this, things might change.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Mm... I know this might be a lot to ask. I'm sorry. But right now, you're the only one I can turn to.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Ugh...",
+   "sp": "Shady Student",
+   "ru": "Угх..."
+  },
+  {
+   "en": "I don't have any accomplices!\nI'm a lone wolf—I'm a proud Xmas Solo!",
+   "miss": true
+  },
+  {
+   "en": "...Haaah. If I can't run away anyway, I might as well do something for my oshi.",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Thank you. You're willing to help, huh? So... did you come up with that prank on your own?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "No way. Every step, every detail—they walked me through it all. Even the escape route was mapped out, down to how to build the traps and exactly where to set them...",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "...So there's someone out there who's put together something like a whole manual.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hmph... The \"Xmas Solos\" are beings who inspire their comrades through streaming! We have far more conviction than any random streamer out there!",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "That was just a way to make contact. After that, I was getting detailed instructions and arrangements through the dark web...",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Listen well—we \"Xmas Solos\" don't herd meaninglessly, and we never grovel to anyone! So I won't crack, and the next person will, in my place—",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Unless someone cracks or we can pull off a proper undercover investigation, it's not something we'll figure out easily.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...It's just an excuse, I know... We were both alone, and if I talked, things would only get worse for me.",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "Wait, don't you lose your place in that group too?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I think so, probably. I... already lost it, though. Haha...",
+   "sp": "Shady Student",
+   "miss": true
+  },
+  {
+   "en": "...Thank you for telling us.",
+   "sp": "Sienna",
+   "ru": "Понятно... Благодарю, что поделились."
+  },
+  {
+   "en": "Borrowing Flute's words... You have a place here, too. We'll do our best to light the way, so please don't look so sad.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...S-Sienna...",
+   "sp": "Shady Student",
+   "ru": "...Сиенна."
+  },
+  {
+   "en": "(...Flute and Sienna... their ability to create believers is bordering on cult-level, isn't it?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...The one who caused trouble at the cosplay event was probably in the same situation, wasn't she?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Aaah, I'm done for... I was putting on this whole 'proud Xmas Solo' act while watching romance reality shows, reading shoujo manga, and writing fanfic about some fictional boyfriend, and now all of that's coming out...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Yes... If they were even receiving specific instructions... We need to do something soon, or the incidents are only going to keep growing.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Carina-senpai... At this point, we need to catch the mastermind.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Alright, that's enough patrol for today. Let's head over to the Class President and regroup.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "We left the follow-up to the Disciplinary Committee and met up with Mao at the Second Power Station, where the countermeasure HQ is set up.",
+   "miss": true
+  },
+  {
+   "en": "I've received the report. There's been another cream explosion, I'm told...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "It looks like the perpetrators were being guided and supported through the dark web.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Honestly, it's tough to dig into from our side. But we managed to pull some of the latest instructions from the device of the one we caught.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "From that, we should be able to read their positioning and attack timing to some extent... Please share what you have.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Mm, of course. Oh, and let's get the Special Ops team deployed too. I feel a bit bad, but we need the manpower, don't we?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...I see, understood. I apologize, but please lend me your strength. May I leave the deployment to Carina?",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Yeah, that's no big deal. The Class President's got a lot on her plate anyway, so I'll handle it.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Sure enough, you really are the VP. You're a reliable one.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ugh, you complimenting me won't make anything pop out, you know? I might just send you a bill~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "What's that supposed to mean? When did complimenting someone mean you had to pay up?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Scammers should be punished just for existing, ya know~♪",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Uu... Senior Carina is amazing after all... And she's so in sync with %usernameusernameuserna% too...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Don't worry. I'm sure %usernameusernameuserna% notices how hard you've been working, Flute.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Sienna, I'm so grateful to you...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "So, about what we're going to do next...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "It's Christmas after all, so how about it, %usernameusernameuserna%? Wanna pretend to be a couple?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Hah?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чего?"
+  },
+  {
+   "en": "Eh... ehh?!",
+   "sp": "Flute",
+   "ru": "Э-э-э-э-э!?"
+  },
+  {
+   "en": "I mean, like walking arm in arm? Or blowing someone a kiss? If we act like a couple out for a date, the culprit'll let their guard down, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Hey, Carina. This isn't exactly the time for jokes like th――",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "No! I-I can't!!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Carina"
+  },
+  {
+   "en": "Huh, Flute?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah... I-I'm sorry. I suddenly raised my voice...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Ah, sorry Flute, I guess I was being a bit too playful. Come here for a sec.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "U-Um... what I said earlier was...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...No, it's on me. As an apology, I'll help you plan your Christmas date.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh? A Christmas date... what are you talking about...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "You haven't asked Boyfriend yet, have you~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Wh-What?! W-Why do you know...?!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I watch Fl∞ty streams too, you know~. So Boyfriend is %usernameusernameuserna%, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "H-Hahaha...! I-It wasn't really true, I mean, I asked them to play the role for me...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Haha, no need to panic. I figured there must be some reasons behind it.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "But... you really do want to go on a date, don't you?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...Y-Yes.",
+   "sp": "Flute",
+   "ru": "...Да."
+  },
+  {
+   "en": "Then I've got your back! I'm a senior who knows the scene, you know~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "W-What? Really!?\nThank you so much!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Mm-hmm. So, sorry about earlier~.\nI won't do it again, so can you forgive me?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "F-forgive you? Don't say that... I'm not angry at you, Senpai!\nPlease don't worry about it...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Oh, I'd better head back first, Flute!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yeah, got it. See you later~...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...Carina, are you okay?",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Eh? What?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Well, it's hard to put into words, but...\nYou just seemed a little different from your usual self...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Huh? Nah, I don't think so~",
+   "sp": "Carina",
+   "ru": "Нет, не думаю, что в этом есть что-то странное."
+  },
+  {
+   "en": "Well, if that's the case then it's fine, but... I'll go ahead and let Lilly and Xiaohua know just to be safe.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Sure thing~",
+   "sp": "Carina",
+   "ru": "Слушаюсь-слушаюсь♪"
+  },
+  {
+   "en": "...Haaah.",
+   "sp": "Carina",
+   "ru": "Ха-а-а-а-а-а!!"
+  },
+  {
+   "en": "(I was putting on this cool senior act in front of Flute, who looks up to me, acting all composed...)",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Aaah... She's kind of... dazzling...",
+   "sp": "Carina",
+   "ru": "...Аж глаза слепит."
+  },
+  {
+   "en": "(Being that straightforward, with no lies or teasing, just closing the distance all at once... I could never do that...)",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "(So that's it... I see. I was actually... envious of Flute.)",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...Haa.",
+   "sp": "Carina",
+   "ru": "Ха-а..."
+  },
+  {
+   "en": "Aaah... I wish I hadn't noticed...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "While patrolling the area around the 2nd Power Center, a report came in that a suspicious figure had been spotted.",
+   "miss": true
+  },
+  {
+   "en": "I came to check it out, but... um, there's someone who's clearly avoiding eye contact and keeps acting all sneaky, I think?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Yes, there's someone who looks absolutely like a culprit...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yeah, there's definitely someone who looks like a real suspect...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Oh! They're looking this way!",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...!",
+   "sp": "Suspicious Figure"
+  },
+  {
+   "en": "You can't just run away like that...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I won't let you escape!",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Whoa, you're really fast!?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Amazing, you caught up in an instant...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Mm……",
+   "sp": "Suspicious Figure",
+   "ru": "Угу..."
+  },
+  {
+   "en": "Umm… we caught the culprit…",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Nice work! Anyway, I need to hear what they were up to.\nHey, Carina… Carina?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Wha—? Ah, y-yeah. They were definitely suspicious, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "What's wrong? You seem kind of spaced out…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Рэйвел?.. Что случилось, чего вдруг задумалась?"
+  },
+  {
+   "en": "…………!?",
+   "sp": "Flute"
+  },
+  {
+   "en": "No way… that can't be…",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…Hm?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Ого?"
+  },
+  {
+   "en": "Flute, what's wrong?",
+   "sp": "Sienna",
+   "ru": "...Флют? Что случилось?"
+  },
+  {
+   "en": "Nyago, right…?\nWhy…?…",
+   "sp": "Flute",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Disciplinary Committee Members",
+  "Shady Student",
+  "Suspicious Figure"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
