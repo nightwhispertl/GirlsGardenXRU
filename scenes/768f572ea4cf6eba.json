@@ -1,0 +1,820 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 17:10",
+ "time": "2026-12-22T09:52:36Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "A few days after the mysterious account uploaded the second video...\nThat is to say, Christmas Day itself.",
+   "miss": true
+  },
+  {
+   "en": "Hey~ Thanks for showing up even though it's Christmas, huh.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Good work, Carina-senpai! It's finally Christmas Day!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(...In the end, we still couldn't solve the case. Which means... this day came without me even being able to ask you on a date...)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "The second warning went up... but no major moves since then.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "The person uploading the videos, and the ones who tried to wreck the cosplay event—they've all gone completely underground, huh.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Let's just call it \"we prevented the damage beforehand.\" Finding someone who's just hiding is a pain, y'know.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Carina-senpai... I want to learn from the way you think!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...In the end, it's always been like that with you, Flute.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh? What do you mean?",
+   "sp": "Flute",
+   "ru": "Э? В смысле?"
+  },
+  {
+   "en": "Mm~... I guess it was fun, having a new 'little sister' type around. Plenty of fun teasing, too♪",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "?",
+   "sp": "Flute"
+  },
+  {
+   "en": "Anyway... there were a few accounts that seemed connected, but no activity, and when we reached out, they all stuck to one thing: \"I don't know anything.\"",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "So we've got no choice but to give it everything today.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Oh? Now that you mention it, where's the Disciplinary Committee President?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "They set up a command center at the \"2nd Power Center\"—the target from the first warning—and she's running things from there. We're scheduled to join up later~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "If that's the case... all we can do is patrol on foot, I guess.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Without any new information, it's frustrating not knowing what the second warning was really targeting...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...I don't think it's simply about targeting a different location.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Oh... why do you think that, Flute?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "U-um... the first \"cipher\" and this \"second warning\"—they're all about stirring up all sorts of people, right?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "But... even if you just blow something up that nobody's paying attention to, I don't think it'd really create much of a stir.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I-it won't create a stir... so that's how the perpetrator thinks, huh...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...Hah!",
+   "sp": "Flute",
+   "ru": "...Ах!"
+  },
+  {
+   "en": "(Even if it's for deduction's sake, I've been mapping out the criminal's thought process without even realizing it...)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(...If it's just a matter of choosing not to... could I also be someone who hurts others, or fills them with anxiety?)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "(No... maybe it's already happened... just because Flute hasn't noticed yet...)",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Flute, is something wrong?",
+   "sp": "Sienna",
+   "ru": "Флют-сан? Что-то случилось?"
+  },
+  {
+   "en": "...",
+   "sp": "Flute"
+  },
+  {
+   "en": "Well... anyway, it's a relief to have someone as well-informed as Flute on our side.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, %usernameusernameuserna%... um...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hm...? What's on your mind?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Um... I've been thinking about this... In this whole thing, both Flute and whoever's causing trouble are streamers, right?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "We're both influencers, after all... so why does it have to end up like this?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...No, no. You two are not the same.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Huh?",
+   "sp": "Flute",
+   "ru": "А?"
+  },
+  {
+   "en": "I don't know how to put it... The other side is a darkness influencer, and Flute is a light influencer, wouldn't you say?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...!!",
+   "sp": "Flute"
+  },
+  {
+   "en": "Flute, you want to show the people who watch your streams and posts... how amazing gyaru culture is, right?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "So that means... shining a light on all kinds of things, illuminating your fans brightly... that's light, right?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "L-light... yes.\nHehe, when you say that... it makes me feel so... poyo...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...You're suddenly having the nicest conversation.\nWell then, I guess I should ask our Light Influencer to do her best, huh.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Yes! Please leave everything to me!\nI feel like I could do anything right now...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Now, let's check the current situation... Online, some people—probably the culprits—have been continuously using the hashtag #XmasSoloGather, right.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Yeah... I don't know how serious each person is... All sorts of negative comments are mixed in there. It's really chaotic.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Complaints about Christmas, wanting to cause a blackout to kill the lights... I've even seen some pretty dangerous fantasies.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "More than half are probably just griping or jokes, but a platform where people can spew that kind of stuff freely has been set up, huh.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Flute will step into that space too!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Step in?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I'll shine light on the darkness the way a Light Influencer can! Because I want everyone to enjoy Christmas too!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "That means... ah, I see. You're deliberately using that hashtag and streaming, right?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Yes! I'll be streaming as Fl∞ty with the hashtag! Let me start getting ready!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I was saying it sounded dangerous... and she's already off. Flute, you sure are one for taking action, huh...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Ah. She's... a girl who's striving to become a gyaru, after all.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "For someone \"trying to become\" something, she's already pretty amazing, don't you think?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...I think it's the opposite, actually. It's precisely because Flute keeps moving toward her dreams that she shines so brightly.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "……I see. She really is a great teammate.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Hype poyo~! It's Fl∞ty~!",
+   "sp": "Flute",
+   "ru": "Настроение агэ-поё~! С вами Fl∞ty!"
+  },
+  {
+   "en": "It's Christmas today, huh... Surprised I'm using a different tag than usual?\nActually, I have something I want to say to everyone who found me through this tag!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "—Everyone, you're not alone! Let's enjoy Christmas together!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "With Fl∞ty streaming against the Christmas cityscape filling my view,\nI pull up the broadcast on my device and check the comments.",
+   "miss": true
+  },
+  {
+   "en": "\"Huh? None of your business.\"",
+   "sp": "Listener 1",
+   "miss": true
+  },
+  {
+   "en": "\"Who, me?\"",
+   "sp": "Listener 2",
+   "miss": true
+  },
+  {
+   "en": "\"In the end, it's just that YOU'RE not alone, right?\"",
+   "sp": "Listener 3",
+   "miss": true
+  },
+  {
+   "en": "(...Well, I could've expected this kind of reaction.\nBut Flute must be expecting the same. What does she do from here?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yeah. Fl∞ty is... definitely not alone.\nBut that's because everyone here is watching.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Which means we who are watching aren't alone either, right?\"",
+   "sp": "Listener?",
+   "miss": true
+  },
+  {
+   "en": "…………!",
+   "sp": "Flute"
+  },
+  {
+   "en": "That comment... is that you, Sienna?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yeah. Do your best, Flute...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Right, you're not alone either.\nRight now, we're all talking to each other through these comments.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"I... see...?\" \"That's basically sophistry\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "\"Wait, if all the lonely ones gather together, maybe they're not lonely anymore\"\r\n\"This is getting philosophical...\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "\"Maybe... I wasn't alone after all?\" \"That's a spell, that's what it is\"\n\"Is it okay for comments to talk to each other?\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "On a day like today, it's perfectly fine! Let's all have fun together!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"Mm...\" \"Whatever, I guess\" \"What are we doing?\"\n\"I'm just listening to this like a radio show\" \"Looks so cold out there~\" \"What's going on with that outfit??\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "(...To most people, this would probably come across as meddlesome.\nBut Flute understands that perfectly well, and on top of that...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's cold and crowded today, so I know some of you can't really get out, right?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Fl∞ty will share the scenery outside with you all!\nLet me see if there's anything fun around the streets~...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah! Fl∞ty is your friend, so feel free to comment about anything!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"What's that on the far right?\"",
+   "sp": "Listener 4",
+   "miss": true
+  },
+  {
+   "en": "The far right... Oh, is that it? There's a beautiful bell!\nIt's not usually there, right? Let's go check it out!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Matching Flute's rush toward the bell,\nwe quicken our pace and head that way too.",
+   "miss": true
+  },
+  {
+   "en": "Waa, a magnificent Christmas bell~! Let's see, what does it say... Oh!\nIt says you can ring it as much as you like while it's displayed! Let's give it a try!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Flute grabs the cord hanging from the bell and pulls it,\nringing out a clear, resonant \"koonn...\"",
+   "miss": true
+  },
+  {
+   "en": "Amazing... it's like my soul just got washed, or like I'm hyped up, I don't know...\nHey, hey, I wonder if everyone's hearing it properly?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"I can hear it~\" \"What a beautiful sound...\"\n\"I had no idea the City had a spot like this...\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "See? Such a lovely tone... Oh! Hey, miss—would you like to try ringing the bell?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Huh? I, I'm just... I only had something to do outside, that's all... I wasn't planning on enjoying Christmas or anything...",
+   "sp": "Passerby 1",
+   "miss": true
+  },
+  {
+   "en": "But you stopped in your tracks because of the bell's sound, right?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I... suppose that's true, but...",
+   "sp": "Passerby 1",
+   "miss": true
+  },
+  {
+   "en": "It's the most poyo tone that reaches right into your heart! Since you're already out, how about giving it a try?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Well then... here goes!",
+   "sp": "Passerby 1",
+   "ru": "Ну что ж... поехали."
+  },
+  {
+   "en": "...And just as I thought, a poyo sound. Merry Christmas, miss!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Hehe. Yes, Merry Christmas!",
+   "sp": "Passerby 1",
+   "ru": "Счастливого Рождества!"
+  },
+  {
+   "en": "I was watching, and the danmaku is changing quite a bit. They're getting less hostile, I'd say...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Flute... you really are something special, you know that?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yeah. If we can keep it up like this...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Next up... Oh! Let's go say hi to that one over there! Merry Christmas!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Y-yaah... ah, um...",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "Don't worry, your face isn't on camera! Did you come to ring this Christmas bell?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I didn't really have a purpose or anything... I was planning to stay home, but after seeing that tag, I just... kind of... W-Wha... Fl∞ty?!",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "(Just came out out of curiosity, huh...\nIs this a viewer of Fl∞ty's?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(She just looks like she's casually strolling around town.\nI think she's just a regular passerby.)",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Wh-Wha, Fl∞ty, you didn't even announce a Christmas stream...! S-S-Since then, I didn't really have anything to do, so...",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "I'm sorry I couldn't reach out. There were a few things going on... But I just started streaming! If you don't mind, could you let everyone know?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "And... since you're here, how about we ring this bell together?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Eeeeeek?!\nW-W-W-With Fl∞ty...?!\nY-Y-Y-To ring the bell together...?",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "Oh no, my hands are sweating... Ah! Yes sir, I shall do it, everything is fine, sir.\n...Haa, haa, haa, this is bad, I can't catch my breath... is this a dream?",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "U-Um, are you okay...?",
+   "sp": "Flute",
+   "ru": "П-простите, вы в порядке?"
+  },
+  {
+   "en": "Y-Yes! I'm fine! I'm so sorry for being such a creepy otaku this close to you—excuse me, I'm leaving!!",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "N-No, you can't just leave! C-Come here. Let's grab this string together...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Pfft...",
+   "sp": "Passerby 2",
+   "ru": "Пф-ф?!"
+  },
+  {
+   "en": "On my count! One, two, three—Pull!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "The beautiful chime of the bell rang out across the City. Passersby stopped in their tracks and smiled. The danmaku filled with heartfelt blessings. And then—",
+   "miss": true
+  },
+  {
+   "en": "Hehe, what a poyo sound! ...Huh? What's wrong? ...Hey, hey, are you okay?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "………………",
+   "sp": "Passerby 2"
+  },
+  {
+   "en": "Fl∞ty's fan had fainted right on the spot.",
+   "miss": true
+  },
+  {
+   "en": "Um... the kid from earlier was taken care of by a Disciplinary Committee member who happened to be nearby!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Everyone, please take care of yourselves when you go out! It's a promise with Fl∞ty!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Was it really a health issue?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "If anything, I'd say they hit their limit... Flute seems to be off on her fan service calibration today.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "What do you mean by 'fan service calibration'...?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Anyway... right now, mentions using this tag are gradually getting overwritten by Fl∞ty topics.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's doubtful Flute was even thinking about hijacking the tag, but the end result is that the online space has gotten a lot safer, right~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "But... it's still not enough, right?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Right. Whether it's actually reaching the people who might do something after getting inspired by that video...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Passerby 3"
+  },
+  {
+   "en": "Oh, that kid over there standing all alone... seems a little off. Doesn't look like they're meeting someone, does it?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Flute seems to have noticed too.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Hi there! Merry Christmas! Do you have some time right now?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "W-wait... I mean...!",
+   "sp": "Passerby 3",
+   "miss": true
+  },
+  {
+   "en": "Don't worry, your face isn't on camera. So, if you feel like it, why don't you ring this Christmas bell with Fl∞ty and get hyped?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "U-um... I, um... that kind of thing is a little... I don't really get the hype thing either...",
+   "sp": "Passerby 3",
+   "miss": true
+  },
+  {
+   "en": "Ah, you'd prefer to ring it on your own, right? Then Fl∞ty will cheer you on from here!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I-I don't really care either way... I don't have any strong preference. I mean, I'm not even that interested to begin with.",
+   "sp": "Passerby 3",
+   "miss": true
+  },
+  {
+   "en": "Then here's a request from Fl∞ty! Shall we... ring the Christmas bell together?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Is that... not okay?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Hm... I mean, it's not like I absolutely hate it, so... if you put it that way?",
+   "sp": "Passerby 3",
+   "miss": true
+  },
+  {
+   "en": "Thank you! Then here goes... here we go! Merry Christmas!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "M-Merry Christmas...",
+   "sp": "Passerby 3",
+   "ru": "Счастливого Рождества!"
+  },
+  {
+   "en": "\"I wish I could ring a bell with Fl∞ty too...\" \"Maybe I should get ready to head out...\" \"Even just watching is pretty fun though...\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "\"I'm warming up to it now...\" \"But it's not right to trouble others...\" \"If I head over now, can I ring it with you?\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "Oh? I'm already ringing it together with everyone!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hey, you've been watching since a while ago too, right? Come over here! Let's try ringing the bell!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Wh-what... I just got invited...!?",
+   "sp": "Passerby 4",
+   "miss": true
+  },
+  {
+   "en": "Yes, I invited them! And everyone in the comments, let's make some super poyo memories together!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "This is... poyo...? Am I doing something Christmas-y?",
+   "sp": "Passerby 4",
+   "miss": true
+  },
+  {
+   "en": "...Wow. The people who clicked that tag out of curiosity? They're only talking about Fl∞ty now.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Honestly, as a method, it was right on the edge of being completely unreasonable no matter how you look at it... but it seems to have worked out, huh...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It could've been a total meltdown if things went wrong, but good thing it didn't...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "I'd really love to play with everyone more... But today I have to... um... protect Christmas!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "\"What does that mean?\" \"Are you a hero of justice?\"",
+   "sp": "Listeners",
+   "miss": true
+  },
+  {
+   "en": "N-no, I'm not some hero of justice... Fl∞ty is a girl who aspires to be a poyo gyaru!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Fufu... She was trying to brush off the investigation, right? But that self-introduction actually works, I guess? No, for her, that's the one that fits...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Yeah. That's a very Flute-like introduction.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Kyaaaaah!?",
+   "sp": "???",
+   "ru": "Кья-а-а-а?!"
+  },
+  {
+   "en": "That was...!? I heard it from over there!",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Let's go.",
+   "sp": "Carina",
+   "ru": "Пора двигаться."
+  },
+  {
+   "en": "Oh no, something bad seems to have happened...! That's it for this stream! See you later!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "We rush to where the scream came from. There, a student covered head to toe in cream was sitting on the ground.",
+   "miss": true
+  },
+  {
+   "en": "W-what happened...?",
+   "sp": "Sienna",
+   "ru": "...Что там произошло?"
+  },
+  {
+   "en": "Kyuu... I was suddenly attacked...!",
+   "sp": "Cream-Covered Victim",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Listener?",
+  "Listeners",
+  "Cream-Covered Victim"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
