@@ -1,0 +1,244 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:00:05Z",
+ "anchors": 24,
+ "gapFilled": 19,
+ "delta": 10287,
+ "lines": [
+  {
+   "en": "Liu?",
+   "sp": "Julia",
+   "miss": true
+  },
+  {
+   "en": "You constantly create chaos and cause lots of\ntrouble for us, but you're able to enjoy battle\nfrom the bottom of your heart.",
+   "sp": "Cuilan",
+   "ru": "Сколько бы раз ни случалось то, что казалось невозможным,\nстоит только пойти за Юлией — и всё как-то получалось, разве нет?"
+  },
+  {
+   "en": "If there's something you feel like you can't do on\nyour own, we'll be there to help you get through\nit.",
+   "sp": "Cuilan",
+   "ru": "...Правда, что ли...?"
+  },
+  {
+   "en": "Really…?",
+   "sp": "Julia",
+   "ru": "Точно...?"
+  },
+  {
+   "en": "Overthinking doesn't suit you, Julia. You should\nlet loose and live in the moment.",
+   "sp": "Anis",
+   "ru": "Да и вообще, забивать голову всякой ерундой тебе совсем не идёт.\nЮлия куда лучше, когда живёт одним моментом — безрассудная и свободная."
+  },
+  {
+   "en": "Anis…?",
+   "sp": "Julia",
+   "ru": "Анис-чан...?"
+  },
+  {
+   "en": "Even if she is scared or in pain, Meru doesn't\ncare about that right now.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Даже если тяжело, больно и страшно... Меру сейчас об этом не думает."
+  },
+  {
+   "en": "All that matters is protecting you guys. That's\nwhy she's trying so hard. Nothing more, nothing\nless.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Просто в этот самый миг... защитить товарищей.\nВыложиться ради этого на полную. Она старается только ради этого."
+  },
+  {
+   "en": "Julia. What do you think of Meru right now?\nDo you think she was better the way she was\nbefore?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Юлия. Что ты чувствуешь, глядя на такую Меру?\nДумаешь, она выглядит жалко по сравнению с прежней собой?"
+  },
+  {
+   "en": "No… She's amazing… Way better than before…",
+   "sp": "Julia",
+   "ru": "...Нет. Совсем нет... Она невероятно крутая."
+  },
+  {
+   "en": "That's right! That's how Meru lives! She's not\nshackled by her past!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот именно! В этом и есть суть Меру!\nМеру не цепляется за своё прошлое!"
+  },
+  {
+   "en": "What about you, Julia?! Are you the type of\nperson to be shackled by your teammates and\nvictory?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А что насчёт тебя, Юлия?!\nТа ты, что зациклилась на победе ради товарищей... разве это настоящая ты?!"
+  },
+  {
+   "en": "…!",
+   "sp": "Julia"
+  },
+  {
+   "en": "Julia, don't worry.",
+   "sp": "Cuilan",
+   "ru": "...Юлия, не переживайте."
+  },
+  {
+   "en": "Yeah. It might sound complicated, but it's actually\nreally easy.",
+   "sp": "Anis",
+   "ru": "Вот-вот, звучало всё это как-то заумно, но суть-то простая!"
+  },
+  {
+   "en": "Liu and Anis talk to Julia over the radio,\nbacking me up.",
+   "ru": "Словно подхватывая мои слова,\nСуйран и Анис, подключившиеся к каналу связи, обратились к Юлии."
+  },
+  {
+   "en": "I've watched you for a long time, Julia. I'd go\nanywhere to support you.",
+   "sp": "Cuilan",
+   "ru": "Я всё это время смотрела на тебя, Юлия.\nРади такой Юлии я готова пойти куда угодно."
+  },
+  {
+   "en": "You know I hate being ignored more than anything,\nright? That's why I'll stick with you until you're\nsick of me!",
+   "sp": "Anis",
+   "ru": "Ты же знаешь, больше всего я ненавижу, когда меня игнорируют?\nТак что я буду таскаться за тобой, пока тебе самой не надоест!"
+  },
+  {
+   "en": "See, you have teammates who care about you!\nIf we fail, we die regardless… so charge in\nwithout fear, Julia!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "У тебя есть товарищи, которые говорят такое. Подумаешь, провалишься — всего лишь умрём!\nТак что... бросайся вперёд без всякого страха, Юлия!"
+  },
+  {
+   "en": "That's a bit extreme…\nBut you're not wrong. If we go down, we all go\ndown together.",
+   "sp": "Cuilan",
+   "ru": "Не слишком ли это безрассудное заявление?\n...Ну, впрочем, да. Даже если провалимся — мы все вместе."
+  },
+  {
+   "en": "Are you sure? What if I can't do it?",
+   "sp": "Julia",
+   "ru": "...Правда можно? Даже если у меня ничего не выйдет...?"
+  },
+  {
+   "en": "Aw, isn't it cute to kid around every once in\na while? Hehe, you're adorable when you're\nscared, Julia.",
+   "sp": "Anis",
+   "ru": "Ой, ну что ты? Иногда показывать такую милую неуклюжесть даже очаровательно, правда?\nХи-хи, наша Юлия, оказывается, такая милая, когда боится."
+  },
+  {
+   "en": "Don't say that, Anis. We'd never abandon Julia.",
+   "sp": "Cuilan",
+   "ru": "Не дразните её, Анис.\nМы никогда не бросим Юлию."
+  },
+  {
+   "en": "Hehe, of course not. I'd follow her straight to hell\nif I had to!",
+   "sp": "Anis",
+   "ru": "Хи-хи, ну конечно, бросить её — это просто немыслимо.\nДаже если придётся умирать на самом дне земли, я буду рядом!"
+  },
+  {
+   "en": "That doesn't even sound like a joke when you\nsay it…",
+   "sp": "Cuilan",
+   "ru": "Когда это говорит Анис, как-то совсем не похоже на шутку..."
+  },
+  {
+   "en": "You guys…",
+   "sp": "Julia",
+   "ru": "Ребята..."
+  },
+  {
+   "en": "Julia, accept your feelings for what they are.\nDon't let yourself get sidetracked or trapped\nby them.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Юлия, прими те чувства и эмоции, которые у тебя есть.\nВсё, что тебе нужно... не поддаваться им и не позволять им себя сковать."
+  },
+  {
+   "en": "Accept yourself… and then you'll be able\nto enjoy life without anything holding you back.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Прими себя такой, какая ты есть... и, как и подобает Юлии,\nот всей души насладись этим моментом."
+  },
+  {
+   "en": "Then, Liu and Anis cut their comms. They\nprobably need to focus on the battle.",
+   "ru": "Затем связь с Суйран и Анис обрывается.\nВидимо, у них уже не осталось даже секундной передышки."
+  },
+  {
+   "en": "Ahaha… So many different opinions…\nI've been thinking about it a lot on my own too,\nyou know.",
+   "sp": "Julia",
+   "ru": "...Аха-ха. Наговорили тут, кто во что горазд...\nА я ведь и правда переживала, голову ломала."
+  },
+  {
+   "en": "That's Chaos Maiden's style, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вполне в духе Хаос Мейден, разве нет?"
+  },
+  {
+   "en": "Yeah… You're right. Our team is about everyone\ndoing their own thing.",
+   "sp": "Julia",
+   "ru": "...Угу. Точно.\nКаждая делает что вздумается — такими мы всегда и были."
+  },
+  {
+   "en": "Liu says she trusts me. Anis says she'll stay\nwith me no matter what.",
+   "sp": "Julia",
+   "ru": "Суйран-чан сказала, что верит в меня.\nИ Анис-чан сказала, что останется со мной."
+  },
+  {
+   "en": "I don't think I trusted them before. I thought that\nI'd leave them behind if I kept running forward.",
+   "sp": "Julia",
+   "ru": "...Наверное, это я им не верила.\nДумала, что если буду бежать вперёд, то оставлю всех позади и останусь совсем одна."
+  },
+  {
+   "en": "That might be the case for some people, but not\nfor Chaos Maiden, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Наверное, бывают и такие отношения.\n...Но с Хаос Мейден ведь всё иначе, правда?"
+  },
+  {
+   "en": "Yeah… For sure. What I was scared of wasn't\npain or failure.",
+   "sp": "Julia",
+   "ru": "— Точно. Да, именно так.\nТо, чего я боялась... это не боль и не провал."
+  },
+  {
+   "en": "I didn't want to let everyone down and ruin the\nmood by losing. That's why I kept pushing myself.",
+   "sp": "Julia",
+   "ru": "Просто я не хотела, чтобы все во мне разочаровались... не хотела проиграть и испортить атмосферу.\nЯ просто сама себя загнала в угол такими мыслями."
+  },
+  {
+   "en": "But everyone from Chaos Maiden already accepted\nme. They wouldn't feel let down if I lost.",
+   "sp": "Julia",
+   "ru": "Хотя все в Хаос Мейден давно уже приняли меня такой и не стали бы разочаровываться из-за такого..."
+  },
+  {
+   "en": "\"It's hard remembering things you can't remember.\nBut really easy remembering things you can.\"",
+   "sp": "Lydia",
+   "ru": "«Вспомнить то, чего не знаешь — трудно.\nНо если ты это уже знала, то наверняка вспомнишь сразу»."
+  },
+  {
+   "en": "Ahaha, Lydia was right. I just forgot how to have\nfun.",
+   "sp": "Julia",
+   "ru": "...Аха-ха, и правда, всё как говорила Лидия-чан.\nЯ просто забыла, как это — веселиться."
+  },
+  {
+   "en": "Pfft… Hehe… Ahahahaha!",
+   "sp": "Julia",
+   "ru": "Пф... хи-хи... аха-ха-ха-ха-ха!"
+  },
+  {
+   "en": "Uh, are you okay? Did you just snap?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй, ты чего? Сломалась, что ли?"
+  },
+  {
+   "en": "Ahaha… Yeah, I think so… I snapped all the\nshackles binding me! I'm not worried anymore…\nMy team will support me!",
+   "sp": "Julia",
+   "ru": "Аха-ха... угу, сломалась... всё, что меня сковывало, сломалось!\nВедь даже если не ломать голову... все всё равно пойдут за мной!"
+  },
+  {
+   "en": "Now I get it! I just have to let loose and have\nfun the way I want to!",
+   "sp": "Julia",
+   "ru": "И тогда я поняла!\nНужно просто без оглядки делать то, что самой кажется весёлым!"
+  },
+  {
+   "en": "I'm not gonna die with regrets… because right\nnow, I'm having so much fun!",
+   "sp": "Julia",
+   "ru": "Так что, знаешь, даже если умру — не пожалею...\nПотому что... мне сейчас так ужасно весело!"
+  },
+  {
+   "en": "Yeah, good! Embrace that feeling!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, иди и наиграйся вволю!"
+  },
+  {
+   "en": "Energized by my words, Julia flies toward the\nenemies. There's not a hint of hesitation in her\nmovements.",
+   "ru": "На мои слова Юлия яростно устремляется вперёд, навстречу врагу.\n— В её движениях больше не осталось ни тени сомнения."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
