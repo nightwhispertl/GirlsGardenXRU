@@ -1,0 +1,743 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T10:52:07Z",
+ "anchors": 96,
+ "gapFilled": 40,
+ "delta": 47240,
+ "lines": [
+  {
+   "en": "Phew…\nMorning classes are over.\nTime for lunch.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Фух. Вот и утренние занятия закончились.\nПойду-ка я в столовую пообедать."
+  },
+  {
+   "en": "%usernameusernameuserna%, got a sec?",
+   "sp": "Aoi Ikoma",
+   "ru": "%usernameusernameuserna%, можно тебя на минутку?"
+  },
+  {
+   "en": "Oh, hey Aoi. What's up?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, Аой. Ты ко мне по какому-то делу?"
+  },
+  {
+   "en": "People have been\ngetting careless lately.\nBe careful, %usernameusernameuserna%.",
+   "sp": "Aoi Ikoma",
+   "ru": "В последнее время обстановка во всей Академии, похоже, стала слишком расслабленной.\nХочу, чтобы и ты, %usernameusernameuserna%, был настороже."
+  },
+  {
+   "en": "Do I seem\ncareless too?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Неужели тебе показалось, что и я расслабился?"
+  },
+  {
+   "en": "No, that's not it.\nYou work with every team,\nso I need you to be extra careful.",
+   "sp": "Aoi Ikoma",
+   "ru": "Я не совсем это имела в виду, но...\nПоскольку ты присматриваешь и за другими командами, %usernameusernameuserna%, хочу, чтобы ты уделял этому особое внимание."
+  },
+  {
+   "en": "I want everyone to\ntake their role as students\nseriously. You too, %usernameusernameuserna%.",
+   "sp": "Aoi Ikoma",
+   "ru": "Я хочу, чтобы ученики Академии вновь обрели должную собранность.\nНадеюсь, %usernameusernameuserna%, что и ты будешь придерживаться того же настроя."
+  },
+  {
+   "en": "You have a point…\nBut this is school.\nPeople deserve a break too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, Аой, в твоих словах есть правда, но... у нас ведь всё-таки школьная жизнь.\nРазве нельзя хотя бы немного перевести дух?"
+  },
+  {
+   "en": "I agree.\nBut when it's time\nto stay focused, we should.",
+   "sp": "Aoi Ikoma",
+   "ru": "Передышка, безусловно, важна.\nИ всё же, когда обстановка требует, нужно сохранять бдительность."
+  },
+  {
+   "en": "In the Maze,\none careless moment can end in disaster.\nOnce trouble starts, it's too late.",
+   "sp": "Aoi Ikoma",
+   "ru": "Раз мы погружаемся в Лабиринт, малейшая беспечность может обернуться крупной бедой.\nКогда случится несчастье, будет уже поздно."
+  },
+  {
+   "en": "I can't argue\nwith that…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И с этим тоже не поспоришь, но..."
+  },
+  {
+   "en": "I know my way of thinking\nisn't popular. Some students\ncan't stand me because of it.",
+   "sp": "Aoi Ikoma",
+   "ru": "Я прекрасно понимаю, что такой подход не находит отклика у всех.\nСреди учеников есть те, кто меня не любит и отзывается обо мне дурно."
+  },
+  {
+   "en": "But if being the\nbad guy keeps everyone\nsafe, so be it.",
+   "sp": "Aoi Ikoma",
+   "ru": "Но если роль злодейки поможет мне всех защитить,\nпусть ненавидят сколько угодно."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "Forgive me.\nI seem to have\nsaid more than I meant to.",
+   "sp": "Aoi Ikoma",
+   "ru": "Прости. Кажется, я сказала лишнее."
+  },
+  {
+   "en": "That's all I wanted to say.\nTake care, %usernameusernameuserna%.",
+   "sp": "Aoi Ikoma",
+   "ru": "Вот и всё, что я хотела сказать.\nБудь осторожен и ты, %usernameusernameuserna%."
+  },
+  {
+   "en": "All right.\nI'll be careful.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага, понял. Буду осторожен."
+  },
+  {
+   "en": "Thank you…\nI'll be\non my way.",
+   "sp": "Aoi Ikoma",
+   "ru": "Благодарю... Что ж, позволь откланяться."
+  },
+  {
+   "en": "*Sigh*",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Пожалуй, понаблюдаю немного...)"
+  },
+  {
+   "en": "(Aoi's not wrong…\nBut I wish she'd\nease up a little.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Спору нет, Аой во всём права, но...\nмне кажется, ей самой не помешало бы хоть немного расслабиться.)"
+  },
+  {
+   "en": "Anyway,\nclasses are over.\nTime to head back.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Ну что ж, занятия на сегодня закончились — пора возвращаться в комнату."
+  },
+  {
+   "en": "Leave me alone!\nThis has nothing\nto do with you!",
+   "sp": "Female Student",
+   "ru": "Замолчи! Какое тебе до этого дело?!"
+  },
+  {
+   "en": "What was that?\nWhat's going on?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Что там? Что за шум?"
+  },
+  {
+   "en": "Just leave me alone!",
+   "sp": "Female Student",
+   "ru": "Оставь меня уже в покое!"
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "(She stormed out\nof the classroom.\nWhat happened?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Какая-то девушка с разъярённым видом выскочила из класса.\nЧто же там внутри произошло?)"
+  },
+  {
+   "en": "(I'd better\nsee what's\ngoing on…)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "*Sigh*",
+   "sp": "Aoi Ikoma",
+   "ru": "(Пожалуй, понаблюдаю немного...)"
+  },
+  {
+   "en": "Aoi…?\nWhat happened\njust now?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Аой?.. Что случилось?\nЧто сейчас вообще... произошло?"
+  },
+  {
+   "en": "%usernameusernameuserna%…\nIt's nothing.\nJust a misunderstanding.",
+   "sp": "Aoi Ikoma",
+   "ru": "А, %usernameusernameuserna%... Всё в порядке.\nНебольшое недоразумение. Не стоит беспокоиться."
+  },
+  {
+   "en": "It didn't look\nlike nothing.\nWhat happened?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не похоже было на пустяк.\nРасскажешь, что стряслось?"
+  },
+  {
+   "en": "It's nothing\nyou need to worry\nabout, %usernameusernameuserna%.",
+   "sp": "Aoi Ikoma",
+   "ru": "Тебе, %usernameusernameuserna%, не о чем\nбеспокоиться. Всё в порядке."
+  },
+  {
+   "en": "I can't just\nleave it at that.\nTalk to me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну уж нет, так не пойдёт.\nЕсли что-то случилось, поделись и со мной."
+  },
+  {
+   "en": "If you really want\nto know… the girl who\njust left was feeding a cat on campus.",
+   "sp": "Aoi Ikoma",
+   "ru": "...Если ты так настаиваешь, хорошо.\nТа девушка, что только что ушла, подкармливала на территории академии кошку."
+  },
+  {
+   "en": "Feeding a cat?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Подкармливала кошку?"
+  },
+  {
+   "en": "Yes.\nI found a bowl of cat food,\nthen she showed up.",
+   "sp": "Aoi Ikoma",
+   "ru": "Да. Я случайно наткнулась на миску с кормом,\nи тут как раз подошла она."
+  },
+  {
+   "en": "Is that\nreally a problem?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А разве кормить кошку — это проблема?"
+  },
+  {
+   "en": "Have you forgotten?\nThis campus is full of hazards for animals.\nEven Tatsumiya Ore and tools can harm them.",
+   "sp": "Aoi Ikoma",
+   "ru": "Забыл? В нашей академии полно опасностей для животных.\nДаже руда Тацумия или рабочие инструменты могут им навредить."
+  },
+  {
+   "en": "That's why animals\naren't allowed\non campus. You know that.",
+   "sp": "Aoi Ikoma",
+   "ru": "Поэтому держать животных на территории академии строго запрещено.\nТы ведь и сам это знаешь, %usernameusernameuserna%?"
+  },
+  {
+   "en": "Rules are rules.\nKeeping pets on campus\nis strictly forbidden.",
+   "sp": "Aoi Ikoma",
+   "ru": "Так нельзя. Держать питомцев запрещено правилами академии."
+  },
+  {
+   "en": "The rules do\nsay that,\nbut…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "По правилам, конечно, именно так, но..."
+  },
+  {
+   "en": "I'm surprised.\nI thought you'd say\nit wasn't a big deal.",
+   "sp": "Aoi Ikoma",
+   "ru": "Неожиданно. Я думала, ты скажешь, что хотя бы покормить кошку можно..."
+  },
+  {
+   "en": "(What do you take me for?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...За кого она меня вообще считает?)"
+  },
+  {
+   "en": "No matter how sorry\nyou feel for them,\nfeeding them will make them stay.",
+   "sp": "Aoi Ikoma",
+   "ru": "Как бы то ни было, пусть её даже жалко,\nесли продолжать подкармливать бродячую кошку, рано или поздно она здесь приживётся."
+  },
+  {
+   "en": "If a cat wanders\nsomewhere dangerous,\neveryone could suffer.",
+   "sp": "Aoi Ikoma",
+   "ru": "А если она заберётся в какое-нибудь опасное место и случится беда,\nпострадают все."
+  },
+  {
+   "en": "I tried to find out\nwhere the cat was before\nanything happened, but she wouldn't tell me.",
+   "sp": "Aoi Ikoma",
+   "ru": "Чтобы до этого не дошло, я попыталась выяснить,\nгде прячется кошка... но она отказалась отвечать."
+  },
+  {
+   "en": "I see.\nYou make a fair point.\nDid you explain that to her?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понятно. В твоих словах, Аой, есть смысл.\nТак ты ей всё это как следует объяснила?"
+  },
+  {
+   "en": "I did, but it never\ngot through to her. If the cat\ngets hurt, she'll suffer too.",
+   "sp": "Aoi Ikoma",
+   "ru": "Объяснила... но, похоже, мои слова до неё не дошли.\n...А ведь если кошка поранится, больно будет ей же самой."
+  },
+  {
+   "en": "I'd rather resolve it\nbefore it becomes a problem,\nbut this is something I have to handle myself.",
+   "sp": "Aoi Ikoma",
+   "ru": "Хотелось бы по возможности уладить всё, пока не возникло проблем.\nВпрочем, это лишь личный конфликт... моя проблема."
+  },
+  {
+   "en": "What are you\nplanning to do\nif you find the cat?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...А когда найдёшь кошку, что собираешься с ней делать?"
+  },
+  {
+   "en": "I'm still\nfiguring that out.\nMaybe find someone to take it in…",
+   "sp": "Aoi Ikoma",
+   "ru": "Об этом я ещё думаю.\nМожет, пристроить её куда-нибудь на передержку..."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "I didn't mean\nto worry you.\nI'll handle it from here.",
+   "sp": "Aoi Ikoma",
+   "ru": "Похоже, я заставила тебя зря волноваться.\nДальше предоставь всё мне."
+  },
+  {
+   "en": "Are you sure you'll \nbe all right on your own?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Точно справишься одна?"
+  },
+  {
+   "en": "I'll be fine.\nI can handle this\nmyself.",
+   "sp": "Aoi Ikoma",
+   "ru": "Без проблем. С такой мелочью я и сама справлюсь."
+  },
+  {
+   "en": "Wait…\nOne last question.\nWhat kind of cat is it?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...А, погоди. Напоследок ответь на один вопрос.\nКак она выглядит, эта кошка?"
+  },
+  {
+   "en": "It was a skinny\nblack cat.",
+   "sp": "Aoi Ikoma",
+   "ru": "...Ну, худая угольно-чёрная кошка."
+  },
+  {
+   "en": "Okay, got it…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Вот как. Понятно."
+  },
+  {
+   "en": "%usernameusernameuserna%, if you find her,\nplease let me know.\nI'm gonna head out now.",
+   "sp": "Aoi Ikoma",
+   "ru": "...%usernameusernameuserna%, если вдруг найдёшь её,\nсвяжись со мной. Что ж, я пойду."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "(Aoi wants to\ndeal with it alone, but I'd better\ndo something first.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Похоже, Аой собирается решить всё в одиночку...\nНо пока ничего не случилось, приму-ка и я меры со своей стороны.)"
+  },
+  {
+   "en": "After running around\nall day, it's the next morning.\nI drop into my seat with a sigh.",
+   "ru": "В итоге я пробегал до самого следующего дня.\nСажусь на своё место и перевожу дух."
+  },
+  {
+   "en": "(Phew…\nI've done everything I can.\nNow to talk things over with Aoi…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Фух. По тому делу я уже предпринял всё, что мог,\nтеперь надо обсудить с Аой, как быть дальше...)"
+  },
+  {
+   "en": "What happened\nto the cat?!",
+   "sp": "Female Student",
+   "ru": "Эй, что с малышкой?!"
+  },
+  {
+   "en": "Hm?\nIsn't that the girl\nfrom yesterday with Aoi?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...М? Это там не вчерашняя девчонка с Аой?"
+  },
+  {
+   "en": "I came to feed\nher this morning, but she\nwas gone! You took her, didn't you?!",
+   "sp": "Female Student",
+   "ru": "Утром я пошла её покормить, а её нигде нет!\nЭто ведь ты её унесла?!"
+  },
+  {
+   "en": "No!\nIt wasn't me!",
+   "sp": "Aoi Ikoma",
+   "ru": "Нет! Это не я!"
+  },
+  {
+   "en": "You're the only other\nperson who knew about it!\nWhere did you take her?!",
+   "sp": "Female Student",
+   "ru": "Кроме меня и тебя, о ней никто не знал!\nОтвечай, куда ты её утащила!"
+  },
+  {
+   "en": "Don't tell me\nyou had the cat\nput down?!",
+   "sp": "Female Student",
+   "ru": "Только не говори, что ты её усыпила?!"
+  },
+  {
+   "en": "Don't be ridiculous!\nI would never\ndo such a thing!",
+   "sp": "Aoi Ikoma",
+   "ru": "Чушь! Я ничего подобного не делала!"
+  },
+  {
+   "en": "Liar!\nYou were trying\nto get rid of her!",
+   "sp": "Female Student",
+   "ru": "Врёшь! Ты ведь сама собиралась её выгнать!"
+  },
+  {
+   "en": "I only pointed out\nthat it's against the rules.\nIf you feed her, she'll stay…",
+   "sp": "Aoi Ikoma",
+   "ru": "Я лишь говорила, что это запрещено правилами.\nЕсли прикормить животное и оно здесь обоснуется..."
+  },
+  {
+   "en": "It's always\nrules with you!",
+   "sp": "Female Student",
+   "ru": "Правила, правила — у тебя только это на уме!"
+  },
+  {
+   "en": "Rules exist\nto protect everyone.\nWithout them…",
+   "sp": "Aoi Ikoma",
+   "ru": "Правила существуют, чтобы защищать всех нас.\nЕсли их нарушать, мало ли какая беда может..."
+  },
+  {
+   "en": "I've had enough!\nYou and your\nstupid rules!",
+   "sp": "Female Student",
+   "ru": "Замолчи, замолчи!\nТаким помешанным на правилах дурам, как ты, ничего не понять!"
+  },
+  {
+   "en": "(This is bad!\nShe's about to\nhit Aoi!)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Чёрт! Она сейчас ударит Аой!)"
+  },
+  {
+   "en": "Just go away already!",
+   "sp": "Female Student",
+   "ru": "Проваливай отсюда!"
+  },
+  {
+   "en": "Ghk!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Кх!"
+  },
+  {
+   "en": "%usernameusernameuserna%…?!",
+   "sp": "Aoi Ikoma",
+   "ru": "— Тц?! %usernameusernameuserna%!"
+  },
+  {
+   "en": "I know you're worried about the cat,\nbut violence is never okay. \nLet's calm down and talk this through.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я понимаю, что ты переживаешь за кошку, но распускать руки — это уже перебор.\nДавай немного остынем и поговорим спокойно?"
+  },
+  {
+   "en": "What do you know?!\nYou don't know her,\nso it's easy for you to say that!",
+   "sp": "Female Student",
+   "ru": "Да что ты вообще понимаешь?! Ты её даже не знаешь,\nвот и говоришь что вздумается!"
+  },
+  {
+   "en": "That cat…\nIt was all alone,\nstarving and barely hanging on…",
+   "sp": "Female Student",
+   "ru": "Та кошка... она ведь была совсем одна.\nГолодная, еле на ногах держалась..."
+  },
+  {
+   "en": "What if she ran away\nand died out there?!\nWe have to find her!",
+   "sp": "Female Student",
+   "ru": "А если она убежит куда-нибудь и там умрёт, что тогда?!\nВ общем, нужно как можно скорее её найти...!"
+  },
+  {
+   "en": "You don't need\nto worry.\nThe cat's safe with me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Об этом не переживай. Та кошка сейчас у меня под присмотром."
+  },
+  {
+   "en": "Wait…\nYou've been looking\nfor the cat since yesterday?!",
+   "sp": "Aoi Ikoma",
+   "ru": "...Неужели ты со вчерашнего дня искал ту кошку...?!"
+  },
+  {
+   "en": "Yeah. I know a lot of people, so I figured\nI had the best chance. I kept searching after\nwe parted yesterday, and found the cat.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. У меня куча знакомых, так что для такого дела я подхожу лучше всех.\nВчера, как мы расстались с Аой, я искал кошку без перерыва — и всё-таки нашёл."
+  },
+  {
+   "en": "I even found someone\nwilling to adopt it.\nThat's why it took so long.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И заодно нашёл человека, который готов её приютить.\nПравда, из-за этого столько времени и провозился."
+  },
+  {
+   "en": "I found it a good home.\nIt won't be put down,\nso you can relax.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я уже нашёл ей хорошего хозяина.\nТак что усыплять её никто не станет. Можешь не переживать."
+  },
+  {
+   "en": "Really? \nIs she really safe?",
+   "sp": "Female Student",
+   "ru": "...Правда? Она правда в порядке?"
+  },
+  {
+   "en": "Yeah, I'll take you\nto meet the new owner.\nThen you can see for yourself.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, позже я познакомлю тебя и с новым хозяином.\nТогда совсем успокоишься."
+  },
+  {
+   "en": "Thank goodness…\nI'm so relieved!\n*Sob*",
+   "sp": "Female Student",
+   "ru": "Слава богу... слава богу...! Уа-а-а-а!"
+  },
+  {
+   "en": "…",
+   "sp": "Aoi Ikoma"
+  },
+  {
+   "en": "Hold still.\nI'll treat your injury.\nYou got hurt protecting me…",
+   "sp": "Aoi Ikoma",
+   "ru": "...Ну же, сиди смирно. Сейчас я обработаю ушиб.\nПридумал тоже — прикрывать меня от удара..."
+  },
+  {
+   "en": "Come on.\nShe just hit me.\nIt's no big deal.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не преувеличивай. Всего-то девчонка ударила."
+  },
+  {
+   "en": "An injury is still an injury.\nYou must be exhausted from running around\nsince yesterday. Why didn't you tell me?",
+   "sp": "Aoi Ikoma",
+   "ru": "Травма есть травма. К тому же ты со вчерашнего дня носился и наверняка устал.\n...Почему ты со мной даже словом не посоветовался?"
+  },
+  {
+   "en": "I didn't know if\nI'd find it. By the time\nI thought to tell you, it was too late.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я и сам не знал, получится ли её найти,\nа когда собрался посоветоваться, уже случилось то, что случилось."
+  },
+  {
+   "en": "I see… Thank you\nfor helping me. I'm glad\nthe cat found a new home.",
+   "sp": "Aoi Ikoma",
+   "ru": "Вот оно что... Спасибо, что вступился за меня.\nИ хорошо, что для кошки нашлись добрые руки."
+  },
+  {
+   "en": "Yeah. She can\nstop worrying now. She'd been\nsearching for a home for it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. И та девушка теперь наконец-то вздохнёт спокойно.\nПохоже, она и сама всё это время искала, кому бы её пристроить."
+  },
+  {
+   "en": "I wish you'd\ntold me. I would've\nhelped you find it a home.",
+   "sp": "Aoi Ikoma",
+   "ru": "...В таком случае могла бы обратиться ко мне.\nЯ бы и сама помогла подыскать кошке хозяина."
+  },
+  {
+   "en": "She knew she couldn't\nkeep the cat on campus, but she\nfeared it'd die if she drove it away.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Она и сама понимала, что в академии кошку держать нельзя.\nНо если прогнать её с территории, кошка могла погибнуть."
+  },
+  {
+   "en": "But if she told you,\nshe thought the cat might be put down.\nThat's why she couldn't say anything.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А расскажи она тебе, Аой — кошку могли бы усыпить.\nВот она и молчала."
+  },
+  {
+   "en": "That's ridiculous!\nI'd never do\nsuch a thing!",
+   "sp": "Aoi Ikoma",
+   "ru": "Что за вздор! Разве я стала бы так поступать?!"
+  },
+  {
+   "en": "Yeah. I know.\nAfter all, you were also\nlooking for a home for it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да. Я-то это знаю.\nВ конце концов, ты ведь тоже искала для неё нового хозяина."
+  },
+  {
+   "en": "What?!\nH-how do you\nknow that?!",
+   "sp": "Aoi Ikoma",
+   "ru": "...Ах!.. О-откуда ты об этом знаешь?!"
+  },
+  {
+   "en": "I heard about it while \nlooking for an owner. \nI was the third person you asked.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Случайно услышал, пока сам искал кошке хозяина.\nСказали, я уже третий по счёту."
+  },
+  {
+   "en": "…",
+   "sp": "Aoi Ikoma"
+  },
+  {
+   "en": "If you'd just told her\nwhat you planned to do,\nnone of this would've happened.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если бы ты сразу объяснила той девушке, что собираешься сделать с кошкой,\nэтого недоразумения вообще бы не случилось."
+  },
+  {
+   "en": "You're right.\nI never\ntold her…",
+   "sp": "Aoi Ikoma",
+   "ru": "...Действительно, я ничего не сказала."
+  },
+  {
+   "en": "If you'd explained\nthings to her, she never would've\nfelt the need to hide the cat.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Объясни ты всё той ученице как следует,\nона бы и не стала прятать кошку."
+  },
+  {
+   "en": "So it was all\njust a\nmisunderstanding…",
+   "sp": "Aoi Ikoma",
+   "ru": "...Значит, это всё было лишь недопониманием..."
+  },
+  {
+   "en": "You tried to\nhandle everything yourself instead\nof explaining, and that's why.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Аой, ты всё пытаешься взвалить на свои плечи в одиночку\nи ничего не объясняешь — вот и вышло недоразумение."
+  },
+  {
+   "en": "I thought I should handle all the trouble myself…\nEven if people misunderstood me,\nas long as it kept everyone safe…",
+   "sp": "Aoi Ikoma",
+   "ru": "...Я лишь хотела взять все хлопоты на себя...\nДумала, пусть меня даже не так поймут, лишь бы это защитило остальных..."
+  },
+  {
+   "en": "You tried to\nshoulder it all yourself.\nNo one felt they could rely on you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Из-за того, что ты так жертвуешь собой и ни на кого не полагаешься,\nдругие тоже не могли на тебя положиться."
+  },
+  {
+   "en": "…",
+   "sp": "Aoi Ikoma"
+  },
+  {
+   "en": "Next time, don't\nkeep it all to yourself.\nTell them, and everyone will understand.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "В следующий раз не держи всё в себе, а объясняй всё словами.\nТогда и другие тебя обязательно поймут."
+  },
+  {
+   "en": "…",
+   "sp": "Aoi Ikoma"
+  },
+  {
+   "en": "You're right…\nI'll make sure to explain \nthings from now on.",
+   "sp": "Aoi Ikoma",
+   "ru": "...Ты прав. Впредь постараюсь всё объяснять как положено."
+  },
+  {
+   "en": "Don't ever think\nit's okay to be hated.\nPlease value yourself too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не думай, что ничего страшного, если тебя невзлюбят.\nБереги себя побольше."
+  },
+  {
+   "en": "You're right.\nI'll value myself more.\nThis can't happen again.",
+   "sp": "Aoi Ikoma",
+   "ru": "...Хорошо. Постараюсь хоть немного беречь себя.\nТакие недоразумения больше никогда не должны повториться."
+  },
+  {
+   "en": "Thank you for helping\nme where I fell short.",
+   "sp": "Aoi Ikoma",
+   "ru": "Благодарю тебя за помощь там, где я сама недоглядела."
+  },
+  {
+   "en": "I should've come\nto you much sooner\nabout all this.",
+   "sp": "Aoi Ikoma",
+   "ru": "И в этот раз мне следовало посоветоваться с тобой гораздо раньше."
+  },
+  {
+   "en": "Hey, I'm always happy\nto help, so don't be afraid\nto rely on me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, можешь смело полагаться на меня и принимать мою заботу."
+  },
+  {
+   "en": "You're right…\nThen I'll gladly\ntake you up on that.",
+   "sp": "Aoi Ikoma",
+   "ru": "...И то верно. Тогда позволь мне сразу воспользоваться твоим предложением."
+  },
+  {
+   "en": "I owe you\nso much, %usernameusernameuserna%. You took\nthat hit for me… Didn't it hurt?",
+   "sp": "Aoi Ikoma",
+   "ru": "Я перед тобой, %usernameusernameuserna%, в вечном долгу.\nТы прикрыл меня... принял удар... Наверное, было больно?"
+  },
+  {
+   "en": "H-hey… \nI'm fine, really…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Э-эй... Со мной всё в порядке, так что..."
+  },
+  {
+   "en": "No.\nIt's my turn\nto take care of you.",
+   "sp": "Aoi Ikoma",
+   "ru": "Нет, так не пойдёт.\nУ меня сейчас самой настроение тебя побаловать."
+  },
+  {
+   "en": "Wait, I thought\nyou were supposed to be\nthe one relying on me?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Настроение «побаловать»?.. Погоди,\nразве не ты должна была принимать мою заботу?.."
+  },
+  {
+   "en": "I've kept this\na secret, but I'm always\ndying to spoil someone.",
+   "sp": "Aoi Ikoma",
+   "ru": "...Вообще-то я держала это в секрете...\nНа самом деле мне нестерпимо хочется кого-нибудь баловать."
+  },
+  {
+   "en": "I'm always so strict because\nif I let my guard down, I'll\nstart spoiling everyone…",
+   "sp": "Aoi Ikoma",
+   "ru": "Обычно я держусь так строго лишь потому, что стоит мне чуть расслабиться,\nкак меня тут же тянет всех заласкать и разбаловать..."
+  },
+  {
+   "en": "R-really?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "П-правда, что ли?"
+  },
+  {
+   "en": "Yeah. I've been\nholding it back. I've always\nwanted to look after people.",
+   "sp": "Aoi Ikoma",
+   "ru": "Да. Я всё это время сдерживалась.\nМне всегда ужасно хочется обо всех заботиться."
+  },
+  {
+   "en": "Truth is, I wanted to pamper that cat too,\nand be there for that girl\nwhile helping care for it.",
+   "sp": "Aoi Ikoma",
+   "ru": "Даже ту кошку мне на самом деле хотелось приласкать и побаловать,\nи той девушке хотелось по-дружески помочь выхаживать её."
+  },
+  {
+   "en": "Still, I have\nmy duties, and I had\nto enforce the rules.",
+   "sp": "Aoi Ikoma",
+   "ru": "Но у меня есть определённое положение,\nда и правила академии обязывают — приходилось оставаться строгой."
+  },
+  {
+   "en": "At least when I'm with you,\nI want to fully indulge \nmy urge to spoil you.",
+   "sp": "Aoi Ikoma",
+   "ru": "Так что хотя бы наедине с тобой\nя хочу вдоволь дать волю этому желанию кого-нибудь побаловать."
+  },
+  {
+   "en": "Or…\nwould you rather not\nlean on me?",
+   "sp": "Aoi Ikoma",
+   "ru": "Или ты, %usernameusernameuserna%, не хочешь, чтобы я тебя баловала?"
+  },
+  {
+   "en": "W-wait.\nAnyone who saw this\nwould get the wrong idea…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "П-погоди.\nНо со стороны это выглядит уж слишком..."
+  },
+  {
+   "en": "No need to\nhold back. Just let me\ntake care of you.",
+   "sp": "Aoi Ikoma",
+   "ru": "Не скромничай. Я же сама говорю, что можно.\nНу же, не сдерживайся — прими всю мою заботу и ласку."
+  },
+  {
+   "en": "W-will you\nlisten to me…?\nUrk!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Д-да выслушай же ты ме... м-мф!"
+  },
+  {
+   "en": "(I never imagined\nAoi had\nthis side to her…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Кто бы мог подумать, что у Аой есть такая неожиданная сторона...)"
+  },
+  {
+   "en": "This feels wonderful…\nPerhaps I should\nspoil you every day.",
+   "sp": "Aoi Ikoma",
+   "ru": "...Ах, и всё-таки как же здорово кого-нибудь баловать.\nМожет, мне вообще каждый день тебя опекать и нежить?"
+  },
+  {
+   "en": "I'll wake you each morning,\nmake your lunch,\nand lie beside you at night until you fall asleep…",
+   "sp": "Aoi Ikoma",
+   "ru": "Утром буду приходить будить тебя, днём — готовить бенто...\nа ночью — лежать рядом в постели, пока ты не уснёшь..."
+  },
+  {
+   "en": "Ah… Just thinking\nabout it makes me\nso happy!",
+   "sp": "Aoi Ikoma",
+   "ru": "Ах, от одной мысли уже дух захватывает...!"
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "(I'm just going to\npretend I didn't\nhear that…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Сделаю вид, что я этого не слышал.)"
+  },
+  {
+   "en": "If you'll let me,\nI'd love to keep\nspoiling you.",
+   "sp": "Aoi Ikoma",
+   "ru": "Если ты не против, позволишь и дальше тебя баловать?"
+  },
+  {
+   "en": "W-well…\nMaybe you could show\nthat side to everyone else too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Н-ну, да... Только, может, и остальным\nиногда стоит показывать эту свою сторону?"
+  },
+  {
+   "en": "You're right.\nI want to spoil everyone too, after all.",
+   "sp": "Aoi Ikoma",
+   "ru": "Пожалуй. Мне ведь и самой хочется всех баловать."
+  },
+  {
+   "en": "(Well, if she's finally\nbeing true to herself,\nthat's a good thing…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Ну, если она хоть немного смогла побыть самой собой, то и ладно...)"
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
