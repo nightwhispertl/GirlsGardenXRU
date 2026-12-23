@@ -1,0 +1,379 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:15:05Z",
+ "anchors": 46,
+ "gapFilled": 21,
+ "delta": 11732,
+ "lines": [
+  {
+   "en": "Lucie… what do you mean, we can't participate\nin the competition?!",
+   "sp": "Miriam",
+   "ru": "Люси-сама... Что значит «мы не сможем\nучаствовать в отборочных»?!"
+  },
+  {
+   "en": "Arcturus is meant to be a symbol of harmony\nbetween nobles and commoners.",
+   "sp": "Lucie",
+   "ru": "...«Арктурус» — это команда, символизирующая «единение аристократии и простолюдинов»."
+  },
+  {
+   "en": "If all four of us were to win the selection\ncompetition, Arcturus would have exactly the\nsame lineup as Pyxis Ma Soeur.",
+   "sp": "Lucie",
+   "ru": "Если мы все пройдём отборочные благодаря своему мастерству,\nсостав окажется точно таким же, как у «Пиксис Ма Сёр»."
+  },
+  {
+   "en": "Th-that's what they're aiming for…",
+   "sp": "Kate",
+   "ru": "Т-так мы ведь именно к этому и стремимся..."
+  },
+  {
+   "en": "Yes… We all want to pass together.",
+   "sp": "Harriet",
+   "ru": "Да... мы хотим пройти отбор все вместе."
+  },
+  {
+   "en": "But that makes Arcturus just an empty gesture.\nIt can't be called a true symbol of harmony between\nnobles and commoners.",
+   "sp": "Lucie",
+   "ru": "Но тогда это будет просто смена вывески.\nНикто не назовёт такую команду символом единения аристократов и простолюдинов."
+  },
+  {
+   "en": "For the Euro Tower higher-ups, the ideal form of\nArcturus is milady, a top-ranked noble, and four\ncommoners.",
+   "sp": "Lucie",
+   "ru": "На самом деле верхушка Евротауэра ждёт от «Арктуруса» смешанную команду:\nгоспожа как представительница высшей знати, а остальные — из простолюдинов."
+  },
+  {
+   "en": "So, the answer is as I said earlier. All of the\nmembers of Pyxis Ma Soeur other than milady\nmust withdraw.",
+   "sp": "Lucie",
+   "ru": "И решение, к которому они пришли, я только что озвучила.\nВсе участницы «Пиксис Ма Сёр», кроме госпожи, должны снять свои кандидатуры."
+  },
+  {
+   "en": "No way!",
+   "sp": "Kate",
+   "ru": "Не может быть!"
+  },
+  {
+   "en": "The reason the higher-ups eliminated us and not\nthe other nobles is because they think we'll win\ntoo many of the spots.",
+   "sp": "Lucie",
+   "ru": "Они указали именно на нас, а не на другие аристократические команды, потому что\nдаже верхушка считает: мы вполне способны победить на отборочных."
+  },
+  {
+   "en": "So they're making you sit out because you're too\nstrong? And on top of that, they want to make it\nlook like it was your voluntary decision?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Значит, такая несправедливость — следствие признания вашей силы...\n...И причём именно «добровольный отказ». Хотят выставить всё так, будто это ваше собственное решение."
+  },
+  {
+   "en": "That's right. They can't publicly exclude us, but\nthey want the event to play out a certain way.",
+   "sp": "Lucie",
+   "ru": "Именно. Официально по регламенту отборочных они не могут открыто запретить им участие.\nПоэтому шишки наверху придумали вот такой сценарий."
+  },
+  {
+   "en": "So we've \"decided\" to withdraw to spread milady's\nteachings to the next generation, leaving Arcturus\nto newer pilots.",
+   "sp": "Lucie",
+   "ru": "Мол, Мириам и остальные, чтобы передать новым поколениям всё, чему научились у госпожи, сами отказались от отборочных,\nсформировали новую команду с новичками-пилотами и выбрали путь наставничества..."
+  },
+  {
+   "en": "That's awful! How could they do this?!",
+   "sp": "Miriam",
+   "ru": "Жестоко... Это уже слишком!"
+  },
+  {
+   "en": "This is an outrage! I demand that they reconsider!",
+   "sp": "Harriet",
+   "ru": "Да, это просто бесчеловечно...! Я требую пересмотреть решение!"
+  },
+  {
+   "en": "How many people should do it?",
+   "sp": "Kate",
+   "ru": "Скольких... нужно убрать?"
+  },
+  {
+   "en": "Wait. This has already been decided. The\nhigher-ups won't change their minds.",
+   "sp": "Lucie",
+   "ru": "Погоди, это уже решённое дело.\nРешение верхушки не отменить."
+  },
+  {
+   "en": "But doesn't this seem weird to you? Even with\nPyxis Ma Soeur out of the running, another team\nof nobles could still win the whole thing.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но разве это не странно? Даже если убрать Пиксис Ма Сёр,\nне факт, что в отборочных не победит другая аристократическая команда."
+  },
+  {
+   "en": "No, the team that stands the best chance of\nwinning the competition after us isn't another\nteam of nobles.",
+   "sp": "Lucie",
+   "ru": "Нет, следующая команда с самыми высокими шансами пройти отбор —\nскорее всего, вовсе не аристократы."
+  },
+  {
+   "en": "It's Unity Edge, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Юнити Эдж?"
+  },
+  {
+   "en": "Many students and teachers think so.\nSo even if some other nobles cause an upset…",
+   "sp": "Lucie",
+   "ru": "И преподаватели, и ученицы в кампусе в основном такого же мнения.\nТак что даже если какая-то другая команда аристократов вдруг сотворит сенсацию..."
+  },
+  {
+   "en": "As long as the results don't diverge too much from\nwhat's expected, people will accept the outcome.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Пока результат укладывается в общие ожидания, даже если за кулисами\nнемного «подкрутят», никто не станет возмущаться, что это выглядит неестественно?"
+  },
+  {
+   "en": "On the other hand, if you four won all of the spots,\nbecause Unity Edge is so strong, it'd raise\nsuspicions of match-fixing…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А вот если бы Люси и её тройка прошли дальше,\nпри их силе такую «подкрутку» уже не провернёшь..."
+  },
+  {
+   "en": "So they stopped you from participating to begin\nwith. Whatever happened to choosing based on\nmerit, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Поэтому их просто не допускают до участия. Столько подтасовок,\nбудто в словаре изменили само значение слова «отбор»..."
+  },
+  {
+   "en": "Is Unity Edge in on this?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А Юнити Эдж в курсе?"
+  },
+  {
+   "en": "They're completely in the dark. The more people\nwho know, the higher the risk of a leak.",
+   "sp": "Lucie",
+   "ru": "Ничего они не знают. Чем больше людей посвящено,\nтем выше риск и больше лишних проблем."
+  },
+  {
+   "en": "So they've kept it to a limited number of easily-\nmanipulated nobles who can be convinced that\nit's their duty.",
+   "sp": "Lucie",
+   "ru": "Когда нужно сузить круг участников, в первую очередь выбирают тех,\nкого проще связать так называемым долгом аристократа и держать в узде."
+  },
+  {
+   "en": "I see… I bet Claudia and her team would be\nshocked to learn that they've basically already\nbeen selected for Arcturus…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот как... Клаудия и остальные наверняка удивятся, когда узнают,\nчто за их спинами уже всё заранее предрешили..."
+  },
+  {
+   "en": "(Back when I was first told about the Arcturus\nselection competition…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Когда я впервые услышал об Арктурусе и отборочных...)"
+  },
+  {
+   "en": "They're trying to create the perfect symbol, huh?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(But something's bugging me…)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "At the time, I couldn't put it into words, so I\nlet it go, but…",
+   "ru": "Тогда я не придал этому смутному ощущению значения,\nотмахнулся, посчитав мелочью, но..."
+  },
+  {
+   "en": "For the team to be a symbol of harmony, it has to\nhave a mixture of nobles and commoners. But the\nselection method is a merit-based competition.",
+   "ru": "Команду, провозглашённую символом примирения, обычно просто смешивают из аристократов и простолюдинов.\nНо проводят-то общий турнир на основе чистой силы."
+  },
+  {
+   "en": "So it could end up being all one or the other. The\ndiscrepancy between their goal and their method\nmight be due to internal disagreement.",
+   "ru": "Был шанс, что пройдут одни аристократы или одни простолюдины. Расхождение между заявленной целью\nи методами её достижения — обычное дело для организации, в которой нет единства."
+  },
+  {
+   "en": "I'm sure many on the committee want to make it\nlook merit-based, so they can't have separate\ncompetitions based on social class.",
+   "ru": "Видимо, внутри сильно давили те, кто хотел сохранить фасад «отбора по силе без оглядки на сословие».\nПоэтому официально никаких квот для аристократов и простолюдинов не ввели."
+  },
+  {
+   "en": "So they ended up with this contradictory situation,\nand now they need to resort to measures like this\nto make things go the way they want.",
+   "ru": "А чтобы в итоге залатать возникший перекос,\nпридумали тот самый закулисный сценарий, о котором рассказала Люси."
+  },
+  {
+   "en": "That's how the higher-ups want things to play out…",
+   "sp": "Kate",
+   "ru": "Значит, именно так всё это видит верхушка..."
+  },
+  {
+   "en": "Did you just find this out?",
+   "sp": "Miriam",
+   "ru": "Ты только что об этом узнала...?"
+  },
+  {
+   "en": "No…",
+   "sp": "Lucie",
+   "ru": "Нет..."
+  },
+  {
+   "en": "I knew from the very start. And I chose to keep\nthe truth from you.",
+   "sp": "Lucie",
+   "ru": "Я знала всё с самого начала.\nИ всё это время молчала."
+  },
+  {
+   "en": "I'm sorry.",
+   "sp": "Lucie",
+   "ru": "...Простите."
+  },
+  {
+   "en": "Lucie bows deeply.\nThe classroom then falls silent.",
+   "ru": "Люси снова глубоко склонила голову.\nВ классе на мгновение повисла тишина."
+  },
+  {
+   "en": "…",
+   "sp": "Miriam"
+  },
+  {
+   "en": "Millie!",
+   "sp": "Kate",
+   "ru": "Милли-чан!"
+  },
+  {
+   "en": "Unable to bear the oppressive atmosphere any\nlonger, Miriam runs out of the room.",
+   "ru": "Словно не выдержав этой тяжёлой атмосферы,\nМириам выбежала из класса."
+  },
+  {
+   "en": "Kate gives chase without hesitation, while Harriet\nturns to Lucie.",
+   "ru": "Кейт тут же бросилась за ней.\nХарриет бросила короткий взгляд на Люси."
+  },
+  {
+   "en": "It… wasn't fair of you to keep this from us.",
+   "sp": "Harriet",
+   "ru": "...Нечестно так поступать."
+  },
+  {
+   "en": "With those words, she chases after Miriam and\nKate too, a single tear streaking down her cheek…",
+   "ru": "Сказав это, она тоже выбежала вслед за Мириам и Кейт.\nПо её щеке скатилась одинокая слеза..."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "Does Dorothea know about this?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Доротея знает об этом?"
+  },
+  {
+   "en": "Yes. She actually intended to tell them herself.",
+   "sp": "Lucie",
+   "ru": "Да. Вообще-то госпожа собиралась сама им всё рассказать..."
+  },
+  {
+   "en": "In a corner of Euro Tower's courtyard…",
+   "ru": "В углу внутреннего двора Евротауэра..."
+  },
+  {
+   "en": "Are you serious?\nRight now, the others are…",
+   "sp": "Lucie",
+   "ru": "Это правда?..\nНо ведь они..."
+  },
+  {
+   "en": "I cannot oppose the decision of the higher-ups…\nso I at least wanted to tell the maids myself.",
+   "sp": "Dorothea",
+   "ru": "Даже я не могу пойти против этого решения...\nПоэтому я хочу хотя бы сама сообщить им об этом."
+  },
+  {
+   "en": "No, wait! If you care about them, you can't be\nthe one to tell them.",
+   "sp": "Lucie",
+   "ru": "Нет, постой...! Если ты правда о них заботишься,\nне говори им этого сама, госпожа."
+  },
+  {
+   "en": "Who they hear it from is important. They look\nup to you, Lady Dorothea.",
+   "sp": "Lucie",
+   "ru": "Очень важно, от кого именно они это услышат.\nВедь для них ты — объект восхищения."
+  },
+  {
+   "en": "So please… let me do it.",
+   "sp": "Lucie",
+   "ru": "Здесь... доверь это мне."
+  },
+  {
+   "en": "But I couldn't tell them…",
+   "sp": "Lucie",
+   "ru": "...Но я так и не смогла вымолвить ни слова."
+  },
+  {
+   "en": "I knew it would hurt them. That's why I hesitated\nfor so long and let it drag out…",
+   "sp": "Lucie",
+   "ru": "Я же знала, как сильно это их ранит.\nПоэтому всё колебалась и тянула, пока время утекало..."
+  },
+  {
+   "en": "So when you occasionally looked all gloomy, it\nwas because you knew the truth?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так вот почему у тебя временами было такое мрачное лицо."
+  },
+  {
+   "en": "You noticed?\nI suppose it was too big a matter to hide it fully.",
+   "sp": "Lucie",
+   "ru": "Ты заметил?\nНу да, такое особо не скроешь."
+  },
+  {
+   "en": "Which means that my training wasn't part of\nyour plan.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Выходит, и моё появление оказалось для тебя неожиданностью."
+  },
+  {
+   "en": "Correct. Before you came, I planned to just suck\nit up and tell them quickly, but your training only\nbuilt their hopes up higher and higher.",
+   "sp": "Lucie",
+   "ru": "Именно. Я должна была покончить с этим ещё до твоего прихода.\nИз-за тренировок у них только больше надежды появилось."
+  },
+  {
+   "en": "There's one thing I want to know. Where do you\nstand in all of this, Lucie?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Хочу спросить одну вещь.\nА что с тобой самой?"
+  },
+  {
+   "en": "…!",
+   "sp": "Lucie"
+  },
+  {
+   "en": "You're a commoner, right? You'd fit into the\nArcturus the higher-ups want, and your skill\nis beyond question.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ты ведь простолюдинка, Люси.\nПодходишь под идеалы Арктуруса, и мастерство у тебя отменное."
+  },
+  {
+   "en": "You're sharp.\nThat's right, I was actually offered a spot on the\nteam before the competition.",
+   "sp": "Lucie",
+   "ru": "Как и ожидалось, глаз у тебя намётанный.\nДа, меня утвердили заранее, даже без участия в отборе."
+  },
+  {
+   "en": "But I can't just abandon the others to join Arcturus,\ncan I?",
+   "sp": "Lucie",
+   "ru": "Но разве я могу их бросить?"
+  },
+  {
+   "en": "With milady gone, those three need someone\nto protect them. I'm all they have. That's why\nI went along with the training.",
+   "sp": "Lucie",
+   "ru": "Когда госпожа уйдёт, им нужен кто-то, кто сможет их защитить.\nКроме меня, некому. Так что я должна остаться с ними..."
+  },
+  {
+   "en": "They've grown a lot in the past few days. Don't\nyou think you're being overprotective?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "За последние дни они заметно выросли.\nНе слишком ли ты их опекаешь?"
+  },
+  {
+   "en": "What, you want me to abandon them after just\na few days of growth? As if I could do that.",
+   "sp": "Lucie",
+   "ru": "Оттолкнуть их из-за пары дней прогресса? Как я могу так поступить?"
+  },
+  {
+   "en": "They look up to me as the head maid despite me\nbeing a commoner. They're good girls… It's my\nresponsibility to protect them.",
+   "sp": "Lucie",
+   "ru": "Они ведь тянутся ко мне, простолюдинке, как к старшей горничной...\nХорошие они девчонки... Я обязана взять на себя ответственность и защищать их."
+  },
+  {
+   "en": "And that goes for the future as well…",
+   "sp": "Lucie",
+   "ru": "И дальше, всегда..."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "(In some sense, Lucie is still dependent on them\ntoo…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...В каком-то смысле, Люси тоже от них зависит.)"
+  },
+  {
+   "en": "Anyway, I understand the situation now. For the\ntime being, let me handle the others.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "В любом случае, ситуацию я понял.\nПока что предоставь их мне."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
