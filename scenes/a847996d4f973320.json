@@ -1,0 +1,602 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:07:03Z",
+ "anchors": 65,
+ "gapFilled": 42,
+ "delta": 11092,
+ "lines": [
+  {
+   "en": "True to my word, I book the simulation room for\nthe next morning onward, and we begin training.",
+   "ru": "Как я и обещал, на следующее утро мы полностью заняли зал симуляторов\nи приступили к боевым тренировкам."
+  },
+  {
+   "en": "(I've only ever seen Pyxis Ma Soeur from the\noutside. First, I need to figure out what I'm\ndealing with.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Я видел «Пиксис Ма Сёр» только со стороны.\nДля начала нужно оценить их текущий уровень...)"
+  },
+  {
+   "en": "Ah… M-Maze Shifters approaching at nine o'clock!\nAbout seven of them!",
+   "sp": "Kate",
+   "ru": "Ах... н-на девять часов замечено приближение мейзшифтеров...\nКоличество — предположительно семь..!"
+  },
+  {
+   "en": "They're here.\nAll units, prepare to intercept!",
+   "sp": "Lucie",
+   "ru": "Вот и они.\nВсем машинам — приготовиться к перехвату!"
+  },
+  {
+   "en": "There you are! I'm gonna take the wind out of\nyour sails!",
+   "sp": "Miriam",
+   "ru": "Вижу их! Отлично, сначала я собью им спесь!"
+  },
+  {
+   "en": "Lucie! Millie's too far out in front!",
+   "sp": "Harriet",
+   "ru": "Люси-сама! Милли пытается вырваться вперёд!"
+  },
+  {
+   "en": "This is nothing!\nAfter him!",
+   "sp": "Miriam",
+   "ru": "С таким-то пустяком я в два счёта справлюсь!\nВперё-ё-ё-ёд!"
+  },
+  {
+   "en": "Stay calm, Harriet. This is within our calculations.\nI question this guy's sanity, though…",
+   "sp": "Lucie",
+   "ru": "Не волнуйся, Харриет. Я это уже учла.\nВечно она лезет на рожон..."
+  },
+  {
+   "en": "Millie's drawing the enemies' attention… We could\nattack from the flanks… but if we're not careful…",
+   "sp": "Kate",
+   "ru": "Внимание врагов приковано к Милли-чан...\nЕсли ударить с фланга прямо сейчас..? Но... если сунуться опрометчиво, что будет..."
+  },
+  {
+   "en": "Kate!\nFollow me!",
+   "sp": "Lucie",
+   "ru": "Кейт!\nЗа мной!"
+  },
+  {
+   "en": "Oh, um, yeah!",
+   "sp": "Kate",
+   "ru": "А?! Д-да, иду..!"
+  },
+  {
+   "en": "As expected, all four have excellent fundamentals.\nI'd be willing to call them all first-rate pilots.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И правда, техника пилотирования у всех четверых очень высокая.\nМожно смело сказать, что каждая из них — пилот высшего класса или даже выше."
+  },
+  {
+   "en": "If this training were for a normal Maze Dive,\nthere'd be no need for you to level up to\nbegin with, but…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если говорить об обычном исследовании Лабиринта,\nто и необходимости специально их усиливать нет, но..."
+  },
+  {
+   "en": "Three left. Millie, you're free, right?",
+   "sp": "Harriet",
+   "ru": "Осталось трое.\nДля Милли это проще простого."
+  },
+  {
+   "en": "No problem! Here I go!",
+   "sp": "Miriam",
+   "ru": "Положитесь на меня! Ну всё, разлетайтесь на куски!!"
+  },
+  {
+   "en": "W-we did it…\nThat means we're done now, right?",
+   "sp": "Kate",
+   "ru": "П-получилось...\nНа этом всё..!"
+  },
+  {
+   "en": "(But everyone but Lucie has clear weaknesses.\nMiriam is positive and has a high kill count, but\nshe doesn't think and needs Lucie's direction.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Однако у всех, кроме Люси, заметны огрехи. Мириам действует смело и уничтожает\nмного целей, но безрассудно — она действует с расчётом на то, что Люси её прикроет.)"
+  },
+  {
+   "en": "(Harriet can predict how a battle will play out, but\nshe's still lacking something. Kate's good at\nspotting openings but slow to take them.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(У Харриет есть чутьё на развитие боя, но не в полной мере.\nКейт умеет высматривать удачный момент, но робеет и не решается пойти до конца...)"
+  },
+  {
+   "en": "(They're all elite pilots. Lucie doesn't even need\ntraining. However, the other three are definitely\na step below her…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Все они как минимум первоклассные пилоты. Люси особая тренировка, пожалуй, не нужна.\nА вот остальные трое всё-таки на ступеньку ниже...)"
+  },
+  {
+   "en": "Then, the four of them step out of the simulator.",
+   "ru": "Как раз в этот момент все четверо спустились из симуляторов."
+  },
+  {
+   "en": "Hey, %usernameusernameuserna%!\nHow'd we do? Pretty awesome, huh?",
+   "sp": "Miriam",
+   "ru": "%usernameusernameuserna%!\nНу как? Мы ведь крутые, правда?!"
+  },
+  {
+   "en": "All right. Everyone, come over here.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ладно. Все сюда, подойдите."
+  },
+  {
+   "en": "What for? Are you gonna buy us dinner as a\nreward?",
+   "sp": "Miriam",
+   "ru": "Что такое? Может, угостишь нас чем-нибудь вкусным в награду?"
+  },
+  {
+   "en": "You ran us so hard, you should be offering to\ntreat us.",
+   "sp": "Harriet",
+   "ru": "Скорее скажет: «Я вас тут тренирую, так что это вы меня угощайте»."
+  },
+  {
+   "en": "What do you think I'm here for anyway?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "За кого ты меня вообще принимаешь..."
+  },
+  {
+   "en": "But I do happen to know a real nice place we\ncould go…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что ж, отведу-ка я вас в одно хорошее местечко."
+  },
+  {
+   "en": "You sound like a criminal.",
+   "sp": "Lucie",
+   "ru": "Звучит как-то по-преступному..."
+  },
+  {
+   "en": "Hey, this is…!",
+   "sp": "Miriam",
+   "ru": "Постой, да это же..!"
+  },
+  {
+   "en": "%usernameusernameuserna%…",
+   "sp": "Lucie",
+   "ru": "%usernameusernameuserna%..."
+  },
+  {
+   "en": "Go on, make yourselves at home.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так, всем соблюдать тишину."
+  },
+  {
+   "en": "Let's be straight with each other. Other than Lucie,\nyou've all reached the limit of your talents. If you\nwant to go further, there's only one way.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Слушайте сюда. Люси оставим в стороне, но Мириам и остальные уже отточили мастерство\nдо предела своего таланта. Чтобы шагнуть выше, есть только один путь."
+  },
+  {
+   "en": "You'll have to get rid of everything that's limiting\nyou, both physically and mentally… and\nreinvent yourselves from the ground up!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "«Снять ограничители тела и разума»...\nСейчас я вас в корне «переделаю»!!"
+  },
+  {
+   "en": "Uh, r-reinvent ourselves?",
+   "sp": "Harriet",
+   "ru": "Ч-что?.. «Переделаю»..."
+  },
+  {
+   "en": "H-here?!",
+   "sp": "Kate",
+   "ru": "П-прямо здесь..?!"
+  },
+  {
+   "en": "Now, let our training session begin!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Итак, тренировка начинается!!"
+  },
+  {
+   "en": "Are you insane?! This is the Crystal Belt!",
+   "sp": "Lucie",
+   "ru": "Какое к чёрту «начинается»?!\nТы вообще понимаешь, где мы находимся?! Это же Кристаллический пояс!!"
+  },
+  {
+   "en": "Correct! Three points to Lucie!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Отличная реплика!!\nЛюси получает 3 балла %usernameusernameuserna%!"
+  },
+  {
+   "en": "I don't want them!\nWhere am I even supposed to use them?!",
+   "sp": "Lucie",
+   "ru": "На кой они мне?! Где мне их тратить?!"
+  },
+  {
+   "en": "You're a sharp one, Lucie! Why, you deserve a\ntitle! How about No-Bullshit Boss Lucie?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот это я понимаю — реакция..! Присваиваю тебе звание мастера острот!"
+  },
+  {
+   "en": "I don't want a ridiculous title like that either!",
+   "sp": "Lucie",
+   "ru": "Кому нужно такое позорное звание?!"
+  },
+  {
+   "en": "That aside, it's insane to train here!",
+   "sp": "Harriet",
+   "ru": "Да и вообще, проводить тренировки в таком месте — это просто безумие!"
+  },
+  {
+   "en": "You've been down here before, haven't you?\nSo what's the big deal?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы же здесь не в первый раз! Тогда в чём проблема?!"
+  },
+  {
+   "en": "Y-yeah, but… those Plasma Strains are really\nscary!",
+   "sp": "Miriam",
+   "ru": "Н-ну да, мы добирались досюда в экспедициях..!\nНо тут же водятся плазменные особи, они реально смертельно опасны!"
+  },
+  {
+   "en": "W-we nearly died the last time we explored down\nhere!",
+   "sp": "Kate",
+   "ru": "В прошлый раз, когда мы здесь были, мы буквально... рисковали жизнью..!"
+  },
+  {
+   "en": "Oh, I'm well aware of the dangers. But that's why\nI brought you here. Like I said, you need to get\nrid of everything that's limiting you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Насколько здесь опасно, я и сам на себе испытал. Но именно поэтому мы и здесь.\nЯ же только что сказал: «Снимите ограничители тела и разума»."
+  },
+  {
+   "en": "Now, I want you to follow my Kakou. No hesitation.\nIf one of you gets left behind… Well, I don't\nneed to tell you, do I?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "С этого момента держитесь за моей «Касумико», не отставая ни на мгновение.\nЕсли в такой обстановке хоть одна машина останется позади — сами понимаете, что будет."
+  },
+  {
+   "en": "Hahaha! Our fun little field trip begins now!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "ХА-ХА-ХА! Весёлая прогулка начинается—!!"
+  },
+  {
+   "en": "Ah, hey! Argh, how did Sirius Sugar deal with\nthis guy?! Dammit! After him!",
+   "sp": "Lucie",
+   "ru": "Эй, постой! Да чтоб тебя, «Сириус Шугар» терпели этого психа\nдо самого конца?! Чёрт, девчонки, за ним!"
+  },
+  {
+   "en": "R-roger!",
+   "sp": "Kate",
+   "ru": "П-принято!"
+  },
+  {
+   "en": "Tch… The Kakou's mobility plus his piloting skill…\nThis is brutal! If he keeps weaving and\nadjusting his speed like that, it'll be tough…",
+   "sp": "Lucie",
+   "ru": "Тц... манёвренность «Касумико» и его навыки пилотирования — да он просто монстр!\nЕсли без конца повторять такие резкие виражи и перегрузки, наши машины..."
+  },
+  {
+   "en": "We're in this deep, but the G-forces are so intense…",
+   "sp": "Harriet",
+   "ru": "Мы и так на большой глубине, а ещё такие перегрузки..!"
+  },
+  {
+   "en": "Ah… I feel woozy…",
+   "sp": "Kate",
+   "ru": "А... у меня сознание плывёт..."
+  },
+  {
+   "en": "Keep it together, Kate!\nIf you pass out, you'll die for real!",
+   "sp": "Lucie",
+   "ru": "Соберись, Кейт!\nЕсли сейчас отключишься, и правда погибнешь!"
+  },
+  {
+   "en": "All right, Harriet! From now on, you're in charge\nof choosing the route!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так, Харриет!\nДальше маршрут выбираешь ты!"
+  },
+  {
+   "en": "Wait, me? Are you some sort of demon?!\nIt's taking everything I have to keep up with you!",
+   "sp": "Harriet",
+   "ru": "Ч-что, я?! Вы демон?! Дьявол во плоти?!\nЯ тут из последних сил пытаюсь просто не отстать!!"
+  },
+  {
+   "en": "If you have time to whine, you have time to\nnavigate! Now choose! Hesitation puts your\nteammates at risk!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Раз хватает сил меня обзывать, значит, запас ещё есть!\nЖивее выбирай! Твоё промедление приведёт к гибели подруг!"
+  },
+  {
+   "en": "Ugh, you're the worst!\nTwo o'clock! Advance!",
+   "sp": "Harriet",
+   "ru": "...Кх, ну и мерзкий же вы человек..! Ненавижу вас..!\nДвигаемся вперёд, на два часа..!"
+  },
+  {
+   "en": "At that moment, the alarm goes off.",
+   "ru": "В этот миг взревела сирена тревоги."
+  },
+  {
+   "en": "Eek! I-I hope this doesn't mean…!",
+   "sp": "Kate",
+   "ru": "Ик..! Н-неужели это..."
+  },
+  {
+   "en": "Ahhh!",
+   "sp": "Miriam",
+   "ru": "Уа-а-а-а?!"
+  },
+  {
+   "en": "A Plasma Strain is charging its beam!",
+   "sp": "Harriet",
+   "ru": "Предварительный залп плазменной особи..!"
+  },
+  {
+   "en": "Are you okay, Miriam?!",
+   "sp": "Lucie",
+   "ru": "Мириам, ты цела?!"
+  },
+  {
+   "en": "Y-yeah. It just grazed me! But if I reacted a second\nlater, my control unit would've taken a direct hit!",
+   "sp": "Miriam",
+   "ru": "Д-да. Только задело слегка..!\nНо задержись я с реакцией хоть на миг — и попало бы прямо в блок управления..!"
+  },
+  {
+   "en": "T-training down here is ally impossible!",
+   "sp": "Kate",
+   "ru": "Н-невозможно тренироваться в таком месте, это просто нереально-нереально-нереально-о-о..."
+  },
+  {
+   "en": "Th-there's no time for whining! We just have\nto get through it!",
+   "sp": "Harriet",
+   "ru": "Н-некогда ныть..!\nНе мы — так нас..!"
+  },
+  {
+   "en": "Good attitude! Don't just look and then react! You\nwon't be fast enough! You need to sharpen all\nof your senses!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно так! Не ждите, пока увидите глазами, чтобы среагировать! Это слишком медленно!\nОбострите все пять чувств до предела!"
+  },
+  {
+   "en": "Th-that's easy for you to say, but… ngh…",
+   "sp": "Kate",
+   "ru": "Д-да легко вам говорить... у-у-у..."
+  },
+  {
+   "en": "Kate! Jump!",
+   "sp": "Lucie",
+   "ru": "Кейт! Вверх!"
+  },
+  {
+   "en": "Huh?!",
+   "sp": "Kate",
+   "ru": "А?!"
+  },
+  {
+   "en": "Th-that was close…",
+   "sp": "Kate",
+   "ru": "Е-едва успела..?!"
+  },
+  {
+   "en": "Don't let your guard down or you're done for!\nJust keep dodging and follow %usernameusernameuserna%!",
+   "sp": "Lucie",
+   "ru": "Не расслабляйтесь, иначе в пепел превратитесь! Сейчас главное — уклоняться, уклоняться и ещё раз уклоняться,\nчтобы догнать %usernameusernameuserna%!"
+  },
+  {
+   "en": "(This training probably has value. It tests our\nG-force resistance, our ability to think on our feet,\nand our reaction time…)",
+   "sp": "Lucie",
+   "ru": "(Конечно, маневрирование при высоких перегрузках, параллельное мышление в экстремальных условиях,\nскоростная реакция в бою... тренировка, может, и эффективная, но!)"
+  },
+  {
+   "en": "(They won't hold out forever!)",
+   "sp": "Lucie",
+   "ru": "(Так они долго не протянут..!!)"
+  },
+  {
+   "en": "Ngh… I'm sorry… \nI'm dragging everyone down…",
+   "sp": "Kate",
+   "ru": "У-у... простите...\nИз-за меня... я всех тяну назад..!"
+  },
+  {
+   "en": "No kidding! Why do we have to do training down\nhere?",
+   "sp": "Harriet",
+   "ru": "Да что за..! Зачем вообще тренироваться в таком месте..!"
+  },
+  {
+   "en": "Th-this isn't training! It's pure torture!",
+   "sp": "Miriam",
+   "ru": "Э-это не тренировка, а сплошная пытка..!!"
+  },
+  {
+   "en": "The Plasma Strains keep firing at us. It's clear that\nthe brutal, high-stress training is wearing the\nmaids down.",
+   "miss": true
+  },
+  {
+   "en": "Ngh!",
+   "sp": "Miriam",
+   "ru": "Нгх!"
+  },
+  {
+   "en": "Miriam has dodged countless plasma beams,\naided by the alert.",
+   "ru": "Снова и снова обрушивались залпы плазменных особей.\nИз-за безжалостного напряжения, не позволявшего расслабиться ни на секунду, Мириам и остальные явно выбивались из сил."
+  },
+  {
+   "en": "However…",
+   "ru": "Мириам уже в который раз уходила от лучей,\nориентируясь только по сигналу тревоги."
+  },
+  {
+   "en": "Ahh!",
+   "sp": "Miriam",
+   "ru": "Уах!!"
+  },
+  {
+   "en": "Miriam!",
+   "sp": "Lucie",
+   "ru": "Мириам!!"
+  },
+  {
+   "en": "I-I'm fine! Hah, hah… It just grazed me again…\nThat's all!",
+   "sp": "Miriam",
+   "ru": "В... всё в порядке..! Ха-а, ха-а...\nСнова... только чиркнуло..!"
+  },
+  {
+   "en": "The Tatsumiya Ore crystals have strong magnetic\nfields. That changes the trajectory of a plasma\nbeam, sending it straight at Miriam's back.",
+   "ru": "Кристаллы руды Тацумия порождают мощное электромагнитное поле. Отражённый от него\nплазменный луч изменил траекторию и ударил по машине Мириам со спины."
+  },
+  {
+   "en": "Like before, her armor blocks it, but at this point,\nall of the exhausted maids are terrified that the\nnext hit could be the last.",
+   "ru": "Как и в прошлый раз, заряд лишь скользнул по броне, но накапливающаяся усталость\nпревращалась в страх: «А вдруг в следующий раз я не успею увернуться?»"
+  },
+  {
+   "en": "Hah, hah… H-how long is this going to go on for?",
+   "sp": "Miriam",
+   "ru": "Ха-а, ха-а... Д-долго ещё так..."
+  },
+  {
+   "en": "Tch! Harriet! Don't take your eyes off of Miriam!",
+   "sp": "Lucie",
+   "ru": "Тц..! Харриет! Не спускай глаз с Мириам!"
+  },
+  {
+   "en": "I-I know…",
+   "sp": "Harriet",
+   "ru": "П-по... няла..."
+  },
+  {
+   "en": "Hah… hah, hah… I-I'm at… my limit…",
+   "sp": "Kate",
+   "ru": "Ха-а... ха-а, хакх... я... больше... не могу..."
+  },
+  {
+   "en": "(Lucie's doing fine, as expected, but the other\nthree are on the brink of passing out.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Как и ожидалось, Люси ещё держится спокойно,\nно остальные трое того и гляди потеряют сознание.)"
+  },
+  {
+   "en": "(But… if they can't overcome this, I don't see\nmuch hope of improvement…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Но... если они не преодолеют этот порог,\nроста ждать не приходится...)"
+  },
+  {
+   "en": "Ngh, I can't… take it anymore…",
+   "sp": "Miriam",
+   "ru": "У-ух, всё, не могу... не... могу..."
+  },
+  {
+   "en": "Really? Want to quit, then?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "О? Ну что, тогда прекращаем?"
+  },
+  {
+   "en": "…!",
+   "sp": "Kate"
+  },
+  {
+   "en": "You can stop whenever you want. If you want\nto be patted on the head and told you did\na good job…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я хоть сейчас могу свернуть тренировку. Вы и так уже дошли досюда.\nОна наверняка погладит вас по головке и похвалит: «Вы отлично постарались»."
+  },
+  {
+   "en": "I'm sure your dear Ms.Dorothea would be\nwilling to do that for you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— Ваша добрая «Доротея-сама» наверняка так и сделает."
+  },
+  {
+   "en": "…!",
+   "sp": "Miriam"
+  },
+  {
+   "en": "Lady… Dorothea!",
+   "sp": "Kate",
+   "ru": "Доротея... сама..!"
+  },
+  {
+   "en": "Ngh, that's right… That's who we're doing this for!",
+   "sp": "Harriet",
+   "ru": "Кх, точно, мы же..!"
+  },
+  {
+   "en": "I want to see… the rest of Ms.Dorothea's story!\nBy her side, if possible!",
+   "sp": "Harriet",
+   "ru": "Мы хотим... ещё видеть историю Доротеи-сама..!\nКак можно дольше... рядом с ней..!"
+  },
+  {
+   "en": "I want… to be by Ms.Dorothea's side too!\nI couldn't bear being separated from her…",
+   "sp": "Kate",
+   "ru": "Я... тоже хочу остаться рядом с Доротеей-сама..!\nРасстаться с ней — нет, ни за что..."
+  },
+  {
+   "en": "I can do it! Just watch me! Ms.Dorothea…!",
+   "sp": "Miriam",
+   "ru": "Я... справлюсь! Смотрите..!! Доротея-сама..!"
+  },
+  {
+   "en": "(Looks like bringing up Dorothea is pretty\neffective. For better or worse, Pyxis Ma Soeur\nis Dorothea's team.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Имя Доротеи всё-таки действует безотказно.\nХорошо это или плохо, но «Пиксис Ма Сёр» — это команда Доротеи.)"
+  },
+  {
+   "en": "You guys…",
+   "sp": "Lucie",
+   "ru": "Девчонки..."
+  },
+  {
+   "en": "But…\nDammit.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "After that, I have them fight in addition to just\nchasing me. But an even worse hell still awaits…",
+   "miss": true
+  },
+  {
+   "en": "Ngh…",
+   "sp": "Kate",
+   "ru": "Нгх..."
+  },
+  {
+   "en": "Hff…",
+   "sp": "Miriam",
+   "ru": "Хм!"
+  },
+  {
+   "en": "Ugh…",
+   "sp": "Harriet",
+   "ru": "Угх..."
+  },
+  {
+   "en": "*Sigh*",
+   "sp": "Lucie",
+   "ru": "...Ха-а."
+  },
+  {
+   "en": "(We're all beat, me included. I don't think they\nhave the energy left to stand.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Да уж, даже я вымотался до предела.\nУ всех, похоже, не осталось сил даже подняться на ноги.)"
+  },
+  {
+   "en": "Um… Millie, Harri…",
+   "sp": "Kate",
+   "ru": "Э-это... Милли-чан, Харри-чан."
+  },
+  {
+   "en": "(Hm?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хм?..)"
+  },
+  {
+   "en": "I'm a little concerned about the end there…\nYou know, when we were nearly surrounded…",
+   "sp": "Kate",
+   "ru": "То, как мы действовали в конце, когда нас чуть не окружили...\nМне это не даёт покоя..."
+  },
+  {
+   "en": "When I went out too far, right? I'll brake quicker\nnext time.",
+   "sp": "Miriam",
+   "ru": "Это когда я слишком далеко вырвалась вперёд, да.\nВ следующий раз быстрее пробью строй."
+  },
+  {
+   "en": "Millie, your go-getter attitude is your greatest\nweapon. The issue is how to put it to use.",
+   "sp": "Harriet",
+   "ru": "Напор Милли — наше главное оружие.\nВопрос в том, как его правильно использовать."
+  },
+  {
+   "en": "W-we don't need to chase the enemy so much…\nI think Millie would do better if she focused on\nluring the enemy out…",
+   "sp": "Kate",
+   "ru": "М-может, тебе не гнаться за врагами сломя голову... Милли-чан, может, лучше\nсосредоточиться на том, чтобы отвлекать их внимание на себя..?"
+  },
+  {
+   "en": "Roger!\nI'll try it out in the simulator next time!",
+   "sp": "Miriam",
+   "ru": "Понятненько!\nПотом попробуем в симуляторе!"
+  },
+  {
+   "en": "(Hmm… They're exhausted, but they're still doing\na debriefing… Big accomplishments come from\ngetting the little things right, I guess.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хм... даже полуживые, они всё равно проводят разбор полётов.\nХотят сделать хоть что-то, что в их силах.)"
+  },
+  {
+   "en": "(They also understand the need to think\nstrategically, and in terms of determination,\nthey're second to none.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(И необходимость тактического мышления они тоже понимают.\nУж в чём-чём, а в упорстве они, пожалуй, действительно первоклассные.)"
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
