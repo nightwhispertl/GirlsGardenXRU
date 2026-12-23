@@ -1,0 +1,792 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:13:14Z",
+ "anchors": 85,
+ "gapFilled": 58,
+ "delta": 11589,
+ "lines": [
+  {
+   "en": "It's the day after Pyxis Ma Soeur's mock battle\nwith Unity Edge.",
+   "ru": "На следующий день после поединка «Пиксис Ма Сёр» и «Юнити Эдж»."
+  },
+  {
+   "en": "Katie! Harri! Look over there! Something's\nhappening in front of that building!",
+   "sp": "Miriam",
+   "ru": "Кей! Харри!\nСмотрите! Там перед зданием что-то происходит!"
+  },
+  {
+   "en": "Oh, it's a street performer. He's juggling ten balls\nat once… Wow.",
+   "sp": "Kate",
+   "ru": "А, это уличное представление.\nЖонглирует десятью мячами... Невероятно..."
+  },
+  {
+   "en": "And there's someone doing balloon art over there.\nIt's kind of fun to see stuff like this on our\nday off.",
+   "sp": "Harriet",
+   "ru": "А вон там делают фигурки из шариков.\nВ выходной день посмотреть на такое совсем неплохо."
+  },
+  {
+   "en": "I can juggle too, you know.",
+   "sp": "Harriet",
+   "ru": "Кстати, жонглировать я тоже умею."
+  },
+  {
+   "en": "Oh, you can?",
+   "sp": "Kate",
+   "ru": "А? Харри-чан, правда умеешь...?"
+  },
+  {
+   "en": "I can do it quite easily with two balls.",
+   "sp": "Harriet",
+   "ru": "Двумя мячами управляюсь без проблем."
+  },
+  {
+   "en": "I could probably do it too, then…",
+   "sp": "Miriam",
+   "ru": "Ну, с двумя и я, наверное, справлюсь..."
+  },
+  {
+   "en": "O-okay, maybe I can't juggle, but I can balance\non a ball…",
+   "sp": "Harriet",
+   "ru": "Т-тогда я могу не только жонглировать, я и на шаре балансировать умею..."
+  },
+  {
+   "en": "Really?",
+   "sp": "Kate",
+   "ru": "А на самом деле...?"
+  },
+  {
+   "en": "One time, I fell off the balance beam during our\nathletic assessment…",
+   "sp": "Harriet",
+   "ru": "Когда-то на экзамене по физподготовке я свалилась с бревна..."
+  },
+  {
+   "en": "Ahaha…",
+   "sp": "Kate",
+   "ru": "Аха-ха..."
+  },
+  {
+   "en": "Y'know, wasn't your performance on the pilot\nexam iffy too?",
+   "sp": "Miriam",
+   "ru": "Да у тебя, небось, и пилотский экзамен на волоске висел?"
+  },
+  {
+   "en": "I-I could pass it easily if I took it now!",
+   "sp": "Harriet",
+   "ru": "С-сейчас-то я бы с лёгкостью прошла...!"
+  },
+  {
+   "en": "Harri, you're not very athletic, are you?",
+   "sp": "Kate",
+   "ru": "Харри-чан и правда не особо дружит со спортом."
+  },
+  {
+   "en": "But you're really good at looking around and\nmaking predictions, so you can just have me do\nmost of the physical stuff for you!",
+   "sp": "Miriam",
+   "ru": "Зато ты всё замечаешь, просчитываешь развитие боя\nи направляешь меня в сражении, так что вообще никаких проблем!"
+  },
+  {
+   "en": "Uh…",
+   "sp": "Harriet",
+   "ru": "Д-да..."
+  },
+  {
+   "en": "Exactly!",
+   "sp": "Harriet",
+   "ru": "Именно!"
+  },
+  {
+   "en": "Hehe…",
+   "sp": "Kate",
+   "ru": "Хе-хе..."
+  },
+  {
+   "en": "Wh-where'd that come from all of a sudden?\nDid Miriam say something weird again?",
+   "sp": "Harriet",
+   "ru": "Ч-что случилось, вдруг ни с того ни с сего...\nМириам опять ляпнула какую-то глупость?"
+  },
+  {
+   "en": "Me?!\nAnd what do you mean, again?!",
+   "sp": "Miriam",
+   "ru": "А?! Я?!\nИ вообще, что значит «опять»?!!"
+  },
+  {
+   "en": "No, it's just… we're finally taking a break from\ntraining, but all we're talking about is MGs and\npiloting.",
+   "sp": "Kate",
+   "ru": "Нет, дело не в этом... Просто подумала: у нас наконец-то выходной от тренировок,\nа мы всё равно говорим об MG и пилотах."
+  },
+  {
+   "en": "Now that you mention it, we came here for\na change of pace, but nothing's changed at\nall!",
+   "sp": "Miriam",
+   "ru": "Точно, мы же пришли сюда развеяться!\nТак мы совсем не отдохнём!"
+  },
+  {
+   "en": "Okay, then the next person to bring up MGs,\npiloting, or anything related has to buy everyone\nsomething at the cafe. Got it?",
+   "sp": "Harriet",
+   "ru": "Тогда кто следующий заговорит об этом — угощает остальных в кафе.\nИдёт?"
+  },
+  {
+   "en": "Sure, I'm in!",
+   "sp": "Miriam",
+   "ru": "Отлично, я в деле!"
+  },
+  {
+   "en": "I feel like we'll be too nervous to talk about\nanything at all…",
+   "sp": "Kate",
+   "ru": "Я так разволнуюсь, что вообще ничего сказать не смогу..."
+  },
+  {
+   "en": "It'll be fine.",
+   "sp": "Harriet",
+   "ru": "Думаешь...?"
+  },
+  {
+   "en": "You think so?",
+   "sp": "Kate",
+   "ru": "Да неужели?"
+  },
+  {
+   "en": "Hey, that store looks interesting.",
+   "sp": "Harriet",
+   "ru": "Слушайте, та лавка с мелочами выглядит интересно."
+  },
+  {
+   "en": "Whoa, look at how they're all weaving in and out\nof each other!",
+   "sp": "Miriam",
+   "ru": "Точно! Интересно, что это за извивающаяся штуковина?"
+  },
+  {
+   "en": "It looks like… you know, that thing. What's\nit called? The one we always see…",
+   "sp": "Harriet",
+   "ru": "На что-то похоже. Ну, как его...\nМы это постоянно видим..."
+  },
+  {
+   "en": "Oh, I know what you're talking about!\nIt's an MG's--",
+   "sp": "Miriam",
+   "ru": "А, вспомнила! У MG..."
+  },
+  {
+   "en": "You lose. Your treat.",
+   "sp": "Harriet",
+   "ru": "Всё, сказала. Мири угощает."
+  },
+  {
+   "en": "Whaaat?!",
+   "sp": "Miriam",
+   "ru": "Фу-у-уа?!"
+  },
+  {
+   "en": "See? It was fine, just like I said.",
+   "sp": "Harriet",
+   "ru": "Вот видишь, я же говорила — не переживай."
+  },
+  {
+   "en": "It hasn't even been five minutes…",
+   "sp": "Kate",
+   "ru": "И пяти минут не прошло..."
+  },
+  {
+   "en": "Mm, it's so good! I've wanted to check this cafe\nout for a while!",
+   "sp": "Miriam",
+   "ru": "Вкуснятина~! Я давно хотела хоть раз зайти в это кафе."
+  },
+  {
+   "en": "It really is tasty. Why, it might be extra tasty on\nsomeone else's dime.",
+   "sp": "Harriet",
+   "ru": "И правда. Особенно за чужой счёт ещё вкуснее."
+  },
+  {
+   "en": "Grr…",
+   "sp": "Miriam",
+   "ru": "Грх..."
+  },
+  {
+   "en": "Okay, I just need to not talk about MGs--",
+   "sp": "Miriam",
+   "ru": "Короче, надо избегать тем про MG и пилотов..."
+  },
+  {
+   "en": "You're out, Millie.",
+   "sp": "Harriet",
+   "ru": "Всё, Мири, аут."
+  },
+  {
+   "en": "Huh?! I was just talking to myself! That doesn't\ncount!",
+   "sp": "Miriam",
+   "ru": "ЧТО?! Даже бормотание под нос считается?!"
+  },
+  {
+   "en": "Millie…",
+   "sp": "Kate",
+   "ru": "Мири-чан..."
+  },
+  {
+   "en": "Wh-what? It didn't count, okay?!",
+   "sp": "Miriam",
+   "ru": "Д-да ладно! Это же не считается?!"
+  },
+  {
+   "en": "Let's stop playing this game…\nMillie's just going to keep losing.",
+   "sp": "Harriet",
+   "ru": "Давайте уже отменим это правило...\nВсё равно попадается только Мири."
+  },
+  {
+   "en": "Besides… I want to talk about piloting. I feel so\nmuch more motivated after yesterday's mock\nbattle.",
+   "sp": "Harriet",
+   "ru": "К тому же... я и сама хочу об этом поговорить.\nПосле вчерашнего тренировочного боя запала только прибавилось."
+  },
+  {
+   "en": "Me too! I really want to win the competition…",
+   "sp": "Kate",
+   "ru": "Это точно...! Следующие отборочные — уже настоящий бой,\nи в следующий раз я тоже очень хочу победить..."
+  },
+  {
+   "en": "Oh, it's you guys!\nHello!",
+   "sp": "Claudia",
+   "ru": "Ой? И правда вы.\nДобрый день!"
+  },
+  {
+   "en": "Huh?",
+   "sp": "Kate",
+   "ru": "А?"
+  },
+  {
+   "en": "Claudia!",
+   "sp": "Miriam",
+   "ru": "Клаудия...-сан...!"
+  },
+  {
+   "en": "Gah!",
+   "sp": "Harriet",
+   "ru": "Гах!"
+  },
+  {
+   "en": "Oh, you're going to run away again, aren't you?",
+   "sp": "Claudia",
+   "ru": "Ах, она опять от меня сбежит..."
+  },
+  {
+   "en": "A-as long as you don't pet me… I won't run away.",
+   "sp": "Harriet",
+   "ru": "Е-если не будете гладить... я не сбегу..."
+  },
+  {
+   "en": "Hehe, okay, I promise not to.",
+   "sp": "Claudia",
+   "ru": "Фух..."
+  },
+  {
+   "en": "Hmm…",
+   "sp": "Harriet",
+   "ru": "Хм-м..."
+  },
+  {
+   "en": "I'll just call you a good girl! Who's a good girl?\nYou are!",
+   "sp": "Claudia",
+   "ru": "Я только похвалю хорошую девочку♪"
+  },
+  {
+   "en": "Nope, you're my enemy after all!",
+   "sp": "Harriet",
+   "ru": "Всё-таки враг...!"
+  },
+  {
+   "en": "Just kidding. If you don't like it, I'll stop.",
+   "sp": "Claudia",
+   "ru": "Шучу я! Раз тебе неприятно, больше не буду."
+  },
+  {
+   "en": "I-it's not a matter of liking it or not…",
+   "sp": "Harriet",
+   "ru": "Н-не то чтобы мне неприятно..."
+  },
+  {
+   "en": "Huh? Then…",
+   "sp": "Claudia",
+   "ru": "А? Тогда..."
+  },
+  {
+   "en": "Not right now!",
+   "sp": "Harriet",
+   "ru": "Сейчас нельзя!!"
+  },
+  {
+   "en": "(Ahaha, she reminds me of the stray cat that\nlived near my childhood home…)",
+   "sp": "Claudia",
+   "ru": "(Аха-ха, она прямо как бродячая кошка,\nкоторая живёт рядом с моим родным домом...)"
+  },
+  {
+   "en": "Um… a-are you on a break today too, Claudia?",
+   "sp": "Kate",
+   "ru": "Э-э, Клаудия-сан, у вас сегодня тоже выходной...?"
+  },
+  {
+   "en": "Yep, that's right. Looks like you three are too, huh?",
+   "sp": "Claudia",
+   "ru": "А, да, выходной. Судя по всему, у вас тоже?"
+  },
+  {
+   "en": "Yeah, more or less!",
+   "sp": "Miriam",
+   "ru": "Ну, вроде того!"
+  },
+  {
+   "en": "Want to hang out together, then?",
+   "sp": "Claudia",
+   "ru": "О, раз такое дело, можно я к вам присоединюсь?"
+  },
+  {
+   "en": "S-sure…",
+   "sp": "Kate",
+   "ru": "Д-да, пожалуйста..."
+  },
+  {
+   "en": "Hey, you sat down before we even answered…\nAnd why'd you sit beside me?",
+   "sp": "Harriet",
+   "ru": "Да она уже села, даже не дождавшись ответа...\nИ вообще, почему именно рядом со мной?"
+  },
+  {
+   "en": "Hehe, I dunno, it just turned out that way.",
+   "sp": "Claudia",
+   "ru": "Фу-фу, просто так?"
+  },
+  {
+   "en": "So, um… it's okay if I just call you Miriam, Harriet,\nand Kate, right?",
+   "sp": "Claudia",
+   "ru": "Слушайте, если не возражаете... можно я буду называть вас\nМириам-чан, Харриет-чан и Кейт-чан?"
+  },
+  {
+   "en": "Yeah, sure!",
+   "sp": "Miriam",
+   "ru": "Да, конечно!"
+  },
+  {
+   "en": "I-I don't mind…",
+   "sp": "Kate",
+   "ru": "Я-я тоже не против..."
+  },
+  {
+   "en": "If you want…",
+   "sp": "Harriet",
+   "ru": "Как вам угодно..."
+  },
+  {
+   "en": "Thanks, everyone.",
+   "sp": "Claudia",
+   "ru": "Спасибо вам."
+  },
+  {
+   "en": "Excuse me!\nI'll have the original mix smoothie, please!",
+   "sp": "Claudia",
+   "ru": "Извините!\nМне, пожалуйста, вот этот «Фирменный микс-смузи»!"
+  },
+  {
+   "en": "Thank you for your order! It'll be ready shortly!",
+   "sp": "Store Clerk",
+   "ru": "Сию минуту!"
+  },
+  {
+   "en": "You know, I make my own smoothies sometimes.",
+   "sp": "Claudia",
+   "ru": "Между прочим, я и сама иногда готовлю\nтакой же микс-смузи, как здесь."
+  },
+  {
+   "en": "Oh? Can you make tasty smoothies like the ones\nthey sell here?",
+   "sp": "Kate",
+   "ru": "А?.. Вы умеете готовить такой же вкусный смузи...?"
+  },
+  {
+   "en": "Yep. They're a great source of energy, so I always\noffer them to my team before MG competitions.",
+   "sp": "Claudia",
+   "ru": "Да, он отлично заряжает энергией, так что перед соревнованиями на MG\nя часто угощаю им всю команду."
+  },
+  {
+   "en": "But I can't get them to drink them…",
+   "sp": "Claudia",
+   "ru": "Правда, пьют они его почему-то неохотно..."
+  },
+  {
+   "en": "If you drink them before battle, won't you get\nall bloated?",
+   "sp": "Miriam",
+   "ru": "Ну так если напиться перед боем, в животе же всё булькать будет!"
+  },
+  {
+   "en": "That's why I offer them the smoothies a little while\nin advance. But they always say they have other\nnutritional drinks and turn me down…",
+   "sp": "Claudia",
+   "ru": "Поэтому я и даю им заранее, чтобы время прошло. Но они отказываются,\nговоря, что уже выпили другой энергетик..."
+  },
+  {
+   "en": "But I figured they could still have one of my\nsmoothies anyway, so I added garlic, salt, and\npepper for a nutritional boost…",
+   "sp": "Claudia",
+   "ru": "Тогда, чтобы им хватало одного моего смузи и не нужно было пить ничего другого,\nя добавила туда чеснока для тонуса, а заодно соли и перца..."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Miriam",
+   "ru": "А?"
+  },
+  {
+   "en": "I use protein powder to help with building muscle,\nand more complex flavors taste better, so I like\nto mix in lots of different things…",
+   "sp": "Claudia",
+   "ru": "Ещё для поддержания формы — протеиновый порошок, причём говорят,\nчто сложный вкус обычно приятнее, поэтому я смешала сразу несколько вкусов вместо безвкусного..."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Harriet",
+   "ru": "А?"
+  },
+  {
+   "en": "To get in even more nutrients, I also mixed in\nvarious nutritional drinks I bought at the store…",
+   "sp": "Claudia",
+   "ru": "А чтобы получить ещё больше разных витаминов за раз,\nподмешала туда несколько магазинных энергетиков..."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Kate",
+   "ru": "А?"
+  },
+  {
+   "en": "My smoothies are hyper-nutritious, and they taste\ngood too, so I don't know what the problem is!",
+   "sp": "Claudia",
+   "ru": "Он и питательный, и вкусный — ну что в нём не так?!"
+  },
+  {
+   "en": "It sounds like nothing but problems to me…",
+   "sp": "Harriet",
+   "ru": "Да разве не всё?"
+  },
+  {
+   "en": "Harri!",
+   "sp": "Kate",
+   "ru": "Харри-чан...!"
+  },
+  {
+   "en": "Um… are you taste-testing them? Lucie always\nchews me out for forgetting that step…",
+   "sp": "Miriam",
+   "ru": "Э-э... а вы его вообще пробовали?\nЯ вот тоже вечно забываю попробовать, за что меня Люси-сама ругает..."
+  },
+  {
+   "en": "Yeah, of course I am. It's one of the fundamentals\nof cooking. Hehe!",
+   "sp": "Claudia",
+   "ru": "Конечно пробовала, это же основа готовки... фу-фу."
+  },
+  {
+   "en": "Are you sure this isn't a science experiment?",
+   "sp": "Harriet",
+   "ru": "Основа научного эксперимента, может быть?"
+  },
+  {
+   "en": "H-Harri!",
+   "sp": "Kate",
+   "ru": "Д-да хватит уже, Харри-чан...!"
+  },
+  {
+   "en": "But if you mix in too many things, it won't be a\ncopy of this cafe's smoothie anymore…",
+   "sp": "Kate",
+   "ru": "Но... если смешать столько всего,\nразве это ещё похоже на смузи из этого кафе?"
+  },
+  {
+   "en": "You think? All I'm doing is changing the flavor a\nbit to give it a bit more punch.",
+   "sp": "Claudia",
+   "ru": "Думаешь? Ну, вкус действительно может самую малость отличаться.\nИ ещё язык немного пощипывает."
+  },
+  {
+   "en": "Your \"a bit\" sounds rather broad…",
+   "sp": "Harriet",
+   "ru": "Неужели понятие «самую малость» настолько растяжимо?"
+  },
+  {
+   "en": "Argh, Harri!",
+   "sp": "Kate",
+   "ru": "Ну, Харри-чан..."
+  },
+  {
+   "en": "Oh, if you want, I can treat you three next time.",
+   "sp": "Claudia",
+   "ru": "О, если хотите, я в следующий раз и вас с девочками, Мириам-чан, угощу!"
+  },
+  {
+   "en": "I'll pass!",
+   "sp": "Miriam, Harriet, & Kate",
+   "ru": "Воздержимся!!"
+  },
+  {
+   "en": "Huh? We're rivals, so you don't have to be shy.",
+   "sp": "Claudia",
+   "ru": "Ой? Не стоит стесняться только из-за того, что мы команды-соперницы."
+  },
+  {
+   "en": "I-I appreciate the sentiment, but… I think you\nshould save your smoothies for your teammates…",
+   "sp": "Kate",
+   "ru": "С-спасибо за предложение... нам очень приятно. Н-но... мне кажется,\nтаким угощением лучше делиться со своими товарищами по команде..."
+  },
+  {
+   "en": "Thanks, Kate.",
+   "sp": "Claudia",
+   "ru": "Спасибо, Кейт-чан."
+  },
+  {
+   "en": "Hehehe!",
+   "sp": "Claudia",
+   "ru": "Хе-хе-хе..."
+  },
+  {
+   "en": "You seem to be enjoying yourself.\nEr, I mean, we're having a good time too,\nof course…",
+   "sp": "Harriet",
+   "ru": "Вы с самого начала какая-то очень весёлая.\nА, нет, я не к тому, что с нами скучно..."
+  },
+  {
+   "en": "I know, Harriet.",
+   "sp": "Claudia",
+   "ru": "Я понимаю, Харриет-чан."
+  },
+  {
+   "en": "I'm just happy. I've never spoken to a noble\nbefore… but now I'm getting to hang out with\nPyxis Ma Soeur.",
+   "sp": "Claudia",
+   "ru": "Мне просто очень радостно. Разговаривать вот так с аристократками, с которыми раньше не общалась —\nтем более с вами, участницами «Пиксис Ма Сёр»."
+  },
+  {
+   "en": "The first step to forming equal relationships is\ntalking, right? That's why I asked you to hang out\ntoday.",
+   "sp": "Claudia",
+   "ru": "Отношения без барьеров рождаются из взаимопонимания, а первый шаг к нему — диалог.\nПотому я и подошла к вам сегодня."
+  },
+  {
+   "en": "If I'm being honest, I was a little intimidated by\nnobles because I had never really interacted\nwith them before.",
+   "sp": "Claudia",
+   "ru": "Честно говоря, в повседневной жизни я почти не пересекаюсь с аристократами,\nтак что раньше они казались мне немного пугающими."
+  },
+  {
+   "en": "But after talking to you, I've realized that\nyou're all just ordinary girls like me.",
+   "sp": "Claudia",
+   "ru": "Но, пообщавшись с вами, я поняла, что вы такие же обычные девушки,\nкак и мы."
+  },
+  {
+   "en": "Probably the biggest surprise is that Dorothea\ntreats everyone fairly despite being from such\nan important family.",
+   "sp": "Claudia",
+   "ru": "Особенно Доротея-сама — она ведь из высшего герцогского рода, но держится так просто\nи всегда старается быть справедливой ко всем. Этот контраст поразил меня больше всего."
+  },
+  {
+   "en": "Yep! Ms.Dorothea doesn't need to flaunt her\nstatus to be cool!",
+   "sp": "Miriam",
+   "ru": "Угу! Доротея-сама совсем не зазнаётся, она такая крутая!"
+  },
+  {
+   "en": "That's right. She wants to contribute something to\nthis world as a pilot, regardless of the\ncircumstances of her birth.",
+   "sp": "Claudia",
+   "ru": "Вот именно. Происхождение и статус не имеют значения —\nона хочет приносить пользу миру просто как пилот."
+  },
+  {
+   "en": "Once I realized that, I knew that we wanted the\nsame thing.",
+   "sp": "Claudia",
+   "ru": "Услышав эти слова, я подумала: «Ах, она прямо как я».\nМы единомышленницы."
+  },
+  {
+   "en": "I want to be on a top team with a great leader\nlike Dorothea that can serve as a symbol of this\nnew era.",
+   "sp": "Claudia",
+   "ru": "Я хочу вместе с таким замечательным лидером, как Доротея-семпай,\nсоздать команду, которая станет символом новой эпохи."
+  },
+  {
+   "en": "That's what the Arcturus selection competition is\nfor, and why I won't lose.",
+   "sp": "Claudia",
+   "ru": "Именно для этого и нужны отборочные в «Арктурус».\nТак что я не проиграю."
+  },
+  {
+   "en": "Y-yeah, neither will we!\nEspecially not in motivation!",
+   "sp": "Miriam",
+   "ru": "Д-да! Мы тоже!\nВ решимости мы вам ни за что не уступим!"
+  },
+  {
+   "en": "No matter the results, when the day comes, let's\nhave a battle none of us will regret.",
+   "sp": "Harriet",
+   "ru": "В день отборочных, каким бы ни был исход, давайте сразимся так, чтобы потом не жалеть.\nОбе стороны."
+  },
+  {
+   "en": "Yeah, definitely!",
+   "sp": "Claudia",
+   "ru": "Да, непременно!"
+  },
+  {
+   "en": "All righty! Time for another day of intense training!",
+   "sp": "Miriam",
+   "ru": "Отлично! Сегодня тоже постараемся на славу!!"
+  },
+  {
+   "en": "Okay, guys… Wait, you seem even more pumped\nup than usual today. I could hear you talking from\nthe hallway.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй, народ... погодите, что это с вами?\nВы сегодня заряжены сильнее обычного. Ваши голоса аж за пределами класса слышно."
+  },
+  {
+   "en": "(Looks like Lucie isn't here yet.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Люси ещё не пришла?)"
+  },
+  {
+   "en": "Yesterday, we had tea in the city with Claudia,\nand we got the chance to talk to her.",
+   "sp": "Kate",
+   "ru": "Вчера, когда мы пили чай в городе,\nмы встретили Клаудию-сан."
+  },
+  {
+   "en": "And… we got to know a new side of her.",
+   "sp": "Harriet",
+   "ru": "Мы много о чём поболтали... и, ну, узнали её с неожиданной стороны."
+  },
+  {
+   "en": "Oh, so you managed not to pick a fight this time?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ого. И на этот раз ты на неё\nне наскакивала, как в прошлый?"
+  },
+  {
+   "en": "Aw, don't say that.",
+   "sp": "Miriam",
+   "ru": "Ну хватит! Не напоминай про это."
+  },
+  {
+   "en": "So, what did you talk about?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И о чём же вы говорили?"
+  },
+  {
+   "en": "Disgusting smoothies…",
+   "sp": "Harriet",
+   "ru": "О жутковатом смузи..."
+  },
+  {
+   "en": "Let's leave that part aside…",
+   "sp": "Kate",
+   "ru": "Про это можно и не рассказывать..."
+  },
+  {
+   "en": "Um… Claudia is more forward-thinking than we are…",
+   "sp": "Kate",
+   "ru": "Ну... Клаудия-сан... она смотрит\nнамного дальше, чем мы..."
+  },
+  {
+   "en": "We only wanted to be a part of Arcturus to stay with\nMs.Dorothea. But Claudia has bigger reasons.",
+   "sp": "Miriam",
+   "ru": "Мы думали только о том, как попасть в «Арктурус» —\nтолько о том, чтобы остаться с Доротеей-сама. Но она смотрит далеко вперёд."
+  },
+  {
+   "en": "Arcturus is just one step on the path to her goal.\nThat's how it sounded to me.",
+   "sp": "Harriet",
+   "ru": "Для неё «Арктурус» — лишь один шаг на пути к цели.\nТак это прозвучало."
+  },
+  {
+   "en": "She has her sights set on a brighter future…\njust like Ms.Dorothea.",
+   "sp": "Harriet",
+   "ru": "Широкий кругозор и взгляд в будущее.\nПрямо как у Доротеи-сама."
+  },
+  {
+   "en": "But our devotion to Ms.Dorothea is real too.",
+   "sp": "Miriam",
+   "ru": "Но ведь и наши чувства к Доротее-сама самые настоящие!"
+  },
+  {
+   "en": "We want to get on Arcturus as badly as she\ndoes! We're just as motivated as her!",
+   "sp": "Miriam",
+   "ru": "Поэтому я не хочу уступать «Юнити Эдж» —\nнет, решимости Клаудии-сан — так же сильно, как хочу попасть в «Арктурус»!"
+  },
+  {
+   "en": "It's not just to be with Ms.Dorothea…\nI feel like our convictions are being tested.",
+   "sp": "Kate",
+   "ru": "Дело уже не только в том, чтобы быть рядом с Доротеей-сама...\nБудто на прочность испытывают саму силу наших чувств."
+  },
+  {
+   "en": "Gotcha… So the main takeaway is…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ясно... Значит, главное тут..."
+  },
+  {
+   "en": "This is a battle to see whose convictions are\nstronger, Claudia's or yours.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чья решимость окажется сильнее: стремление Клаудии к её цели\nили ваша преданность Доротее."
+  },
+  {
+   "en": "Yeah, exactly! So there's no way we'll lose!",
+   "sp": "Miriam",
+   "ru": "Именно! Поэтому мы ни за что не можем проиграть!"
+  },
+  {
+   "en": "You have a goal of your own, just like Claudia.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы тоже нашли себе цель,\nпрямо как Клаудия."
+  },
+  {
+   "en": "That's right. It's not just to get on the team. This\nis a battle to prove the strength of our convictions.",
+   "sp": "Harriet",
+   "ru": "Да. Мы пойдём на отборочные не просто так —\nэто будет битва, в которой мы докажем силу своих чувств."
+  },
+  {
+   "en": "(This is a good direction for them to be heading\nin…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Хороший настрой.)"
+  },
+  {
+   "en": "(They're still motivated by Dorothea, but instead\nof just clinging to her, they have a clear goal of\ntheir own now…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хоть всё по-прежнему вертится вокруг Доротеи, но иметь ясную цель\nгораздо лучше, чем просто следовать за ней по пятам.)"
+  },
+  {
+   "en": "(I'm sure she'll help them when things get\ndesperate.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(В критический момент это наверняка придаст им сил.)"
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "Oh, Lucie. It's not like you to be late. Did you\nsleep in or something?",
+   "sp": "Miriam",
+   "ru": "Ой, Люси-сама. Ты сегодня на удивление поздно.\nПроспала?"
+  },
+  {
+   "en": "Lucie would never do that.",
+   "sp": "Harriet",
+   "ru": "Уж с Люси-сама такого точно случиться не может."
+  },
+  {
+   "en": "But she doesn't look well… Have you come down\nwith something, Lucie?",
+   "sp": "Kate",
+   "ru": "Но вы и правда выглядите бледной...\nВам нездоровится...?"
+  },
+  {
+   "en": "I'm sorry…",
+   "sp": "Lucie",
+   "ru": "...Простите."
+  },
+  {
+   "en": "Lucie bows deeply as she enters the room. All\nfour of us, me included, are baffled and concerned.",
+   "ru": "Люси глубоко поклонилась прямо на месте.\nМы вчетвером лишь растерянно переглянулись."
+  },
+  {
+   "en": "It's about the Arcturus selection competition…",
+   "sp": "Lucie",
+   "ru": "Насчёт предстоящих отборочных в «Арктурус»..."
+  },
+  {
+   "en": "The truth is, we won't be able to compete.",
+   "sp": "Lucie",
+   "ru": "Мы не сможем в них участвовать."
+  },
+  {
+   "en": "Huh?!",
+   "sp": "Kate",
+   "ru": "А?!"
+  },
+  {
+   "en": "What do you mean?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что это значит...?"
+  },
+  {
+   "en": "Lucie refuses to look at us. Just as the other\nthree were more motivated than ever, a dark\nshadow falls over the team.",
+   "ru": "Люси отвела взгляд. Над Мириам и остальными, чей боевой дух перед отборочными\nбыл как никогда высок, сгустилась тревожная тень..."
+  }
+ ],
+ "names": [
+  "Store Clerk"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
