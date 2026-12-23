@@ -1,0 +1,900 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-23T10:02:48Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Faced with the suspect who had been so easily caught,\nFlute stood there, stunned.",
+   "miss": true
+  },
+  {
+   "en": "How can this be… why are you here, Nyago…?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Nyago"
+  },
+  {
+   "en": "Hey… when we were decoding the video cipher, you provided some info for us, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Oh, that's right.",
+   "sp": "Sienna",
+   "ru": "...А. Точно!"
+  },
+  {
+   "en": "Why did you help? If we'd just left well enough alone,\nwe might've pulled it all off without anyone knowing what we were after?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "…You can't move to the next stage without solving it, right?\nI just didn't expect I'd need to give you hints for it to be solvable.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "(…It's because they had a good read on our movements\nthat they uploaded the second video at exactly that timing… But why…)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "So then… is it all settled?",
+   "sp": "Sienna",
+   "ru": "Тогда решено."
+  },
+  {
+   "en": "No. We still haven't figured out what their true objective was.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "…………aah…",
+   "sp": "Flute",
+   "ru": "А, а-ам..."
+  },
+  {
+   "en": "Could it be… you were waiting for Flute and the others to come…?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Huh? What for…?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "…Heh. Right, of course you're the only one who'd understand.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "It's already too late. In a few minutes, the city will be swallowed by darkness…!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Wha…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что..."
+  },
+  {
+   "en": "…Even if this is a power center, you've already been caught—\nhow do you plan to cause a blackout?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "How? The short-circuit mechanism to trigger the blackout\nhas been set up ages ago.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…………!?",
+   "sp": "Everyone"
+  },
+  {
+   "en": "Hehehe… after that big battle, when we all pitched in to rebuild the city. I got a little inspired and set something up—but nobody ever noticed.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "The moment I decided to put it to full use—a certain scene flashed through my mind.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Just seconds ago, everyone was laughing, looking so happy… and then—suddenly, everything plunged into darkness…",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "The lights go out, you can't even make out your neighbor's face—and just like that, everyone gets plunged into loneliness…!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "And I, Nyago, declare to the city—'Christmas Annihilation'! My subordinates rise up, and the destruction of Christmas begins!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…Whoa whoa whoa, hold on a sec.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I mean, even with all your little tricks rigged up, this only affects one spot, right? Another center could restore power in just a few minutes.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "…Do you seriously think a blackout of just a few minutes can destroy Christmas?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I've already scattered seeds of anxiety and confusion across the net.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Everyone's thinking, 'Something might happen this Christmas'—they're waiting for an incident.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…I see. It's possible some students might piggyback on the uprising your subordinates launch.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "So the real target isn't the blackout itself—it's the riot it triggers?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "If it goes that far, it'd be perfect. I knew the odds were long, of course—but somehow, I made it this far…!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…I mean, I'm still not really getting it, like… what do you actually want, in the end?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "U-um, then, why did you come here?",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "If the mechanism's already in place, there was no need to come, was there? You could've been caught, after all.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Like… the criminal goes back to the crime scene, or something?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Still don't get it? I went out of my way to come here—for the 'what you actually want,' just like that one over there said—",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "—It's about you.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…………!!",
+   "sp": "Flute"
+  },
+  {
+   "en": "I'm not just moving the crowd with my little show. I'm going to stream the exact moment the ones who cracked the cipher and showed up get crushed into despair!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "(\"Even if you make a huge splash at something nobody's watching, it doesn't matter,\" was it…? ……She was right, Flute.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hm, so you're giving me a video debut? How sweet~",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "…So, you came here full of confidence, and got caught this easily?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Ugh, shut up! If you show up moving at that monster speed, anyone would be caught in an instant, right?!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "S-sorry, that's my bad…",
+   "sp": "Mao",
+   "ru": "Извини, я был не прав."
+  },
+  {
+   "en": "…Ahem. Whether the Xmas Solos, who my subordinates thoroughly provoked, will chain into a full-blown riot—that I can't say for certain.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "It's fine if I get caught. The prerequisite—gaining public attention—has already been met.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "All that's left is to stream the moment you all—came to catch me—failed to stop the blackout, and declare victory!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "That way, my goal of 'ruining everyone's memories' is at least achievable! This is my win!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "No way are we letting you stream that. This isn't about winning or losing, is it?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I've already had the other committee members search for the blackout trigger. Let's head out!",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Yes!",
+   "sp": "Sienna",
+   "ru": "Да!"
+  },
+  {
+   "en": "Mao, Sienna, and the Disciplinary Committee members took off running. I, Flute, and Carina stayed behind, our expressions serious.",
+   "miss": true
+  },
+  {
+   "en": "…Nyago, it's still not too late. Flute will be there to help you, so—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Don't be so familiar with me.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…!?",
+   "sp": "Flute"
+  },
+  {
+   "en": "You thought we were friends? I never once considered you a friend.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "—I see... so that's how it is.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yeah. So please don't talk to me.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "I understand. But... even if we're not friends, Flute will still be there to help you.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Nyago"
+  },
+  {
+   "en": "So, Nyago, it's still not too late. Stop the blackout, apologize to everyone, and then... let's spend Christmas together...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…Stop it.",
+   "sp": "Nyago",
+   "ru": "...Прекрати."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Flute",
+   "ru": "А?"
+  },
+  {
+   "en": "Stop, stop, stop! Please, stop it!!",
+   "sp": "Nyago",
+   "ru": "П-прекратите... пожалуйста...!"
+  },
+  {
+   "en": "N-Nyago...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I'm telling you, I HATE that!! Comforting everyone! Wearing that sweet face! It's sickening!!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…! I, Flute, I'm not... like that at all...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…Yeah. It's nothing but my jealousy and resentment. You're so loud, so bright and blinding...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…Well, I can sort of see where you're coming from. She is pretty dazzling, I'll give you that. But that's exactly what makes her wonderful, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "A good quality... yeah, I can see that. That's why I wanted to be like that too. I started streaming because I looked up to Fl∞ty.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Wha—!? Y-you never... told me that...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…How could I tell you something like that, to your face?",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "But if you'd told me... we could have interacted more, done all sorts of things together.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "No way. Unlike Fl∞ty, I felt a wall with listeners and fellow streamers. I could never open up all the way to my core...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "That's not—Flute isn't exactly... laying everything bare either...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "But Fl∞ty is always so happy, calling everyone her 'buddies' and 'Boyfriend'!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Affirming each other, streaming it all... That kind of thing... I admired it, but I just can't...!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "…And then?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "——И вот..."
+  },
+  {
+   "en": "That's why I nudged you into doing a 'Christmas date'! I was planning to ruin that stream!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "But... you were cheering me on...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "The fact that you never suspect a thing... that innocence is so infuriating...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "I'm the only one left this alone, and I can't stand it...! So go ahead, be all by yourself!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "It's not just you, it's all of you! People to share memories with, people to hang out with—let's just get rid of it all!!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "If everyone's an Xmas Solo, nobody has to feel left out!!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "...Huh? I just faintly heard Nyago's voice coming from the city...",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "What do you mean?! She should be right here with us—!",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "President, reporting! A speech by someone believed to be the ringleader of this incident is echoing through the city streets!",
+   "sp": "Disciplinary Committee Member 3",
+   "miss": true
+  },
+  {
+   "en": "Could it be... she set up speakers in advance and connected them to a hidden microphone...!?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "We can't let her keep talking and stirring up trouble on her own terms! Abort the search and head back!",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "At the same time, in the City—",
+   "miss": true
+  },
+  {
+   "en": "If everyone's an Xmas Solo, nobody has to feel left out!!",
+   "sp": "Nyago's Voice",
+   "miss": true
+  },
+  {
+   "en": "That voice just now... it's Nyago! Everything's going according to plan, it actually worked!",
+   "sp": "Anti-Christmas Student 1",
+   "miss": true
+  },
+  {
+   "en": "Just a little more until the blackout. We're almost there...!",
+   "sp": "Anti-Christmas Student 2",
+   "miss": true
+  },
+  {
+   "en": "We can go anytime. Take it all away... leave nothing behind, I'll erase it all...!",
+   "sp": "Anti-Christmas Student 3",
+   "miss": true
+  },
+  {
+   "en": "Not on my watch! I see right through what you're trying to pull!",
+   "sp": "Lilly",
+   "miss": true
+  },
+  {
+   "en": "Citizens, please evacuate this way! Follow the instructions and move slowly—don't push others!",
+   "sp": "Disciplinary Committee Member 1",
+   "miss": true
+  },
+  {
+   "en": "All units, form your positions! If the target students initiate any hostile action, neutralize them immediately!",
+   "sp": "Disciplinary Committee Member 2",
+   "miss": true
+  },
+  {
+   "en": "Even if they stop just us, nothing will change... nothing will remain...",
+   "sp": "Anti-Christmas Student 3",
+   "miss": true
+  },
+  {
+   "en": "No, we've spotted them too. The suppression formation is already in place.",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "Looks like we made it in time. However, do not use excessive force until I give the signal.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "They haven't made a move yet, but some of the students are armed with bats and the like. Stay alert and face them head-on.",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "That broadcast just now... isn't that dangerous? What those people are holding aren't weapons, right?",
+   "sp": "Passerby 1",
+   "miss": true
+  },
+  {
+   "en": "The Disciplinary Committee showed up... so this is actually a real emergency?",
+   "sp": "Passerby 2",
+   "miss": true
+  },
+  {
+   "en": "Um... should I head home already...? We're still in the middle of having fun...",
+   "sp": "Passerby 3",
+   "miss": true
+  },
+  {
+   "en": "...President, I'm sorry. No matter what we do, this will attract attention. We're pushing the evacuation, but I'm worried a panic is unavoidable.",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "Guh... Nyago's minimum objective has actually been achieved...!?",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "(On the surface, it's a ridiculous plan... but the way she's inciting the crowd is impressive. To actually carry out something so filled with malice...)",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "—No, that's wrong!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Huh? That voice... I've heard it before...",
+   "sp": "Passerby 1",
+   "miss": true
+  },
+  {
+   "en": "It's coming from the speaker, right? But it's not Nyago...?",
+   "sp": "Anti-Christmas Student 1",
+   "miss": true
+  },
+  {
+   "en": "Nyago, that's not true at all...!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "What are you doing all of a sudden...! Don't get in my way!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Flute wraps her arms tightly around Nyago, who was on the verge of giving up on herself.",
+   "miss": true
+  },
+  {
+   "en": "We get people watching our streams almost every day. But it can't just end with them watching!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "What matters most is how our viewers feel when they watch, and what we can leave in their hearts!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "We must never leave wounds or regret in someone's heart. It's wrong to encourage that kind of thing too!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "This voice... it's the girl who talked to us earlier today...?",
+   "sp": "Anti-Christmas Student 1",
+   "miss": true
+  },
+  {
+   "en": "Nyago, who are you arguing with?",
+   "sp": "Anti-Christmas Student 2",
+   "miss": true
+  },
+  {
+   "en": "Huh...? Everyone seems a bit distracted...",
+   "sp": "Lilly",
+   "miss": true
+  },
+  {
+   "en": "You've got your friends and you're strong...! You probably don't know what loneliness feels like, do you?! I'm the weak one here...!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Even if you're weak, even if you're lonely... the moment you trample on someone's feelings or hurt them, you're just a terrible person!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...You couldn't possibly understand! There are hearts that get healed by someone else's pain!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "But for every time you hurt someone like that, doesn't your own heart get hurt too?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Right now you might be numb to it. But when you finally find happiness, won't you regret what you've done and notice your own wounds?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Don't make me out to be a victim on your own! I'm the one who does the hurting...! If I have to choose between being hurt myself or hurting someone else, I'd rather hurt them!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "That's not true! There's nothing better than being able to laugh together!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...!",
+   "sp": "Anti-Christmas Student 2"
+  },
+  {
+   "en": "That... is...",
+   "sp": "Anti-Christmas Student 3",
+   "ru": "Это... ну..."
+  },
+  {
+   "en": "(Are they... listening in on the conversation from where the committee members are? That's Carina, and I'm pretty sure this other voice is from Treble Quintet...)",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "But...! We don't have anyone to hold our loneliness! So what? You're going to introduce us to your friends or something!?",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Before anything else, please become friends with Flute first!!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Huh?",
+   "sp": "Nyago",
+   "ru": "............А?"
+  },
+  {
+   "en": "You said you never felt like you had a friend, right? Well then, let's start by becoming friends!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "And then, let's talk...! About all the awful things that happened...! About all the things we want to do from now on...! Everything! All of it!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "That's what time with friends is all about, after all! Not just Nyago, but everyone in the city right now, too!!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...!",
+   "sp": "Nyago"
+  },
+  {
+   "en": "With the blackout just around the corner, the city was filled with a silence that made the tense atmosphere from moments ago feel like a lie.",
+   "miss": true
+  },
+  {
+   "en": "That girl... she was genuinely thinking about us...",
+   "sp": "Anti-Christmas Student 1",
+   "miss": true
+  },
+  {
+   "en": "...Right. Even doing something like this... the loneliness won't just fade away...",
+   "sp": "Anti-Christmas Student 2",
+   "miss": true
+  },
+  {
+   "en": "...Time's up.",
+   "sp": "Anti-Christmas Student 3",
+   "miss": true
+  },
+  {
+   "en": "When that moment arrived, the Christmas lights that adorned the city went dark.",
+   "miss": true
+  },
+  {
+   "en": "...Aren't you moving? According to the plan, it should be now, right?",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "...Even if we do this... it won't save us...\nI knew it... I should have known from the very start...",
+   "sp": "Anti-Christmas Student 3",
+   "miss": true
+  },
+  {
+   "en": "...Class President. Over in the city... no one moved.\nNo armed conflict has occurred.",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "\"Xiaohua. Without hurting them or causing them any pain... can we just recover the weapons?\"",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Yes. They're... laying down their weapons of their own will.\nIt should be fine.",
+   "sp": "Xiaohua",
+   "miss": true
+  },
+  {
+   "en": "...Your subordinates disarmed themselves without any suppression from the Disciplinary Committee.\nThe students who were being incited are the same.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "I see. Everyone chose to do nothing.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "W-Wh-why?!?",
+   "sp": "Nyago",
+   "ru": "Д-да почему?!"
+  },
+  {
+   "en": "Even being stirred up, even harboring malice within... they chose not to act.\nThat's all it is.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "The worst scenario... seems to have been averted...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "A few minutes later, power was restored and the lights came back on.",
+   "miss": true
+  },
+  {
+   "en": "\"W-Wow! They all lit up at once!\"\n\"So sparkly... it's amazing...!\"",
+   "sp": "City Residents",
+   "miss": true
+  },
+  {
+   "en": "\"The moment they light up is so blinding! A-hahaha!\"\n\"I'm gonna be late for my reservation! Let's go!\"",
+   "sp": "City Residents",
+   "miss": true
+  },
+  {
+   "en": "A... ah...",
+   "sp": "Nyago"
+  },
+  {
+   "en": "Through the device Mao was holding, loud cheers and applause could be heard.\nIn contrast, Nyago wore an expression of utter despair.",
+   "miss": true
+  },
+  {
+   "en": "This is the result. We... have gained our freedom. That's precisely why,\nthe way we choose to live, by our own will, matters more than ever now.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "We can choose, you know. What we want to do.\nBecause we have the freedom of will. How we use it is up to us.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Being influenced by someone is inevitable.\nBut the one who holds the final say is none other than yourself.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Freedom is... really hard, you know. So we think it over carefully.\nChoosing the right answer that you can accept, with your own will—that's what matters most!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Fl∞ty will choose a poyo way of life!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yeah, that's right. A poyo life sounds great, doesn't it? ♪",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Nyago, learning that nothing had happened in the city,\nslumped over, drained of all energy.",
+   "miss": true
+  },
+  {
+   "en": "In the end... I'm all alone...\nNo one moved for me... I'm an existence with no influence at all...!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Hey now, you got the whole Disciplinary Committee moving, and you say that?\nIf we're just going by mobilization numbers, you could aim for rank one, you know?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "But... I'm alone... I'm really all alone...!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Then how about... coming along with us?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Heh. I knew Flute would say something like that.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Mm, that's very much like you, Flute.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Uu... why... why are you being so kind to me...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Nyago, you were influenced by Fl∞ty's streams, weren't you?\nFl∞ty's streams must have pushed you into a corner...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "It's not... Fl∞ty's fault. It's because my heart is dirty...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "I want you to feel poyo from Fl∞ty's streams!\nIf your heart is hurt, let's heal it right now!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Uwa... aa... aah... what's poyo...?\nI never understood that, and I always wanted to ask...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Well, I'm sure you'll understand once it's healed.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...At least she's reached the point where she can feel pain.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Uwaaaa... aaaaaaaaaaah!!",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "I'll give you a big hug!\nSo let's go together!",
+   "sp": "Flute",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Disciplinary Committee Member 3",
+  "Anti-Christmas Student 1",
+  "Anti-Christmas Student 2",
+  "Anti-Christmas Student 3",
+  "Disciplinary Committee Member 1",
+  "Disciplinary Committee Member 2",
+  "City Residents"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
