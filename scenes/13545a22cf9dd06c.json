@@ -1,0 +1,633 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:09:12Z",
+ "anchors": 55,
+ "gapFilled": 50,
+ "delta": 11271,
+ "lines": [
+  {
+   "en": "We succeeded in forcing them to retreat, at least.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— В общем, отбиться-то мы кое-как сумели, но..."
+  },
+  {
+   "en": "I'm alone in the classroom as I call the President\nto report what happened in the Crystal Belt.",
+   "ru": "Я сидел один в классе и по связи докладывал президенту Студсовета\nо сегодняшней тренировке — о том, что произошло в Кристаллическом поясе."
+  },
+  {
+   "en": "A Labrys squad… I see.",
+   "sp": "Kagura",
+   "ru": "«Отряд «Двуглавого Топора», значит... Я поняла»."
+  },
+  {
+   "en": "This time, it's not an issue, but in the future,\nplease refrain from combat in the lower levels.",
+   "sp": "Kagura",
+   "ru": "«На этот раз ничего страшного, но\nвпредь воздержитесь от боёв на глубоких уровнях»."
+  },
+  {
+   "en": "All right. I'll keep that in mind.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понял. Буду иметь в виду."
+  },
+  {
+   "en": "Anyway, there are two things that bug me. The\nfirst is what Labrys was doing somewhere as\ndangerous as the Crystal Belt.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— Кстати, меня беспокоят две вещи.\nВо-первых, зачем они вообще сунулись в такое опасное место, как Кристаллический пояс?"
+  },
+  {
+   "en": "…",
+   "sp": "Kagura"
+  },
+  {
+   "en": "If they just wanted Tatsumiya Ore, the Primal Belt\nwould've been more than deep enough. The Crystal\nBelt is too risky for just mining.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чтобы добыть руду Тацумия, достаточно и Первобытного пояса.\nРиск совершенно не оправдан."
+  },
+  {
+   "en": "And when they retreated, they didn't seem used\nto the Crystal Belt. I Also, fighting them made me realize they don't have the strength to be operating on that level.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И главное, при отступлении было видно, что они плохо ориентируются в Кристаллическом поясе.\nДа и в бою я заметил: их уровень подготовки не соответствует этому ярусу."
+  },
+  {
+   "en": "It's like they were piggybacking on the academy's\nexplorations to the deeper levels to make it to\nthe Crystal Belt.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Выглядело так, будто они чуть ли не насильно начали спускаться в Кристаллический пояс\nровно тогда, когда академия взялась за исследование больших глубин."
+  },
+  {
+   "en": "And the second?",
+   "sp": "Kagura",
+   "ru": "«...А во-вторых?»"
+  },
+  {
+   "en": "The enemy took an aggressive stance toward us.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Враги, с которыми мы столкнулись, перешли в атаку."
+  },
+  {
+   "en": "However, I didn't sense any killing intent. Their\ngoal may have been to capture us instead.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но явной жажды убийства я не почувствовал.\nПохоже, они пытались нас захватить."
+  },
+  {
+   "en": "Just what is their… or rather, what is Kotoha's\nobjective anyway?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чего же они — чего Котоха вообще добивается?"
+  },
+  {
+   "en": "I'm afraid I don't know.",
+   "sp": "Kagura",
+   "ru": "«Мне это неизвестно»."
+  },
+  {
+   "en": "So not even the President knows everything, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Ясно.\nДаже президент Студсовета не всеведуща. Бывает, что и ты чего-то не знаешь."
+  },
+  {
+   "en": "However, someday, we will find out the truth.\nWhether we want to or not.",
+   "sp": "Kagura",
+   "ru": "«...Однако рано или поздно мы доберёмся до правды.\nХотим мы того или нет»."
+  },
+  {
+   "en": "That's what I'm hoping for.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Надеюсь, так и будет."
+  },
+  {
+   "en": "As soon as I hang up, I stand there staring at\nthe device for a while, thoughts whirling furiously\naround in my mind.",
+   "ru": "Завершив звонок, я продолжил смотреть на устройство в руках\nи погрузился в раздумья."
+  },
+  {
+   "en": "(Whether we want to or not, huh?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(«Хотим мы того или нет», значит...)"
+  },
+  {
+   "en": "(Sounds like some kind of major conspiracy is\nin motion…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Звучит так, словно где-то уже разворачивается грандиозный сценарий,\nсовершенно не зависящий от моей воли...)"
+  },
+  {
+   "en": "Whew, that felt good! I'm back, %usernameusernameuserna%!\nNothing beats a shower after training!",
+   "sp": "Miriam",
+   "ru": "Фух, вот это свежесть~! Я вернулась, %usernameusernameuserna%!\nДуш после тренировки — просто блаженство!"
+  },
+  {
+   "en": "Miriam, your hair's still wet. How many times do\nI have to tell you to dry it better?",
+   "sp": "Lucie",
+   "ru": "Эй, Мириам. Ты плохо вытерла волосы.\nЯ же тебе вечно об этом говорю."
+  },
+  {
+   "en": "Don't worry! I'm air-drying it!",
+   "sp": "Miriam",
+   "ru": "Да всё норм, всё норм! Высохнут сами~!"
+  },
+  {
+   "en": "I-I heard that'll damage your hair…",
+   "sp": "Kate",
+   "ru": "Г-говорят, от этого волосы становятся сухими и тусклыми..."
+  },
+  {
+   "en": "As Ms.Dorothea's maids, our personal grooming\nmust be beyond question. Do you intend to stand\nnext to her with damaged hair?",
+   "sp": "Harriet",
+   "ru": "Как горничная Доротеи-сама, ты должна следить за собой.\nИли собираешься стоять рядом с ней с растрёпанной паклей?"
+  },
+  {
+   "en": "Ngh… Maybe you're right…",
+   "sp": "Miriam",
+   "ru": "Угх... Ну, вообще-то да..."
+  },
+  {
+   "en": "We move straight into the post-training debriefing.",
+   "ru": "Затем мы приступили к разбору тренировки."
+  },
+  {
+   "en": "Anyway… I think we can say you successfully\nremoved your limiters in today's training. Be\nproud of yourselves.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, в любом случае... в сегодняшнем бою вы действительно сумели\nснять свои ограничители. Для начала можете собой гордиться."
+  },
+  {
+   "en": "Hehe!",
+   "sp": "Miriam",
+   "ru": "Хе-хе!"
+  },
+  {
+   "en": "S-so the way we fought was okay?",
+   "sp": "Kate",
+   "ru": "П-правда всё прошло нормально?..\nВот так вот?.."
+  },
+  {
+   "en": "Yeah. But reaching that point just once isn't enough.\nYou need to be able to draw upon your full strength\ninstantly in any situation.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. Но разовый успех ничего не значит. Только когда вы сможете\nвызывать это состояние естественно и в любой момент, оно станет вашим навыком."
+  },
+  {
+   "en": "I couldn't agree more.\nJust once is a fluke.",
+   "sp": "Lucie",
+   "ru": "Верно подмечено.\nОдин раз — это просто случайное везение."
+  },
+  {
+   "en": "Hmm, so you're saying we're not there yet?",
+   "sp": "Miriam",
+   "ru": "Хм-м, понятно... Значит, нам ещё расти и расти?"
+  },
+  {
+   "en": "You remember how it felt, right?\nWhat were you thinking about when you fought\nlike that?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы ведь помните то ощущение?\nГлавное — о чём вы думали, когда взяли его под контроль."
+  },
+  {
+   "en": "About… Ms.Dorothea…",
+   "sp": "Kate",
+   "ru": "Наверное... всё-таки о Доротее-сама..."
+  },
+  {
+   "en": "Yeah… The four of us are here because we\nwant to stay with Ms.Dorothea.",
+   "sp": "Harriet",
+   "ru": "...Да. Ведь цель нас четверых здесь —\nвновь быть впятером, вместе с Доротеей-сама."
+  },
+  {
+   "en": "Then let me ask you again. What made the four\nof you so devoted to Dorothea?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Тогда расскажите мне ещё раз. Почему вы так стремитесь к этому —\nчто такого произошло, что вы решили следовать за Доротеей?"
+  },
+  {
+   "en": "Well…",
+   "sp": "Miriam",
+   "ru": "Ну... допустим..."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "%usernameusernameuserna%… Don't pry.\nWe all have things in our pasts we don't want\nto talk about.",
+   "sp": "Lucie",
+   "ru": "Вот как... Что ж, если не хотите, можете не рассказывать."
+  },
+  {
+   "en": "…",
+   "sp": "Harriet"
+  },
+  {
+   "en": "I see… In that case, you don't have to tell me.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "…What, did you think I'd let you off that easily?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— И не надейтесь, что я так скажу."
+  },
+  {
+   "en": "…!",
+   "sp": "Kate"
+  },
+  {
+   "en": "I'm sure you've been through some hard times,\nbut that's why you're standing here now.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Возможно, это болезненные воспоминания.\nНо именно благодаря им вы стали теми, кто вы есть сейчас."
+  },
+  {
+   "en": "Your struggles aren't anything to be ashamed of,\nright? So try putting them into words and see how\nyou feel.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Даже если прошлое было тяжёлым и горьким, разве его нужно стыдиться?\nПроизнесите это вслух и заново осознайте свои собственные чувства."
+  },
+  {
+   "en": "This is a verbalization exercise to help you reinvent\nyourselves.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это ещё и способ облечь в слова вашу отправную точку, чтобы снова взглянуть на неё."
+  },
+  {
+   "en": "%usernameusernameuserna%…",
+   "sp": "Kate",
+   "ru": "%usernameusernameuserna%..."
+  },
+  {
+   "en": "…",
+   "sp": "Kate"
+  },
+  {
+   "en": "The three of us… think it's a good idea.\nIf %usernameusernameuserna% is leading us\nthrough it…",
+   "sp": "Kate",
+   "ru": "Харри-чан... Мири-чан... мне кажется, можно рассказать.\n%usernameusernameuserna%-сану можно..."
+  },
+  {
+   "en": "Kate…",
+   "sp": "Lucie",
+   "ru": "Кейт..."
+  },
+  {
+   "en": "Yeah, I agree. I think we can tell %usernameusernameuserna%.",
+   "sp": "Miriam",
+   "ru": "Да, пожалуй. %usernameusernameuserna% — можно."
+  },
+  {
+   "en": "I suppose I'm willing to tell him…\nIf this is what it takes to grow…",
+   "sp": "Harriet",
+   "ru": "Н-ну, я, в общем-то, не против...\nЕсли вы говорите, что это необходимо..."
+  },
+  {
+   "en": "Miriam… Harriet…",
+   "sp": "Lucie",
+   "ru": "Мириам... Харриет..."
+  },
+  {
+   "en": "%usernameusernameuserna%…",
+   "sp": "Harriet",
+   "ru": "%usernameusernameuserna%..."
+  },
+  {
+   "en": "What?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что?"
+  },
+  {
+   "en": "Creep.",
+   "sp": "Harriet",
+   "ru": "Подозрительный извращенец."
+  },
+  {
+   "en": "What did I do?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это ещё с какого перепугу?!"
+  },
+  {
+   "en": "I was just regaining my balance. I felt like I lost,\nso it was necessary.",
+   "sp": "Harriet",
+   "ru": "...Просто для равновесия. А то у меня возникло ощущение, будто я проиграла."
+  },
+  {
+   "en": "What balance are you even talking about?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что ещё за равновесие такое..."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "We might be nobility, but our upbringing wasn't\nthat extravagant. Our families are nothing like\nHouse Kirkland.",
+   "sp": "Harriet",
+   "ru": "...Хоть мы и аристократки, наши семьи не из знатных.\nС герцогским родом Киркленд — просто небо и земля."
+  },
+  {
+   "en": "Yeah, I lived pretty much the same as a\ncommoner, so I don't really feel like nobility.",
+   "sp": "Miriam",
+   "ru": "Поэтому и жили мы почти как простолюдины,\nи никакой «дворянской гордости» у нас отродясь не было~!"
+  },
+  {
+   "en": "S-so… when we entered the academy, things\ndidn't go smoothly… We got bullied…",
+   "sp": "Kate",
+   "ru": "Н-наверное, поэтому... после поступления у нас начались проблемы...\nНас выбрали мишенью всякие задиры... и стали травить и оскорблять..."
+  },
+  {
+   "en": "Don't you find it embarrassing to call yourselves\nnobles?",
+   "sp": "Euro Tower Student 1",
+   "ru": "Неужели вам не стыдно именовать себя аристократками\nс таким-то захудалым происхождением?"
+  },
+  {
+   "en": "Your mere presence drags down Euro Tower's\ndignity.",
+   "sp": "Euro Tower Student 2",
+   "ru": "Вам не мешало бы осознать, что само ваше существование\nпонижает достоинство Евротауэра."
+  },
+  {
+   "en": "Uh… ah, um…",
+   "sp": "Kate (Past)",
+   "ru": "У-у... а, ух..."
+  },
+  {
+   "en": "Hey! What did we ever do?!",
+   "sp": "Miriam (Past)",
+   "ru": "Ч-чего?! Что мы вам вообще сделали?!"
+  },
+  {
+   "en": "Are you talking back to an earl's daughter?\nSurely you must know the consequences.",
+   "sp": "Euro Tower Student 3",
+   "ru": "Вот эта твоя привычка огрызаться бесит больше всего!\nХоть понимаешь, что будет, если пойти против графского рода?"
+  },
+  {
+   "en": "But…",
+   "sp": "Harriet (Past)",
+   "ru": "Но..."
+  },
+  {
+   "en": "Ahaha! Just drop out already! Our leader won't\nlet you just--",
+   "sp": "Euro Tower Student 4",
+   "ru": "Кья-ха-ха! Забирали бы вы уже документы и выметались отсюда!\nИначе и наш лидер не станет молчать—"
+  },
+  {
+   "en": "I see, so this is the \"dignity\" you speak of.\nActing pleasant in public, only to turn vicious\nin the shadows.",
+   "sp": "Dorothea (Past)",
+   "ru": "Вот, значит, что вы называете «достоинством».\nПользоваться тем, что собеседницы добры и не дают сдачи, чтобы исподтишка издеваться над ними."
+  },
+  {
+   "en": "We can't let their cowardice go unpunished.",
+   "sp": "Lucie (Past)",
+   "ru": "Такую подлость я мимо ушей не пропущу."
+  },
+  {
+   "en": "Indeed. It would besmirch House Kirkland's name\nto let this pass.",
+   "sp": "Dorothea (Past)",
+   "ru": "Да, совершенно верно. Если я закрою на это глаза,\nэто станет позором для дома Киркленд."
+  },
+  {
+   "en": "K-Kirkland?!",
+   "sp": "Euro Tower Student 1",
+   "ru": "К-Киркленд...?!"
+  },
+  {
+   "en": "We must use our power to protect the weak. That\nis a noble's honor.",
+   "sp": "Dorothea (Past)",
+   "ru": "Гордость аристократа заключается в том,\nчтобы своей силой защищать слабых."
+  },
+  {
+   "en": "Does it not harm your dignity to neglect that\nduty in favor of using your status as a shield?",
+   "sp": "Dorothea (Past)",
+   "ru": "Забыть об этом и прикрываться именем своего рода —\nразве не это самый недостойный поступок из всех возможных?"
+  },
+  {
+   "en": "Ngh…",
+   "sp": "Euro Tower Student 1",
+   "ru": "Нгх..."
+  },
+  {
+   "en": "Learn shame before you speak of dignity.",
+   "sp": "Dorothea (Past)",
+   "ru": "Прежде чем рассуждать о достоинстве, научитесь хотя бы знать стыд."
+  },
+  {
+   "en": "Uh… Er…",
+   "sp": "Euro Tower Student 4",
+   "ru": "А, э, э-э..."
+  },
+  {
+   "en": "L-let's get out of here.",
+   "sp": "Euro Tower Student 2",
+   "ru": "П-пойдёмте отсюда, девочки."
+  },
+  {
+   "en": "They're gone…\nWhy can't they all think the way you do, milady?",
+   "sp": "Lucie (Past)",
+   "ru": "Убрались...\nТц, и почему все не могут вести себя как госпожа?"
+  },
+  {
+   "en": "Are you okay? You aren't injured, are you?",
+   "sp": "Dorothea (Past)",
+   "ru": "Вы в порядке? Никто не пострадал?"
+  },
+  {
+   "en": "Ah!",
+   "sp": "Miriam, Harriet, & Kate",
+   "ru": "Ах!"
+  },
+  {
+   "en": "Huh?\nWhat do you all look so amazed for?",
+   "sp": "Lucie (Past)",
+   "ru": "...?\nЭй, вы чего? Глаза аж сияют..."
+  },
+  {
+   "en": "That's when I decided!\nI wanted to be strong like Ms.Dorothea and\nprotect the weak!",
+   "sp": "Miriam",
+   "ru": "Тогда я и решила!\nХочу стать таким же достойным человеком, который сможет защищать других, как Доротея-сама!"
+  },
+  {
+   "en": "Ms.Dorothea is a true hero, the kind I thought\nonly existed in stories.",
+   "sp": "Harriet",
+   "ru": "Для меня Доротея-сама стала «настоящей». Настоящим героем.\nА ведь я всю жизнь думала, что таких не бывает..."
+  },
+  {
+   "en": "I wanted… to radiate confidence like Ms.Dorothea\nand Lucie…",
+   "sp": "Kate",
+   "ru": "А я... я подумала, вот бы и мне стать такой же\nу-уверенной в себе, как Доротея-сама и Люси-сама..."
+  },
+  {
+   "en": "I see.\nNow I understand where you're coming from.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ясно.\nТеперь я всё понял."
+  },
+  {
+   "en": "(Aspiration, loyalty, dependence… Their\nrelationship could be called by many names.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Восхищение, привязанность, зависимость... Назвать это можно как угодно.)"
+  },
+  {
+   "en": "(But their passion is real. They've got more than\nenough motivation to face danger.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Но жар, который лежит в основе этого чувства, — настоящий.\nИ его более чем достаточно, чтобы рискнуть жизнью и пойти в бой.)"
+  },
+  {
+   "en": "What's the point of talking about this?",
+   "sp": "Harriet",
+   "ru": "И как этот рассказ на всё влияет?"
+  },
+  {
+   "en": "It's a question of what talent is. Is it just some\nsort of ability that goes beyond what most people\nare capable of?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Речь о том, что такое талант.\nЕсли говорить просто — это «сила», превосходящая обычные рамки."
+  },
+  {
+   "en": "The abilities you're born with… That's part of\ntalent, to be sure. But that kind of talent has a\nceiling.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если конкретнее, врождённые способности — это, конечно, талант.\nНо у такого таланта есть потолок."
+  },
+  {
+   "en": "And like I said before, you've already reached that\nceiling. But that's only if we're talking about\ninnate ability.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Раньше я говорил, что вы уже отточили своё мастерство до предела таланта.\nТогда я имел в виду именно эти врождённые способности."
+  },
+  {
+   "en": "Talent is more than just the gifts you're born with.\nThe limitless power you get from loving something\nis also part of talent.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но талант бывает не только таким.\nБезграничная сила, рождённая энергией «любви к делу», — это тоже талант."
+  },
+  {
+   "en": "Limitless power…",
+   "sp": "Miriam",
+   "ru": "Безграничная сила..."
+  },
+  {
+   "en": "Have you ever loved something so much that\nyou've gotten lost in it? Something you're\nobsessed with down to the smallest detail?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Бывало ли у вас так, что вы любите что-то всей душой и погружаетесь в это, забыв о времени?\nИли часами шлифуете мелочи, на которые обычно никто бы и не посмотрел?"
+  },
+  {
+   "en": "Something you'd be willing to dedicate your life to,\nsomething you poured your time into and\ndeveloped a passion for?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Бывало ли, что ради чего-то вы готовы отдать годы жизни, отдаваясь делу со всей страстью?"
+  },
+  {
+   "en": "Something that you'll pursue for no particular goal\nor reason? You already have something like that…\nand after talking about it, you must be aware of it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "«Истинная любовь», в которую проваливаешься без расчёта и умысла —\nвы с ней уже встретились... И раз уж произнесли это вслух, теперь сами должны понимать."
+  },
+  {
+   "en": "You must know what the limitless power of love\nfeels like.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы ощутили эту бесконечную «силу», предел которой устанавливаете только вы сами."
+  },
+  {
+   "en": "In working with you, I've noticed that you all have\nplenty of that kind of talent.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Работая с вами, я это заметил.\nВ вас этот талант есть."
+  },
+  {
+   "en": "But then, talent isn't something you notice yourself.\nSomeone else has to notice it for you after you've\nalready put in the effort.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Впрочем, чем искреннее у человека это чувство, тем сложнее ему самому\nосознать свой талант, пока кто-нибудь не скажет об этом прямо."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "(Now I get it… What %usernameusernameuserna% is\ntrying to pull out of them is their most core\nselves.)",
+   "sp": "Lucie",
+   "ru": "(Вот оно что... %usernameusernameuserna%\nхотел вытащить наружу самое «ядро» этих девчонок.)"
+  },
+  {
+   "en": "(I'm impressed… He's spent far less time with them\nthan I have, but he's made this much progress\nwith them…)",
+   "sp": "Lucie",
+   "ru": "(...Поразительно.\nХотя он провёл с ними куда меньше времени, чем я.)"
+  },
+  {
+   "en": "You sick freak…",
+   "sp": "Harriet",
+   "ru": "...Аморальный похотливый зверь."
+  },
+  {
+   "en": "Where'd that come from?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да что за наезды на ровном месте..."
+  },
+  {
+   "en": "It's for balance. I hate losing.",
+   "sp": "Harriet",
+   "ru": "Для равновесия. Просто мне досадно."
+  },
+  {
+   "en": "However…",
+   "sp": "Harriet",
+   "ru": "«Но»?.."
+  },
+  {
+   "en": "I-I still want to thank you.",
+   "sp": "Harriet",
+   "ru": "...Б-благодарю вас.\nПожалуй, так я и скажу."
+  },
+  {
+   "en": "Harriet…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Харриет..."
+  },
+  {
+   "en": "I'll do it! I'll push through!\nI decide my own limits!",
+   "sp": "Miriam",
+   "ru": "Я справлюсь! Я пойду до конца!\nВедь свой предел я могу выбирать сама!"
+  },
+  {
+   "en": "M-me too!",
+   "sp": "Kate",
+   "ru": "И-и я тоже...!"
+  },
+  {
+   "en": "Hmm… You're not lying, right?\nThen starting tomorrow, I have even more intense\ntraining planned for you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хех... В этих словах нет лжи?\nТогда с завтрашнего дня я приготовлю вам ещё более жёсткие тренировки."
+  },
+  {
+   "en": "O-of course… We'll take you on!",
+   "sp": "Kate",
+   "ru": "К-конечно... Я принимаю вызов...!"
+  },
+  {
+   "en": "Katie, you're making it sound like a duel.",
+   "sp": "Harriet",
+   "ru": "Кей, ну ты даёшь, прямо как на дуэль вызвала."
+  },
+  {
+   "en": "Oh, I guess I am… Ehehe…",
+   "sp": "Kate",
+   "ru": "А, точно... эхе-хе..."
+  },
+  {
+   "en": "A duel? I guess I should've expected that from\na noble. But you don't hear about those so often\nthese days.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сразу видно, что аристократки.\nВ наши дни слово «дуэль» нечасто услышишь."
+  },
+  {
+   "en": "…",
+   "sp": "Lucie"
+  },
+  {
+   "en": "Lucie? What's wrong?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Люси? Что-то случилось?"
+  },
+  {
+   "en": "Oh…",
+   "sp": "Lucie",
+   "ru": "Ох..."
+  },
+  {
+   "en": "Nothing…",
+   "sp": "Lucie",
+   "ru": "Ничего... особенного..."
+  },
+  {
+   "en": "…?",
+   "sp": "%usernameusernameuserna%"
+  }
+ ],
+ "names": [
+  "Kate (Past)",
+  "Miriam (Past)",
+  "Harriet (Past)",
+  "Dorothea (Past)",
+  "Lucie (Past)"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
