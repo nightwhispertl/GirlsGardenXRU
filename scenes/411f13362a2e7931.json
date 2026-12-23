@@ -1,0 +1,556 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-23T10:04:24Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Now, regarding the disposition of you, Nyago, and the groups under your command...",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...I'll accept whatever comes. After all, I did what I did.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "What a noble attitude.\nIn that case, you'll be doing community service through the Disciplinary Committee.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "Community... service...?",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "It's basically volunteer work. We'll have you help out with all sorts of things, okay~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Since this time, no irreparable major damage was caused...",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "The reason it ended without major damage was because Mao, who grasped the situation, contacted the city and arranged preparations for a potential power outage.",
+   "miss": true
+  },
+  {
+   "en": "Well, we can't just let it go completely without any consequences.\nThis feels about right, don't you think?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...Honestly, I think this is quite lenient. Are you sure that's okay?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Our job at the Disciplinary Committee is to deal with those who disrupt order.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "That doesn't just mean punishing the wicked...\nI believe it's about finding a way for everyone to live well.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "(...That is certainly a good way of thinking. I think so too.\nBut what worries me is... a path entirely different from simply living well—)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(Nyago was a first-class operator when it came to incitement and criminal planning. She just got lucky that she was able to rig the power center during the reconstruction...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(Is the reason she blossomed as a villain like this... because people have been able to choose \"malice\" for themselves now...?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "If she does something good for others and gets thanked, she might start seeing things she never could before.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...Yeah, I agree. There must be something you can't gain just by punishing someone.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "...Me... being useful to someone?",
+   "sp": "Nyago",
+   "ru": "...Кому-то полезной?"
+  },
+  {
+   "en": "That's right!\nInstead of hurting someone, you should make someone feel poyo!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yup yup. poyo is always the best, you know.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "…………Yeah… I'm sorry for causing all the trouble.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "With those words, Nyago wiped her tears and bowed her head deeply.",
+   "miss": true
+  },
+  {
+   "en": "After the situation was resolved and everyone headed back to the City—",
+   "miss": true
+  },
+  {
+   "en": "That's a wrap then! I'm so glad we got to save Christmas!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Yeah, peace has returned to the City.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Mmm~♪ The lights look even prettier than yesterday…! I'm in full poyo-poyo mode!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Heh...",
+   "sp": "Carina",
+   "ru": "Хмф..."
+  },
+  {
+   "en": "Carina?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Карина?"
+  },
+  {
+   "en": "Alright, that's a wrap. The Special Task Force mission is officially over.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Huh?",
+   "sp": "Flute",
+   "ru": "А?"
+  },
+  {
+   "en": "Come on, take %usernameusernameuserna% and the two of you go have fun. We've got cleanup for the Disciplinary Committee to handle, so we're heading out.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Oh, I could even ask Nyago and the others to pitch in right away. So then—",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Carina, who was about to leave, stopped in her tracks—Flute was clutching her sleeve tightly.",
+   "miss": true
+  },
+  {
+   "en": "…What are you doing?",
+   "sp": "Carina",
+   "ru": "...Что ты делаешь?"
+  },
+  {
+   "en": "No way! Senior Carina, Class President, Sienna… I don't want it unless we're ALL together!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Thanks to Senior Carina, I was able to keep going! Spending time together with the people I love is absolutely the 'poyo' thing to do!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Carina"
+  },
+  {
+   "en": "Aha… You're really glowing, aren't you. Is that your choice, Flute?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "This is what I want to do! Because—",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "As a gyaru, I'd always choose whatever makes everyone happy!!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "…………!",
+   "sp": "Carina"
+  },
+  {
+   "en": "You and Sienna… you're okay with that, right? Christmas spent together with everyone!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah, of course. That sounds way more fun.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes! Let's make some amazing memories!",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "So that's how it is. Senior Carina is also someone I want to make poyo memories with, after all!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...Hahaha. She really is something else.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Ugh… Don't you dare regret this, okay?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "—And so, we quickly booked a venue and threw a Christmas party, pulling in the Disciplinary Committee members including the Special Task Force, and even Nyago and her group.",
+   "miss": true
+  },
+  {
+   "en": "Titled 'Everyone Welcome! Christmas Mega Live-Stream Party ~Operation: Cheer Up Xmas Solo☆彡~'!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hey everyone, long time no see~ It's Fl∞ty~!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Sorry for cutting the noon stream short, everyone!\nBut tonight, we actually rented out the entire auditorium!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Anyone feeling a bit bored today and wishing you could go somewhere?\nEveryone's welcome, so please come hang out with us!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "We've got tons of snacks and drinks ready for you all.",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "It'd be a bonus if you could bring your favorites too.\nBut coming empty-handed is totally fine, though!",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "...Nyago, who came to collab with us, wants to say a word too!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "U-um...",
+   "sp": "Nyago",
+   "ru": "Э, эм..."
+  },
+  {
+   "en": "This is a place that warmly welcomes every single one of you.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "I know some of you can't make it in person...\nBut if watching the stream makes you feel like you're here with us, that'd be wonderful. Like we're all together.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "That's right! This is a place where everyone can be free, be themselves...\nAnd have a great time without getting hurt!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "So then... let me say it once more: Merry Christmas!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Phew... Fl∞ty really is something, huh.\nThe stream's packed, and a lot of people are actually showing up at the auditorium.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "It's like the whole town is on the move... or being moved? Something like that.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "After everything got sorted out, I think everyone's drive to act has been a little higher than usual.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "It's all Fl∞ty's influence. I can't help but look up to her...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "But Nyago started streaming after Fl∞ty, and you've grown just as much! That's amazing!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Nyago has that power too...\nThe power to encourage someone, to push them forward.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Power... yeah, that's right.\nHaving that kind of power is what allowed me to do something so foolish...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Yeah, I do think we misused it this time.\nBut I'm certain there were people who listened to what Nyago said. That much is true.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Even I got a push from Nyago's comment.\nIt gave me the courage to ask Boyfriend out on a date!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "You would've gone on that date even without me saying a thing.\nI just gave you a little nudge...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "That 'little nudge' can make all the difference, you know.\nThere are people who end up changing their minds because of that one small push.",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Nyago's words truly carry...\nThe power to push someone forward. I'm sure of it!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "...But the one who ruined that date was...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "No! We spent the entire Christmas period together!\nIn the end, it was super poyo!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Wow... you're a tough one, huh...",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "...But I understand. Thank you.\nI'm fine now... Go find Boyfriend.",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Eh... a, but, that's... hnn...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Why are you chickening out right now?\nMy words have the power to push you forward... right?",
+   "sp": "Nyago",
+   "miss": true
+  },
+  {
+   "en": "Aaah, ugh... Understood, I'll be right over there!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "%usernameusernameuserna%! Umm!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Hey %usernameusernameuserna%, having fun~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Haaahh...! Carina-senpai...",
+   "sp": "Flute",
+   "ru": "Карина-семпай?.."
+  },
+  {
+   "en": "Flute? Wait a sec...\nHaha, did we happen to run into each other?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Aah...",
+   "sp": "Flute",
+   "ru": "А, а-ам..."
+  },
+  {
+   "en": "Yo. You both having fun?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "O-of course I am!\nUm, I saw a really yummy-looking cake so I brought it over!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Coincidence. I brought a cake too, actually.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "…………",
+   "sp": "Two Gyarus"
+  },
+  {
+   "en": "For a few seconds, Flute and Carina stood there, cake plates in hand,\nlocked in a silent stare——then both turned toward me at the same time.",
+   "miss": true
+  },
+  {
+   "en": "%usernameusernameuserna%, p-please open your mouth!\nA-ah, say ahhh...!",
+   "sp": "Flute",
+   "ru": "Ну же, «а-а-ам». Открывай рот."
+  },
+  {
+   "en": "Then I'm in too! C'mere, say ahh!",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "I mean, having two of them offered at the same time is...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Which one will you eat?",
+   "sp": "Flute",
+   "ru": "(...В смысле — где именно?)"
+  },
+  {
+   "en": "It's this one, right~?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "(All I have to do is just pick one cake... but for some reason,\nit feels like whichever one I choose is going to be a disaster...!)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Nah nah, the flow here is to pick one, right?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "With the freedom to choose comes the freedom NOT to choose!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Aww... nope. That's kind of a bummer, poyo.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "That's right! That's really not fair!\nIt's gonna turn into a super cold, deflated moment, poyo!",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "I think it's a bit unrealistic to eat both at the same time...",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "Ah... you want both, huh?\nThen which one goes first?",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "Grrr...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Угх..."
+  },
+  {
+   "en": "(This is a total lose-lose situation!\nW-what am I supposed to do here...!?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Both cakes look delicious.",
+   "sp": "Mao",
+   "miss": true
+  },
+  {
+   "en": "I brought some drinks, but... are you guys busy?",
+   "sp": "Sienna",
+   "miss": true
+  },
+  {
+   "en": "Y-yes... you both arrived just in time!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "%usernameusernameuserna%...\nWhy are you looking away like that...?",
+   "sp": "Flute",
+   "miss": true
+  },
+  {
+   "en": "%usernameusernameuserna%~?\nNow that's not gonna fly~.",
+   "sp": "Carina",
+   "miss": true
+  },
+  {
+   "en": "(W-Whoa! Flute's pressure is absolutely insane!\nAnd Carina too—she's grinning like she's having fun, but she's radiating the exact same pressure!)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "G-Guh...! What is happening to me!\nMao! Sienna! Stop just standing there and help meeeee!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "—And my cry of despair simply dissolved into the joyous hum of the party, vanishing without a trace.",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Two Gyarus"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
