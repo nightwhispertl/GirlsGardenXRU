@@ -1,0 +1,376 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:03:15Z",
+ "anchors": 48,
+ "gapFilled": 26,
+ "delta": 10804,
+ "lines": [
+  {
+   "en": "A few days later, the closing ceremony and award\npresentation for the Maze Rush is held.",
+   "ru": "— Несколько дней спустя.\nС большим размахом проходила церемония закрытия и награждения Лабиринт-раша."
+  },
+  {
+   "en": "Hello, everybody! It's time for the first Maze Rush\nclosing ceremony and awards presentation!",
+   "sp": "Amane",
+   "ru": "Трам-пам-пам! Итак, объявляем церемонию закрытия «Первого Лабиринт-раша»!\nА за ней — долгожданное всеми награждение!"
+  },
+  {
+   "en": "(I'm glad the Student Council's rescue party got to\nus in time. It sounds like the other teams helped\nout too.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Хорошо, что спасатели Студсовета всё-таки успели вовремя...\nГоворят, и другие команды тоже помогли.)"
+  },
+  {
+   "en": "She's the one who sent out the rescue team to\nsave those of us who made it to the Crystal Belt.",
+   "ru": "Президент Студсовета и остальные собрали спасательный отряд из выбывших команд\nи прибыли за нами в самый Кристаллический пояс."
+  },
+  {
+   "en": "(The rare Maze Shifter data we brought back\ncaused a huge uproar. And I'm sure the President\nwas terrified until we made it back.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(После возвращения из-за данных о малоизученных мейз-шифтерах поднялся страшный шум.\nДа и сама президент Студсовета, наверное, места себе не находила, пока нас не вытащили.)"
+  },
+  {
+   "en": "All of our competitors were strong, but even I didn't\nsee this result coming! You're all excited to hear\nwho the winning team is, right?",
+   "sp": "Amane",
+   "ru": "— Сильных команд было столько, что даже Амане-чан совсем не могла предсказать исход!\nНу же, какая команда победила... Всем ведь не терпится узнать?!"
+  },
+  {
+   "en": "(Oh, it's finally time for the awards presentation.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...О, наконец-то оглашают результаты.)"
+  },
+  {
+   "en": "First, we'll present the runner-up team! It's…\nta-dah! Sirius Sugar from Hiiragi!",
+   "sp": "Amane",
+   "ru": "Объявляем команду, занявшую почётное второе место!\n...Та-дам! Команда кампуса Хиираги — Сириус Шугар! Поздравляем!"
+  },
+  {
+   "en": "Meru and the others stand up and go to the\npodium as applause fills the venue.",
+   "ru": "Зал взорвался оглушительными аплодисментами,\nи Меру с подругами поднялись на сцену."
+  },
+  {
+   "en": "Wow… There are so many people!",
+   "sp": "Meru",
+   "ru": "Ого... Их так много, что даже неба не видно..."
+  },
+  {
+   "en": "There's no need to gawk.",
+   "sp": "Nanairo",
+   "ru": "Ого... Какой восторг...!"
+  },
+  {
+   "en": "R-right.",
+   "sp": "Meru",
+   "ru": "Не стоит так вертеть головой по сторонам."
+  },
+  {
+   "en": "Nanairo maintains a dignified attitude as she\naccepts the trophy from the Student Council\nPresident.",
+   "ru": "Нанаиро с гордой осанкой\nприняла трофей из рук президента Студсовета."
+  },
+  {
+   "en": "She holds it up and pauses to smile at the crowd.\nHer comfort with public appearances is sure\nshining through right now.",
+   "ru": "Подняв кубок, Нанаиро на мгновение замерла, улыбаясь собравшимся.\nВидимо, сказывается привычка часто бывать на публике — держится она безупречно."
+  },
+  {
+   "en": "(This former team of screw-ups is really starting\nto get noticed.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Раньше их считали неудачницами,\nно теперь на Сириус Шугар начинают обращать внимание.)"
+  },
+  {
+   "en": "Th-thank you so much.",
+   "sp": "Meru",
+   "ru": "С-спасибо.\nБлагодарю вас, огромное спасибо."
+  },
+  {
+   "en": "Meru bows repeatedly, her smile strained due to\nnerves.",
+   "ru": "Глядя на то, как Меру от волнения без конца кланяется,\nя невольно усмехнулся."
+  },
+  {
+   "en": "And now, what you've all been waiting for: the\ngrand prize! The first-ever Maze Rush champions\nare…",
+   "sp": "Amane",
+   "ru": "А теперь, наконец, награждение команды-победителя!\nКто же удостоился почётного звания первых чемпионов?!"
+  },
+  {
+   "en": "Drumroll, please! It's team Chaos Maiden from\nScalar!",
+   "sp": "Amane",
+   "ru": "Барабанная дробь... Та-дам! И-и-и это!\nКоманда кампуса Скала — Хаос Мейден! Всё-таки они оказались сильнейшими!!"
+  },
+  {
+   "en": "The audience erupts into applause.",
+   "ru": "К прежнему восторгу прибавилась новая волна —\nвесь зал наполнился громом аплодисментов и радостными криками."
+  },
+  {
+   "en": "Julia and the others step forward proudly.",
+   "ru": "Юлия и остальные с гордостью вышли вперёд."
+  },
+  {
+   "en": "Congratulations on your spectacular performance.\nI am truly grateful you made it back safely.",
+   "sp": "Kagura",
+   "ru": "Поздравляю. Вы показали блестящий результат.\n...И я искренне рада, что вы вернулись целыми и невредимыми."
+  },
+  {
+   "en": "Ahaha, sorry for worrying you. But we're totally fine!",
+   "sp": "Julia",
+   "ru": "Аха-ха, прости, что заставили волноваться, ладно?\nНо теперь всё уже в полном порядке!"
+  },
+  {
+   "en": "Yes, I can see that on your faces. Chaos Maiden,\nwe will continue to rely on you in the future.",
+   "sp": "Kagura",
+   "ru": "Да. Видя ваше лицо, Барнс-сан, я сразу успокоилась.\n...Я и впредь рассчитываю на Хаос Мейден."
+  },
+  {
+   "en": "Julia receives the trophy with both hands and\nholds it up high.",
+   "ru": "Получив трофей, Юлия\nвысоко подняла его обеими руками."
+  },
+  {
+   "en": "As the crowd showers her in applause, she goes\nto stand beside Nanairo.",
+   "ru": "Когда первая волна восторга в зале немного улеглась,\nЮлия подошла к стоявшей неподалёку Нанаиро."
+  },
+  {
+   "en": "Like I said in the Maze, I'm looking forward to the\nnext time we meet.",
+   "sp": "Julia",
+   "ru": "Я уже говорила в Лабиринте, но...\nВ следующий раз сойдёмся по-настоящему — я буду этого ждать."
+  },
+  {
+   "en": "As am I. When that time comes, we will be the\nones to seize victory.",
+   "sp": "Nanairo",
+   "ru": "С огромным удовольствием.\nНо в тот раз победа останется за нами."
+  },
+  {
+   "en": "They exchange a firm handshake to the backing\nof applause and cheers.",
+   "ru": "Девушки обменялись крепким рукопожатием.\nИ зал вновь взорвался аплодисментами и криками."
+  },
+  {
+   "en": "After that, the two teams take part in a joint\nphotoshoot and interview.",
+   "ru": "Затем для лучших команд во главе с этими двумя\nначались фотосессия и интервью."
+  },
+  {
+   "en": "Pico-pico-piii!\nMaster! Good job out there!",
+   "sp": "Pico",
+   "ru": "Пико-пико-пиин!\nМастер! С успешным завершением!"
+  },
+  {
+   "en": "Whoa! You startled me… It's been a while, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Уо?! Ну и напугал... Кажется, я тебя целую вечность не видел."
+  },
+  {
+   "en": "That's because you haven't been relying on me\nenough! I'm a super-advanced AI, so you should\nuse me more!",
+   "sp": "Pico",
+   "ru": "Так ведь Мастер совсем не обращался ко мне за помощью?!\nЯ же сверхразумный гениальный ИИ, полагайтесь на меня почаще!"
+  },
+  {
+   "en": "It's just that there weren't many chances to use\nyou. It's not like I needed to research anything.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да если подумать, просто не было повода тебя звать...\nНичего особенного искать не требовалось."
+  },
+  {
+   "en": "You're kidding… I worked so hard at LOC, though…",
+   "sp": "Pico",
+   "ru": "Как же так... А ведь в LOC я так старался..."
+  },
+  {
+   "en": "Yeah, you were really helpful then. If I need to\nlook something up online, I'll come to you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, тогда ты и правда здорово выручил.\nЕсли понадобится помощь с сетью или чем-то таким — обязательно позову."
+  },
+  {
+   "en": "You'd better! That's a promise!",
+   "sp": "Pico",
+   "ru": "Обещаете?! Обязательно-обязательно зовите!"
+  },
+  {
+   "en": "After I finish reassuring PICO and end our\nconversation, the Student Council President\nshows up.",
+   "ru": "Закончив разговор с взявшим с меня обещание Пико,\nя заметил, что ко мне незаметно подошла президент Студсовета."
+  },
+  {
+   "en": "Good work out there, %usernameusernameuserna%.\nIt seems Chaos Maiden has recovered spectacularly\nunder your direction.",
+   "sp": "Kagura",
+   "ru": "Хорошая работа, %usernameusernameuserna%-сан.\nБлагодарю вас за то, что так блестяще вели Хаос Мейден."
+  },
+  {
+   "en": "I barely did anything. They got past their issues\nthemselves.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да ладно, я лишь немного помог.\nПреодолеть преграду они смогли собственными силами."
+  },
+  {
+   "en": "So humble… Chaos Maiden, Sirius Sugar, even\nTreble Quintet… They've all grown so much,\nthey're barely recognizable.",
+   "sp": "Kagura",
+   "ru": "Не скромничайте... Хаос Мейден, Сириус Шугар,\nи Требл Квинтет... Все они стали неузнаваемо сильнее."
+  },
+  {
+   "en": "That is your accomplishment, and it's why I\ncontinue to rely on you.",
+   "sp": "Kagura",
+   "ru": "И всё это благодаря вам.\n...Именно поэтому я так на вас рассчитываю."
+  },
+  {
+   "en": "Rely on me for what? If you have another job,\nI'll accept it with gratitude.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что значит «рассчитываю»?\nЕсли выпишешь особую премию — с радостью приму."
+  },
+  {
+   "en": "I say that jokingly, but Kagura's expression grows\nstiff. She continues speaking, not joking back.",
+   "ru": "Я попытался отшутиться, но Кагура лишь серьёзнее сжала губы\nи, не поддавшись на шутку, спокойно продолжила."
+  },
+  {
+   "en": "The time to face the truth is drawing ever closer.",
+   "sp": "Kagura",
+   "ru": "...Шаг за шагом этот час приближается.\nЧас, когда мы сможем приблизиться к истине."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "When that time comes, I will need your strength.\nBe prepared.",
+   "sp": "Kagura",
+   "ru": "И тогда ваша сила станет абсолютно незаменимой...\nПожалуйста, будьте готовы к этому моменту."
+  },
+  {
+   "en": "Still not gonna tell me what you mean by that?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...И снова сплошные тайны?"
+  },
+  {
+   "en": "I'm terribly sorry… Just know that I trust you\ncompletely.",
+   "sp": "Kagura",
+   "ru": "...Прошу прощения.\nНо... я действительно от всего сердца рассчитываю на вас."
+  },
+  {
+   "en": "With those words, the President leaves. I'm\nstuck turning them over in my head, trying to\nmake sense of them.",
+   "ru": "Проводив взглядом ушедшую президента Студсовета,\nя прокрутил в голове её недавние слова."
+  },
+  {
+   "en": "(The truth, huh? What exactly am I going to\nlearn anyway?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Истина, значит.\nЧто же такого нам предстоит узнать?)"
+  },
+  {
+   "en": "Feeling unsettled, I leave the room.",
+   "ru": "Ощущая какое-то тревожное предчувствие, я покинул зал."
+  },
+  {
+   "en": "After the ceremony ends, Chaos Maiden and\nSirius Sugar both run over to me the second I\nstep out of the venue.",
+   "ru": "Церемония завершилась, и стоило мне выйти за пределы зала,\nкак ко мне подбежали участницы Хаос Мейден и Сириус Шугар."
+  },
+  {
+   "en": "Hi, %usernameusernameuserna%! Did you watch\nthe ceremony?",
+   "sp": "Meru",
+   "ru": "Ты отлично потрудился, %usernameusernameuserna%-сан!\nТы смотрел церемонию?"
+  },
+  {
+   "en": "Yeah. You seemed really nervous, Meru. You\nwere walking like the first time you got in an MG.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. Я даже отлично видел, как Меру от волнения\nшла так, будто впервые села за штурвал MG."
+  },
+  {
+   "en": "I-it was that bad?!",
+   "sp": "Meru",
+   "ru": "Н-неужели так заметно было?!"
+  },
+  {
+   "en": "You made a good reference for playing robot\ncharacters. Thank you.",
+   "sp": "Fee",
+   "ru": "...Мне это очень пригодилось, чтобы изображать движения робота.\nСпасибо."
+  },
+  {
+   "en": "We're getting all this gratitude, but…",
+   "sp": "Rami",
+   "ru": "Меня за это ещё и благодарят..."
+  },
+  {
+   "en": "I never thought we'd get to talk to Chaos Maiden\nlike this.",
+   "sp": "Chiyuru",
+   "ru": "...Но, честно говоря, я и представить себе не могла,\nчто мы вот так будем болтать с Хаос Мейден."
+  },
+  {
+   "en": "Yeah… We've gotten to know each other quite\nwell considering how our first meeting went.",
+   "sp": "Cuilan",
+   "ru": "И правда... Если вспомнить нашу первую встречу,\nмы здорово сблизились."
+  },
+  {
+   "en": "In that case, maybe I should betray Chaos Maiden\nand transfer to Sirius Sugar for a little bit!",
+   "sp": "Anis",
+   "ru": "Тогда, может, мне иногда предавать Хаос Мейден\nи отправляться в командировку к Сириус Шугар?"
+  },
+  {
+   "en": "Do you need to betray them to do that?",
+   "sp": "Shirona",
+   "ru": "...А обязательно предавать?"
+  },
+  {
+   "en": "Ahaha, she just wants more attention like always!\nTake good care of Anis when she comes to visit!",
+   "sp": "Julia",
+   "ru": "Аха-ха, она просто как обычно хочет внимания, так что не берите в голову.\nКогда Анис-чан к вам заглянет, поразвлекайте её немного!"
+  },
+  {
+   "en": "So cold. Isn't anyone going to beg me not to leave?\nNow I'm sad, so someone cheer me up.",
+   "sp": "Anis",
+   "ru": "Ну вот, какая ты холодная.\nТут ведь полагается меня удерживать! Мне грустно, утешь меня?"
+  },
+  {
+   "en": "You're the one who suggested leaving in the first\nplace! Hey, don't cling to me!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это ты сама тему завела! Да хватит на мне виснуть!"
+  },
+  {
+   "en": "Well, the ceremony is over, so let's get going,\n%usernameusernameuserna%.",
+   "sp": "Julia",
+   "ru": "Ну что ж. Церемония закончилась.\nПора бы уже возвращаться, %usernameusernameuserna%."
+  },
+  {
+   "en": "W-wait, Julia! He's coming back to Hiiragi!",
+   "sp": "Meru",
+   "ru": "П-подождите, Юлия-сан?!\n%usernameusernameuserna%-сан возвращается в кампус Хиираги!"
+  },
+  {
+   "en": "You sure? I thought he was ours now.",
+   "sp": "Julia",
+   "ru": "Да ладно? Может, пусть он уже остаётся у нас?"
+  },
+  {
+   "en": "Kidnapping him doesn't mean he belongs to you!\n%usernameusernameuserna%, please say something!",
+   "sp": "Nanairo",
+   "ru": "Вообще-то, вы его похитили, так что мы ни за что на это не согласимся!\n%usernameusernameuserna%-сан, вы тоже сопротивляйтесь, пожалуйста!"
+  },
+  {
+   "en": "Hehe, maybe we should have a competition to\nsee who gets to keep him.",
+   "sp": "Saya",
+   "ru": "...Хи-хи, в таком случае, может, устроим какое-нибудь состязание,\nи призом будет %usernameusernameuserna%-сан?"
+  },
+  {
+   "en": "Wait, what about what I want?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй, погодите, а моё мнение вообще учитывается?!"
+  },
+  {
+   "en": "I won't let you have him! He's coming back to\nHiiragi with us, no matter what!",
+   "sp": "Meru",
+   "ru": "Мы %usernameusernameuserna%-сана никому не отдадим!\nВы о-о-обязательно вернётесь к нам!"
+  },
+  {
+   "en": "Ahaha, well, I'm bringing him back with me!",
+   "sp": "Julia",
+   "ru": "Аха-ха, но и я тебя точно заберу с собой♪"
+  },
+  {
+   "en": "No, seriously, what about my opinion?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да выслушайте же хоть кто-нибудь моё мнение-е-е!!"
+  },
+  {
+   "en": "As the teams tease each other, one crisis ends,\nand we return to our peaceful everyday lives.",
+   "ru": "Глядя на эту дружескую перепалку,\nя чувствовал, что переполох позади и вернулись мирные будни."
+  },
+  {
+   "en": "But the President's words still linger in my mind…\nAnother battle is on the horizon…",
+   "ru": "Но в то же время я вспоминал слова президента Студсовета...\nИ в душе росло предчувствие новой битвы —"
+  }
+ ],
+ "names": [
+  "Maze Rush Executive Committee"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
