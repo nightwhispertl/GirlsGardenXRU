@@ -1,0 +1,372 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-22T11:11:42Z",
+ "anchors": 45,
+ "gapFilled": 20,
+ "delta": 11467,
+ "lines": [
+  {
+   "en": "The next day arrives.",
+   "ru": "На следующий день."
+  },
+  {
+   "en": "Four members each from Pyxis Ma Soeur and\nUnity Edge, for a al of eight pilots, are\ngathered in the simulator room.",
+   "ru": "В комнате симуляторов собрались две команды — четверо из «Пиксис Ма Сёр»\nи «Юнити Эдж», всего восемь человек."
+  },
+  {
+   "en": "(A mock battle… I guess this is the perfect\nopportunity to see what they can do.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Тренировочный бой... Что ж, посмотрим, на что способна каждая из них.)"
+  },
+  {
+   "en": "%usernameusernameuserna%…",
+   "sp": "Dorothea",
+   "ru": "%usernameusernameuserna%..."
+  },
+  {
+   "en": "You came to watch, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Пришла посмотреть, значит."
+  },
+  {
+   "en": "Yes. Pyxis Ma Soeur will break up, but Lucie is\nmy reliable supporter, and the other maids are\nmy adorable little sisters.",
+   "sp": "Dorothea",
+   "ru": "Да. Пусть «Пиксис Ма Сёр» и распускают,\nно Люси — моя верная спутница, а Мириам и остальные — милые младшие сёстры..."
+  },
+  {
+   "en": "Unity Edge has only four members… but they're\nperfectly capable of winning against five-member\nteams.",
+   "sp": "Dorothea",
+   "ru": "«Юнити Эдж» — четвёрка, боевая ячейка из четырёх человек...\nНо они без труда побеждают даже команды из пяти пилотов."
+  },
+  {
+   "en": "Like Trinity Jewel, they're proof that strong\nteamwork matters more than sheer numbers.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Как и «Тринити Джуэл», они решили, что такой состав оптимальнее,\nчем брать пятого лишь для числа."
+  },
+  {
+   "en": "In contrast, Lucie and the others aren't used to\noperating as a four-member team. I don't know\nhow this battle will turn out…",
+   "sp": "Dorothea",
+   "ru": "А вот Люси и остальные не привыкли сражаться вчетвером.\nПосмотрим, чем закончится этот бой..."
+  },
+  {
+   "en": "You think so?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ты так думаешь?"
+  },
+  {
+   "en": "Huh?",
+   "sp": "Dorothea",
+   "ru": "А?"
+  },
+  {
+   "en": "The four of them have been training without you.\nI don't know if they're on Unity Edge's level, but\nthey know what they're doing.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "В последнее время они вчетвером тренировались без тебя.\nНе знаю, как насчёт уровня «Юнити Эдж», но непривычными к такому составу их точно не назовёшь."
+  },
+  {
+   "en": "If you're able to say that… the training must be\ngoing well.",
+   "sp": "Dorothea",
+   "ru": "Значит, они прошли такую подготовку, что даже вы это признаёте..."
+  },
+  {
+   "en": "Yeah, all thanks to Lucie.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Благодаря ей всё прошло на удивление гладко."
+  },
+  {
+   "en": "She's already where she needs to be. The request\nwas to train all four of them, but Lucie's been more\nlike an assistant coach.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Люси ведь уже сформировавшийся пилот. Меня просили натаскать четвёрку,\nно она, по сути, наполовину сама была для них тренером."
+  },
+  {
+   "en": "To train them all at once, I've had to focus on\nteam training over individual training.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чтобы подтянуть Мириам и остальных вместе, поневоле пришлось\nстроить занятия вокруг слаженности четвёрки, а не индивидуальных тренировок."
+  },
+  {
+   "en": "Lucie chips in when needed to point the other three\nin the right direction, so they're working like a\nreal four-member squad.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Люси гибко подстраивалась под ситуацию и грамотно направляла остальных троих,\nтак что в итоге они не просто привыкли, а по-настоящему созрели как четвёрка."
+  },
+  {
+   "en": "Lucie… So you still haven't…",
+   "sp": "Dorothea",
+   "ru": "Люси... Значит, ты всё ещё..."
+  },
+  {
+   "en": "Huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А?"
+  },
+  {
+   "en": "N-nothing…",
+   "sp": "Dorothea",
+   "ru": "Н-нет..."
+  },
+  {
+   "en": "Oh, by the way, have you fought Unity Edge\nbefore?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, кстати, вы раньше\nвстречались с «Юнити Эдж» в бою?"
+  },
+  {
+   "en": "In your absence, they've become a team that\ncan function without you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Обидно, да? Пока тебя нет рядом,\nони становятся командой, способной обходиться и без тебя."
+  },
+  {
+   "en": "They're becoming an entirely new team without you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сама не заметила, как они стали уже совсем другой командой."
+  },
+  {
+   "en": "That sounds…",
+   "sp": "Dorothea",
+   "ru": "Какие же... жестокие вещи вы говорите..."
+  },
+  {
+   "en": "…",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "…like criticism of me…",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Sorry, my bad. By the way, have you fought Unity\nEdge before?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Виноват, виноват. Так что, вы раньше сражались с «Юнити Эдж»?"
+  },
+  {
+   "en": "No, never.",
+   "sp": "Dorothea",
+   "ru": "Ни разу."
+  },
+  {
+   "en": "Even though you attend the same campus?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Даже при том, что учитесь в одном кампусе?"
+  },
+  {
+   "en": "Until now, nobles were only permitted to fight other\nnobles, as per school policy.",
+   "sp": "Dorothea",
+   "ru": "До сих пор по негласным правилам Евротауэра аристократам\nпозволялось скрещивать клинки только с другими аристократами."
+  },
+  {
+   "en": "If a noble were to lose to a commoner, it would\nset a poor example… I presume that was why\nsuch a rule existed.",
+   "sp": "Dorothea",
+   "ru": "Видимо, считалось, что поражение знати от простолюдинов\nподрывает авторитет..."
+  },
+  {
+   "en": "Restrictions like that just keep the overall campus\nstandard lower.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Барьеры, не имеющие отношения к реальному мастерству,\nтолько мешают общему росту всего кампуса."
+  },
+  {
+   "en": "I completely agree. However, that outdated way\nof thinking is gradually changing.",
+   "sp": "Dorothea",
+   "ru": "Вы совершенно правы.\nНо эти устаревшие взгляды постепенно начинают меняться."
+  },
+  {
+   "en": "Yeah, I guess the selection competition will likely\nprove that commoners can surpass nobles when\nthey're given the chance.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Конечно, ведь на этом отборе мы вполне можем увидеть,\nкак простолюдины в открытую превзойдут аристократов."
+  },
+  {
+   "en": "Yes… indeed…",
+   "sp": "Dorothea",
+   "ru": "Да... пожалуй..."
+  },
+  {
+   "en": "But who knows how today will go? They've\nimproved quite a bit, you know.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но интересно, что выйдет сегодня.\nЭти девчонки тоже здорово прибавили."
+  },
+  {
+   "en": "I look forward to seeing their progress…",
+   "sp": "Dorothea",
+   "ru": "...Буду ждать с нетерпением."
+  },
+  {
+   "en": "Both teams are assembled.\nAre you ready?",
+   "sp": "Lucie",
+   "ru": "Обе стороны вывели машины на позиции.\nВсе готовы?"
+  },
+  {
+   "en": "Yes. This is my first time fighting nobles, so I'm\nexcited. I'm not going to hold back!",
+   "sp": "Claudia",
+   "ru": "Да. Я впервые сражаюсь против аристократок и вся в предвкушении.\nПозвольте мне выложиться на полную!"
+  },
+  {
+   "en": "A buzzer sounds, marking the start of the battle.\nAt that moment, the four Unity Edge units scatter.",
+   "ru": "Прозвучал сигнал о начале боя.\nВ тот же миг четыре машины «Юнити Эдж» разом рассредоточились."
+  },
+  {
+   "en": "Formation C1!",
+   "sp": "Claudia",
+   "ru": "Построение C1!"
+  },
+  {
+   "en": "A-are they planning something?!",
+   "sp": "Kate",
+   "ru": "О-они что-то задумали...?!"
+  },
+  {
+   "en": "Don't worry, Katie! Whatever it is, we can handle\nit!",
+   "sp": "Miriam",
+   "ru": "Не переживай, Кей!\nМы с этим справимся!"
+  },
+  {
+   "en": "Remember what %usernameusernameuserna% said!\nIt's better to take in the situation with all five\nsenses than to overthink it!",
+   "sp": "Miriam",
+   "ru": "%usernameusernameuserna% ведь говорил:\nне зацикливайся на раздумьях, обостри чутьё..."
+  },
+  {
+   "en": "There!",
+   "sp": "Miriam",
+   "ru": "Вот ты где!"
+  },
+  {
+   "en": "Oh! Like I thought, we can't let our guard down\naround Dorothea's team!",
+   "sp": "Claudia",
+   "ru": "Ого...! Как и ожидалось от команды Доротеи-семпай,\nесли расслабиться, придётся туго...!"
+  },
+  {
+   "en": "We don't know what they're doing, but if we just\nstay calm…",
+   "sp": "Lucie",
+   "ru": "Мы не знаем, как они пойдут дальше, но если действовать хладнокровно..."
+  },
+  {
+   "en": "Where'd they all go?!",
+   "sp": "Lucie",
+   "ru": "Одной машины нет...?!"
+  },
+  {
+   "en": "Six o'clock!",
+   "sp": "Harriet",
+   "ru": "Шесть часов...!"
+  },
+  {
+   "en": "Wh-when did they get behind us?!\nGood catch, Harri!",
+   "sp": "Kate",
+   "ru": "К-когда она успела зайти за спину?!\nХарри-чан, ты вовремя заметила...!"
+  },
+  {
+   "en": "I just stayed calm and kept an eye on my\nsurroundings.",
+   "sp": "Harriet",
+   "ru": "Потому что я сохраняла спокойствие и следила за полем боя."
+  },
+  {
+   "en": "I-I can't lose…\nHere I go!",
+   "sp": "Kate",
+   "ru": "Я-я тоже не уступлю...\nВперёд!"
+  },
+  {
+   "en": "Impressive… Unity Edge's offensive formation\nis quite polished…",
+   "sp": "Dorothea",
+   "ru": "Невероятно... Построение и атаки «Юнити Эдж»\nговорят о высочайшей выучке, но..."
+  },
+  {
+   "en": "But Lucie and the maids aren't giving in!\nIt's an even match…",
+   "sp": "Dorothea",
+   "ru": "Люси и остальные ничуть не уступают...!\nБой идёт почти на равных..."
+  },
+  {
+   "en": "Like I said, they've improved.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Я же говорил.\nОни здорово прибавили в мастерстве."
+  },
+  {
+   "en": "Indeed. What kind of training did you do with them?",
+   "sp": "Dorothea",
+   "ru": "Да, но какие же тренировки вы с ними проводили?"
+  },
+  {
+   "en": "Nothing too crazy. I just gave them a change of\nenvironment.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ничего особенного.\nПросто сменил обстановку."
+  },
+  {
+   "en": "You know, like taking them to the Crystal Belt\nand having them dodge Plasma Strain attacks\nuntil they were exhausted.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Например, мы отправились в Кристаллический пояс,\nгде они без передышки уклонялись от атак плазменного типа."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Dorothea",
+   "ru": "А?"
+  },
+  {
+   "en": "We also happened to run into Labrys.\nThey were a nice breather for the girls.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А ещё случайно наткнулись на «Двуглавый Топор».\nОни отлично скрасили нам перерыв в роли спарринг-партнёров."
+  },
+  {
+   "en": "%usernameusernameuserna%!\nThat's far too reckless!",
+   "sp": "Dorothea",
+   "ru": "%usernameusernameuserna%-сан...!\nЭто уже переходит всякие границы, разве нет..."
+  },
+  {
+   "en": "But they cleared all of the challenges I threw at\nthem. All to be at your side, by the way.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И всё же они выдержали.\nРади того, чтобы оставаться рядом с тобой."
+  },
+  {
+   "en": "…!",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "Yes… They've always put me first…",
+   "sp": "Dorothea",
+   "ru": "Да, верно... Эти девочки всегда\nдумают обо мне в первую очередь..."
+  },
+  {
+   "en": "Wow… So this is what Pyxis Ma Soeur can do…\nEven without Dorothea, their teamwork is better\nthan I thought!",
+   "sp": "Claudia",
+   "ru": "Потрясающе... Вот на что способна «Пиксис Ма Сёр»...!\nТакая слаженность даже без Доротеи-семпай...! Это превосходит все ожидания...!"
+  },
+  {
+   "en": "You guys are pretty good too, just like we heard!",
+   "sp": "Miriam",
+   "ru": "Вы тоже очень даже хороши!\nО вас не зря так отзывались!"
+  },
+  {
+   "en": "There aren't many top four-member teams in\nthe entire academy!",
+   "sp": "Lucie",
+   "ru": "Команду, настолько отточившую взаимодействие в четвёрке, не то что в Евротауэре —\nдаже в других кампусах поискать придётся...!"
+  },
+  {
+   "en": "To be honest, Dorothea's so famous that I thought\nof Pyxis Ma Soeur as a one-woman show.",
+   "sp": "Claudia",
+   "ru": "Признаться честно, Доротея-семпай настолько знаменита,\nчто в глубине души я считала вас командой одного игрока."
+  },
+  {
+   "en": "Now I see how rude that was of me…\nAs an apology, I'll go all out!",
+   "sp": "Claudia",
+   "ru": "Это было непростительной дерзостью с моей стороны...\nВ знак извинения я сражусь с вами в полную силу!"
+  },
+  {
+   "en": "Okay! W-we'll return the favor!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Come at us! We'll face you with everything we've\ngot!",
+   "sp": "Harriet",
+   "ru": "Да...! М-мы тоже выложимся без остатка...!"
+  },
+  {
+   "en": "Through the mock battle, the two teams test each\nother's strength and come to see each other as\nworthy rivals.",
+   "ru": "В ходе этого тренировочного боя обе команды признали силу друг друга\nи прониклись взаимным уважением."
+  },
+  {
+   "en": "All units, full speed!\nDon't let your guard down for even a second!",
+   "sp": "Claudia",
+   "ru": "Всем машинам — максимальный боевой ход!\nНе терять бдительности ни на мгновение!"
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
