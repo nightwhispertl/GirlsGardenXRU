@@ -1,0 +1,189 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-25T11:07:41Z",
+ "anchors": 25,
+ "gapFilled": 8,
+ "delta": 70574,
+ "lines": [
+  {
+   "en": "Mmm! The air is so fresh~!",
+   "sp": "Chiyuru",
+   "ru": "М-м~! Какой же вкусный свежий воздух~!"
+  },
+  {
+   "en": "Aww, I guess we can't go back to the lab for a while.\nThe whole room is filled with a terrible smell...",
+   "sp": "Chiyuru",
+   "ru": "Да уж, в лабораторию теперь какое-то время не вернуться~.\nВнутри стоит просто жуткая вонь..."
+  },
+  {
+   "en": "That's because you mixed those weird liquids together.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Потому что нечего было смешивать непонятные жидкости."
+  },
+  {
+   "en": "Maze Shifter bodily fluids, when mixed from certain species,\nend up like that~♪",
+   "sp": "Chiyuru",
+   "ru": "Оказывается, если смешать жидкости тела определённых видов мейз-шифтеров,\nвот так и получается♪"
+  },
+  {
+   "en": "You knew that and you still did it?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так ты знала и всё равно смешала?!"
+  },
+  {
+   "en": "I knew it in theory! But as a researcher,\nI have to actually try it and check with my eyes—no, my nose.",
+   "sp": "Chiyuru",
+   "ru": "Теоретически знала! Но настоящий исследователь должен\nпроверить всё собственными глазами... точнее, собственным носом."
+  },
+  {
+   "en": "Even so, don't drag me into this.\nUgh... I should've refused to help.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но меня-то зачем было в это втягивать?\nЭх... надо было отказаться помогать."
+  },
+  {
+   "en": "My only concern is whether the smell got on my furisode...\nyeah.",
+   "sp": "Chiyuru",
+   "ru": "Единственное, за что переживаю — не впитался ли запах в фурисодэ..."
+  },
+  {
+   "en": "Sniff... I wonder if it's okay?",
+   "sp": "Chiyuru",
+   "ru": "Нюх-нюх... вроде обошлось?"
+  },
+  {
+   "en": "By the way, why a furisode?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И кстати, почему ты в фурисодэ?"
+  },
+  {
+   "en": "A mood...?",
+   "sp": "Chiyuru",
+   "ru": "Настроение такое?.."
+  },
+  {
+   "en": "......",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "It's been a while, so the smell should be gone by now, right?\nYou had the windows wide open and the exhaust fan on full blast?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Столько времени уже прошло, может, выветрилось?\nМы же окна настежь открыли и вытяжку на максимум включили."
+  },
+  {
+   "en": "Then, please go back first, and call me if everything's fine?",
+   "sp": "Chiyuru",
+   "ru": "Тогда сходи проверь первым и позвони, если всё чисто?"
+  },
+  {
+   "en": "Hey...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй..."
+  },
+  {
+   "en": "I mean, it's not toxic, but it smells like rotten durian...",
+   "sp": "Chiyuru",
+   "ru": "Ну, она хоть и не ядовитая,\nно воняет как протухший дуриан..."
+  },
+  {
+   "en": "Since it's come to this, we're in it together.\nLet's go in together.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Раз так — мы в одной лодке. Заходим вместе."
+  },
+  {
+   "en": "Eh, I really don't want to!\nI want to be the one who survives!",
+   "sp": "Chiyuru",
+   "ru": "Э, не хочу! Пусть хоть я выживу!"
+  },
+  {
+   "en": "Hey, don't drag me along~!",
+   "sp": "Chiyuru",
+   "ru": "...Да не тащи ты меня~!"
+  },
+  {
+   "en": "We go down together, Chiyuru.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Умирать — так вместе, Чиюру."
+  },
+  {
+   "en": "Saying such a cool line doesn't make it okay!",
+   "sp": "Chiyuru",
+   "ru": "Даже если скажешь это с крутым видом, всё равно нет!"
+  },
+  {
+   "en": "And so, the two of us went back to the lab while it was airing out.\nThe result was—no good.",
+   "ru": "Так мы вернулись в проветриваемую лабораторию.\nРезультат — провал."
+  },
+  {
+   "en": "Aah... I'm a little chilly.",
+   "sp": "Chiyuru",
+   "ru": "А-а... что-то прохладно стало."
+  },
+  {
+   "en": "Then I'll lend you my jacket. Give it back later, okay?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Тогда держи мою куртку. Только потом верни."
+  },
+  {
+   "en": "Then wouldn't %usernameusernameuserna% be cold?",
+   "sp": "Chiyuru",
+   "ru": "А ты сам не замёрзнешь, %usernameusernameuserna%?"
+  },
+  {
+   "en": "I'm not cold...—achoo!!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да не замёрзну я... Апчхи!!"
+  },
+  {
+   "en": "Here~ How about we wear it together?",
+   "sp": "Chiyuru",
+   "ru": "Вот видишь~. Может, накинем на двоих?"
+  },
+  {
+   "en": "...Please.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Давай."
+  },
+  {
+   "en": "......",
+   "sp": "Chiyuru"
+  },
+  {
+   "en": "Oh, we're kind of stuck together... It's embarrassing.",
+   "sp": "Chiyuru",
+   "ru": "Ой, мы так прижались друг к другу... даже неловко."
+  },
+  {
+   "en": "Don't say that, I was trying not to notice.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не говори об этом, я стараюсь не обращать внимания."
+  },
+  {
+   "en": "Hehe~ Maybe I'll get a little closer~.",
+   "sp": "Chiyuru",
+   "ru": "Хи-хи, может, прижаться ещё поплотнее~."
+  },
+  {
+   "en": "H-Hey!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Э-эй!"
+  },
+  {
+   "en": "Ahh, are you blushing~? Wow, you have a cute side after all?",
+   "sp": "Chiyuru",
+   "ru": "О, покраснел~? Ого, а ты бываешь таким милым?"
+  },
+  {
+   "en": "Man, you...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "And so, the two of us stayed close like this until the lab had finished airing out—",
+   "ru": "Так мы и стояли, прижавшись друг к другу,\nпока лаборатория не проветрилась..."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
