@@ -1,0 +1,508 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 15:10",
+ "time": "2026-12-26T04:22:20Z",
+ "anchors": 64,
+ "gapFilled": 20,
+ "delta": 1303,
+ "lines": [
+  {
+   "en": "*Pant* *Pant* *Pant*\nI can't… take this… anymore…",
+   "sp": "Chiyuru",
+   "ru": "Всё, больше не могу, нет сил терпеть...!"
+  },
+  {
+   "en": "Right?! At this point, don't we just have to do it?!",
+   "sp": "Rami",
+   "miss": true
+  },
+  {
+   "en": "It's kill or be killed…",
+   "sp": "Chiyuru",
+   "ru": "Либо мы его, либо он нас..."
+  },
+  {
+   "en": "Wow, Chiyuru, you're scary.",
+   "sp": "Rami",
+   "ru": "Чиюру, ты такая страшная."
+  },
+  {
+   "en": "But I'm on board!",
+   "sp": "Rami",
+   "miss": true
+  },
+  {
+   "en": "The cleanup is the issue.\nIf we make too much of a mess, it'll be a pain.",
+   "sp": "Shirona",
+   "ru": "...Проблема в том, как замести следы. Если устроим бойню, потом не расхлебаем."
+  },
+  {
+   "en": "It's fine, leave that part to me!\nThere are plenty of ways to do it.",
+   "sp": "Chiyuru",
+   "ru": "Не переживай, это оставь мне!\nСпособов полно, выкрутимся как-нибудь."
+  },
+  {
+   "en": "Okay then, let's do it! It's settled!",
+   "sp": "Rami",
+   "ru": "Окей, тогда кончаем его! Решено!"
+  },
+  {
+   "en": "After what he's put us through,\nwe'll make him suffer before we finish him off!",
+   "sp": "Rami",
+   "ru": "За то, что заставил Рами и остальных через такое пройти,\nпомучаем его как следует перед тем, как добить!"
+  },
+  {
+   "en": "Prepare yourself, %usernameusernameuserna%…",
+   "sp": "Shirona",
+   "ru": "%usernameusernameuserna%, готовься..."
+  },
+  {
+   "en": "W-wait, wait! I feel like that's going a bit too far!",
+   "sp": "Meru",
+   "ru": "П-подождите, подождите!\nЭто уж точно слишком!!"
+  },
+  {
+   "en": "I thought I heard some rather alarming talk.\nSurely you do not actually mean to kill him?",
+   "sp": "Nanairo",
+   "ru": "Я-то думала, что за жуткий разговор мне послышался... Вы что, неужели собираетесь на него покуситься?"
+  },
+  {
+   "en": "Yep. I'm gonna use this drug\nto liquefy him from the inside.",
+   "sp": "Chiyuru",
+   "ru": "Ага. Вот этим препаратом, что я припасла, превращу его изнутри в жидкую кашу."
+  },
+  {
+   "en": "Yeah, do it! Take him down! Destroy his reputation!",
+   "sp": "Rami",
+   "ru": "Точно-точно! Прикончим его!\nСотрём в порошок перед всем обществом!"
+  },
+  {
+   "en": "As I said, assassination is entirely--\nWait. His reputation?",
+   "sp": "Nanairo",
+   "ru": "Я же говорю, никакого убийства... Стоп, что? Перед обществом?"
+  },
+  {
+   "en": "Chiyuru, that medication you're holding…",
+   "sp": "Meru",
+   "ru": "Чиюру-сан, а что это за лекарство у тебя в руках...?"
+  },
+  {
+   "en": "Hm? It's an ultra-powerful laxative.",
+   "sp": "Chiyuru",
+   "ru": "М? Сверхмощное слабительное, а что?"
+  },
+  {
+   "en": "Oh. At least you had the good sense\nnot to take it any further.",
+   "sp": "Nanairo",
+   "ru": "Ах, ну хоть на этом вы сумели остановиться."
+  },
+  {
+   "en": "Hence the difficult cleanup.",
+   "sp": "Shirona",
+   "ru": "...Потом убирать за ним замучаемся."
+  },
+  {
+   "en": "Ah, but that's still not okay!",
+   "sp": "Meru",
+   "ru": "Э-э-э, но ведь и так делать нельзя!!"
+  },
+  {
+   "en": "But he's humiliated us over and over!",
+   "sp": "Rami",
+   "ru": "Но ведь нас с девчонками уже столько раз унизили!"
+  },
+  {
+   "en": "I understand how all of you feel.\nNevertheless, I cannot allow this.",
+   "sp": "Nanairo",
+   "ru": "Я понимаю ваши чувства. Но я всё равно не могу закрыть на такое глаза."
+  },
+  {
+   "en": "I have grievances of my own, of course.\nBut I am certain this training is necessary.",
+   "sp": "Nanairo",
+   "ru": "Конечно, и у меня есть что сказать. Но я уверена: эта тренировка нам необходима."
+  },
+  {
+   "en": "Sure, I'll train if it'll let us win.\nBut there's no point if we die first.",
+   "sp": "Chiyuru",
+   "ru": "Разумеется, ради победы я готова тренироваться. Но если мы раньше помрём, толку-то с этого?"
+  },
+  {
+   "en": "Besides, do we really even need\nto get stronger just to operate our MGs?",
+   "sp": "Rami",
+   "ru": "Да и вообще, чтобы управлять MG, разве нам обязательно становиться сильнее физически?!"
+  },
+  {
+   "en": "I, um… I'm sure the goal isn't just\nto build muscle… He must be trying\nto toughen us up mentally somehow…",
+   "sp": "Meru",
+   "ru": "Нет, ну... наверное, цель тут не в мышцах... а чтобы закалить дух или что-то вроде того..."
+  },
+  {
+   "en": "Meru is correct. Perhaps the harshness\nof the training has narrowed your perspective.",
+   "sp": "Nanairo",
+   "ru": "Меру-сан права. Если зациклиться на том, как тяжело даётся тренировка, разве не сузится кругозор?"
+  },
+  {
+   "en": "Hmm, fair point. They do say\nstrength training can enhance the bust too.",
+   "sp": "Chiyuru",
+   "ru": "...Хм-м, в этом что-то есть. Говорят, силовые тренировки ещё и грудь подтягивают."
+  },
+  {
+   "en": "Why'd you look at me?!\nYours are all already big. You don't need it!",
+   "sp": "Rami",
+   "ru": "...Чего ты на меня смотришь, когда это говоришь?!\nТогда вам всем это вообще ни к чему — у вас и так всё большое!"
+  },
+  {
+   "en": "Perhaps big is not enough.\nThey seek still greater heights.",
+   "sp": "Shirona",
+   "ru": "...Может, им мало просто большого, и они стремятся к ещё большим вершинам."
+  },
+  {
+   "en": "Bust size or not, I refuse to surrender.",
+   "sp": "Nanairo",
+   "ru": "Дело тут в груди или нет, но я сдаваться не намерена."
+  },
+  {
+   "en": "I refuse to remain defeated.\nThe training may be harsh,\nbut I'll endure it if that is what it takes!",
+   "sp": "Nanairo",
+   "ru": "Мириться с поражением — не в моём характере. Ради этого я вытерплю любую строгость!"
+  },
+  {
+   "en": "Me too… This may be the first--and last--time\nsomeone ever takes me so seriously.",
+   "sp": "Meru",
+   "ru": "И я... Возможно, это первый и последний раз, когда с нами возятся настолько всерьёз."
+  },
+  {
+   "en": "…",
+   "sp": "Chiyuru"
+  },
+  {
+   "en": "All right, fine. I guess we were\njust anxious too.",
+   "sp": "Chiyuru",
+   "ru": "Ха-а, ладно, поняла я, поняла. Мы тоже просто переживали."
+  },
+  {
+   "en": "It hurts, and we don't even know what it's for.",
+   "sp": "Shirona",
+   "ru": "...Когда тяжело, а ради чего стараешься — непонятно."
+  },
+  {
+   "en": "But I'm sure it won't be for nothing.",
+   "sp": "Meru",
+   "ru": "Но я уверена, что всё это не напрасно."
+  },
+  {
+   "en": "Yeah.",
+   "sp": "Shirona",
+   "ru": "...Угу."
+  },
+  {
+   "en": "Fine. Guess we'll have to\nkeep going a little longer.",
+   "sp": "Rami",
+   "ru": "...Тц. Ладно, придётся ещё немного потерпеть."
+  },
+  {
+   "en": "That's the spirit.\nNow, let us begin the next exercise!",
+   "sp": "Nanairo",
+   "ru": "Вот это настрой! А теперь — к следующей тренировке!"
+  },
+  {
+   "en": "You're late! What were you doing?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Копаетесь! Чем вы там занимались?!"
+  },
+  {
+   "en": "Preparing a laxative to dose you with!",
+   "sp": "Chiyuru",
+   "ru": "Готовили слабительное, чтобы подсыпать командиру!"
+  },
+  {
+   "en": "What?! Wait, seriously, what? A-a laxative?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чего?! ...Э, стоп, серьёзно?\nС-слабительное...?"
+  },
+  {
+   "en": "I-it's nothing! It was only a little joke!",
+   "sp": "Meru",
+   "ru": "Н-ничем!!\nЭто просто неудачная шутка!"
+  },
+  {
+   "en": "Fine…! Now, we move into simulator training!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну да ладно...!\nИтак, теперь переходим к тренировкам на симуляторе."
+  },
+  {
+   "en": "Oh? Were we scheduled to use\nthe simulator today?",
+   "sp": "Nanairo",
+   "ru": "А? Разве сегодня наша очередь пользоваться симулятором?"
+  },
+  {
+   "en": "It's fine. I submitted a request and\ngot us some extra simulator time.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Об этом не волнуйтесь. Я подал заявку, и нам выделили дополнительное время."
+  },
+  {
+   "en": "Truly? That is impressive.\nWith so many teams, I would think obtaining\nextra time would be difficult.",
+   "sp": "Nanairo",
+   "ru": "Ого! Потрясающе. Команд ведь так много, я думала, это невозможно."
+  },
+  {
+   "en": "Yeah. I talked to the teams scheduled\nbefore and after us and got each of them\nto give up a little of their time.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да. Поэтому я договорился с командами до и после нас, чтобы они понемногу уступили нам своё время."
+  },
+  {
+   "en": "Everyone knows you've got your backs against\nthe wall and have been going through my hellish\ntraining. They were happy to give us the time.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Все знают, что вы на грани вылета и проходите у меня жёсткую спецподготовку. Они с радостью пошли навстречу."
+  },
+  {
+   "en": "Huh. So that's what you were up to.",
+   "sp": "Rami",
+   "ru": "Хм-м, вон оно как, оказывается."
+  },
+  {
+   "en": "I knew you were looking out\nfor us, %usernameusernameuserna%!",
+   "sp": "Meru",
+   "ru": "Я так и знала, %usernameusernameuserna%-сан, вы на самом деле о нас заботитесь!"
+  },
+  {
+   "en": "Yeah. I also told them that if they refused,\nSirius Sugar would be subjected to\nan even more horrific training regimen!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну да, я ведь сказал им: если не уступят, Сириус Шугар ждёт программа тренировок ещё похлеще!"
+  },
+  {
+   "en": "…",
+   "sp": "All of Sirius Sugar"
+  },
+  {
+   "en": "You're fortunate to have good comrades…\nThey couldn't bear to see you\nsuffer such injustice…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хорошие у вас товарищи... Проявили сочувствие к тем, кого мучают беспределом..."
+  },
+  {
+   "en": "What's with the sentimental tone all of a sudden?!\nYou realize you're the source of this misery?!",
+   "sp": "Rami",
+   "ru": "Эй, ты чего тут вдруг трогательную сцену разыгрываешь?!\nВедь источник этого беспредела — ты сам!!"
+  },
+  {
+   "en": "Make sure you thank those teams later.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не забудьте потом поблагодарить девчонок из других команд, которые уступили вам время."
+  },
+  {
+   "en": "You're just gonna ignore me?!",
+   "sp": "Rami",
+   "ru": "Проигнорировал?!"
+  },
+  {
+   "en": "No time to waste. Start up the simulator!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Время дорого. Живо запускайте симулятор!"
+  },
+  {
+   "en": "Sheesh, I swear…",
+   "sp": "Rami",
+   "ru": "Ах, ну что за человек...!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All of Sirius Sugar",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "After that, they run basic maneuvering\nexercises, over and over. Plain as it looks,\nit's what they need right now.",
+   "ru": "После этого мы раз за разом отрабатывали базовое маневрирование.\nНа первый взгляд занятие неброское, но именно этот навык им сейчас необходим."
+  },
+  {
+   "en": "Main-leg flight, boosted ground movement,\nlow-altitude crawl, and jump thrusts. Keep\nrepeating these as you circle the course.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Полёт на ножных двигателях, реактивное скольжение по поверхности, бреющий полёт и реактивный прыжок. Постоянно чередуя их, проходите заданный маршрут."
+  },
+  {
+   "en": "We got this stuff beaten into us our first year!\nAlthough, I guess %usernameusernameuserna%\nwouldn't know that, would he?!",
+   "sp": "Rami",
+   "ru": "Да мы это на первом курсе до смерти натренировались!\nА, %usernameusernameuserna% ведь и этого не знает~!"
+  },
+  {
+   "en": "Even we've mastered basic maneuvering by now.",
+   "sp": "Chiyuru",
+   "ru": "Уж базовым-то маневрированием даже мы вполне владеем."
+  },
+  {
+   "en": "Mastered it, have you? We'll see about that.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Владеете... значит. Это мы сейчас проверим."
+  },
+  {
+   "en": "I tweak the simulator settings on my console.\nThe real training starts now.",
+   "ru": "Я меняю настройки симулятора на своей консоли.\nВот теперь начинается настоящее дело."
+  },
+  {
+   "en": "W-wait, multiple hostile NPC MGs…?!\nWasn't this supposed to be\njust basic maneuver training…?",
+   "sp": "Meru",
+   "ru": "Э, сразу несколько вражеских MG-ботов...?!\nЭто же должна была быть просто тренировка маневрирования..."
+  },
+  {
+   "en": "What had been a steady formation\nimmediately begins to collapse\nwhen the enemy units enter the scene.",
+   "ru": "Ровный полёт в строю мигом начал разваливаться,\nстоило появиться машинам противника."
+  },
+  {
+   "en": "Focus! Maintain formation and remain on course!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Соберитесь! Не нарушайте строй и продолжайте движение, не сходя с маршрута!"
+  },
+  {
+   "en": "B-but they're attacking us!\nWe have to fight back…!",
+   "sp": "Meru",
+   "ru": "Н-но враги же атакуют?!\nНадо открыть ответный огонь...!"
+  },
+  {
+   "en": "Your weapons have been disabled.\nKeep evading while you drill\nthose basic maneuvers into muscle memory!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ваше вооружение заблокировано. Совмещайте уклонение с движением и вбейте базовые манёвры себе в подкорку!"
+  },
+  {
+   "en": "That's insane…!",
+   "sp": "Meru",
+   "ru": "Кья-а-а!!"
+  },
+  {
+   "en": "Aaah!",
+   "sp": "Meru",
+   "ru": "А-а!"
+  },
+  {
+   "en": "Your balance on landing is sloppy!\nStop there, and you'll be riddled with holes!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Баланс при приземлении никуда не годится!\nЗамрёшь на секунду — превратят в решето!"
+  },
+  {
+   "en": "It's like an obstacle course.",
+   "sp": "Shirona",
+   "ru": "...Похоже на бег с препятствиями."
+  },
+  {
+   "en": "Ngh… When I concentrate on the maneuvers,\nmy evasive action suffers. When I focus on\nevasion, my maneuvers begin to break down…",
+   "sp": "Nanairo",
+   "ru": "У-у, думаешь о движении — страдает уклонение, сосредоточишься на уклонении — сбивается шаг..."
+  },
+  {
+   "en": "Right. That's this team's weakness.\nWhen you walk normally, you don't consciously\nthink about how to take each step, do you?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот именно. В этом и кроется ваша слабость. Когда вы просто идёте пешком, вы же не думаете: «как переставить ногу»?"
+  },
+  {
+   "en": "It's the same with an MG. It's not enough to memorize\nthe textbook moves. You've only mastered them when\nyou're able to do them accurately without thinking.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "С MG то же самое. Недостаточно просто заучить приёмы по учебнику — навык освоен лишь тогда, когда тело само точно их выполняет."
+  },
+  {
+   "en": "Teamwork and coordination are things\nyou build on top of that foundation.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Командная работа и слаженность — это то, что нужно оттачивать уже после."
+  },
+  {
+   "en": "I see… First, we need to be able to control\nour MGs as naturally as we do our own bodies.",
+   "sp": "Chiyuru",
+   "ru": "Вот как... Сначала научиться управлять MG так же свободно, как собственным телом?"
+  },
+  {
+   "en": "Exactly. Though that's far easier said than done.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Верно, но на деле всё куда сложнее, чем на словах."
+  },
+  {
+   "en": "Treat every inch of your MG as an extension\nof your own body. Control its weight and\nbring those turning G-forces under control!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ощущайте каждый узел MG как продолжение своего тела. Контролируйте нагрузку и обуздайте перегрузки на виражах!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All of Sirius Sugar",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "By the time the intensive three-hour exercise\nfinally ends, everyone is utterly exhausted.",
+   "ru": "Так прошли три часа плотной тренировки, и к её концу\nвсе были выжаты до предела."
+  },
+  {
+   "en": "So dizzy. Feels like I'm still\nriding in the unit…",
+   "sp": "Shirona",
+   "ru": "...Голова кружится. Будто я всё ещё в кабине..."
+  },
+  {
+   "en": "I'm beat! I can't believe we spent\nthe entire exercise just running away!",
+   "sp": "Rami",
+   "ru": "Уста-а-ала~!!\nКто ж знал, что придётся убегать всё время до самого конца~!!"
+  },
+  {
+   "en": "But toward the end, didn't your bodies begin evading\nbefore you even had time to think?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но под конец у вас ведь появилось ощущение, что вы успеваете уклоняться быстрее, чем успеваете об этом подумать?"
+  },
+  {
+   "en": "Yes. Perhaps it was due to the exhaustion,\nbut I feel I started naturally moving in ways\nthat put less strain on my body.",
+   "sp": "Nanairo",
+   "ru": "Да. Может, от усталости, но я словно сама собой освоила движения без лишней нагрузки."
+  },
+  {
+   "en": "Well, they wouldn't stop shooting!\nIf I dodged every shot at full force,\nI'd wear myself out!",
+   "sp": "Rami",
+   "ru": "Так они же палили без остановки!\nЕсли от каждого выстрела на полную уворачиваться, никаких сил не хватит!"
+  },
+  {
+   "en": "The enemy won't wait.\nWe need to make this second nature.",
+   "sp": "Shirona",
+   "ru": "...Враг ждать не будет. Нужно уметь делать это на автомате."
+  },
+  {
+   "en": "Yeah. I think I finally get how sloppy\nI was at maneuvering my MG before.",
+   "sp": "Chiyuru",
+   "ru": "Это точно. Я, кажется, поняла, насколько небрежно раньше управляла MG."
+  },
+  {
+   "en": "Seems the training's paid off--the basic maneuvers\nhave started to become second nature.\nThey should be ready to move on to the next step.",
+   "ru": "Тренировка бессознательного базового маневрирования явно дала плоды.\nС таким темпом можно смело переходить к следующему этапу."
+  },
+  {
+   "en": "…",
+   "sp": "Meru"
+  },
+  {
+   "en": "Meru? Is something the matter?",
+   "sp": "Nanairo",
+   "ru": "Меру-сан? Что-то случилось?"
+  },
+  {
+   "en": "You all are amazing. You've all improved\nso much in such a short time…",
+   "sp": "Meru",
+   "ru": "Вы все такие молодцы. За такое короткое время так выросли..."
+  },
+  {
+   "en": "But I'm clearly not getting the same results…\nI keep crashing into things, and\nI'm getting hit more often, and…",
+   "sp": "Meru",
+   "ru": "Только у меня результаты явно хуже всех... Я постоянно куда-то врезаюсь и столько попаданий ловлю..."
+  },
+  {
+   "en": "Meru… Everyone improves at a different pace.\nJust keep doing your best.",
+   "sp": "Nanairo",
+   "ru": "Меру-сан... Все развиваются в своём темпе. Просто старайтесь идти шаг за шагом."
+  },
+  {
+   "en": "…",
+   "sp": "Meru"
+  },
+  {
+   "en": "I will.",
+   "sp": "Meru",
+   "ru": "...Я буду стараться."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
