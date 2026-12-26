@@ -1,0 +1,784 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 15:10",
+ "time": "2026-12-25T20:22:08Z",
+ "anchors": 110,
+ "gapFilled": 36,
+ "delta": 982,
+ "lines": [
+  {
+   "en": "(They really are going to town on all this food…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Ну и аппетит у них — ни капли стеснения.)"
+  },
+  {
+   "en": "Not only did they polish off everything we ordered,\nthey even made me pay for crane games\nat the arcade afterward.",
+   "ru": "Мало того, умяв всё до последней крошки,\nони ещё и раскрутили меня на кран-автоматы в игровом зале."
+  },
+  {
+   "en": "Yes! I've wanted this plushie forever!\nIt'll get a decent price online too.",
+   "sp": "Rami",
+   "ru": "Ура! Рами так хотела эту плюшевую игрушку!\nЕсли продать её в сети, неплохие деньги выйдут."
+  },
+  {
+   "en": "You're selling it?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так ты её продавать собралась?!"
+  },
+  {
+   "en": "You're amazing, Rami. I've never managed\nto win anything from one of these…",
+   "sp": "Meru",
+   "ru": "Рами-сан, ты просто мастер. У меня вообще ни разу не получалось вытащить..."
+  },
+  {
+   "en": "Fine, fine. I'll get one for you too, Meru.",
+   "sp": "Rami",
+   "ru": "Ну что с тобой поделаешь. Рами и для Меру вытащит."
+  },
+  {
+   "en": "Really?!",
+   "sp": "Meru",
+   "ru": "Правда?!"
+  },
+  {
+   "en": "So, money?",
+   "sp": "Rami",
+   "ru": "Так что гони монету."
+  },
+  {
+   "en": "What?! Why am I paying?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И тут снова я платить должен?! Ну уж нет!"
+  },
+  {
+   "en": "Tch. You're no fun.\nFine, I'll at least teach her the tricks.",
+   "sp": "Rami",
+   "ru": "Ц, скучный ты.\nНу ладно, делать нечего — тогда хотя бы научу секретному приёму."
+  },
+  {
+   "en": "Hehe, thank you!",
+   "sp": "Meru",
+   "ru": "Хи-хи, большое спасибо!"
+  },
+  {
+   "en": "Rami proudly begins explaining\nthe finer points of crane games to Meru.",
+   "ru": "Рами с самодовольным видом начала объяснять Меру\nтонкости игры на кран-автомате."
+  },
+  {
+   "en": "As I walk behind them,\nNanairo quietly comes up beside me.",
+   "ru": "Пока я шёл позади них,\nко мне тихонько подошла Нанаиро."
+  },
+  {
+   "en": "… Thank you, %usernameusernameuserna%.",
+   "sp": "Nanairo",
+   "ru": "...Спасибо вам, %usernameusernameuserna%-сан."
+  },
+  {
+   "en": "Hm…? You don't need to thank me for anything.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "М?.. Да ладно, не за что мне спасибо говорить."
+  },
+  {
+   "en": "Apparently, Rami developed Maze Aptitude\nand enrolled at Zar'tum when she was very young,\neven compared to the rest of us.",
+   "sp": "Nanairo",
+   "ru": "Насколько я знаю, среди всех нас у Рами-сан\nраньше всех проявилась предрасположенность к Лабиринту, и она поступила в Зартум совсем юной."
+  },
+  {
+   "en": "So she's actually been here quite a while, then.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Значит, при всём своём виде она тут уже довольно давно."
+  },
+  {
+   "en": "Yes. Yet beneath all that pride, perhaps she still\nwishes to be indulged from time to time. I only hope\nthe rest of us can provide her with that support…",
+   "sp": "Nanairo",
+   "ru": "Да. Но, несмотря на всю свою гордость, возможно, ей всё ещё хочется, чтобы её опекали.\nБыло бы хорошо, если бы мы смогли ей в этом помочь..."
+  },
+  {
+   "en": "And she's grown remarkably attached to you.",
+   "sp": "Nanairo",
+   "ru": "К тому же она очень привязалась к %usernameusernameuserna%-сану."
+  },
+  {
+   "en": "You call that attached?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И это называется «привязалась»?!"
+  },
+  {
+   "en": "I was somewhat concerned about her\nspending time with a man, since they are\nsuch a rarity at the academy.",
+   "sp": "Nanairo",
+   "ru": "Я немного переживала, всё-таки ей предстояло действовать вместе с мужчиной, что в нашей академии редкость."
+  },
+  {
+   "en": "But perhaps she senses something paternal in you.",
+   "sp": "Nanairo",
+   "ru": "Но, возможно, в %usernameusernameuserna%-сане она чувствует отцовскую заботу."
+  },
+  {
+   "en": "I've got amnesia so I don't know how old I am,\nbut I doubt I'm old enough to have a kid her age…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Из-за амнезии я не знаю, сколько мне лет... но, как ни крути, не думаю,\nчто я настолько стар, чтобы иметь такую взрослую дочь..."
+  },
+  {
+   "en": "(I mean, we're probably around the same age.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Да и вообще, мы наверняка почти ровесники.)"
+  },
+  {
+   "en": "Hehe. I said you possess a paternal quality,\nnot that you were literally her father.",
+   "sp": "Nanairo",
+   "ru": "Хи-хи-хи. Речь лишь об отцовской опеке,\nа не о том, что вы её настоящий отец."
+  },
+  {
+   "en": "Paternal, huh… In that case, who'd be\nthe maternal one? Who's the mom?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Отцовская опека, значит... Тогда кто в таком случае играет роль матери?"
+  },
+  {
+   "en": "Huh?",
+   "sp": "Nanairo",
+   "ru": "А?"
+  },
+  {
+   "en": "Meru seems like the motherly type.\nShe's good at looking after people.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Пожалуй, на роль мамы больше всего подходит Меру. Она такая заботливая."
+  },
+  {
+   "en": "Huh? What is it? Did I mess something up?!",
+   "sp": "Meru",
+   "ru": "А? Что такое? Я что-то сделала не так?!"
+  },
+  {
+   "en": "No, it's fine. Judging by that reaction,\nyou'd be the scatterbrained mom.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да нет, всё в порядке. Судя по твоей реакции,\nМеру — такая рассеянная мамочка."
+  },
+  {
+   "en": "Huh? Huh?!",
+   "sp": "Meru",
+   "ru": "Э? Э-э?!"
+  },
+  {
+   "en": "Out of everyone here, I feel like you would be\nthe mom. You're the oldest and the leader.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если уж выбирать из нас, то позиция мамы — за Нанаиро.\nИ по возрасту, и как лидер подходит."
+  },
+  {
+   "en": "D-do I truly look old enough\nto have a child that age?!",
+   "sp": "Nanairo",
+   "ru": "Н-неужели и я выгляжу так, будто у меня есть настолько взрослый ребёнок?!"
+  },
+  {
+   "en": "Like you said, not an actual mom, just motherly.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да говорю же, речь не о настоящем материнстве, а о материнской заботе."
+  },
+  {
+   "en": "After that, we decide to walk around the City\na little longer before heading home.",
+   "ru": "После этого мы решили ещё немного прогуляться по городу,\nпрежде чем возвращаться."
+  },
+  {
+   "en": "Apparently, they're hoping that the sights\nmight trigger some fragment of my lost memories.\nI appreciate the thought.",
+   "ru": "Похоже, девочки надеются, что так я, потерявший память,\nсмогу за что-нибудь зацепиться и хоть что-то вспомнить. Приятно с их стороны."
+  },
+  {
+   "en": "By the way, can I ask you something?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Кстати, можно задать один вопрос?"
+  },
+  {
+   "en": "What is it? I'll answer if I can.",
+   "sp": "Meru",
+   "ru": "Какой же? Если я знаю ответ, конечно."
+  },
+  {
+   "en": "If someone has Maze Aptitude,\ndo they always become a pilot?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если у человека есть предрасположенность к Лабиринту, он обязательно становится пилотом?"
+  },
+  {
+   "en": "It's not like you're forcibly drafted, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вас же не призывают туда принудительно, верно?"
+  },
+  {
+   "en": "No. There's no rule requiring\neveryone with aptitude to become a pilot.",
+   "sp": "Meru",
+   "ru": "Да, такого строгого правила нет."
+  },
+  {
+   "en": "It's a very dangerous job, so some people\nrefuse even when they qualify.",
+   "sp": "Meru",
+   "ru": "Работа эта очень опасная, поэтому некоторые,\nдаже имея предрасположенность, не хотят этим заниматься."
+  },
+  {
+   "en": "So all of you chose this path\nknowing full well the risks.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "То есть все вы осознанно выбрали этот путь, зная о риске?"
+  },
+  {
+   "en": "Students in the Pilot track pay no tuition,\nand receive fair compensation for their work\neven while enrolled as a student.",
+   "sp": "Nanairo",
+   "ru": "На факультете пилотов освобождают от платы за обучение,\nа ещё даже студентам выплачивают достойное вознаграждение за работу."
+  },
+  {
+   "en": "Serving as a pilot is itself considered\nan honor, so graduates have their pick\nof career opportunities as well.",
+   "sp": "Nanairo",
+   "ru": "Да и сам опыт работы пилотом считается почётным,\nтак что после выпуска можно выбрать любую карьеру."
+  },
+  {
+   "en": "I see. It's dangerous, but there are\nplenty of practical benefits too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понятно. Риск есть, но и выгода немалая."
+  },
+  {
+   "en": "Still, Nanairo, you specifically don't seem like\nsomeone who'd lack for money or career opportunities.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но по крайней мере не похоже, чтобы Нанаиро\nнуждалась в деньгах или переживала о будущем трудоустройстве."
+  },
+  {
+   "en": "Indeed… You are quite correct.",
+   "sp": "Nanairo",
+   "ru": "Верно... На самом деле так и есть."
+  },
+  {
+   "en": "My family is, if I may say so myself…\none of the wealthiest in Amatsu.",
+   "sp": "Nanairo",
+   "ru": "Не хочется хвастаться, но моя семья...\nодна из самых состоятельных в Амацу."
+  },
+  {
+   "en": "I grew up with every comfort imaginable.",
+   "sp": "Nanairo",
+   "ru": "Так что я росла, ни в чём не зная нужды."
+  },
+  {
+   "en": "That's exactly what I imagined. Makes sense.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что ж, вполне ожидаемо — другого я и не предполагал."
+  },
+  {
+   "en": "However… while my family possesses\nconsiderable wealth, it was all built\nby my father within a single generation.",
+   "sp": "Nanairo",
+   "ru": "Однако... хоть наша семья и богата,\nвсё состояние мой отец сколотил сам, в одном поколении."
+  },
+  {
+   "en": "That's impressive in its own right.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Само по себе это впечатляет."
+  },
+  {
+   "en": "Quite. My father amassed his fortune\nalmost overnight through MG development.\nAs a result, we are widely regarded as nouveau riche.",
+   "sp": "Nanairo",
+   "ru": "Да. Отец разбогател в одночасье на разработке MG.\nПоэтому в обществе нас считают так называемыми нуворишами."
+  },
+  {
+   "en": "But nouveau riche or not,\nyou're still rich, aren't you?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нувориши или нет, а богачами вы от этого быть не перестаёте, разве не так?"
+  },
+  {
+   "en": "No, nouveau riche is nouveau riche.\nWe are fundamentally different\nfrom those born into genuine wealth.",
+   "sp": "Nanairo",
+   "ru": "Нет, нувориши есть нувориши. Это совсем не то же самое, что настоящая аристократия."
+  },
+  {
+   "en": "For instance… standing before the gates\nof our estate is a solid-gold MG\nbuilt at one-tenth scale.",
+   "sp": "Nanairo",
+   "ru": "Например... перед воротами нашего дома\nстоит статуя MG из чистого золота в масштабе 1/10."
+  },
+  {
+   "en": "That's… nouveau riche, all right.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да... вот это точно в духе нуворишей."
+  },
+  {
+   "en": "And whenever I pass by, it greets me by saying,\n\"Looking as wealthy as ever, milady.\"",
+   "sp": "Nanairo",
+   "miss": true
+  },
+  {
+   "en": "Is that nouveau riche… or just bizarre?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "From an early age, I was also rigorously trained\nin the manners of high society.",
+   "sp": "Nanairo",
+   "ru": "Меня с детства обучали манерам высшего света."
+  },
+  {
+   "en": "That I can sort of picture. Very nouveau riche.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Which is why, in the past,\nI had some very particular mannerisms.",
+   "sp": "Nanairo",
+   "miss": true
+  },
+  {
+   "en": "I would cover my mouth and laugh like this--",
+   "sp": "Nanairo",
+   "ru": "...вот так смеялась."
+  },
+  {
+   "en": "Ohohohoho!",
+   "sp": "Nanairo",
+   "ru": "О-хо-хо-хо!"
+  },
+  {
+   "en": "That's… I can't tell whether that's\nnouveau riche or full-on villainess.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это... даже не знаю, как прокомментировать —\nто ли нувориш, то ли злодейка из романа."
+  },
+  {
+   "en": "Nanairo still does that sometimes.",
+   "sp": "Meru",
+   "ru": "Нанаиро-сан, ты и сейчас иногда так делаешь."
+  },
+  {
+   "en": "In any case! I despise my family's\nostentatious reputation!",
+   "sp": "Nanairo",
+   "ru": "Как бы то ни было! Мне невыносимо такое положение моей семьи!"
+  },
+  {
+   "en": "I wish for the world to recognize the Narutakis\nas respectable members of the wealthy class…!",
+   "sp": "Nanairo",
+   "ru": "Я хочу, чтобы весь мир признал род Нарутаки\nдостойными и благородными богачами...!"
+  },
+  {
+   "en": "And to that end, I must live up to\nthe noblesse oblige expected of our family!",
+   "sp": "Nanairo",
+   "ru": "И ради этого я должна исполнить свой долг — ноблесс оближ!"
+  },
+  {
+   "en": "… And that is why I decided on the Pilot track.",
+   "sp": "Nanairo",
+   "ru": "...Словом, именно поэтому я и решила поступить\nна факультет пилотов."
+  },
+  {
+   "en": "I see… I guess rich people have\ntheir own problems too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ясно... У богатых, оказывается, свои проблемы."
+  },
+  {
+   "en": "I can't say I understand the workings of the rich,\nbut I get what Nanairo is saying.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Мышление богачей мне не понять, но что хотела сказать Нанаиро, я уловил."
+  },
+  {
+   "en": "Heh… You truly are a peculiar person.",
+   "sp": "Nanairo",
+   "ru": "Хм... Вы и правда удивительный человек."
+  },
+  {
+   "en": "We've only just met, and yet\nI've already told you such a secret.",
+   "sp": "Nanairo",
+   "ru": "Мы ведь только недавно познакомились, а я уже выложила вам такой секрет."
+  },
+  {
+   "en": "Wait, that was a secret?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Э, так это был секрет?"
+  },
+  {
+   "en": "Of course. It shall remain a secret shared\nonly between myself and everyone here.",
+   "sp": "Nanairo",
+   "ru": "Разумеется. Это тайна, о которой знаете только вы и девочки."
+  },
+  {
+   "en": "Understood. I won't tell anyone.",
+   "sp": "Meru",
+   "ru": "Поняла, тогда я буду молчать."
+  },
+  {
+   "en": "Fine. It'll be a secret.",
+   "sp": "Rami",
+   "ru": "Ну что ж поделаешь. Договорились, будем считать это тайной."
+  },
+  {
+   "en": "(… Surely Chiyuru and Shirona know\nall this already? Who exactly are we\nkeeping it secret from?)",
+   "ru": "...Да нет, Чиюру и Широна наверняка и так всё знают.\nОт кого вообще мы это скрываем?"
+  },
+  {
+   "en": "What about you, Meru? Why'd you become a pilot?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Кстати, Меру, а почему ты стала пилотом?"
+  },
+  {
+   "en": "I… um… please don't laugh, okay?",
+   "sp": "Meru",
+   "ru": "Я... ну... только не смейтесь, ладно?"
+  },
+  {
+   "en": "Anyone who mocks someone's\ngenuine goals or dreams is a scumbag.\nYou can tell me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Смеяться над серьёзными целями и мечтами других — удел подонков. Рассказывай спокойно."
+  },
+  {
+   "en": "O-okay… Although it isn't\nreally anything particularly grand…",
+   "sp": "Meru",
+   "ru": "Д-да... Впрочем, ничего такого уж грандиозного в этом нет..."
+  },
+  {
+   "en": "I just wanted to help other people.\nIt didn't matter how.",
+   "sp": "Meru",
+   "ru": "Просто я подумала, что хочу хоть как-то приносить людям пользу."
+  },
+  {
+   "en": "That sounds admirable to me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что ж, очень достойное желание."
+  },
+  {
+   "en": "No… The truth is, and this is a bit embarrassing\nto admit, but I can be really scatterbrained.",
+   "sp": "Meru",
+   "ru": "Нет... На самом деле, стыдно признаться,\nно я ужасно рассеянная."
+  },
+  {
+   "en": "And ever since I was little,\nmy carelessness has caused a lot of trouble\nfor the people around me.",
+   "sp": "Meru",
+   "ru": "Поэтому с самого детства из-за своей невнимательности\nя постоянно доставляла окружающим массу хлопот."
+  },
+  {
+   "en": "You do still screw up all the time.",
+   "sp": "Rami",
+   "ru": "Да и сейчас то и дело что-нибудь вытворяешь~"
+  },
+  {
+   "en": "Ngh… I'm sorry…",
+   "sp": "Meru",
+   "ru": "У-у, простите..."
+  },
+  {
+   "en": "But then it turned out I somehow had Maze Aptitude.\nI figured if I worked as a pilot, I could be of use\nto people and society, even with my flaws.",
+   "sp": "Meru",
+   "ru": "Но у меня обнаружилась предрасположенность к Лабиринту... И я подумала,\nчто, став пилотом, даже такая, как я, сможет принести пользу людям и обществу."
+  },
+  {
+   "en": "I see. So that's why you're always\ndoing nice things for everyone.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот как. Поэтому ты всегда так стараешься помочь?"
+  },
+  {
+   "en": "Though I'm not entirely sure\nif I'm actually helping anyone. Hehe…",
+   "sp": "Meru",
+   "ru": "Правда, получается ли у меня на самом деле быть полезной —\nэто ещё вопрос. Эхе-хе."
+  },
+  {
+   "en": "No, your kindness has definitely helped someone.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нет, по крайней мере твоя доброта точно кому-то помогла."
+  },
+  {
+   "en": "A certain naked man that was found\ndumped here with amnesia, for example.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Например, одному голому парню с амнезией, которого выбросило неизвестно где."
+  },
+  {
+   "en": "R-really? Hehe…",
+   "sp": "Meru",
+   "ru": "П-правда? Эхе-хе..."
+  },
+  {
+   "en": "Indeed. Sirius Sugar would not be\nthe same without you, Meru.",
+   "sp": "Nanairo",
+   "ru": "Да. Именно благодаря Меру-сан наша «Сириус Шугар» держится вместе."
+  },
+  {
+   "en": "Th-that's not true!\nBut… it's really nice of you to say that.",
+   "sp": "Meru",
+   "ru": "Н-ну что вы, вовсе нет!\nНо... мне очень приятно слышать такие слова."
+  },
+  {
+   "en": "Yeah, yeah. So, am I next?",
+   "sp": "Rami",
+   "ru": "Ладно-ладно. Тогда следующая — Рами?"
+  },
+  {
+   "en": "Well, if you're absolutely dying to know,\nI guess I could tell you.",
+   "sp": "Rami",
+   "ru": "Ну, если уж вам так не терпится узнать,\nмогу и рассказать~"
+  },
+  {
+   "en": "It's getting late. We should head back to the dorms.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Уже довольно поздно. Пора возвращаться в общежитие."
+  },
+  {
+   "en": "Hey! Stop using me as the punchline every time!",
+   "sp": "Rami",
+   "ru": "Эй ты! Хватит использовать Рами как повод свернуть разговор!"
+  },
+  {
+   "en": "Whoa, what a coincidence!",
+   "sp": "???",
+   "ru": "О, надо же, какое совпадение!!"
+  },
+  {
+   "en": "… Y-you two…!",
+   "sp": "Nanairo",
+   "ru": "...! В-вы же...!"
+  },
+  {
+   "en": "Who are they?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это кто?"
+  },
+  {
+   "en": "They are Liu Cuilan and Julia Barnes\nfrom Chaos Maiden.",
+   "sp": "Nanairo",
+   "ru": "Эти две девушки — Рю Суйран-сан и Юлия Барнс-сан\nиз «Хаос Мейден»."
+  },
+  {
+   "en": "(Chaos Maiden…\nOh, right. Those girls from before…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(«Хаос Мейден»... А, точно, тогда...)"
+  },
+  {
+   "en": "Hi! Hello! A very good day to you!\n… Although… who are you again?",
+   "sp": "Julia",
+   "ru": "Халло-халло, приветики! Приятно познакомиться!\n...Кстати, а вы кто?"
+  },
+  {
+   "en": "I came over because I thought\nyou looked familiar, but…",
+   "sp": "Julia",
+   "ru": "Мне показалось, я вас где-то видела, вот и окликнула, но..."
+  },
+  {
+   "en": "…",
+   "sp": "Nanairo"
+  },
+  {
+   "en": "Excuse her… Her memory is excellent,\nbut the range of things she applies it to\nis very limited…",
+   "sp": "Cuilan",
+   "ru": "Простите... Память у неё сама по себе отличная,\nвот только распространяется она на очень узкий круг вещей..."
+  },
+  {
+   "en": "(So basically, she makes no effort whatsoever\nto remember anything that doesn't interest her.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(То есть... всё, что ей неинтересно,\nона даже не пытается запоминать?)"
+  },
+  {
+   "en": "While Nanairo deals with them,\nI quietly whisper to Meru and Rami.",
+   "ru": "Пока Нанаиро общалась с ними, я тихонько шепнул Меру и остальным:"
+  },
+  {
+   "en": "… They really don't think much of you, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Похоже, они нас совсем ни во что не ставят."
+  },
+  {
+   "en": "Well, it's true their record\nis much better than ours.",
+   "sp": "Meru",
+   "ru": "На самом деле по боевым показателям мы им сильно уступаем."
+  },
+  {
+   "en": "We're not even on their radar.\nFine by me--it'll make them easier to take down.",
+   "sp": "Rami",
+   "ru": "Ну, для них мы просто пустое место.\nДа и ладно — пусть недооценивают, легче будет сражаться."
+  },
+  {
+   "en": "*Sigh* Julia, these are the members of Sirius Sugar.\nI've told you repeatedly that they're\nour opponents in the next MG Competition.",
+   "sp": "Cuilan",
+   "ru": "Эх... Юлия, это же «Сириус Шугар».\nЯ тебе уже столько раз говорила, что они — наши следующие соперницы на официальных соревнованиях MG."
+  },
+  {
+   "en": "Oh, right! I think?\nThey're that team with the rich girl!\nWith the sponsor! From Hiiragi?",
+   "sp": "Julia",
+   "ru": "А-а, точно, вроде было такое?\nКажется... «команда богатеньких барышень со спонсором» из кампуса Хиираги... так, что ли?!"
+  },
+  {
+   "en": "Wha…!",
+   "sp": "Nanairo",
+   "ru": "Что...?!"
+  },
+  {
+   "en": "Everyone's been talking about you!",
+   "sp": "Julia",
+   "ru": "Про вас там вообще все шепчутся!"
+  },
+  {
+   "en": "Julia, have some tact!\nWhy are you always causing us trouble…?",
+   "sp": "Cuilan",
+   "ru": "Эй, нельзя же говорить такие грубости прямо в лицо!\nОпять ведь из-за тебя начнутся неприятности..."
+  },
+  {
+   "en": "I beg your pardon?",
+   "sp": "Nanairo",
+   "ru": "...Что вы сейчас сказали?"
+  },
+  {
+   "en": "Ah… I, um, apologize.\nBut there have been rumors about your team.",
+   "sp": "Cuilan",
+   "ru": "А-а... э-э, прошу прощения.\nПросто о вас действительно ходят слухи."
+  },
+  {
+   "en": "For example, that you've been allowed\nto continue despite your poor results because\nthe team is sponsored by the Narutakis…",
+   "sp": "Cuilan",
+   "ru": "Будто бы вашей команде позволяют существовать, несмотря на провальные результаты,\nтолько потому, что семья Нарутаки-сан выступает спонсором..."
+  },
+  {
+   "en": "Khh!",
+   "sp": "Nanairo",
+   "ru": "Кх!"
+  },
+  {
+   "en": "It is true that my family is wealthy.\nMy father is a highly capable man.",
+   "sp": "Nanairo",
+   "ru": "Не спорю... моя семья действительно богата.\nПоскольку мой отец — человек выдающийся."
+  },
+  {
+   "en": "And it is also true that your record places you\nat a level we cannot presently hope to match.",
+   "sp": "Nanairo",
+   "ru": "И ваши результаты, признаю, сейчас на такой высоте,\nдо которой нам пока не дотянуться."
+  },
+  {
+   "en": "However…!",
+   "sp": "Nanairo",
+   "ru": "Однако...!"
+  },
+  {
+   "en": "Whoa! Nanairo's getting fired up! Easy, easy!",
+   "sp": "Rami",
+   "ru": "Ой! Похоже, Нанаиро завелась!\nДержите её, держите!"
+  },
+  {
+   "en": "Nanairo! Please, let's keep this civil!",
+   "sp": "Meru",
+   "ru": "Нанаиро-сан! Давайте не будем ссориться!"
+  },
+  {
+   "en": "No, I will have my say.",
+   "sp": "Nanairo",
+   "ru": "Нет, позвольте мне высказаться."
+  },
+  {
+   "en": "We have not made it this far thanks to money.",
+   "sp": "Nanairo",
+   "ru": "Вовсе мы не держимся на плаву благодаря деньгам."
+  },
+  {
+   "en": "We will prove those rumors completely false\nin the next MG Competition.",
+   "sp": "Nanairo",
+   "ru": "На следующих соревнованиях MG мы докажем вам,\nчто эти слухи — наглая ложь."
+  },
+  {
+   "en": "You seem rather sure of yourselves against us…",
+   "sp": "Nanairo",
+   "ru": "Вы, я смотрю, весьма уверены в своём превосходстве над нами..."
+  },
+  {
+   "en": "But look down on others from too lofty a perch,\nand you may lose your footing.",
+   "sp": "Nanairo",
+   "ru": "Но если постоянно смотреть на всех свысока,\nможно и не заметить, как под ногами провалится земля."
+  },
+  {
+   "en": "Oh? You've got some fire in you! I like that!",
+   "sp": "Julia",
+   "ru": "...Ого? А ты смелая~!\nМне такое даже нравится!"
+  },
+  {
+   "en": "It is as though you are gazing down upon\nthe common masses from a top-floor suite!",
+   "sp": "Nanairo",
+   "ru": "Словно вы взираете на простых смертных\nиз пентхауса на самом верхнем этаже!"
+  },
+  {
+   "en": "Was that metaphor really necessary?\nNot even sure it makes sense…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это сравнение точно было обязательно?\nЗвучит как-то бессмысленно..."
+  },
+  {
+   "en": "That is… a very nouveau-riche way\nof putting it…",
+   "sp": "Cuilan",
+   "ru": "Мыслите совсем как нувориш..."
+  },
+  {
+   "en": "In any case! When we meet in the next match,\ndo not expect us to be the same team we were before!",
+   "sp": "Nanairo",
+   "ru": "В любом случае! В следующем матче\nне думайте, что мы будем такими же, как прежде!"
+  },
+  {
+   "en": "I see. Seems you might not be as weak\nan opponent as we were led to believe.",
+   "sp": "Cuilan",
+   "ru": "...Понятно. Похоже, вы не настолько лёгкие соперницы,\nкак о вас говорят."
+  },
+  {
+   "en": "That's what I'm talking about! It'll make it\nall the more fun when we do crush you!",
+   "sp": "Julia",
+   "ru": "Ага! Вот таких-то и интереснее всего\nраздавить в полную силу!"
+  },
+  {
+   "en": "Then we'll settle it in the coming match.\nExcuse us for today.",
+   "sp": "Cuilan",
+   "ru": "Что ж, решим всё в грядущем матче. Всего доброго."
+  },
+  {
+   "en": "Bye-bye!",
+   "sp": "Julia",
+   "ru": "Пока-пока~!"
+  },
+  {
+   "en": "And with that, the two members of Chaos Maiden\nsweep away like a whirlwind.",
+   "ru": "С этими словами девушки из «Хаос Мейден» ушли так же стремительно, как налетел ураган."
+  },
+  {
+   "en": "I-I apologize.\nI allowed myself to get carried away…",
+   "sp": "Nanairo",
+   "ru": "П-простите, я позволила себе вспылить..."
+  },
+  {
+   "en": "It was a little nerve-wracking,\nbut that was a good speech, Nanairo.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Заставила ты меня понервничать, но отповедь была что надо, Нанаиро."
+  },
+  {
+   "en": "That was not good at all!",
+   "sp": "Rami",
+   "ru": "Ничего подобного!!"
+  },
+  {
+   "en": "They're not the ones potentially getting expelled!\nIt would've been perfect if they\nunderestimated us and went easy!",
+   "sp": "Rami",
+   "ru": "Им-то отчисление не грозит!\nБыло бы куда лучше, если бы они нас недооценили и играли вполсилы!"
+  },
+  {
+   "en": "Why'd you have to say that?\nNow they're gonna take it seriously!",
+   "sp": "Rami",
+   "ru": "Зачем было говорить то, что заставит их сражаться всерьёз?!"
+  },
+  {
+   "en": "I-I'm sorry…",
+   "sp": "Nanairo",
+   "ru": "П-простите..."
+  },
+  {
+   "en": "No, Nanairo. You did well. Without that\nkind of spirit, you'll never get stronger.\nThat's what I think.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нет, всё правильно, Нанаиро. Хорошо сказано. Без такого настроя\nсильнее не стать. Я так считаю."
+  },
+  {
+   "en": "%usernameusernameuserna%…",
+   "sp": "Meru",
+   "ru": "%usernameusernameuserna%-сан..."
+  },
+  {
+   "en": "Don't worry. I'm starting to see\nwhat we need to do to win.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не переживайте, я уже вижу, что нам нужно сделать для победы."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Nanairo",
+   "ru": "А?"
+  },
+  {
+   "en": "Your training starts tomorrow--and I'll\nmake sure you're ready to beat Chaos Maiden.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "С завтрашнего дня я превращу вас в команду,\nспособную одолеть «Хаос Мейден»."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
