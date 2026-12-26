@@ -1,0 +1,675 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 17:10",
+ "time": "2026-12-26T10:32:45Z",
+ "anchors": 87,
+ "gapFilled": 33,
+ "delta": 23520,
+ "lines": [
+  {
+   "en": "This story is about the Sirius Sugar Members\nundergoing %usernameusernameuserna%'s hellish, intensive training…",
+   "ru": "Эта история случилась тогда, когда Сириус Шугар проходили\nадскую спецтренировку под руководством %usernameusernameuserna% —"
+  },
+  {
+   "en": "Hey, you cowards! Next up is the running course!\nDon't think! Just devote yourselves to running! Keep\ngoing until I say it's good enough!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Размякли, слабаки! Следующая тренировка — бег!\nБегите, ни о чём не думая! Пока я не скажу «хватит»!"
+  },
+  {
+   "en": "Y-yes sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Й-йес, сэр!"
+  },
+  {
+   "en": "Ugh… Not being able to see the end of this is\nmost unpleasant…",
+   "sp": "Nanairo",
+   "ru": "У-у... Когда не видно конца, это тяжелее всего..."
+  },
+  {
+   "en": "Geez, my muscles are still sore from yesterday…\nI seriously wish he'd go easy on us!",
+   "sp": "Rami",
+   "ru": "У Рами ещё вчерашняя крепатура не прошла...\nПощади уже, серьёзно!"
+  },
+  {
+   "en": "If we have to drink that foul protein shake again,\nI just might die…",
+   "sp": "Chiyuru",
+   "ru": "И как подумаю, что снова придётся пить тот жутко противный протеин, аж тошно становится..."
+  },
+  {
+   "en": "The flavor makes me feel the cosmos.",
+   "sp": "Shirona",
+   "ru": "...В этом вкусе ощущается космос."
+  },
+  {
+   "en": "Since we're here, why don't you guys try this\nspecial drink I made? It's rainbow-colored, but\nit should wipe away all your fatigue!",
+   "sp": "Chiyuru",
+   "ru": "Раз уж пить, может, лучше мой фирменный напиток?\nОн, конечно, радужного цвета, но усталость как рукой снимет!"
+  },
+  {
+   "en": "Yours is a bit more worrying, so I think I'll pass.",
+   "sp": "Shirona",
+   "ru": "...От такого как-то ещё страшнее, пожалуй, откажусь."
+  },
+  {
+   "en": "What are you doing, wasting time talking?!\nLooks like you guys wanna run until you pass out\nagain today!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что за пустую болтовню вы там развели?!\nСмотрю, хотите и сегодня бегать, пока не свалитесь!"
+  },
+  {
+   "en": "Hey! I know you wanna train us like Spartans, but\nwhat's up with this weird character you're putting\non?! To be honest, it doesn't suit you!",
+   "sp": "Rami",
+   "ru": "Да слушай ты! Спартанские методы — ладно, но что за странный образ?!\nЧестно, тебе вообще не идёт!"
+  },
+  {
+   "en": "It's strange, but interesting. I think it's good.",
+   "sp": "Shirona",
+   "ru": "Странно, зато забавно, так что, по-моему, неплохо."
+  },
+  {
+   "en": "You mean to tell me that's where our\nopinions differ?!\nAnyway, I do better with praise, you know!",
+   "sp": "Rami",
+   "ru": "В этом вопросе ещё и мнения расходятся?!\nРами вообще-то лучше старается, когда её хвалят!"
+  },
+  {
+   "en": "Listen here, rookie! You're too much of a pipsqueak\nto be talking back like that! Do you understand the\nsituation you're in?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ах вы цыплята желторотые! Рано вам ещё пререкаться!\nВы хоть понимаете, в каком положении оказались?!"
+  },
+  {
+   "en": "Right now, you guys are just small fry that are still\nwet behind the ears! If this keeps up, you'll get\nexpelled! One hundred percent!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сейчас вы — как птенцы со скорлупой на заду!\nЕсли так пойдёт и дальше, вас со стопроцентной вероятностью отчислят!"
+  },
+  {
+   "en": "Th-that's…",
+   "sp": "Meru",
+   "ru": "Э-это..."
+  },
+  {
+   "en": "Did you guys come to this academy just to lose?!\nDo you wanna become the academy's laughing stock\nand get kicked out?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы что, пришли в эту академию, чтобы проигрывать?!\nХотите стать всеобщим посмешищем и вылететь отсюда?!"
+  },
+  {
+   "en": "Do you want to be branded as a failure that badly?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Неужели так хочется получить клеймо неудачниц?!"
+  },
+  {
+   "en": "Grrrr…!",
+   "sp": "Rami",
+   "ru": "Гр-р...!"
+  },
+  {
+   "en": "If you're fine with that, then go ahead and get some\nnice, cozy rest! Then, in the end, you can leave\nthe academy with regrets!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если вас это устраивает, то проваливайте домой и отлеживайтесь в тепле!\nА потом уйдёте из академии, кусая локти от сожалений!"
+  },
+  {
+   "en": "No! I've only been here for a while, so I want to\ndo my best with everyone as a member of Sirius Sugar!",
+   "sp": "Meru",
+   "ru": "Не хочу! Я хочу и дальше оставаться в этой академии\nи стараться вместе со всеми как Сириус Шугар!"
+  },
+  {
+   "en": "Meru…",
+   "sp": "Nanairo",
+   "ru": "Меру..."
+  },
+  {
+   "en": "Come on, everyone, let's work hard! There are still\na lot of things I want to do at this academy!",
+   "sp": "Meru",
+   "ru": "Так что давайте постараемся вместе!\nУ меня ещё столько всего, что я хочу сделать в этой академии!"
+  },
+  {
+   "en": "True. We should just do our best without complaining.",
+   "sp": "Nanairo",
+   "ru": "...Вы правы.\nНельзя распускать нюни, нужно сделать всё, что в наших силах."
+  },
+  {
+   "en": "So what about you, Rami, Miss Forever-Complainer?\n Are you going to be the only one who gives up and\ngoes home without even trying?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну а что насчёт вечно ноющей Рами?\nСдашься одна, без всякого желания, и пойдёшь домой?!"
+  },
+  {
+   "en": "I'll do it! It's obvious I will!\nThis kind of training is nothing!",
+   "sp": "Rami",
+   "ru": "...Буду я заниматься! Конечно, буду!\nТакая тренировка для меня — сущий пустяк!"
+  },
+  {
+   "en": "Shirona? Chiyuru? What about you two?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А что скажут Широна и Чиюру?!"
+  },
+  {
+   "en": "I also want to stay at the academy…",
+   "sp": "Shirona",
+   "ru": "Я тоже хочу ещё остаться здесь..."
+  },
+  {
+   "en": "Hah, hah… Well, I'm at my limit, but…\nI don't want to give up…!",
+   "sp": "Chiyuru",
+   "ru": "Ха-а, ха-а... Ну, я на пределе, но...\nСдаваться вот так, конечно, не хочется..."
+  },
+  {
+   "en": "Thanks, you guys…!",
+   "sp": "Meru",
+   "ru": "Девочки... спасибо вам!"
+  },
+  {
+   "en": "The pleasure's ours! We shall defeat Chaos Maiden\nand then raise a toast!",
+   "sp": "Nanairo",
+   "ru": "Да! Мы все вместе победим Хаос Мейден и поднимем бокалы за победу!"
+  },
+  {
+   "en": "There we go! That's the spirit! Keep up that\nmotivation and continue training, all right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот именно! Такой настрой мне нравится!\nСохраняйте этот пыл и продолжайте тренировку! Ясно?!"
+  },
+  {
+   "en": "You know, now that I think about it, aren't we just\nletting you get carried away with this Spartan act?",
+   "sp": "Chiyuru",
+   "ru": "...Нет, если подумать спокойно,\nнас что, на волне эмоций заставили согласиться на спартанскую муштру?"
+  },
+  {
+   "en": "I have no clue what you're talking about! All right,\nlet's cut the chatter and get back to running!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понятия не имею, о чём ты!\nА ну, возобновить бег, который вы прервали болтовнёй!"
+  },
+  {
+   "en": "Okay!",
+   "sp": "Meru",
+   "ru": "Ладно!"
+  },
+  {
+   "en": "How many times do I have to tell you?! Your\nresponse should be \"Yes, sir!\"",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сколько раз повторять!\nОтвечать надо «Йес, сэр!»!"
+  },
+  {
+   "en": "Y-yes, sir!",
+   "sp": "Meru",
+   "ru": "Й-йес, сэр!"
+  },
+  {
+   "en": "You're too quiet! Do it again, with everyone!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Тихо! Ещё раз, все вместе!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "Good! Now start running! Don't stop until I say so!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот так! А теперь все на пробежку!\nНе сметь останавливаться, пока не скажу «хватит»!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "Hah, hah… Man, it's just like you said, Chiyuru…\nThat jerk doesn't even get that character after all…",
+   "sp": "Rami",
+   "ru": "Ха-а, ха-а... Правду Чиюру сказала...\nВ этом его образе в итоге вообще никакого смысла нет..."
+  },
+  {
+   "en": "Ugh, oh no… It feels like something might come\nout… I'm so tired, and it's something that a \nyoung lady shouldn't let out…",
+   "sp": "Chiyuru",
+   "ru": "У-у, плохо дело... сейчас что-то вылезет...\nОт усталости сейчас выйдет то, что юной деве выпускать нельзя..."
+  },
+  {
+   "en": "Come on, you two! If you keep complaining,\nwe will have to do more!",
+   "sp": "Nanairo",
+   "ru": "Ну же, вы двое!\nБудете жаловаться — он ещё добавит!"
+  },
+  {
+   "en": "We just have to run with all our might.",
+   "sp": "Shirona",
+   "ru": "...Остаётся только бежать."
+  },
+  {
+   "en": "That's all right! I'm sure %usernameusernameuserna% is taking our health\ninto consideration!",
+   "sp": "Meru",
+   "ru": "Всё в порядке! Наверняка %usernameusernameuserna%-сан\nучитывает наше состояние!"
+  },
+  {
+   "en": "What are you guys yapping about?! Come on,\ndon't stop those legs! Run like the wind!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй, чего вы там раскудахтались?!\nНе сбавлять темп! Двигаться!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "Hey, what's the problem? Just because I said the\nrunning drills are over doesn't mean you can take\na break!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну что такое!\nЕсли пробежка закончилась, это не значит, что сразу можно отдыхать!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "First and foremost, it's all about guts,\nwillpower, and determination!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "All right, no stopping until you've finished your\nquota! One hundred reps each! It's not over until\neveryone hits their goal!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не останавливаться, пока не выполните норму!\nПо сто раз на каждую! Не закончим, пока все не выполнят!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "(Hmph. The more I watch them train like this,\nthe more their individual personalities show.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Хм. Чем дольше я наблюдаю за ними на тренировке,\nтем яснее вижу характер каждой из Сириус Шугар.)"
+  },
+  {
+   "en": "Hah, hah… All right! All done!",
+   "sp": "Meru",
+   "ru": "Ха-а, ха-а... Есть! Я закончила!"
+  },
+  {
+   "en": "Good! But everyone else isn't finished! Go ahead\nand do another 100!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Молодец! Но остальные ещё не закончили!\nДобавляю тебе ещё сто раз!"
+  },
+  {
+   "en": "Y-yes, sir!",
+   "sp": "Meru",
+   "ru": "Й-йес, сэр!"
+  },
+  {
+   "en": "(Meru is great at focusing on simple tasks like\nthese. But her hyperfocus causes her not to\ncheck her surroundings.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Меру умеет концентрироваться на таких простых упражнениях.\nНо из-за этого она часто упускает из виду то, что происходит вокруг.)"
+  },
+  {
+   "en": "Hah, hah… Hnggggg! Seventy… three…!",
+   "sp": "Rami",
+   "ru": "Ха-а, ха-а... Гр-р...!\nСемьдесят... три...!"
+  },
+  {
+   "en": "(Rami's got a mouth on her and is defiant, but\nshe hates losing and is sure to take on a challenge.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Рами остра на язык и вечно огрызается,\nзато не любит проигрывать и добросовестно выполняет задания.)"
+  },
+  {
+   "en": "Hah, hah… What are you looking at?!",
+   "sp": "Rami",
+   "ru": "Ха-а, ха-а... Чего уставился?!"
+  },
+  {
+   "en": "(And is also unnecessarily snappy.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Хотя, по-моему, она всё равно цепляется по пустякам.)"
+  },
+  {
+   "en": "Hff, hff… Mm… Ugh…",
+   "sp": "Shirona",
+   "ru": "Фу-у, фу-у... м-м... у-у..."
+  },
+  {
+   "en": "Seventy… seven… Hah, hah…",
+   "sp": "Shirona",
+   "ru": "Семьдесят... семь... ха-а, ха-а..."
+  },
+  {
+   "en": "(Shirona is pretty obedient when it comes to doing\nwhat she's told, but that doesn't exactly put her\npersonality on display…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Широна послушно выполняет приказы,\nно из-за этого её индивидуальность пока не особо видна...)"
+  },
+  {
+   "en": "Hng, hng… F-fifty… eight…!",
+   "sp": "Chiyuru",
+   "ru": "Х-хи, хи-и... п-пятьдесят... восемь!!"
+  },
+  {
+   "en": "Chiyuru! You're the only slacker here! You're the\nreason everyone's doing extra!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чиюру! Ты одна отстаёшь!\nЗнай: насколько ты опоздаешь, настолько всем увеличат число повторений!"
+  },
+  {
+   "en": "What?! But I'm at my limit!",
+   "sp": "Chiyuru",
+   "ru": "Э-э?! Да я и так на пределе!!"
+  },
+  {
+   "en": "(Chiyuru has a stamina issue… But it's good that\nshe gives herself leeway and keeps her own pace.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(У Чиюру проблемы с выносливостью...\nХорошо, конечно, что она держит свой темп и не суетится, но...)"
+  },
+  {
+   "en": "And I've been watching you for a while now,\nbut your sit-up form is strange!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И ещё, я давно заметил:\nЧиюру! Ты странным образом переиначиваешь подъёмы корпуса!"
+  },
+  {
+   "en": "Ack?!",
+   "sp": "Chiyuru",
+   "ru": "Ой?!"
+  },
+  {
+   "en": "Oh, w-well… In times like these, I was thinking I\nshould make some effective changes, you know?\nSo I made some little adjustments…",
+   "sp": "Chiyuru",
+   "ru": "Д-да нет... просто я подумала, что стоит сделать их поэффективнее?\nВот и решила чуточку усовершенствовать технику..."
+  },
+  {
+   "en": "You don't have the authority to do that! Do as\nyou're told! Got it?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "У вас нет таких полномочий!\nВаша задача — делать так, как велено! Понятно?!"
+  },
+  {
+   "en": "Ugh… Yes…",
+   "sp": "Chiyuru",
+   "ru": "Угу... хорошо..."
+  },
+  {
+   "en": "Nope! That's not the proper response!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Неправильно! Где уставной ответ?!"
+  },
+  {
+   "en": "Yes, sirrrrrrr!",
+   "sp": "Chiyuru",
+   "ru": "Йес, сэ-э-э-э-эр!"
+  },
+  {
+   "en": "(The way she tries to push her own rules onto things\nand get her way needs special attention…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Это её упрямство, с которым она пытается втихую протолкнуть свои правила,\nтоже стоит взять на заметку...)"
+  },
+  {
+   "en": "Hah… Hah… One hundred…! I'm finished!",
+   "sp": "Nanairo",
+   "ru": "Ха-а... ха-а... Сто...!\nЯ закончила!"
+  },
+  {
+   "en": "All right! Take a look at the others! They still\naren't done yet!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хорошо! А теперь посмотри на остальных!\nОни ещё не закончили!"
+  },
+  {
+   "en": "In other words, we should keep going\nuntil we're done!",
+   "sp": "Nanairo",
+   "ru": "...То есть, пока не закончат все, я должна продолжать!"
+  },
+  {
+   "en": "Exactly! You're a sharp one. As a reward, I'll\nadd ten more sit-ups for everyone!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно так!\nБыстро соображаешь! В награду добавляю всем по 10 повторений!"
+  },
+  {
+   "en": "Whaaaaat?! Quit screwin' around with us!",
+   "sp": "Rami",
+   "ru": "ЧТО-О-О-О?!\nДа ты издеваешься!!!"
+  },
+  {
+   "en": "Ten more…",
+   "sp": "Shirona",
+   "ru": "...Норма... ещё 10 раз..."
+  },
+  {
+   "en": "I-I'm going to die…",
+   "sp": "Chiyuru",
+   "ru": "У-умру... сейчас умру..."
+  },
+  {
+   "en": "Seventy-seven… seventy-eight…!",
+   "sp": "Meru",
+   "ru": "Семьдесят семь... семьдесят восемь...!"
+  },
+  {
+   "en": "Wrong! What's the correct thing to say back to me?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Неправильно! Как вы должны реагировать на мои слова?!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "ЙЕС, СЭ-Э-Э-ЭР!!!"
+  },
+  {
+   "en": "I'm sorry, everyone…\nI said something so careless…",
+   "sp": "Nanairo",
+   "ru": "Девочки... простите меня...\nЭто всё из-за того, что я ляпнула лишнего..."
+  },
+  {
+   "en": "It's not your fault, Nanairo! It's all that jerk's\nfault! So don't worry about it!",
+   "sp": "Rami",
+   "ru": "Да при чём тут Нанаиро,\nэто всё из-за него! Не бери в голову!"
+  },
+  {
+   "en": "You're not in the wrong…",
+   "sp": "Shirona",
+   "ru": "Нанаиро не виновата..."
+  },
+  {
+   "en": "Well, if you're going to go that far, then\nyou can do my quota in exchange…",
+   "sp": "Chiyuru",
+   "ru": "Ну, раз уж ты так переживаешь,\nможешь сделать мою норму за меня..."
+  },
+  {
+   "en": "We can't do that. We each have to do our\nrespective quotas.",
+   "sp": "Nanairo",
+   "ru": "Так нельзя.\nКаждый должен честно выполнять то, что ему задано."
+  },
+  {
+   "en": "Yeah… Hahaha…",
+   "sp": "Chiyuru",
+   "ru": "Ну да, ну да... эх, беда..."
+  },
+  {
+   "en": "(Nanairo takes charge as a leader and steers the\nteam, thanks to her strong sense of responsibility. \nBut I do think she gets too worked up.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Нанаиро как лидер уверенно направляет команду.\nПравда, возможно, из-за сильного чувства ответственности она слишком многое взваливает на себя...)"
+  },
+  {
+   "en": "But what is the point of this training… No, no,\nright now we should just listen to what he says…",
+   "sp": "Nanairo",
+   "ru": "...И всё же, в чём смысл этой тренировки... Нет, сейчас нужно просто подчиняться..."
+  },
+  {
+   "en": "(I feel like she overthinks too. Well, I guess\nas a leader that's more or less necessary.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(И, кажется, она слишком много всего обдумывает.\nНу, для лидера это, пожалуй, даже необходимо, но...)"
+  },
+  {
+   "en": "O-one hundred… I-I'm finally… done…",
+   "sp": "Chiyuru",
+   "ru": "...С-сто... Н-наконец-то... закончила..."
+  },
+  {
+   "en": "Good! You're finally finished! Take a break!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Отлично! Наконец-то вы закончили!\nОбъявляю перерыв!"
+  },
+  {
+   "en": "Be sure to give your body a rest! Taking breaks\nis a part of training, got it?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Дайте телу как следует отдохнуть!\nСчитайте, что отдых — тоже часть тренировки! Ясно?!"
+  },
+  {
+   "en": "Yes, sir!",
+   "sp": "All Sirius Sugar Members",
+   "ru": "Так точно, сэр!"
+  },
+  {
+   "en": "Hng, hah… I-I'm at my limit…\nI'm gonna pass out…",
+   "sp": "Chiyuru",
+   "ru": "Х-хи, ха-а... в-всё, предел...\nЯ сейчас... прямо тут... отключусь..."
+  },
+  {
+   "en": "After all of this is over, I'll definitely get my\nrevenge! I'll never forgive you, even if you cry!",
+   "sp": "Rami",
+   "ru": "Рами обязательно тебе отомстит, когда всё это закончится...!\nДаже если будешь плакать, ни за что не прощу!"
+  },
+  {
+   "en": "Is that a death flag?",
+   "sp": "Shirona",
+   "ru": "...Флаг смерти?"
+  },
+  {
+   "en": "Don't try to kill me off!\nAnd it's just a little payback!",
+   "sp": "Rami",
+   "ru": "Не хорони меня раньше времени!\nИ вообще, это всего лишь маленькая месть!"
+  },
+  {
+   "en": "Rami, let's calm down. If you don't take a proper\nbreak, you will just continue to be tired.",
+   "sp": "Nanairo",
+   "ru": "Рами-сан, успокойтесь.\nЕсли не отдохнёте на перерыве, усталость никуда не уйдёт."
+  },
+  {
+   "en": "Yeah, that's true, but…",
+   "sp": "Rami",
+   "ru": "Да знаю я, просто..."
+  },
+  {
+   "en": "Guys, I brought drinks! It'd be bad if we didn't\nstay hydrated!",
+   "sp": "Meru",
+   "ru": "Девочки, я принесла попить!\nНужно обязательно восполнить влагу, а то будет плохо!"
+  },
+  {
+   "en": "Thank you, Meru.",
+   "sp": "Nanairo",
+   "ru": "Благодарю вас, Меру-сан."
+  },
+  {
+   "en": "Ooh, how thoughtful! Hahhh! It's so cool\nand refreshing!\nI can feel my life force returning!",
+   "sp": "Rami",
+   "ru": "Ого, вот это забота!\nХа-а! Холодненькая, прямо к жизни возвращает!"
+  },
+  {
+   "en": "W-water…",
+   "sp": "Chiyuru",
+   "ru": "В-воды..."
+  },
+  {
+   "en": "Chiyuru looks like she's about to shrivel up.",
+   "sp": "Shirona",
+   "ru": "Чиюру вот-вот засохнет."
+  },
+  {
+   "en": "Chiyuru, don't you think you should exercise more\non the daily?",
+   "sp": "Rami",
+   "ru": "...Чиюру, тебе бы не помешало\nхоть немного спортом заниматься в обычное время, а?"
+  },
+  {
+   "en": "Seeing the difference, I'd have to agree.",
+   "sp": "Nanairo",
+   "ru": "...Глядя на такую разницу, я с вами полностью согласна..."
+  },
+  {
+   "en": "Ahaha… Well, I'm going to go give %usernameusernameuserna%\na drink too!",
+   "sp": "Meru",
+   "ru": "Аха-ха... Ну а я пока отнесу попить\nи %usernameusernameuserna%-сану!"
+  },
+  {
+   "en": "Whaaat? He doesn't need anything.",
+   "sp": "Rami",
+   "ru": "Э-э? Да ему-то зачем, обойдётся."
+  },
+  {
+   "en": "Now, now, we can't be like that! I'll be right back!",
+   "sp": "Meru",
+   "ru": "Так нельзя!\nЛадно, я пошла!"
+  },
+  {
+   "en": "%usernameusernameuserna%! I have a drink for you!",
+   "sp": "Meru",
+   "ru": "%usernameusernameuserna%-сан!\nВот, возьмите напиток!"
+  },
+  {
+   "en": "Oh, Meru. Thanks. I also have something I want\nto ask… Is that all right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "О, Меру. Спасибо.\n...Кстати, я хотел у тебя кое-что спросить... можно?"
+  },
+  {
+   "en": "S-sure, what is it? Um… Is there a problem?",
+   "sp": "Meru",
+   "ru": "Д-да, что такое?\nЭм... возникла какая-то проблема?"
+  },
+  {
+   "en": "Not a problem, per se, but something I'm curious\nabout. Seeing these teams get put together shows\nthe members have more commonalities than I thought.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не то чтобы проблема... просто любопытно стало.\nОбычно, когда собираются в команду, у участниц находится немало общего."
+  },
+  {
+   "en": "Y-yes, you're right. Teams are often put together\nbased on some sort of common ground.",
+   "sp": "Meru",
+   "ru": "Д-да, верно.\nЧаще всего команды создают на основе каких-то связей или общих интересов."
+  },
+  {
+   "en": "But… How do I put it… I feel like I can't find\nthat in Sirius Sugar.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но в случае с Сириус Шугар я почему-то\nникак не могу разглядеть, что же вас объединяет."
+  },
+  {
+   "en": "I just think it's rare that this team has members\nwith so many varying levels of motivation and\nattitudes.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Мне показалось, что команда, где у всех настолько разные\nмотивация и взгляды, — большая редкость."
+  },
+  {
+   "en": "Ahaha… A lot happened behind Sirius Sugar\nbeing formed…",
+   "sp": "Meru",
+   "ru": "Аха-ха... И правда, многое произошло,\nпрежде чем Сириус Шугар собрались вместе..."
+  },
+  {
+   "en": "Ohh… That's a way to get my interest piqued.\nCan we talk about how the team formed during\nyour break?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хм... звучит интригующе.\nПока перерыв, расскажешь, как вы сформировались?"
+  },
+  {
+   "en": "Oh, that's right, we haven't told you how we\ngot together, huh?",
+   "sp": "Meru",
+   "ru": "Точно, я ведь %usernameusernameuserna%-сану\nоб этом ещё ни разу не рассказывала."
+  },
+  {
+   "en": "Umm… Where should I start…?",
+   "sp": "Meru",
+   "ru": "Эм, с чего бы начать...?"
+  },
+  {
+   "en": "Wherever it's easiest for you, Meru.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Начинай с того места, с которого тебе самой удобнее."
+  },
+  {
+   "en": "Okay! Then, yeah, back then…",
+   "sp": "Meru",
+   "ru": "Поняла! Тогда... это было, кажется..."
+  },
+  {
+   "en": "I couldn't decide on a team and was anxious\nthat I might have to drop out…",
+   "sp": "Meru",
+   "ru": "История о том времени, когда я не могла найти команду\nи боялась, что меня отчислят —"
+  },
+  {
+   "en": "You were in danger of getting expelled?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ты уже тогда была на грани отчисления?!"
+  }
+ ],
+ "names": [
+  "All Sirius Sugar Members"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
