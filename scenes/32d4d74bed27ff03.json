@@ -1,0 +1,436 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 15:10",
+ "time": "2026-12-26T04:28:01Z",
+ "anchors": 64,
+ "gapFilled": 12,
+ "delta": 1469,
+ "lines": [
+  {
+   "en": "Sirius Sugar is back in the simulator again today.\nMeru practices her Flat Spin,\nwhile the other four run one-on-one Mock Battles.",
+   "ru": "И сегодня Сириус Шугар тренировались в симуляторе.\nМеру отрабатывала плоский штопор, а остальные четверо — дуэли один на один."
+  },
+  {
+   "en": "There! I've got you!",
+   "sp": "Chiyuru",
+   "ru": "Вот ты где! Пробью насквозь!"
+  },
+  {
+   "en": "That was close! Geez, you almost hit me!",
+   "sp": "Rami",
+   "ru": "Ой, чуть не попала!\nДа ну тебя! Ещё бы чуть-чуть, и задела бы!"
+  },
+  {
+   "en": "Well, obviously! I'm trying to hit you!\nHere comes another one!",
+   "sp": "Chiyuru",
+   "ru": "Так я и целилась в тебя, конечно! Лови ещё выстрел!"
+  },
+  {
+   "en": "Mock Battles with different opponents\nthan yesterday. It's quite interesting.",
+   "sp": "Nanairo",
+   "ru": "Менять соперниц по сравнению со вчерашним днём довольно увлекательно."
+  },
+  {
+   "en": "I'm getting a feel for how you fight, Nanairo.",
+   "sp": "Shirona",
+   "ru": "Я уже начала понимать привычки Нанаиро."
+  },
+  {
+   "en": "As am I! Now, let us go again!",
+   "sp": "Nanairo",
+   "ru": "И я ваши тоже!\nНу же, ещё разок!"
+  },
+  {
+   "en": "Eek!",
+   "sp": "Meru",
+   "ru": "Ой-ой!"
+  },
+  {
+   "en": "What?!",
+   "sp": "Nanairo",
+   "ru": "Что?!"
+  },
+  {
+   "en": "Yup, another spectacular crash from Meru.",
+   "sp": "Rami",
+   "ru": "О-о, сегодня она тоже эффектно грохнулась~"
+  },
+  {
+   "en": "What on earth… is she doing?\nShe's merely spinning around then crashing.",
+   "sp": "Nanairo",
+   "ru": "Чем это она... вообще там занимается?\nПросто крутится волчком и падает."
+  },
+  {
+   "en": "Controlling a unit in that state\nhas to be really hard.",
+   "sp": "Shirona",
+   "ru": "...Удерживать контроль над машиной в таком положении ужасно трудно."
+  },
+  {
+   "en": "%usernameusernameuserna%'s shouts echo through the simulated world.",
+   "ru": "Над виртуальным миром симулятора разнёсся грозный рёв %usernameusernameuserna%."
+  },
+  {
+   "en": "Your control's sloppy! In a real battle,\nthat crash could kill you! Do not close your eyes!\nControl your unit until the very end!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Контроль слабый! В реальном бою ты бы уже разбилась насмерть!\nНе закрывай глаза! Управляй машиной до самого конца!!"
+  },
+  {
+   "en": "Y-yes, siiir!",
+   "sp": "Meru",
+   "ru": "Так... то-о-очно, сэр~!"
+  },
+  {
+   "en": "I do hope Meru is all right…",
+   "sp": "Nanairo",
+   "ru": "Как бы Меру-сан там не пострадала..."
+  },
+  {
+   "en": "And then it's the next day.",
+   "ru": "И на следующий день —"
+  },
+  {
+   "en": "Mock Battles again today. \nChiyuru against Shirona, Nanairo against Rami.\nMeru, you'll continue flight training.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сегодня тоже учебные бои. Пары: Чиюру с Широной, Нанаиро с Рами.\nА... Меру отправляется на лётную тренировку."
+  },
+  {
+   "en": "Another new set of matchups?\nWhen does Meru get to join us?",
+   "sp": "Rami",
+   "ru": "Опять новые пары?\nА Меру когда уже к нам присоединится?"
+  },
+  {
+   "en": "Not yet. At this point, fighting you guys\nwouldn't benefit her or you.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Пока рано. Сейчас её бой с вами не пойдёт на пользу ни ей, ни вам."
+  },
+  {
+   "en": "Ngh… I'm sorry. I'll try not to crash today…",
+   "sp": "Meru",
+   "ru": "У-у, простите~. Я постараюсь больше не падать~."
+  },
+  {
+   "en": "The goal isn't to avoid crashing.\nIt's to learn to control the spin yourself.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Дело не в том, чтобы «стараться не упасть».\nТы должна научиться сама полностью контролировать машину."
+  },
+  {
+   "en": "Come on. Let's begin!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, погнали!"
+  },
+  {
+   "en": "Urggghhh!",
+   "sp": "Meru",
+   "ru": "Меру-сан..."
+  },
+  {
+   "en": "Meru…",
+   "sp": "Nanairo",
+   "ru": "Меру..."
+  },
+  {
+   "en": "And then it's been a week since\nthe start of intensive training.",
+   "ru": "— Прошла неделя с начала спецподготовки."
+  },
+  {
+   "en": "Same again today. Chiyu-Nana and Rami-Shiro.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так, сегодня тоже учебный бой. Чию-Нана и Рами-Широ."
+  },
+  {
+   "en": "You're making them sound like ship names!\nPlus, those are the same pairings as the first day!",
+   "sp": "Rami",
+   "ru": "Не называй нас так, будто мы парочки!\nДа и пары те же самые, что в первый день!"
+  },
+  {
+   "en": "Work out the details yourselves.\nI'll be over there doing flight training with Meru.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, вы там сами как-нибудь разберитесь.\nА я вон там с Меру лётной тренировкой займусь."
+  },
+  {
+   "en": "O-one moment, please!",
+   "sp": "Nanairo",
+   "ru": "П-подождите минуточку!"
+  },
+  {
+   "en": "Hm? What is it?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хм, что случилось?"
+  },
+  {
+   "en": "I understand what you are trying to accomplish\nwith this training, %usernameusernameuserna%.\nAnd I can feel the results for myself.",
+   "sp": "Nanairo",
+   "ru": "Разумеется, я понимаю замысел тренировок %usernameusernameuserna%-сана.\nИ их эффект я тоже ощущаю на себе."
+  },
+  {
+   "en": "After all this intensive training, my MG feels\nfar more natural to control than before, and\nI'm able to move it the way I want. But…",
+   "sp": "Nanairo",
+   "ru": "За время этих усиленных тренировок MG стал ощущаться куда естественнее, словно продолжение тела,\nи теперь я могу двигаться так, как задумала. Но..."
+  },
+  {
+   "en": "Honestly, you've improved beyond recognition.\nBefore, you could do the textbook moves well enough,\nbut your fundamentals weren't truly there.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, честно говоря, вас не узнать. Раньше вы хоть и делали всё вроде бы по инструкции,\nно самой базы у вас попросту не было."
+  },
+  {
+   "en": "Improving your fundamentals is essential\nif you want more precise formations.\nThese Mock Battles are a part of that training.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Чтобы повысить точность построения, отработка базовых навыков необходима.\nВ том числе и учебные бои."
+  },
+  {
+   "en": "You mean to say we should work on our individual\nskills before worrying about teamwork. I understand\nthat. However, you are being far too hard on Meru!",
+   "sp": "Nanairo",
+   "ru": "То есть перед тем как переходить к командной работе, нужно отточить личное мастерство?\nЭто я понимаю, но всё равно Меру-сан ужасно жалко!"
+  },
+  {
+   "en": "Nanairo points toward Meru,\nwho is operating the simulator alone.",
+   "ru": "Там, куда указала Нанаиро,\nМеру в одиночку работала на симуляторе."
+  },
+  {
+   "en": "As always, she's practicing her Flat Spin.\nHer unit loses lift and begins spiraling downward.",
+   "ru": "Разумеется, и сегодня у неё тренировка плоского штопора.\nПотеряв подъёмную силу, машина беспорядочно вращается."
+  },
+  {
+   "en": "That is some highly advanced training.\nI understand that now.",
+   "sp": "Shirona",
+   "ru": "...Это довольно сложная тренировка. Теперь я это понимаю."
+  },
+  {
+   "en": "But practicing just one move isn't gonna\nbe enough to win the real thing, right?",
+   "sp": "Chiyuru",
+   "ru": "Но разве, отрабатывая одно-единственное движение, сможешь победить в реальном бою?"
+  },
+  {
+   "en": "Moreover… I heard what you said to Meru.\nThat the team would have\none less person holding it back…",
+   "sp": "Nanairo",
+   "ru": "К тому же... я слышала твой разговор с Меру-сан!\nЧто на одну обузу станет меньше и всё такое..."
+  },
+  {
+   "en": "What?! What's wrong with you?!\nYou're bullying Meru to try to get her to quit?!",
+   "sp": "Rami",
+   "ru": "А-а?! Это ещё что такое?!\nТы хочешь затравить Меру и выгнать её из команды?!"
+  },
+  {
+   "en": "I want us to be stronger, but not like that.",
+   "sp": "Shirona",
+   "ru": "Я, конечно, хочу стать сильнее, но против такого я точно возражаю."
+  },
+  {
+   "en": "We must become stronger as our team of five!",
+   "sp": "Nanairo",
+   "ru": "Если и становиться сильнее, то только всем впятером!"
+  },
+  {
+   "en": "Is that all you have to say?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...И что дальше? Это всё, что вы хотели сказать?"
+  },
+  {
+   "en": "Why…! What would be the point in\nus getting stronger by casting one of us aside?!",
+   "sp": "Nanairo",
+   "ru": "Чт...!\nДаже если станешь сильнее, выбросив кого-то за борт!.."
+  },
+  {
+   "en": "Yay! I did it!\n%usernameusernameuserna%, I finally did it!",
+   "sp": "Meru",
+   "ru": "Ура, ура! Получилось!\n%usernameusernameuserna%-сан, у меня получилось!!"
+  },
+  {
+   "en": "Oh!",
+   "sp": "Chiyuru",
+   "ru": "О!"
+  },
+  {
+   "en": "Meru?! What do you mean, you did it…?",
+   "sp": "Nanairo",
+   "ru": "Меру-сан?!\nПолучилось... что именно?"
+  },
+  {
+   "en": "I learned to control the Flat Spin!\nJust like %usernameusernameuserna% asked!",
+   "sp": "Meru",
+   "ru": "Да! Как и велел %usernameusernameuserna%-сан,\nя научилась контролировать плоский штопор!"
+  },
+  {
+   "en": "And I can do it perfectly too!\nI did it 100 times in a row!",
+   "sp": "Meru",
+   "ru": "Ровно 100%!\nУ меня вышло 100 раз подряд!!"
+  },
+  {
+   "en": "A-a hundred times in a row?!",
+   "sp": "Nanairo, Chiyuru, Rami & Shirona",
+   "ru": "С-сто... сто раз подряд?!"
+  },
+  {
+   "en": "Well done, Meru! I knew you could do it!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Молодец, Меру!\nЯ знал, что у тебя получится!"
+  },
+  {
+   "en": "Thank you! Hehe, my heart\nwas really pounding for the last three!",
+   "sp": "Meru",
+   "ru": "Спасибо большое!\nЭхе-хе, на последних трёх попытках у меня аж сердце замирало!"
+  },
+  {
+   "en": "W-w-wait a second!\nWhat do you mean, 100 times in a row?!",
+   "sp": "Rami",
+   "ru": "П-п-погоди минутку!\nКак это — сто раз подряд?!"
+  },
+  {
+   "en": "You pulled off such a difficult maneuver…\nthat many times…?! Even succeeding once\nwould be an incredible feat…!",
+   "sp": "Nanairo",
+   "ru": "Такой сложнейший приём, и столько раз...?!\nЕго ведь даже один раз выполнить невероятно трудно...!"
+  },
+  {
+   "en": "Exactly. This is Meru's strength.\nHer extraordinary focus\nfinally got a chance to shine.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. Вот в чём главная сила Меру — её невероятная сосредоточенность сработала как надо."
+  },
+  {
+   "en": "Hehe…",
+   "sp": "Meru",
+   "ru": "Хе-хе..."
+  },
+  {
+   "en": "The signs were there from the beginning.\nEven in the initial workouts,\nMeru always finished first.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Признаки были с самого начала. Даже самые первые силовые упражнения\nМеру всегда заканчивала первой."
+  },
+  {
+   "en": "When focused, she performs at an extraordinary level.\nBut until now, it seemed like\nshe was avoiding doing so.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если она сосредоточится, то способна показать высочайший результат.\nНо до сих пор казалось, будто Меру сама этого избегает."
+  },
+  {
+   "en": "When I focus too much, I sometimes\nlose track of what's going on around me…\nand I end up making careless mistakes…",
+   "sp": "Meru",
+   "ru": "Просто когда я сосредотачиваюсь, иногда перестаю замечать всё вокруг...\nИ из-за этого начинаю постоянно ошибаться и чудить..."
+  },
+  {
+   "en": "I didn't want to fail and cause everyone trouble…\nBut the more I worried about it,\nthe more that became all I could think about.",
+   "sp": "Meru",
+   "ru": "Я не хотела ошибаться и доставлять всем неприятности...\nИ пока думала об этом, зациклилась только на страхе провала."
+  },
+  {
+   "en": "Aiming to succeed and aiming not to fail.\nThey may seem similar,\nbut they're fundamentally different.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Стремиться к успеху и бояться ошибиться —\nна первый взгляд звучит похоже, но по сути это совершенно разные вещи."
+  },
+  {
+   "en": "The first may sometimes end in failure, but it can\nalso lead to success. The second may keep you\nfrom failing, but it'll never bring you success.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "В первом случае ты можешь оступиться, но можешь и победить.\nА во втором, может, и не ошибёшься, но успеха не добьёшься никогда."
+  },
+  {
+   "en": "I see… So that's what Aoi meant\nwhen she said Meru had no intention of winning.",
+   "sp": "Chiyuru",
+   "ru": "Вот оно что... Значит, именно поэтому про нас говорили, что мы «не стремимся к победе»."
+  },
+  {
+   "en": "Exactly. First, I had to change Meru's mindset.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно так. Поэтому сначала нужно было\nперестроить мышление самой Меру."
+  },
+  {
+   "en": "Anyone can see that her focus is her strength.\nBut she'll never be able to make use of it\nunless she believes it herself.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Её сосредоточенность — достоинство, очевидное для каждого.\nНо пока она сама в это не поверит, толку от него не будет."
+  },
+  {
+   "en": "So I figured that if her focus was the reason she\nkept getting it wrong before, then I'd have her\nrack up successful experiences with that same focus.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Раз уж раньше она ошибалась из-за своей концентрации,\nя решил, что теперь она должна с её же помощью накопить опыт побед."
+  },
+  {
+   "en": "Hence… the Flat Spin?",
+   "sp": "Nanairo",
+   "ru": "И для этого... вы выбрали плоский штопор?"
+  },
+  {
+   "en": "Right. Of course, I also had her learn it\nbecause the Flat Spin's useful in its own right.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да. Ну и к тому же сам по себе плоский штопор — штука весьма практичная,\nтак что научиться ему точно не помешает."
+  },
+  {
+   "en": "You know the saying, \"The clever combatant\nimposes his will on the enemy, but does not allow\nthe enemy's will to be imposed on him\"?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Слышали изречение: «Искусный воин управляет противником и не даёт управлять собой»?"
+  },
+  {
+   "en": "Nope.",
+   "sp": "Rami",
+   "ru": "...Нету."
+  },
+  {
+   "en": "I do not.",
+   "sp": "Nanairo",
+   "miss": true
+  },
+  {
+   "en": "Never heard of it.",
+   "sp": "Chiyuru",
+   "ru": "Не-а, не слышала."
+  },
+  {
+   "en": "No.",
+   "sp": "Shirona",
+   "ru": "Нет."
+  },
+  {
+   "en": "Sorry.",
+   "sp": "Meru",
+   "ru": "...Простите."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "How can you not know Sun Tzu…? Well, anyway,\nthe point is that taking the initiative is crucial.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вы даже Сунь-цзы не знаете... Ну да ладно,\nглавная суть в том, как важно удерживать инициативу в бою."
+  },
+  {
+   "en": "Are you saying that\nthe Flat Spin is the key to doing so?",
+   "sp": "Nanairo",
+   "ru": "И плоский штопор станет ключом к этому... вы это хотите сказать?"
+  },
+  {
+   "en": "Precisely. It's highly useful for both attack\nand defense. Meru, use it to be bold\nand take the fight to the enemy.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Совершенно верно. Это крайне полезный приём и в атаке, и в обороне.\nНападай смело и решительно, Меру."
+  },
+  {
+   "en": "Understood!",
+   "sp": "Meru",
+   "ru": "Есть!"
+  },
+  {
+   "en": "So then, all our piloting skills have improved a ton!",
+   "sp": "Rami",
+   "ru": "Значит, теперь навыки пилотирования у нас у все-е-ех резко выросли?!"
+  },
+  {
+   "en": "Right. Which means the next step is finally…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Именно так. А раз так, то следующим этапом будет..."
+  },
+  {
+   "en": "Teamwork training with all five mem--",
+   "sp": "Nanairo",
+   "ru": "Тренировка командного взаимодействия впятером —"
+  },
+  {
+   "en": "Heading to the Student Council Office!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Идём в кабинет студсовета!!"
+  },
+  {
+   "en": "Why?!",
+   "sp": "All of Sirius Sugar",
+   "ru": "Почему?!"
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
