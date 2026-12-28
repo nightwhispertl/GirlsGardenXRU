@@ -1,0 +1,698 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-28T08:48:47Z",
+ "anchors": 106,
+ "gapFilled": 22,
+ "delta": 98674,
+ "lines": [
+  {
+   "en": "The footsteps of Christmas had started to take clear shape—on one such day……",
+   "ru": "В один из дней, когда приближение Рождества\nуже ощущалось во всём…"
+  },
+  {
+   "en": "(Hmm, the place I'm supposed to meet Sienna is here, right……?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Так, мы с Сиенной договаривались встретиться здесь, верно?..)"
+  },
+  {
+   "en": "Ahh, %usernameusernameuserna%, over here!",
+   "sp": "Sienna",
+   "ru": "О, %usernameusernameuserna%, я здесь!"
+  },
+  {
+   "en": "Oh, there you are. Sorry, I kept you waiting, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, вот ты где. Прости, долго ждала?"
+  },
+  {
+   "en": "It's fine, really. If anything, I should be the one thanking you— you came even though I just asked on a whim.",
+   "sp": "Sienna",
+   "ru": "Не-а, всё хорошо. Это тебе спасибо, что пришёл,\nхоть я и написала так внезапно."
+  },
+  {
+   "en": "You remember how I went shopping for Christmas outfits with everyone the other day? Ever since then, I've been really curious about the choir……",
+   "sp": "Sienna",
+   "ru": "Помнишь, мы недавно со всеми ходили покупать рождественские наряды?\nС тех пор у меня из головы не выходит церковный хор…"
+  },
+  {
+   "en": "Ah, you mean the outfit you're wearing right now?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, ты про тот самый наряд, который сейчас на тебе?"
+  },
+  {
+   "en": "(……That's a bit too revealing to call a choir outfit. B-but, now's not the time to think about that—I should listen to what Sienna has to say.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(…Хотя для церковного хора он, пожалуй, чересчур откровенный.\nН-нет, сейчас нужно внимательно выслушать Сиенну.)"
+  },
+  {
+   "en": "Yeah. I picked out the outfit myself, so I've been wondering what they actually do.",
+   "sp": "Sienna",
+   "ru": "Ага. Раз уж мы выбрали такую одежду,\nмне стало интересно, чем именно они занимаются."
+  },
+  {
+   "en": "When I looked it up, it said the choir's purpose is to \"reach people's hearts through song.\" Maybe it's because singing was my job, but that really caught my attention……",
+   "sp": "Sienna",
+   "ru": "Я поискала информацию… и оказалось, что хор «поддерживает сердца людей песней».\nНаверное, потому что пение было моей работой, это меня зацепило…"
+  },
+  {
+   "en": "I want to find out what kind of songs they sing and how they reach people……",
+   "sp": "Sienna",
+   "ru": "Мне захотелось узнать подробнее, какие песни они поют\nи как именно поддерживают людей…"
+  },
+  {
+   "en": "I see…… that's a very Sienna kind of perspective. With your position, it's probably hard to go out alone, right? I'm happy to keep you company as much as you need.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понятно… Очень в твоём духе, Сиенна.\nВ твоём положении одной гулять непросто, так что я с радостью составлю тебе компанию."
+  },
+  {
+   "en": "I'm sorry…… thank you, %usernameusernameuserna%.",
+   "sp": "Sienna",
+   "ru": "Прости за беспокойство… Спасибо, %usernameusernameuserna%."
+  },
+  {
+   "en": "Still, the choir's work, huh…… Aside from the fact that they sing, I don't really know much about it……",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но работа церковного хора, значит…\nКроме того, что они поют, я о них толком ничего и не знаю…"
+  },
+  {
+   "en": "…………",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "%usernameusernameuserna%? Are you okay?",
+   "sp": "Sienna",
+   "ru": "%usernameusernameuserna%, ты как, в порядке?"
+  },
+  {
+   "en": "Ah, right, sorry……! I guess I zoned out for a second there.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, ой, прости!..\nКажется, я на секунду задумался."
+  },
+  {
+   "en": "Are you sure? It's not like this is urgent, so we could always do it another time.",
+   "sp": "Sienna",
+   "ru": "Ты в порядке? Это ведь не срочно,\nможет, перенесём на другой раз?"
+  },
+  {
+   "en": "No, I'm fine. This much is nothing.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да нет, пустяки, я в норме."
+  },
+  {
+   "en": "—Ever since the battle with Izanami ended, my workload had actually exploded. I'm constantly busy and barely get a moment to rest—that's the reality of it.",
+   "ru": "После битвы с Изанами дел не убавилось — напротив, их стало в разы больше.\nПо правде говоря, я постоянно в бегах и почти не успеваю отдыхать."
+  },
+  {
+   "en": "%usernameusernameuserna%…… please don't push yourself too hard, okay?",
+   "sp": "Sienna",
+   "ru": "%usernameusernameuserna%… только не переутомляйся, ладно?"
+  },
+  {
+   "en": "I'm not pushing myself, so don't worry about it. Since I said I would, I'm going to spend today properly by your side, Sienna.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да я и не переутомляюсь, не волнуйся.\nРаз пообещал, значит, сегодня я целиком в твоём распоряжении."
+  },
+  {
+   "en": "……Alright. Then let's head somewhere we can relax first, and look things up together after that.",
+   "sp": "Sienna",
+   "ru": "…Хорошо. Тогда давай сначала зайдём\nв какое-нибудь спокойное место и поищем информацию вместе."
+  },
+  {
+   "en": "But really, please don't overdo it, okay?",
+   "sp": "Sienna",
+   "ru": "Но обещай, что не будешь себя загонять, хорошо?"
+  },
+  {
+   "en": "Of course. If I pass out, it'd just cause trouble for everyone, after all.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Конечно. Если я слягу, только подведу всех."
+  },
+  {
+   "en": "It's not about that at all……",
+   "sp": "Sienna",
+   "ru": "Ну вот, я же совсем не об этом…"
+  },
+  {
+   "en": "(……Even though he's smiling, he still looks a little tired.)",
+   "sp": "Sienna",
+   "ru": "(…%usernameusernameuserna% улыбается,\nно всё равно видно, что он немного устал.)"
+  },
+  {
+   "en": "(Every time I've been going through a hard time, he's been the one encouraging me to keep going……)",
+   "sp": "Sienna",
+   "ru": "(Когда я сама терзалась сомнениями,\n%usernameusernameuserna% столько раз поддерживал меня…)"
+  },
+  {
+   "en": "(I wish I could be the one supporting him back…… But in a moment like this, what should I even do?)",
+   "sp": "Sienna",
+   "ru": "(Вот бы и я могла стать ему опорой…\nНо что обычно делают в таких случаях?)"
+  },
+  {
+   "en": "...Being there for people's hearts, huh.",
+   "sp": "Sienna",
+   "ru": "…Поддержать чьё-то сердце, значит."
+  },
+  {
+   "en": "Sienna? What's wrong?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сиенна? Что такое?"
+  },
+  {
+   "en": "No, it's nothing. Let's go, %usernameusernameuserna%.",
+   "sp": "Sienna",
+   "ru": "Нет, ничего особенного.\nПошли, %usernameusernameuserna%."
+  },
+  {
+   "en": "Welcome!",
+   "sp": "Waitress",
+   "ru": "Добро пожаловать~!"
+  },
+  {
+   "en": "We stepped into a quiet café we'd found nearby and were led to a window seat.",
+   "ru": "Мы зашли в уютную кофейню неподалёку,\nи нас проводили к столику у окна."
+  },
+  {
+   "en": "Let's look it up online first. Sacred Choir... hymns... their work...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Для начала поищем в сети.\nЦерковный хор… гимны… деятельность…"
+  },
+  {
+   "en": "Sienna and I typed whatever words came to mind into our smart devices.",
+   "ru": "Мы с Сиенной принялись вбивать в смарт-устройство\nвсе слова, какие приходили в голову."
+  },
+  {
+   "en": "There's quite a lot of information coming up.",
+   "sp": "Sienna",
+   "ru": "Ого, сколько всего находится."
+  },
+  {
+   "en": "Um... \"The Sacred Choir's role is to praise love and glory through hymns and the like, and to convey their importance to people\"...",
+   "sp": "Sienna",
+   "ru": "Так… «Задача церковного хора — через гимны и песнопения\nвоспевать любовь и славу, донося их важность до людей»…"
+  },
+  {
+   "en": "Hmmm...?",
+   "sp": "Sienna",
+   "ru": "Хм-м...?"
+  },
+  {
+   "en": "You look like you're not entirely convinced.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "По лицу вижу — ответ тебя не убедил."
+  },
+  {
+   "en": "I just don't quite get how \"conveying\" something becomes being there for people.",
+   "sp": "Sienna",
+   "ru": "Я никак не могу понять, почему «доносить что-то»\nозначает «поддерживать людей»."
+  },
+  {
+   "en": "If it's just about conveying a message, then words would work too, right? Like how we're chatting right now, %usernameusernameuserna%.",
+   "sp": "Sienna",
+   "ru": "Если нужно просто донести мысль, можно ведь обойтись словами —\nкак мы с тобой, %usernameusernameuserna%, разговариваем прямо сейчас."
+  },
+  {
+   "en": "Then where does the necessity of singing come from...?",
+   "sp": "Sienna",
+   "ru": "Так зачем тогда делать это именно через песню?.."
+  },
+  {
+   "en": "I think it's the other way around — for the person who was comforted, singing happened to be the perfect medium, don't you think?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "То есть всё наоборот, понимаешь…"
+  },
+  {
+   "en": "It's like the order is reversed, you know...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...? What do you mean?",
+   "sp": "Sienna",
+   "ru": "…? В каком смысле?"
+  },
+  {
+   "en": "It's not that the song reached that person — it's that the person was the one seeking the song.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Не песня сама достучалась до человека,\nа человек сам нуждался именно в песне."
+  },
+  {
+   "en": "They were seeking the song... I think I get it, but I don't really...?",
+   "sp": "Sienna",
+   "ru": "Человек сам нуждался в песне…\nВроде понятно, а вроде и не совсем?.."
+  },
+  {
+   "en": "(Hmm... it seems this info is quite far from what Sienna was expecting...)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хм… похоже, всё это оказалось совсем не тем,\nчто Сиенна ожидала найти…)"
+  },
+  {
+   "en": "We kept researching for a while after that, but Sienna still seemed unsettled.",
+   "ru": "Мы ещё какое-то время искали вместе,\nно Сиенна так и не выглядела убеждённой."
+  },
+  {
+   "en": "Alright, let's try looking at it from a different angle!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ладно, давай сменим подход!"
+  },
+  {
+   "en": "Eh...?",
+   "sp": "Sienna",
+   "ru": "Э?"
+  },
+  {
+   "en": "When you're stuck like this, it's better to head to the scene than sit around thinking.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Когда вот так заходишь в тупик,\nлучше не ломать голову, а сходить и увидеть всё своими глазами."
+  },
+  {
+   "en": "If we go where the Sacred Choir actually performs, we might figure something out, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если заглянуть туда, где на самом деле выступает хор,\nможет, станет понятнее?"
+  },
+  {
+   "en": "Oh right, field research!",
+   "sp": "Sienna",
+   "ru": "Точно, разведка на местности!"
+  },
+  {
+   "en": "See, this place looks perfect, don't you think?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Смотри, вот это место отлично подойдёт, как думаешь?"
+  },
+  {
+   "en": "I showed Sienna the screen of my smart device.",
+   "ru": "Я повернул к Сиенне экран смарт-устройства."
+  },
+  {
+   "en": "Civic Hall?",
+   "sp": "Sienna",
+   "ru": "Городской концертный зал?"
+  },
+  {
+   "en": "It's usually open to the public, but apparently the Sacred Choir also holds their choir events here.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Обычно он открыт для всех жителей Сити,\nи, судя по всему, церковный хор тоже проводит там выступления."
+  },
+  {
+   "en": "So this is actually where the choir performs... Yeah, I like it. I want to see it.",
+   "sp": "Sienna",
+   "ru": "Место, где на самом деле поёт хор…\nДа, отличная идея. Хочу туда сходить."
+  },
+  {
+   "en": "Alright! Let's head over then!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вот и славно! Тогда выдвигаемся!"
+  },
+  {
+   "en": "Excuse me... It's empty and so quiet.",
+   "sp": "Sienna",
+   "ru": "Простите за вторжение… Никого нет, так тихо."
+  },
+  {
+   "en": "Nothing's booked today. I got permission from the staff, but no one should be showing up.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сегодня зал никто не бронировал.\nЯ спросил разрешения у сотрудника — вряд ли сюда кто-то зайдёт."
+  },
+  {
+   "en": "Sienna looks around the silent auditorium, then slowly makes her way up to the stage.",
+   "ru": "Окинув взглядом погружённый в тишину зал,\nСиенна неспешно поднялась на сцену."
+  },
+  {
+   "en": "An empty stage... It's a little lonely, but also kind of freeing...",
+   "sp": "Sienna",
+   "ru": "Пустая сцена… немного одиноко, но так спокойно…"
+  },
+  {
+   "en": "This is completely different from anywhere I've stood before... It's quiet, the air feels cold... There's no warmth at all...",
+   "sp": "Sienna",
+   "ru": "Совсем не похоже на те площадки, где я выступала раньше…\nТихо, воздух прохладный… ни жара, ни гула толпы…"
+  },
+  {
+   "en": "Sienna...?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сиенна?.."
+  },
+  {
+   "en": "Hm... Just a moment. I'll head back to you in a bit.",
+   "sp": "Sienna",
+   "ru": "М-м… подожди минутку. Я сейчас спущусь к тебе."
+  },
+  {
+   "en": "Sienna stays on the stage for a while, tilting her head as if listening to something, then makes her way back to my seat in the audience.",
+   "ru": "Постояв немного на сцене, словно к чему-то прислушиваясь,\nСиенна вернулась ко мне в зрительный зал."
+  },
+  {
+   "en": "In the soundless, dimly lit space, the two of us sit side by side in the front row.",
+   "ru": "В безмолвном полумраке зала\nмы сели рядом в первом ряду."
+  },
+  {
+   "en": "Did you figure anything out?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что-нибудь поняла?"
+  },
+  {
+   "en": "Hm... With just this alone, it's hard to say...",
+   "sp": "Sienna",
+   "ru": "Хм… нет, одной сцены всё-таки маловато…"
+  },
+  {
+   "en": "Well then, how about we watch one of the choir events held here? It'll be a video, but...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Тогда, может, посмотрим запись здешнего выступления хора?\nПусть это всего лишь видео, но…"
+  },
+  {
+   "en": "I pull out my Smart Device and open up the choir's performance logs uploaded to a video site.",
+   "ru": "Я достал смарт-устройство и открыл выложенную в сети\nзапись концерта церковного хора."
+  },
+  {
+   "en": "In the video, the choir is singing hymns in a solemn atmosphere...",
+   "ru": "На видео хор в торжественной тишине исполнял гимн, как вдруг —"
+  },
+  {
+   "en": "I wanna hear Justeon!",
+   "sp": "Child's Voice",
+   "ru": "«Хочу песенку про Джастиона!»"
+  },
+  {
+   "en": "Huh?",
+   "sp": "Sienna",
+   "ru": "А?"
+  },
+  {
+   "en": "Cutting through the taut silence, an innocent voice rings out from the audience.",
+   "ru": "Разрезая напряжённую тишину,\nиз зала раздался звонкий детский голосок."
+  },
+  {
+   "en": "Oh, hey there! Oh, I'm so sorry...",
+   "sp": "Parent-Like Voice",
+   "ru": "«Ой, тише! Боже, простите нас…»"
+  },
+  {
+   "en": "Hehe... It's perfectly fine, really.",
+   "sp": "Sacred Choir",
+   "ru": "«Хи-хи… ничего страшного, всё хорошо»."
+  },
+  {
+   "en": "The choir members exchange glances, then open their mouths with warm smiles—and",
+   "ru": "Певчие переглянулись,\nулыбнулись и запели —"
+  },
+  {
+   "en": "Go! Go! Justeon! Defeat the evil~♪ Go! Go! Justeon! For the sake of justice~♪",
+   "sp": "Sacred Choir",
+   "ru": "«Вперёд! Вперёд! Джастион! Сокруши зло~♪\nВперёд! Вперёд! Джастион! За правду в бой~♪»"
+  },
+  {
+   "en": "Whoa, they're really good...!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ого, как здорово поют!.."
+  },
+  {
+   "en": "In the video, the kids in the audience cheer and start singing along... until the choir and the children break into a full chorus of the theme song.",
+   "ru": "На видео дети в зале пришли в восторг и принялись подпевать…\nИ вскоре хор вместе с малышами уже дружно распевал заглавную песню шоу."
+  },
+  {
+   "en": "I guess a laid-back vibe like this works too... But why can they sing the Justeon theme song?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Надо же, оказывается, и так душевно бывает…\nХотя откуда они вообще знают песню Джастиона?"
+  },
+  {
+   "en": "...They must have been practicing for the kids.",
+   "sp": "Sienna",
+   "ru": "…………Наверное, репетировали её специально для детей."
+  },
+  {
+   "en": "Huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А?"
+  },
+  {
+   "en": "I turn to look, and Sienna's eyes as she watches the video seem somehow different from before.",
+   "ru": "Повернув голову, я заметил, что взгляд Сиенны, прикованный к экрану,\nстал совсем другим."
+  },
+  {
+   "en": "...Did you figure something out?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "…Ты что-то поняла?"
+  },
+  {
+   "en": "Mm... vaguely, at least.\nBut I think what I was looking for was in that scene.",
+   "sp": "Sienna",
+   "ru": "Да… пока ещё смутно, но…\nМне кажется, в этом видео было именно то, что я искала."
+  },
+  {
+   "en": "...That thing you said earlier.\nIt's not that the song reached them—it's that the person was seeking the song.",
+   "sp": "Sienna",
+   "ru": "…Ты ведь недавно сказал, %usernameusernameuserna%,\nчто не песня достучалась до человека, а он сам нуждался в ней."
+  },
+  {
+   "en": "I've been thinking about it... watching that choir sing a child's favorite song just for them...\nI think that's what it means, maybe.",
+   "sp": "Sienna",
+   "ru": "Я всё думала об этом… А когда увидела, как хор поёт для малышей\nих любимую песню… поняла: наверное, это и есть ответ."
+  },
+  {
+   "en": "Can you tell me?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Расскажешь?"
+  },
+  {
+   "en": "Yeah. I used to think singing was a one-way thing.\nThe listener and the performer...",
+   "sp": "Sienna",
+   "ru": "Ага. Я раньше думала, что пение — это что-то одностороннее.\nЕсть тот, кто поёт, и те, кто слушают…"
+  },
+  {
+   "en": "I always sang with the wish, \"please let it through, please let it through...\"\nBut I realize now—whether the person listening actually needs it, that matters too.",
+   "sp": "Sienna",
+   "ru": "Я всегда пела с мыслью: «Только бы дошло, только бы дошло…»\nНо не менее важно, нужна ли твоя песня тому, кто её слушает."
+  },
+  {
+   "en": "(...I see. Sienna's always been singing as the Singing Princess, huh.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(…Ну да. Сиенна ведь столько времени выступала как дива.)"
+  },
+  {
+   "en": "(Always being needed by someone, needed by everyone, and standing on stage for that reason... then it's no wonder she never noticed.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Она всегда была нужна публике, ради этого и выходила на сцену…\nНеудивительно, что раньше она об этом не задумывалась.)"
+  },
+  {
+   "en": "There are plenty of things in this world that only find meaning when they're needed.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "На свете полно вещей, которые обретают смысл\nтолько тогда, когда в них кто-то нуждается."
+  },
+  {
+   "en": "In that case... Sienna's singing was probably too special for everyone.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "В этом плане… твои песни, Сиенна,\nпросто были для всех слишком уж особенными."
+  },
+  {
+   "en": "Is that... really true...?",
+   "sp": "Sienna",
+   "ru": "Неужели всё и правда так?.."
+  },
+  {
+   "en": "I think it doesn't have to be in the form of a song. Just talking together like this, even that alone can help sort out your feelings and make you feel lighter.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хотя, по-моему, необязательно даже петь — вот как сейчас, когда мы просто говорим вдвоём,\nмысли и чувства уже приходят в порядок, и на душе становится легче."
+  },
+  {
+   "en": "Even if it's not as beautiful as a song, just talking, just having a dialogue—there must be a way it can save someone.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Пусть обычный разговор не так красив, как песня,\nно и он способен кого-то спасти."
+  },
+  {
+   "en": "...",
+   "sp": "Sienna"
+  },
+  {
+   "en": "...Then are the fans who were looking for me as the Singing Princess... do they still need my voice now...?",
+   "sp": "Sienna",
+   "ru": "…Значит, те фанаты, которым была нужна я как дива,\nдо сих пор нуждаются в моих песнях?.."
+  },
+  {
+   "en": "And besides... me, who's been distancing herself from singing...\nI'm probably still not doing the right thing...",
+   "sp": "Sienna",
+   "ru": "И то, что я сейчас держусь от пения подальше…\nнаверное, всё-таки неправильно?.."
+  },
+  {
+   "en": "Sienna murmurs something to herself, lost in thought, but her words are hard to make out.",
+   "ru": "Сиенна задумчиво пробормотала что-то себе под нос,\nно я не смог разобрать слов."
+  },
+  {
+   "en": "...Ah.",
+   "sp": "Sienna",
+   "ru": "...А."
+  },
+  {
+   "en": "Sienna? What's wrong?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сиенна? Что такое?"
+  },
+  {
+   "en": "You told me before, right. Not to sing for the crowd, but to sing for the one person I truly want to make happy.",
+   "sp": "Sienna",
+   "ru": "Ты ведь говорил мне раньше: не нужно петь для толпы,\nсначала просто спой для того, кого действительно хочешь «порадовать»."
+  },
+  {
+   "en": "Do what I want to do.",
+   "sp": "Sienna",
+   "ru": "Сделай то, чего хочешь сама."
+  },
+  {
+   "en": "A-ah. Yeah, I did say that.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, да. Было такое."
+  },
+  {
+   "en": "...I think that's what it means.",
+   "sp": "Sienna",
+   "ru": "…Наверное, так оно и есть."
+  },
+  {
+   "en": "Hey, %usernameusernameuserna%.\nIf you're tired, how about you rest here?",
+   "sp": "Sienna",
+   "ru": "Слушай, %usernameusernameuserna%.\nЕсли ты устал, может, отдохнёшь здесь?"
+  },
+  {
+   "en": "Huh, what's with you all of a sudden?\nAnd \"rest here\" means on Sienna's lap?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Э, с чего вдруг?\nСтоп, «отдохнёшь здесь» — это ты про свои колени?!"
+  },
+  {
+   "en": "Mm... hehe~\nCome on, no need to be shy.",
+   "sp": "Sienna",
+   "ru": "Угу… хи-хи♪ Ну же, не стесняйся."
+  },
+  {
+   "en": "Sienna smiles softly, almost like a gentle breeze, and pats her lap with small, light taps.",
+   "ru": "Мягко и тепло улыбнувшись, Сиенна\nлегонько похлопала ладонью по своим коленям."
+  },
+  {
+   "en": "Come on, don't be shy. You really do look tired today.",
+   "sp": "Sienna",
+   "ru": "Давай, не скромничай. Я же вижу,\nчто сегодня ты и правда устал, %usernameusernameuserna%."
+  },
+  {
+   "en": "You've been going through so much lately, haven't you...",
+   "sp": "Sienna",
+   "ru": "В последнее время тебе столько всего пришлось вынести…"
+  },
+  {
+   "en": "If \"going through a lot\" means that, then I guess so...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, не без этого, конечно…"
+  },
+  {
+   "en": "After everything with Izanami... even once it's all settled, you're always the one everyone leans on...",
+   "sp": "Sienna",
+   "ru": "Сначала история с Изанами, а когда всё улеглось,\nвсе снова стали полагаться на тебя, %usernameusernameuserna%…"
+  },
+  {
+   "en": "But you're too kind to turn anyone down. Today, you even carved out time to look into things for me, and brought me all the way here...",
+   "sp": "Sienna",
+   "ru": "А ты слишком добрый, чтобы отказать — вот и сегодня\nвыделил время ради меня, помогал искать информацию, привёл сюда…"
+  },
+  {
+   "en": "...There's no need to go out of your way for me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "…Не нужно так беспокоиться из-за этого."
+  },
+  {
+   "en": "No, I'm serious. Right now, this is what I want to do.",
+   "sp": "Sienna",
+   "ru": "Дело не в этом. Сейчас я сама этого хочу."
+  },
+  {
+   "en": "I couldn't tell how she'd come to this realization, but there was a steady, unshakeable light in Sienna's eyes.",
+   "ru": "Не знаю, к какой именно мысли она пришла,\nно в глазах Сиенны светилась твёрдая решимость."
+  },
+  {
+   "en": "...If you put it that way, I guess I'll take you up on it.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "…Раз ты так говоришь, то, пожалуй, не откажусь."
+  },
+  {
+   "en": "Hehe, I'm glad. Then... go ahead.",
+   "sp": "Sienna",
+   "ru": "Хи-хи, вот и хорошо.\nТогда прошу."
+  },
+  {
+   "en": "A little nervously, I lay down and rested my head on her lap.",
+   "ru": "Слегка смущаясь, я лёг\nи опустил голову на колени Сиенны."
+  },
+  {
+   "en": "We sat in silence for a while, and then the fatigue I'd been holding back finally caught up with me. Sleepiness crept in.",
+   "ru": "Мы немного посидели в тишине,\nи тут на меня разом навалилась вся накопленная усталость, клоня в сон."
+  },
+  {
+   "en": "La-la~... la-la-la~~♪",
+   "sp": "Sienna",
+   "ru": "Ла-ла~… ла-ла-ла~~♪"
+  },
+  {
+   "en": "(Hm... this is... a lullaby...?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хм… это что… колыбельная?..)"
+  },
+  {
+   "en": "My vision blurred, my thoughts grew hazy, and that beautifully soothing melody wrapped around my fading consciousness.",
+   "ru": "Пока зрение и мысли постепенно расплывались,\nневероятно нежная мелодия мягко окутала моё сознание."
+  },
+  {
+   "en": "(So reassuring... gentle... warm... I wish I could just listen forever... but... I'm so sleepy...)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Как же спокойно… так нежно… и тепло…\nХочется слушать… бесконечно… но глаза… слипаются…)"
+  },
+  {
+   "en": "Feeling the gentle comfort of her hand stroking my hair, my consciousness slowly drifted down into dreams—",
+   "ru": "Чувствуя, как её ладонь ласково гладит меня по голове,\nя незаметно провалился в сон —"
+  },
+  {
+   "en": "Hoo... hoo...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hm... are you already asleep?",
+   "sp": "Sienna",
+   "ru": "М-м… уже уснул?.."
+  },
+  {
+   "en": "(But I want to sing just a little longer... It'll be fine, right? As long as I don't wake you up...?)",
+   "sp": "Sienna",
+   "ru": "(Но мне хочется попеть ещё чуть-чуть…\nЕсли не разбужу его, ничего ведь страшного?..)"
+  },
+  {
+   "en": "La-la-la... la-la~~la~~♪",
+   "sp": "Sienna",
+   "ru": "Ла-ла-ла… ла-ла~~ ла~~♪"
+  },
+  {
+   "en": "(...Not singing for a crowd... but first, singing for someone I truly want to make happy.)",
+   "sp": "Sienna",
+   "ru": "(…Петь не для толпы,\nа сначала для того, кого я действительно хочу «порадовать».)"
+  },
+  {
+   "en": "(That must be what it means to truly want to be close to someone's heart.)",
+   "sp": "Sienna",
+   "ru": "(Наверное, это и значит — «поддержать чьё-то сердце».)"
+  },
+  {
+   "en": "(So right now, I'm here for just one person—singing close to your heart...)",
+   "sp": "Sienna",
+   "ru": "(Поэтому сейчас я хочу быть рядом лишь с твоим сердцем…)"
+  },
+  {
+   "en": "(I just want to sing... only for you...)",
+   "sp": "Sienna",
+   "ru": "(И петь только для тебя одного…)"
+  }
+ ],
+ "names": [
+  "Parent-Like Voice",
+  "Sacred Choir"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
