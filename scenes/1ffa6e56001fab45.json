@@ -1,0 +1,145 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 17:10",
+ "time": "2026-12-28T21:03:59Z",
+ "anchors": 21,
+ "gapFilled": 5,
+ "delta": 73585,
+ "lines": [
+  {
+   "en": "As I walked through the shopping district, I ran into Hiiro in a Pilot suit.",
+   "ru": "Прогуливаясь по торговой улице,\nя столкнулся с Хииро в пилотском костюме."
+  },
+  {
+   "en": "%usernameusernameuserna%, what a small world.",
+   "sp": "Hiiro",
+   "ru": "%usernameusernameuserna%, какое совпадение встретиться здесь."
+  },
+  {
+   "en": "Hey, Hiiro. Are you going shopping in that... that outfit?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Привет, Хииро. Ты... за покупками в таком виде пошла?"
+  },
+  {
+   "en": "I know a lewd outfit isn't ideal for shopping, but I'm trying to get used to it.",
+   "sp": "Hiiro",
+   "ru": "Понимаю, что наряд непристойный и для покупок не подходит,\nно мне нужно к нему привыкнуть."
+  },
+  {
+   "en": "Get used to it... why?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Привыкнуть... зачем?"
+  },
+  {
+   "en": "It's because this outfit is different from what I usually wear.\nIf I'm not used to it, I won't be able to move normally.\nPlus, there may be times I have to operate outside the aircraft.",
+   "sp": "Hiiro",
+   "ru": "Раз одежда непривычная, без практики не смогу двигаться как обычно.\nДа и вдруг придётся выбираться из кабины и действовать пешком."
+  },
+  {
+   "en": "For that kind of situation, I wanted to get used to the Pilot suit day to day,\nand I was looking for portable rations that are easy to keep on hand.",
+   "sp": "Hiiro",
+   "ru": "На такой случай ношу костюм в быту, чтобы привыкнуть,\nи присматриваю компактные пайки, которые удобно носить с собой."
+  },
+  {
+   "en": "They're good for replenishing nutrition during long operations.\nIf I ever get stranded, I can keep my stamina up for a while.",
+   "sp": "Hiiro",
+   "ru": "И для долгой операции пригодится, и если заблужусь,\nсмогу дольше продержаться."
+  },
+  {
+   "en": "Getting stranded in a Pilot suit... I think that'd be quite the situation...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Потеряться в горах в одном пилотском костюме —\nэто какая-то совсем экстремальная ситуация..."
+  },
+  {
+   "en": "I also came to check out ropes and other compact survival gear.\nUnlike a coat, this suit has limited space for stashing things.",
+   "sp": "Hiiro",
+   "ru": "Ещё ищу верёвку и мелкое снаряжение для выживания.\nВ отличие от плаща, в этот костюм много не спрячешь."
+  },
+  {
+   "en": "(Hiiro, where do you even intend to go in that Pilot suit...?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хииро, куда это ты собралась в пилотском костюме?..)"
+  },
+  {
+   "en": "Well, it's great that you're prepared. I should take notes on that.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, предусмотрительность — это хорошо. Мне бы тоже поучиться."
+  },
+  {
+   "en": "%usernameusernameuserna%, want to buy something?\nThen I can show you around.",
+   "sp": "Hiiro",
+   "ru": "Ты тоже хочешь что-то купить, %usernameusernameuserna%?\nТогда я тебя провожу."
+  },
+  {
+   "en": "Is that okay? I've been bored, so this works perfectly...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Можно? Я как раз свободен, так что с удовольствием..."
+  },
+  {
+   "en": "Sure. I'll take you to my favorite shop.",
+   "sp": "Hiiro",
+   "ru": "Угу, покажу свой любимый магазинчик."
+  },
+  {
+   "en": "It's a place where you can get rare materials that aren't usually sold elsewhere.\nThey also have mushrooms that numb pain, which come in handy when injured.",
+   "sp": "Hiiro",
+   "ru": "Там продают редкие штуки, которых больше нигде нет.\nНапример, грибы, от которых перестаёшь чувствовать боль. Удобно при ранении."
+  },
+  {
+   "en": "...Wait!\nWhat kind of shop are you trying to take me to!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...?! Погоди-ка минутку!\nВ какой ещё магазин ты меня ведёшь?!"
+  },
+  {
+   "en": "And so, I was led around to shady shops by Hiiro,\nand ended up buying nothing...",
+   "ru": "В итоге Хииро потаскала меня по каким-то подозрительным лавкам,\nи я так ничего и не купил..."
+  },
+  {
+   "en": "Hiiro, don't buy anything too weird, okay?\nAnd don't go into the mountains in that Pilot suit, either.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Хииро, только не покупай всякую подозрительную дрянь, ладно?\nИ в горы в пилотском костюме не ходи!"
+  },
+  {
+   "en": "...Not allowed?",
+   "sp": "Hiiro",
+   "miss": true
+  },
+  {
+   "en": "No. That suit is issued equipment. It's fine to wear it around to get used to it,\nbut going into the mountains is definitely taking it too far.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нельзя. Этот костюм — казённое снаряжение. Носить его,\nчтобы привыкнуть, ещё ладно, но лезть в нём в горы — перебор..."
+  },
+  {
+   "en": "...%usernameusernameuserna%, you sound kind of like someone who looks out for me.",
+   "sp": "Hiiro",
+   "ru": "...%usernameusernameuserna%, ты сейчас прямо как отец."
+  },
+  {
+   "en": "Huh... Do I look that old?\nOr was I being noisy!?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А?.. Н-неужели я так старо выгляжу?\nИли слишком ворчу?!"
+  },
+  {
+   "en": "No, I didn't mean that in a bad way...\nThe way you properly look out for me is really familiar.",
+   "sp": "Hiiro",
+   "ru": "Нет, я не в плохом смысле.\n...Просто тем, как внимательно за мной присматриваешь, ты на него похож."
+  },
+  {
+   "en": "I felt a bit nostalgic. Thank you.\nI won't go into any dangerous places.",
+   "sp": "Hiiro",
+   "ru": "Даже тепло на душе стало. Спасибо.\nВ опасные места не полезу, обещаю."
+  },
+  {
+   "en": "Ah... I'm glad to hear that.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, угу... ну и славно."
+  },
+  {
+   "en": "As Hiiro left,\ntheir expression seemed slightly more relaxed...",
+   "ru": "Уходящая Хииро, как мне показалось,\nедва заметно улыбнулась..."
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
