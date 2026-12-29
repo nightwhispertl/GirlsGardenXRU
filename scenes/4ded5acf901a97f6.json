@@ -1,0 +1,495 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-29T14:48:08Z",
+ "anchors": 57,
+ "gapFilled": 36,
+ "delta": 10004,
+ "lines": [
+  {
+   "en": "Flute's unit takes the full force of Fee's attack.\nThe damage is severe enough to take Flute\nout of the battle.",
+   "ru": "Похоже, всё решено..."
+  },
+  {
+   "en": "A battle, huh?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ха-а... ха-а... ха-а..."
+  },
+  {
+   "en": "Hah, hah, hah…",
+   "sp": "Fee",
+   "ru": "Ха-а, ха-а, ха-а..."
+  },
+  {
+   "en": "Ugh, I lost…",
+   "sp": "Flute",
+   "ru": "...У-у, я проиграла..."
+  },
+  {
+   "en": "Flute and Fee talk on the open channel.",
+   "ru": "По открытому каналу связи Флют обращается к Фи."
+  },
+  {
+   "en": "Why did you take my final attack? You could\nhave narrowly dodged it…",
+   "sp": "Fee",
+   "ru": "...Почему ты приняла последнюю атаку?\nТы же могла уклониться в последний момент..."
+  },
+  {
+   "en": "Ehehe… Like Sienna said, a sense of danger\nis needed to captivate an audience onstage.",
+   "sp": "Flute",
+   "ru": "Эхе-хе... Сиенна-чан как-то сказала:\nна сцене именно риск приковывает взгляды зрителей."
+  },
+  {
+   "en": "Fee, your last attack was amazing! Ehehe, you\nshone so brightly!",
+   "sp": "Flute",
+   "ru": "От последнего удара Фи-чан... я просто не смогла отвести глаз.\nЭхе-хе, это было невероятно мило и по-настоящему «эффектно», Фи-сан!"
+  },
+  {
+   "en": "I…",
+   "sp": "Fee",
+   "ru": "Я..."
+  },
+  {
+   "en": "Does this mean… I've made my choice?",
+   "sp": "Fee",
+   "ru": "Я... смогла сделать выбор...?"
+  },
+  {
+   "en": "(It seems like she still doesn't know what to do\nwith herself after choosing…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Наверняка она всё ещё не до конца осознала собственный выбор...)"
+  },
+  {
+   "en": "(But… I'm positive she's grown today. I bet she\ncan feel that more keenly than anyone.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Но... сегодняшний день точно поможет Фи вырасти.\nИ она сама чувствует это острее всех.)"
+  },
+  {
+   "en": "Whoa, stop!\nWe stand down.",
+   "sp": "Evi",
+   "ru": "Ой-ой, стоп, стоп!\nМы сдаёмся."
+  },
+  {
+   "en": "Huh? Is it over already?",
+   "sp": "Julia",
+   "ru": "А? Уже всё?"
+  },
+  {
+   "en": "Flute's down… To make it any further, we'd need\nthe whole team at full strength.",
+   "sp": "Evi",
+   "ru": "Ну, Флют ведь подбили...\nДальше идти без полного состава в лучшей форме будет тяжеловато."
+  },
+  {
+   "en": "Yeah. The damage probably isn't that major…\nbut Treble Quintet isn't a team without all five\nof us.",
+   "sp": "Layla",
+   "ru": "Верно. Повреждения, может, и небольшие...\nно Требл Квинтет — это команда, только когда мы все вместе."
+  },
+  {
+   "en": "(Good call. They understand themselves well\nenough to know when to call it quits.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Как и ожидалось.\nОни отлично знают свои сильные стороны и понимают, когда пора отступить.)"
+  },
+  {
+   "en": "Treble Quintet withdraws while protecting Flute.\nAs they leave, Evi gives me a shout.",
+   "ru": "Прикрывая Флют, Требл Квинтет начинает отход.\nНапоследок Эви окликает нас."
+  },
+  {
+   "en": "Good luck. From what I saw, Chaos Maiden looks\nlike an entirely different team.",
+   "sp": "Evi",
+   "ru": "Ну что ж, удачи вам. Глядя на вас сейчас, я поняла,\nчто вы уже совсем не та Хаос Мейден, которую мы знали раньше."
+  },
+  {
+   "en": "Thanks, but they've still got tons of room to grow.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. И Хаос Мейден ещё будет расти дальше, вот увидишь."
+  },
+  {
+   "en": "Ahaha, that's a scary thought. But you're probably\nright… We'll have to keep training so we don't\nlose next time.",
+   "sp": "Evi",
+   "ru": "...Аха-ха, вот это уже пугает. Когда %usernameusernameuserna% так говорит,\nнаверняка так и будет... Нам тоже нельзя отставать."
+  },
+  {
+   "en": "GGs, Chaos Maiden! Fee's final attack was\nes amazing!",
+   "sp": "Flute",
+   "ru": "Тогда, все из Хаос Мейден, отличная работа!\nФи-чан, ваш последний удар был просто супер-пупер милым!"
+  },
+  {
+   "en": "With those words, Treble Quintet leaves. We\nwatch their units get smaller and smaller until\nthey're completely out of sight.",
+   "ru": "Оставив эти слова, Требл Квинтет поворачиваются к нам спиной.\nВскоре силуэты их машин тают вдали."
+  },
+  {
+   "en": "(They saw us off with a smile even after losing…\nThanks, guys.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(...Проиграли, а всё равно провожают нас с улыбкой. Спасибо.)"
+  },
+  {
+   "en": "Oh yeah, I saw the end of your battle, Fee!\nYou were awesome! I didn't know you could\npilot like that!",
+   "sp": "Julia",
+   "ru": "Кстати, Фи-чан, я видела твой последний приём!\nЭто было так круто! Ты, оказывается, и так умеешь!"
+  },
+  {
+   "en": "Really…?",
+   "sp": "Fee",
+   "ru": "Точно...?"
+  },
+  {
+   "en": "Yeah, I've never seen you get that intense. I'm\nkind of happy, actually.",
+   "sp": "Anis",
+   "ru": "Да уж, я тоже немного обрадовалась,\nувидев, как отчаянно ты бросилась вперёд."
+  },
+  {
+   "en": "Intense…",
+   "sp": "Fee",
+   "ru": "...Отчаянно."
+  },
+  {
+   "en": "Yes… You were different than I've ever seen you\nbefore, Fee… I think this new version of you is\nwonderful.",
+   "sp": "Saya",
+   "ru": "Да... Вы были не похожи на прежнюю Фи-сан.\n...И мне кажется, такой вы просто великолепны."
+  },
+  {
+   "en": "Sounds like we're all trying to change in our own\nways. Fee, me… Chaos Maiden as a team…",
+   "sp": "Cuilan",
+   "ru": "Пусть и по-своему, но мы меняемся.\nИ Фи, и я... и вся команда Хаос Мейден."
+  },
+  {
+   "en": "Change…",
+   "sp": "Julia",
+   "ru": "...Меняемся, значит."
+  },
+  {
+   "en": "Oh? I'm the same as ever. I'm gonna create lots\nof trouble and force you to pay attention to me.",
+   "sp": "Anis",
+   "ru": "Ой, а я вот останусь прежней!\nБуду и дальше доставлять всем хлопоты и требовать к себе кучу внимания♪"
+  },
+  {
+   "en": "Can't you change too?",
+   "sp": "Cuilan",
+   "ru": "Вот в этом как раз стоило бы измениться."
+  },
+  {
+   "en": "On the monitor, Fee is smiling slightly. In that\nexpression, I can sense that something really\nis different about her.",
+   "ru": "На мониторе Фи едва заметно улыбнулась.\nВ её выражении лица было что-то новое, непохожее на прежнюю её."
+  },
+  {
+   "en": "Maybe that's why the mood amongst Chaos\nMaiden feels lighter than before. It's certainly\nproof that they're changing.",
+   "ru": "Почувствовав эту перемену, атмосфера в Хаос Мейден стала светлее, чем когда-либо.\n...Верное доказательство того, что команда уверенно меняется."
+  },
+  {
+   "en": "Okay, let's save the celebration for later. Once\nwe're out of the Primal Belt, we'll be in…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ладно, радоваться пока рано.\nДальше нас ждёт то, что лежит за пределами Первобытного пояса —"
+  },
+  {
+   "en": "The Crystal Belt.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Кристаллический пояс."
+  },
+  {
+   "en": "So this is the Crystal Belt. I've heard of it, but…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— Так вот он какой, Кристаллический пояс.\nЯ слышал о нём, но..."
+  },
+  {
+   "en": "Oh? You've never been this deep before?",
+   "sp": "Julia",
+   "ru": "А? Ты впервые зашёл так глубоко?"
+  },
+  {
+   "en": "This is the third level, after the Cave Belt and the\nPrimal Belt.",
+   "sp": "Cuilan",
+   "ru": "Это третий уровень, следующий за Пещерным и Первобытным поясами."
+  },
+  {
+   "en": "The academy has conducted expeditions down\nhere before, but no further.",
+   "sp": "Cuilan",
+   "ru": "На данный момент это самый глубокий район,\nкоторый когда-либо исследовала Академия."
+  },
+  {
+   "en": "We've been here before, but we didn't stay for\nlong.",
+   "sp": "Fee",
+   "ru": "Мы тоже здесь бывали, но\nнадолго никогда не задерживались."
+  },
+  {
+   "en": "Yeah. It's rare for teams to set up a base down\nhere. I've heard Trinity Jewel dives down here\npretty often, though.",
+   "sp": "Anis",
+   "ru": "Верно. Мало какая команда выбирает это место своей базой.\nХотя, кажется, Тринити Джуэл сюда погружаются."
+  },
+  {
+   "en": "There aren't many teams at the academy who\nhave made it to the Crystal Belt.",
+   "sp": "Saya",
+   "ru": "Даже во всей Академии найдётся не так много команд,\nимеющих опыт в Кристаллическом поясе."
+  },
+  {
+   "en": "I've heard that Maze dives to the Crystal Belt\nwere suspended for a while.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Говорят, исследование Лабиринта уже долгое время\nзастопорилось именно на Кристаллическом поясе."
+  },
+  {
+   "en": "Yes. The gravitational abnormalities are stronger\nhere, so you need high Maze aptitude to be up to\nthe challenge.",
+   "sp": "Cuilan",
+   "ru": "Да. На этом уровне гравитационные аномалии куда сильнее,\nпоэтому без высокой совместимости с Лабиринтом действовать здесь крайне трудно."
+  },
+  {
+   "en": "But the biggest reason is the special Maze Shifters\nthat inhabit the Crystal Belt…",
+   "sp": "Cuilan",
+   "ru": "...И главная причина — особые мейз-шифтеры,\nобитающие в Кристаллическом поясе..."
+  },
+  {
+   "en": "Oh, is that Kakou?! %usernameusernameuserna%!",
+   "sp": "Meru",
+   "ru": "Ой! А вон там разве не «Касумико»?!\n%usernameusernameuserna%-са-ан!"
+  },
+  {
+   "en": "Meru! Wait, you guys made it down to the Crystal\nBelt? Color me surprised.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Меру...!\nНе ожидал, что вы смогли спуститься аж до Кристаллического пояса."
+  },
+  {
+   "en": "There aren't any other teams behind them. It looks\nlike they got here all on their own.",
+   "ru": "За ними больше никого нет.\nПохоже, они пришли сюда без помощи других команд."
+  },
+  {
+   "en": "You've improved quite a bit to make it down here,\nSirius Sugar…",
+   "sp": "Saya",
+   "ru": "Все из Сириус Шугар,\nвы стали настолько сильны, что добрались сюда..."
+  },
+  {
+   "en": "Yes, I think we've grown a lot!",
+   "sp": "Nanairo",
+   "ru": "Да, мы ведь тоже не стоим на месте и растём!"
+  },
+  {
+   "en": "Yeah, we have! I'm a ally different Rami than\nI used to be! So, now that we're here, do we\nfight or what?",
+   "sp": "Rami",
+   "ru": "Ага-ага! Рами и остальные уже не те, что раньше!\n...Ну и что, раз уж встретились здесь, будем драться?"
+  },
+  {
+   "en": "Ahaha, let's do it! You're the one who got us into\nthis slump, so you're the perfect final opponent!",
+   "sp": "Julia",
+   "ru": "...Аха-ха, мне нравится! Сириус Шугар, которые выбили нас из колеи,\nстановятся последним препятствием на нашем пути здесь!"
+  },
+  {
+   "en": "Julia… Okay! This time, we're the ones challenging\nyou! We've gotten stronger since then… so we\nwon't lose!",
+   "sp": "Meru",
+   "ru": "Юлия-сан... Да! На этот раз вы в роли бросающих вызов.\nС тех пор мы стали ещё сильнее... и ни за что не проиграем!"
+  },
+  {
+   "en": "(I guess it's fate… Same situation, different\nlocation. Sheesh… Now this is a battle I have\nto wat--)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Вот так ирония судьбы... Та же самая расстановка, только роли поменялись.\nЧёрт... От такого боя глаз не оторв—)"
+  },
+  {
+   "en": "I understand your enthusiasm, but combat in the\nCrystal Belt is suicidal.",
+   "sp": "Nanairo",
+   "ru": "...Вы, конечно, здорово раззадорились, но\nустраивать бой в Кристаллическом поясе — чистое самоубийство."
+  },
+  {
+   "en": "Yeah! We've made it all the way to the Crystal\nBelt! There are much more exciting things to do!\nObservation! Investigation! Taking samples!",
+   "sp": "Chiyuru",
+   "ru": "Вот-вот! Мы же наконец-то попали в драгоценный Кристаллический пояс?!\nТут дел полно и поважнее драки! Наблюдения! Замеры! Сбор образцов!"
+  },
+  {
+   "en": "It's a competition, so we won't be taking any\nsamples, but I agree. The Maze Shifters are far\nmore dangerous than in the Primal Belt.",
+   "sp": "Cuilan",
+   "ru": "...У нас всё же соревнование, так что сбором мы заниматься не будем, но я согласна.\nУгроза от здешних мейз-шифтеров не идёт ни в какое сравнение с Первобытным поясом."
+  },
+  {
+   "en": "Oh, no fighting? In that case, maybe if my\ngun goes off accidentally…",
+   "sp": "Anis",
+   "ru": "Ой? Не будем драться? Ну тогда в такой ситуации\nможно случайно нажать на спуск и сделать вид, будто выстрел сорвался—"
+  },
+  {
+   "en": "If you do that, we're leaving you down here.",
+   "sp": "Cuilan",
+   "ru": "Сделаешь так — и мы оставим тебя здесь одну."
+  },
+  {
+   "en": "So it's a truce for now?",
+   "sp": "Shirona",
+   "ru": "...То есть, временное перемирие?"
+  },
+  {
+   "en": "Yeah, it's way better that way! Look at all the huge\ncrystals! I've heard about this place, but seeing it\nin person is something else!",
+   "sp": "Chiyuru",
+   "ru": "Именно! Эй, гляньте на тот огромный кристалл!\nЯ о них слышала, но вживую это просто потрясающее зрелище...!"
+  },
+  {
+   "en": "Um, s-sorry…\nI got ahead of myself, and I didn't consult with\nmy team…",
+   "sp": "Meru",
+   "ru": "...Э-э, п-простите.\nЧто-то я одна вперёд вырвалась..."
+  },
+  {
+   "en": "No, Julia's the one who suggested it…\n%usernameusernameuserna%, are you fine with\nthis decision?",
+   "sp": "Cuilan",
+   "ru": "Затеяла это всё Юлия, так что...\nА у вас, %usernameusernameuserna%-сан, возражений нет?"
+  },
+  {
+   "en": "Yeah, no complaints from me.\nFrom here on out, it's uncharted territory for me…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, возражений нет.\nДальше уже начинается неизведанный уровень..."
+  },
+  {
+   "en": "Julia, let's not be reckless for now, okay?\nYou're at risk of getting lost otherwise.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Юлия, веди себя смирно, ладно?\nА то ещё потеряешься."
+  },
+  {
+   "en": "Hey, why are you singling me out?! The others\nmight get lost too!",
+   "sp": "Julia",
+   "ru": "Эй?! Почему сразу я?!\nТут и без меня есть кому потеряться!"
+  },
+  {
+   "en": "Aren't you tired from all the battles?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "У вас было столько боёв подряд — не устали?"
+  },
+  {
+   "en": "I-I'm fine. Thank you for your concern.",
+   "sp": "Saya",
+   "ru": "...В-всё в порядке. Спасибо за заботу."
+  },
+  {
+   "en": "Anyway, I'm curious. What's your experience\nin the Crystal Belt, Sirius Sugar?",
+   "sp": "Cuilan",
+   "ru": "...Кстати, хотела спросить у вас, Сириус Шугар:\nвы раньше уже погружались в Кристаллический пояс?"
+  },
+  {
+   "en": "Absolutely zero! That's why I'm so excited!",
+   "sp": "Chiyuru",
+   "ru": "В том-то и дело, что нет!\nПоэтому у меня сегодня сердце так и колотится от предвкушения!"
+  },
+  {
+   "en": "Okay, then there's a type of Maze Shifter you\nshould watch out for. They live in this area, and…",
+   "sp": "Cuilan",
+   "ru": "...Тогда вам нужно знать об одном опасном мейз-шифтере.\nЗдесь обитает—"
+  },
+  {
+   "en": "Plasma Strains, right? I've never seen one\nin person, but I've heard they have a unique\nattack…",
+   "sp": "Chiyuru",
+   "ru": "«Плазменный вид», да?\nВживую я их не видела, но у них такой способ атаки, какого нет на других уровнях—"
+  },
+  {
+   "en": "Suddenly, all of the units' alerts go off.",
+   "ru": "Внезапно на всех MG одновременно взвыли сирены тревоги."
+  },
+  {
+   "en": "Huh?!",
+   "sp": "All of Sirius Sugar",
+   "ru": "А?!"
+  },
+  {
+   "en": "Not now…\nIt's charging! All units, scatter!",
+   "sp": "Cuilan",
+   "ru": "Неужели прямо сейчас—\nПервичное излучение! Всем машинам — уклонение по случайной траектории!"
+  },
+  {
+   "en": "Liu barks out an order that both teams follow\nimmediately.",
+   "ru": "Едва Суйран выкрикнула чёткий приказ,\nкак обе команды врассыпную бросились прочь с места."
+  },
+  {
+   "en": "Then, the ground where we were all standing and\nchatting a second ago melts.",
+   "ru": "В ту же секунду туда, где мы только что спокойно переговаривались,\nударили несколько лучей, мгновенно расплавив породу."
+  },
+  {
+   "en": "Was that a Plasma Strain?!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "— Это и есть «плазменный вид»?!"
+  },
+  {
+   "en": "Wh-what was that?!",
+   "sp": "Rami",
+   "ru": "Ч-что?! Что это сейчас было?!"
+  },
+  {
+   "en": "There's a gas emitted by Tatsumiya Ore that the\nMaze Shifters down here have absorbed and\ntransformed into plasma within their bodies.",
+   "sp": "Chiyuru",
+   "ru": "...На основе руды Тацумия они поглощают газ, витающий в Лабиринте,\nи за счёт сверхвысокой энергии внутри тела превращают его в плазму."
+  },
+  {
+   "en": "Then, that plasma gets focused in a single spot\nand discharged as a beam!",
+   "sp": "Chiyuru",
+   "ru": "А потом фокусируют её, разгоняют и выстреливают в виде луча!"
+  },
+  {
+   "en": "Like the weapons we're using?! That's no fair!",
+   "sp": "Rami",
+   "ru": "То есть они пуляют почти тем же оружием, которым пользуются Рами и остальные?!\nДа это же читерство какое-то!"
+  },
+  {
+   "en": "That's why not many pilots come down here!",
+   "sp": "Chiyuru",
+   "ru": "Поэтому на этот уровень и спускается так мало пилотов!"
+  },
+  {
+   "en": "PICO said our beam weapons were developed\nfrom the Plasma Strains, but you've got to take\neverything she says with a grain of salt.",
+   "ru": "Ходят слухи, что энергетическое оружие вообще разработали,\nчтобы бороться с этим плазменным видом. Правда, это байка от Пико, так что верить на слово не стоит."
+  },
+  {
+   "en": "It's gonna keep firing beams at us, right?\nAnd they can reflect off the crystals too!",
+   "sp": "Julia",
+   "ru": "Вот так они и палят лучами направо и налево!\nА ещё лучи отражаются, если попадают в кристаллы!"
+  },
+  {
+   "en": "I've confirmed the source of the attack.\nThere's a small group up ahead.",
+   "sp": "Fee",
+   "ru": "...Источник излучения обнаружен.\nНебольшая группа на дистанции 1000 впереди."
+  },
+  {
+   "en": "It'll take a little while to line up the shot again.\nBuy time until then!",
+   "sp": "Cuilan",
+   "ru": "На перезарядку у них уходит время.\nПрикончим их, пока не выстрелили снова!"
+  },
+  {
+   "en": "Roger!\nSirius Sugar, move out!",
+   "sp": "Meru",
+   "ru": "Есть!\nСириус Шугар, в атаку!"
+  },
+  {
+   "en": "Both teams charge in without a moment of delay.",
+   "ru": "Обе команды немедленно устремляются вперёд."
+  },
+  {
+   "en": "There's something I've heard about diving into\nthe Crystal Belt. If you see a Maze Shifter that's\nglowing, take it down immediately.",
+   "ru": "Перед погружением в Кристаллический пояс всех учат одному правилу:\nувидел мейз-шифтера со светящейся частью тела — уничтожай как можно быстрее."
+  },
+  {
+   "en": "As such, I have Meru take the vanguard and attack\nthe Plasma Strain.",
+   "ru": "Следуя этому правилу, отряд с Меру во главе\nобрушивается на группу плазменного вида."
+  },
+  {
+   "en": "The instant she closes in on the Plasma Strain,\nI hear the sound of falling rocks.",
+   "ru": "И в тот самый миг, когда они сближаются с врагом,\nраздаётся внезапный грохот обвала."
+  },
+  {
+   "en": "What is that?! It sounds like a rockslide…",
+   "sp": "Anis",
+   "ru": "Стоп, что это?! Звук обрушения..."
+  },
+  {
+   "en": "A sleeper drift?! Everyone, watch out! There's\na new enemy coming!",
+   "sp": "Saya",
+   "ru": "Скрытая штольня...?!\nВсем внимание! Подкрепление!"
+  },
+  {
+   "en": "From the hole comes the massive face of a giant\nPlasma Strain with an enormous plasma cannon.",
+   "miss": true
+  },
+  {
+   "en": "The plasma cannon is emitting blue-white light\naccompanied by a high-pitched crackling.",
+   "ru": "Вокруг отверстия с треском вспыхнул бело-голубой свет.\nЭто же—"
+  },
+  {
+   "en": "Everybody, dodge!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Just as I cry out, it fires its huge plasma beam.",
+   "miss": true
+  }
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
