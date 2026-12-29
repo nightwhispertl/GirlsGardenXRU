@@ -40,7 +40,7 @@
     },
     "apk": {
       "payload": "2026.12.15-u8",
-      "build": "1215_4_1",
+      "build": "1229_5_1",
       "url": "https://nightwhispertl.github.io/GirlsGardenXRU/apk/",
       "changes": [
         "Исправлены долгие подвисания при загрузке и вылет при входе в сюжет нового ивента",
