@@ -1,0 +1,652 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-29T12:10:44Z",
+ "anchors": 40,
+ "gapFilled": 42,
+ "delta": 12766,
+ "lines": [
+  {
+   "en": "S-some more just showed up!",
+   "sp": "Kate",
+   "ru": "О-опять свежие силы...!"
+  },
+  {
+   "en": "There's an avalanche of Maze Shifters of all types\nthundering toward us.",
+   "ru": "От обычных, встречающихся на других слоях, до плазменных видов —\nсамые разные мейз-шифтеры накатывали на нас, словно лавина."
+  },
+  {
+   "en": "More Maze Shifters keep coming out! Dammit,\nwe're going to get ground down…",
+   "sp": "Lucie",
+   "ru": "Эти твари что, бесконечно лезут?!\nПроклятье, если так пойдёт дальше, нас просто задавят числом...!"
+  },
+  {
+   "en": "That's right… We don't have much ammo left!\nWe need to come up with a plan!",
+   "sp": "Harriet",
+   "ru": "Вы правы... и боеприпасов почти не осталось...!\nНужно что-то придумать...!"
+  },
+  {
+   "en": "Whoa!",
+   "sp": "Miriam",
+   "ru": "Ого!"
+  },
+  {
+   "en": "Miriam?!",
+   "sp": "Dorothea",
+   "ru": "А-ах?!"
+  },
+  {
+   "en": "What should I do? I can still move, but…",
+   "sp": "Miriam",
+   "ru": "Что делать, рука...!\nОна ещё двигается, но это..."
+  },
+  {
+   "en": "It looks like the right arm of her unit is\nmalfunctioning.",
+   "ru": "Похоже, повреждён привод правого плеча машины."
+  },
+  {
+   "en": "Your unit is worn down.\nI suppose this is a result of so much close combat.",
+   "sp": "Harriet",
+   "ru": "Усталость конструкции.\nВидимо, сказались затяжные ближние бои."
+  },
+  {
+   "en": "We don't have much ammo, and our units are\nat their limit… This is a pretty hopeless\nsituation…",
+   "sp": "Lucie",
+   "ru": "Боеприпасы на исходе, машины на пределе...\nСитуация складывается отчаянная..."
+  },
+  {
+   "en": "(I expected a battle with Labrys… but I didn't\nthink they'd have this much control over the\nMaze Shifters.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Я рассчитывал на бой с «Двуглавым Топором»...\nно не ожидал, что они способны настолько контролировать мейз-шифтеров...)"
+  },
+  {
+   "en": "(Labrys is still close by, but the Maze Shifters\naren't targeting them at all. They have al\ncontrol.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Находясь так близко, они вообще не подвергаются атакам.\nПолный контроль...!)"
+  },
+  {
+   "en": "If we destroy the siren, we'll turn this battle\naround instantly. But their defense is rock-solid,\nso it's difficult to get close.",
+   "ru": "Если уничтожить Сирену, мы переломим ход боя.\nНо, разумеется, её охраняют плотнее всего. Даже подобраться к ней почти невозможно."
+  },
+  {
+   "en": "(Are we going to have to retreat temporarily?\nBut everyone is still fighting outside… and\ncan we even escape these Maze Shifters?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Придётся отступать...? Но как же тогда те,\nкто сражается снаружи — и вообще, сможем ли мы уйти от такой орды?)"
+  },
+  {
+   "en": "Eek!",
+   "sp": "Kate",
+   "ru": "Ой-ой!"
+  },
+  {
+   "en": "Ngh!",
+   "sp": "Harriet",
+   "ru": "Нгх!"
+  },
+  {
+   "en": "At this rate, we're going to get overrun…\nWhat should we do?",
+   "sp": "Dorothea",
+   "ru": "Такими темпами... нас всех уничтожат...\nЧто же делать..."
+  },
+  {
+   "en": "Milady! Behind you!",
+   "sp": "Lucie",
+   "ru": "Госпожа! Сзади!!"
+  },
+  {
+   "en": "What?!",
+   "sp": "Dorothea",
+   "ru": "Что?!"
+  },
+  {
+   "en": "Ngh!",
+   "sp": "Lucie",
+   "ru": "Нгх!"
+  },
+  {
+   "en": "Lucie?! You protected me?!",
+   "sp": "Dorothea",
+   "ru": "Люси?! Ты прикрыла меня...!"
+  },
+  {
+   "en": "What's wrong, milady? This isn't like you.\nYou left yourself completely open.",
+   "sp": "Lucie",
+   "ru": "Что с тобой, госпожа...\nНа тебя не похоже. Совсем открылась."
+  },
+  {
+   "en": "Thank you. All I could think of was how to\nbreak out of this deadlock… I'm sorry.",
+   "sp": "Dorothea",
+   "ru": "Спасибо.\nЯ так пыталась придумать выход... прости."
+  },
+  {
+   "en": "Huh…?",
+   "sp": "Miriam",
+   "ru": "А...?"
+  },
+  {
+   "en": "Millie, what's wrong?",
+   "sp": "Kate",
+   "ru": "Мири-чан, что случилось?"
+  },
+  {
+   "en": "Wait, have the enemies let up?",
+   "sp": "Miriam",
+   "ru": "Как-то... враги вдруг стали атаковать реже?"
+  },
+  {
+   "en": "It does seem like the reinforcements are slowing\ndown… I guess there are only so many of them\nat the end of the day…",
+   "sp": "Kate",
+   "ru": "Неужели подкрепления наконец иссякли...?\nНе могут же они появляться вечно..."
+  },
+  {
+   "en": "No… I don't think that's it. My sensor is still\ngoing off like crazy.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нет... похоже, дело не в этом.\nНа сенсорах по-прежнему полно отметок."
+  },
+  {
+   "en": "Most likely… they can tell that we're getting close\nto our limit, and they're preparing for a final\nattack.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Вероятно... они видят, что мы на последнем издыхании,\nи просто выжидают момент для решающего удара."
+  },
+  {
+   "en": "They hunt in packs, huh?",
+   "sp": "Claudia",
+   "ru": "Точно стая зверей на охоте..."
+  },
+  {
+   "en": "Now what are you going to do? Will you continue\nfighting out of that honor of yours?",
+   "sp": "Kotoha",
+   "ru": "Ну, что скажете...?\nВсё ещё собираетесь размахивать своей гордостью?"
+  },
+  {
+   "en": "…!",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "Which is more important, your honor or your life?\nWill you choose to all go down together?",
+   "sp": "Kotoha",
+   "ru": "Интересно, что для вас важнее — жизнь или гордость.\nВыберете дружную гибель здесь и сейчас?"
+  },
+  {
+   "en": "I don't think that's the wisest decision, personally…",
+   "sp": "Kotoha",
+   "ru": "Не сказала бы, что это разумный выбор, но..."
+  },
+  {
+   "en": "…?",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "(What is she going to do? I mean, Kotoha is right,\nwe probably will get wiped out at this rate…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Что она задумала...? Нет, в одном Котоха права —\nесли ничего не предпринять, мы все погибнем...)"
+  },
+  {
+   "en": "All units, retreat.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Всем машинам — начать отступление."
+  },
+  {
+   "en": "%usernameusernameuserna%?!",
+   "sp": "Dorothea",
+   "ru": "— Тц?! %usernameusernameuserna%!"
+  },
+  {
+   "en": "We might lose for real if this keeps up. We need\nto prioritize getting this info back to the surface.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Иначе нас действительно уничтожат.\nСейчас главное — доставить разведданные наверх."
+  },
+  {
+   "en": "Understood. I hate to leave now after coming all\nthis way, but…",
+   "sp": "Dorothea",
+   "ru": "...Поняла. Обидно отступать, зайдя так далеко, но..."
+  },
+  {
+   "en": "They'll chase us if we try to retreat. Should we\nfocus on evasion? They're watching us now, but\nthat's because they think we're going to attack.",
+   "sp": "Lucie",
+   "ru": "Если начнём отход, они тут же бросятся в погоню. Сможем оторваться?\nОни выжидают лишь потому, что мы ещё показываем зубы, верно?"
+  },
+  {
+   "en": "I will take up the rear.",
+   "sp": "Dorothea",
+   "ru": "Я останусь в арьергарде."
+  },
+  {
+   "en": "Ms.Dorothea?!",
+   "sp": "Kate",
+   "ru": "Доротея-сама...?!"
+  },
+  {
+   "en": "I plan to use all of my remaining fuel to hold\nthe Maze Shifters here. Retreat to the Main\nShaft as quickly as you can.",
+   "sp": "Dorothea",
+   "ru": "Пока я их сдерживаю, не жалейте остатков топлива\nи на максимальной скорости поднимайтесь по главной шахте."
+  },
+  {
+   "en": "If I hold them back, I should be able to buy\nenough time for the rest of you.",
+   "sp": "Dorothea",
+   "ru": "Если я отвлеку их на себя,\nэтого времени должно хватить."
+  },
+  {
+   "en": "No… That would mean…!",
+   "sp": "Harriet",
+   "ru": "Как можно... Это же практически...!"
+  },
+  {
+   "en": "(Dorothea is a good enough pilot to hold back\nthe Maze Shifters and buy us time. But…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Да, с силой Доротеи она действительно выиграет\nвремя для отхода остальных. Но...)"
+  },
+  {
+   "en": "What? Is this because your honor as a noble\nwon't allow you to run away?",
+   "sp": "Kotoha",
+   "ru": "В чём дело...?\nАристократическая гордость не позволяет бежать?"
+  },
+  {
+   "en": "I can't tell if Kotoha suspects we're going to\nretreat or not, but regardless, she provokes\nDorothea.",
+   "ru": "Зная или не зная о наших спорах вокруг отступления,\nКотоха продолжала насмехаться, подливая масла в огонь."
+  },
+  {
+   "en": "If you can't even make logical decisions, your\nhonor is--",
+   "sp": "Kotoha",
+   "ru": "Если из-за неё вы не способны даже трезво мыслить,\nто грош цена такой гордости..."
+  },
+  {
+   "en": "Oh, shut up already!",
+   "sp": "Lucie",
+   "ru": "Заткнись! Захлопни пасть!!"
+  },
+  {
+   "en": "Lucie, don't fall for her provocations!",
+   "sp": "Dorothea",
+   "ru": "Люси, не поддавайся на провокацию!"
+  },
+  {
+   "en": "Milady, I will take up the rear guard with\nyou.",
+   "sp": "Lucie",
+   "ru": "...Госпожа. В арьергарде я останусь с тобой."
+  },
+  {
+   "en": "Don't be ridiculous! You need to go to the surface!",
+   "sp": "Dorothea",
+   "ru": "Что ты такое говоришь?!\nНельзя, ты должна вернуться на поверхность!"
+  },
+  {
+   "en": "I refuse.",
+   "sp": "Lucie",
+   "ru": "Отказываюсь."
+  },
+  {
+   "en": "I'll stay with you, milady.\nThat's my decision.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "No! This is an order!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "You're not the leader of Pyxis Ma Soeur anymore.\nYou don't have the right to give me orders.",
+   "sp": "Lucie",
+   "ru": "Ты больше не лидер Пиксис Ма Сёр.\nУ тебя нет права мне приказывать."
+  },
+  {
+   "en": "In that case…",
+   "sp": "Dorothea",
+   "ru": "Тогда послушай..."
+  },
+  {
+   "en": "You can't say \"as your mistress\" anymore either.\nThe nobility is going away. As the symbol of harmony,\nyou can't have servants anymore.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Lucie! Why must you be so stubborn at such an\nimportant moment?!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Who's the one being stubborn? You went and made\nthe decision all on your own without any discussion.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "But it's the correct one…",
+   "sp": "Dorothea",
+   "ru": "Именно..."
+  },
+  {
+   "en": "There's nothing incorrect about my decision either!",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Lucie…",
+   "sp": "Dorothea",
+   "ru": "Люси..."
+  },
+  {
+   "en": "Just so we're clear, I'm not staying out of duty.\nI made my choice because of my own personal\nconvictions.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Your convictions…",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "To be honest, I can't see sacrificing myself for\nEuro Tower or the academy.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "I fight for you, milady.\nThat is the form my honor takes.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "…!",
+   "sp": "Dorothea"
+  },
+  {
+   "en": "And that's been true ever since that day…",
+   "sp": "Lucie",
+   "ru": "Да, с самого того дня..."
+  },
+  {
+   "en": "(The sight of the sopping wet girl I saw that day\nis still burned into my memory…)",
+   "sp": "Lucie",
+   "ru": "(Та сцена из детства, когда мы встретились впервые...\nнавсегда врезалась мне в память...)"
+  },
+  {
+   "en": "That day, Dorothea had escaped her mansion to\ngo play with the children in town.",
+   "ru": "Госпожа была той ещё непоседой — часто тайком сбегала из особняка,\nчтобы поиграть с городскими ребятами."
+  },
+  {
+   "en": "You'd better not fall into the river and drown again.\nI won't save you next time.",
+   "sp": "Lucie (Past)",
+   "ru": "Смотри больше не падай в реку, а то утонешь.\nВ следующий раз спасать не стану."
+  },
+  {
+   "en": "Wait!",
+   "sp": "Dorothea (Young)",
+   "ru": "Постой!"
+  },
+  {
+   "en": "…?",
+   "sp": "Lucie (Past)"
+  },
+  {
+   "en": "Why did you save me?",
+   "sp": "Dorothea (Young)",
+   "ru": "Почему ты меня спасла?"
+  },
+  {
+   "en": "Huh? Because protecting the weak is what you're\nsupposed to do.",
+   "sp": "Lucie (Past)",
+   "miss": true
+  },
+  {
+   "en": "I'm… weak?",
+   "sp": "Dorothea (Young)",
+   "ru": "Я... слабая?"
+  },
+  {
+   "en": "You wouldn't call someone who nearly died of\ndrowning in a river strong, would you? I could\nswim across easily.",
+   "sp": "Lucie (Past)",
+   "ru": "Того, кто чуть не утонул в реке, «сильным» точно не назовёшь, верно?\nЯ бы её влёгкую переплыла."
+  },
+  {
+   "en": "Or what? Do you think an orphan like me is\nautomatically weaker than a fancy noble like\nyou?",
+   "sp": "Lucie (Past)",
+   "ru": "Или что? Бездомную сироту вроде меня\nты без раздумий считаешь слабее себя, благородной барышни?"
+  },
+  {
+   "en": "N-no, that's not what I meant… It's just… no one\nhas ever seen me as weak before…",
+   "sp": "Dorothea (Young)",
+   "ru": "Н-нет, я вовсе не это хотела сказать...\nЯ... просто впервые поняла, что на самом деле слаба..."
+  },
+  {
+   "en": "Hmm… Well, okay. Anyway, bye--",
+   "sp": "Lucie (Past)",
+   "miss": true
+  },
+  {
+   "en": "Wait!",
+   "sp": "Dorothea (Young)",
+   "ru": "Постой!"
+  },
+  {
+   "en": "What? Is there something else?",
+   "sp": "Lucie (Past)",
+   "ru": "Что такое, хочешь ещё что-то сказать?"
+  },
+  {
+   "en": "I think you're amazing for helping those weaker\nthan yourself without thinking twice!",
+   "sp": "Dorothea (Young)",
+   "miss": true
+  },
+  {
+   "en": "Oh… uh… th-thanks…",
+   "sp": "Lucie (Past)",
+   "miss": true
+  },
+  {
+   "en": "I want to be noble and heroic like you… As a\nnoblewoman in training, I need an example to\naspire to!",
+   "sp": "Dorothea (Young)",
+   "miss": true
+  },
+  {
+   "en": "Oh, uh…",
+   "sp": "Lucie (Past)"
+  },
+  {
+   "en": "So please!",
+   "sp": "Dorothea (Young)",
+   "miss": true
+  },
+  {
+   "en": "Be my friend! I want you beside me as my special\ncompanion at all times!",
+   "sp": "Dorothea (Young)",
+   "miss": true
+  },
+  {
+   "en": "Huh?",
+   "sp": "Lucie (Past)",
+   "ru": "А?"
+  },
+  {
+   "en": "What kind of request is that?!",
+   "sp": "Lucie (Past)",
+   "miss": true
+  },
+  {
+   "en": "Oh dear, I haven't even introduced myself yet!\nI am Dorothea Kirkland! It's my pleasure to make\nyour acquaintance!",
+   "sp": "Dorothea (Young)",
+   "miss": true
+  },
+  {
+   "en": "I still haven't answered yet!",
+   "sp": "Lucie (Past)",
+   "ru": "Я вообще-то ещё ничего не ответила?!"
+  },
+  {
+   "en": "I'm not very smart, so I had forgotten. But now\nI've remembered.",
+   "sp": "Lucie",
+   "ru": "Вот же я дура, совсем забыла. Я ведь уже тогда сделала выбор.\nВ тот самый миг, когда ты выбрала меня, я тоже выбрала тебя."
+  },
+  {
+   "en": "Class and social status don't matter.\nAs long as I'm alive, I will stay by your side,\nmilady!",
+   "sp": "Lucie",
+   "ru": "Так что ни происхождение, ни положение тут ни при чём.\nПока я жива, я буду стоять рядом с госпожой — рядом со своей подругой!"
+  },
+  {
+   "en": "Lucie!",
+   "sp": "Dorothea",
+   "ru": "Люси...!"
+  },
+  {
+   "en": "(What the hell am I so scared of? I've already\nfound where I belong a long time ago…)",
+   "sp": "Lucie",
+   "ru": "(Да чего же... чего я вообще боялась...\nОтвет ведь давно был передо мной... Моё место всегда было здесь.)"
+  },
+  {
+   "en": "That's right…",
+   "sp": "Dorothea",
+   "ru": "...И правда."
+  },
+  {
+   "en": "I haven't been alone… You and the others have\nalways supported me.",
+   "sp": "Dorothea",
+   "ru": "Я ведь никогда... не была одна.\nПотому что меня всегда поддерживали ты, Мириам и остальные."
+  },
+  {
+   "en": "Hehe, I was the one who so stubbornly insisted\nupon having you stay with me in the first place,\nright?",
+   "sp": "Dorothea",
+   "ru": "Хи-хи, а ведь первой навязала тебе свою волю\nименно я, не так ли?"
+  },
+  {
+   "en": "That's right. So it would be cruel to send me\naway now.",
+   "sp": "Lucie",
+   "ru": "Вот именно. Жестоко было бы теперь отпускать мою руку."
+  },
+  {
+   "en": "Yes, you're right. So let us go together, my dear\nLucie.",
+   "sp": "Dorothea",
+   "ru": "...Да, ты права.\nТогда пойдём вместе, моя Люси."
+  },
+  {
+   "en": "Yeah, I'm with you to the end.",
+   "sp": "Lucie",
+   "ru": "Ага, вместе до самого конца."
+  },
+  {
+   "en": "Tch! Go, Maze Shifters!\nAfter them!",
+   "sp": "Kotoha",
+   "ru": "Тц...! Вперёд, мейз-шифтеры!\nПрикончите их уже!!"
+  },
+  {
+   "en": "The horde of Maze Shifters attacks again. But\nDorothea and Lucie slice them down together.",
+   "ru": "Орда мейз-шифтеров снова ринулась в атаку.\nНо Доротея и Люси без малейшего труда разрубали их на части."
+  },
+  {
+   "en": "Too slow.",
+   "sp": "Dorothea & Lucie",
+   "ru": "...Медленно."
+  },
+  {
+   "en": "Dorothea slashes into the Maze Shifters\nsurrounding us, while Lucie backs her up\nby mopping up the stragglers.",
+   "ru": "Доротея кромсала окруживших их мейз-шифтеров.\nСледом за ней шквальный огонь открыла Люси."
+  },
+  {
+   "en": "Whoa…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Вот это да."
+  },
+  {
+   "en": "Their fierce, determined fighting drives back\nthe Maze Shifters.",
+   "ru": "Яростный, запредельный натиск этих двоих\nбуквально подавлял мейз-шифтеров."
+  },
+  {
+   "en": "I suppose Maze Shifters are just living organisms\nat the end of the day. They'll get scared of a threat\nthat can take out so many of their own.",
+   "ru": "Видимо, даже мейз-шифтеры — живые существа.\nОни явно дрогнули перед теми, кто одного за другим косил их сородичей."
+  },
+  {
+   "en": "Their previous aggression disappears and is\nreplaced with panic.",
+   "ru": "От недавнего выжидательного хищничества не осталось и следа —\nв рядах врага началось смятение."
+  },
+  {
+   "en": "H-how? Weren't they at a disadvantage a moment\nago?!",
+   "sp": "Kotoha",
+   "ru": "Ч-что за...?! Вы же только что еле держались...?!"
+  },
+  {
+   "en": "Now I've realized that this is true love.\nThe power of love is limitless!",
+   "sp": "Lucie",
+   "ru": "Вот что такое «настоящая любовь», в которую погружаешься с головой —\nбезграничная сила, рождённая искренней преданностью!!"
+  },
+  {
+   "en": "How idiotic!",
+   "sp": "Kotoha",
+   "ru": "Чушь какая-то!"
+  },
+  {
+   "en": "Lucie… you're making me blush.",
+   "sp": "Dorothea",
+   "ru": "Люси... если ты будешь так прямо говорить о своей любви, мне... неловко."
+  },
+  {
+   "en": "But it's true, right?",
+   "sp": "Lucie",
+   "ru": "Но ведь это правда?"
+  },
+  {
+   "en": "Yes…",
+   "sp": "Dorothea",
+   "ru": "...Угу."
+  },
+  {
+   "en": "%usernameusernameuserna%! What should\nwe do?!",
+   "sp": "Claudia",
+   "ru": "%usernameusernameuserna%-сан...! «Что будем делать?»"
+  },
+  {
+   "en": "Hm? She's not going to ask if we're retreating?",
+   "ru": "...Что будем делать. Она спросила не «будем ли отступать?»."
+  },
+  {
+   "en": "Isn't it obvious?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да разве не очевидно?"
+  },
+  {
+   "en": "Get into position for a counterattack!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Переходим в контрнаступление!"
+  },
+  {
+   "en": "Oh!",
+   "sp": "Claudia",
+   "ru": "О!"
+  },
+  {
+   "en": "I knew you'd say that, %usernameusernameuserna%!",
+   "sp": "Claudia",
+   "ru": "Как и ожидалось от тебя, %usernameusernameuserna%-сан...!"
+  },
+  {
+   "en": "Ehehe, bring it on!",
+   "sp": "Miriam",
+   "ru": "Эхе-хе, вот это по-нашему!!"
+  },
+  {
+   "en": "It's strange, but… I feel like we can win!",
+   "sp": "Kate",
+   "ru": "Удивительно, но... мне кажется, сейчас мы точно победим!!"
+  },
+  {
+   "en": "Yeah. We could win in our sleep.",
+   "sp": "Harriet",
+   "ru": "Да, тут и во сне можно победить."
+  },
+  {
+   "en": "Keep up that energy and eliminate all the Maze\nShifters at once! All units, use your remaining\npower to get back safely!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "На этом порыве разом перебьём мейз-шифтеров!\nВсем машинам — выложиться на полную и вернуться живыми!!"
+  },
+  {
+   "en": "Roger!",
+   "sp": "All Academy Students Present Here",
+   "ru": "Принято!"
+  }
+ ],
+ "names": [
+  "Lucie (Past)",
+  "Dorothea (Young)",
+  "All Academy Students Present Here"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
