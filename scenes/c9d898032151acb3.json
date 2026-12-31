@@ -1,0 +1,549 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-31T16:48:42Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Today is the last day of the year, New Year's Eve—I had been invited by Dorothea and the others,\nand I had made my way to Nova Ceres.",
+   "miss": true
+  },
+  {
+   "en": "(It's this cold, yet it's so bustling...\nOn top of that, everyone's heading in the same direction.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "The atmosphere has been quite different this year...",
+   "sp": "Euro Tower Noble Student 1",
+   "miss": true
+  },
+  {
+   "en": "This kind of thing is nice, isn't it?\nIt puts me in a festive mood.",
+   "sp": "Euro Tower Noble Student 2",
+   "miss": true
+  },
+  {
+   "en": "I had been walking with the crowd, not against the flow, when I suddenly stopped.\nThe streets of Nova Ceres were somewhat familiar, yet something in them felt oddly unfamiliar.",
+   "miss": true
+  },
+  {
+   "en": "Shimenawa hung from the eaves of the buildings, kadomatsu stood before the shops.\nEven food stalls with red-and-white awnings were lined up in a long row.",
+   "miss": true
+  },
+  {
+   "en": "...This is Nova Ceres, right?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "As I muttered to myself, I couldn't help but look around at the buildings.\nSetting aside the architectural style, it was as if a New Year scene from Amatsu had been brought right here.",
+   "miss": true
+  },
+  {
+   "en": "Huh? Could it be that you're the Tactical Instructor?",
+   "sp": "Euro Tower Student 1",
+   "miss": true
+  },
+  {
+   "en": "You're spending New Year's Eve in Nova Ceres, huh!\nThis year looks like it'll be pretty fun, so please enjoy it!",
+   "sp": "Euro Tower Student 2",
+   "miss": true
+  },
+  {
+   "en": "O-Oh. Thanks.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(I had heard from Dorothea that they were holding a New Year's Eve event\nthat incorporated customs from other districts, with Amatsu taking the lead...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(Just walking around the streets, I was still coming across Amatsu's culture\neverywhere...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I continued walking, taking in the streetscape.\nAhead, I saw someone waving toward me.",
+   "miss": true
+  },
+  {
+   "en": "The ones drawing everyone's attention and welcoming me were\nthe five members of Pyxis Ma Soeur and Claudia of Unity Edge.",
+   "miss": true
+  },
+  {
+   "en": "%usernameusernameuserna%,\nWelcome to Nova Ceres' New Year's Eve event.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "It's open to people from Nova Ceres, of course, as well as people from other districts,\nso it's super lively! Please make sure to enjoy it!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Yahho, %usernameusernameuserna%!\nWe'll be your guides today, okay!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "That's a relief. I really appreciate being able to tour with a guide.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Good of you to come.\nToday you're the guest, so no need to be polite with us.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "A-And... if you get cold, please tell us right away.\nWe'll probably be outside for a while, so...",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "...We will spare no effort in our hospitality.\nIf there is anything you need, please tell us without hesitation.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "—Once again, for accepting our invitation,\nwe truly thank you.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "No, no, I'm the one who should be thanking you.\nThanks for inviting me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Нет, это я должен тебя благодарить."
+  },
+  {
+   "en": "Above all, I'm happy to see you all looking so well.\nThis year might end on a good note.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Oh... hehe.\nFor you to say so, then inviting you was truly worth it.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Since it's a special occasion, please tell me some recommendations\nthat only locals would know.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Of course!\nI have so many things I'd like to introduce, so leave it to me!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "By the way,\nhow did the city on your way here look? You must have been a little surprised, weren't you?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Not just a little,\nI was super surprised. Other districts have their own culture, and I heard this time they were doing an Amatsu-style New Year's, but... this much?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, yay!\nI was excited to see what face %usernameusernameuserna% would make!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "Smiling wryly at Miriam's excited face, I looked around once more.\nThen I turned my eyes to the thing I couldn't help wondering about.",
+   "miss": true
+  },
+  {
+   "en": "So,\nwhat on earth is that? By the shape, it feels familiar...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, that?\nIt's a lion dance tied to the Amatsu New Year!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "So it really is a lion dance.\nBut it's bigger than a Maze Guarder.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "The lion dance in the distance was absurdly large.\nClearly unnatural—or, without mincing words, abnormal.",
+   "miss": true
+  },
+  {
+   "en": "How on earth does a lion dance get to be that size...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, it certainly stands out!\nIt seems Scalar has a custom like this too, but this time we all talked it over and made it Amatsu-style.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(It does look like an Amatsu lion dance, though...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(Somehow the adaptation is a little off...\nHow do you end up with this scale...?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Oh, %usernameusernameuserna%!\nWelcome to Nova Ceres!",
+   "sp": "Unity Edge Member 1",
+   "ru": "Ой, здравствуй, %usernameusernameuserna%♪"
+  },
+  {
+   "en": "Hm?\n...Oh, everyone from Unity Edge is here too!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Thank you for coming.\nPlease enjoy our local event.",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "Thanks.\nI was just about to be shown around.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "That's good, Claudia.\n%usernameusernameuserna% actually made it.",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "C-Come on, stop it...\nDorothea extended the invitation, so it's not about me...",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Yeah yeah, 'it's not about me,' huh.",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "If you have something to say, just say it plainly!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Let's stop there.\nTeasing too much is a little pitiful, isn't it?",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "...Hm?\nAren't you on security duty right now? I'm glad you came by, but are you okay?",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "We're fine, Lucie.\nWe just stopped by for a quick hello and will head back to security right away.",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "Hm?\nSecurity...?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes. To keep the venue safe,\nwe from Unity Edge are in charge of security.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "We three are waiting in the Cavalier,\nso I'll leave showing %usernameusernameuserna% around to you.",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "(...Bringing out a Maze Guarder on purpose is bothering me.\nWhat kind of threat do you assume to bring out a Cavalier?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...You seem to have questions about the security setup.\nIn fact, a foiled terrorist attack targeting the Nova Ceres administration happened recently.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Wh-what... a terrorist...!?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "We thwarted it through advance investigation, so it never made the news. However, it was carried out by a faction opposed to our recent reconciliation policies...",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "...I see. Now I understand the reason for the heightened security.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(Dorothea and Claudia are, in Euro Tower, symbols of noble-commoner reconciliation... which makes them all the more likely to be targeted.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Since so many people have gathered, ensuring everyone's safety is of the utmost importance.",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "No one should be made to feel afraid. We want everyone to leave with nothing but happy memories.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "And... it is precisely because of these uncertain times that we must make this event a success.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Even with the attempted terror... that's exactly why, huh.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes. Even if there are those who oppose us, the path we are walking down is not wrong—",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "We want to show that by seeing everyone enjoying themselves, just like this.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...Yes, Dorothea. We too will fulfill our duties properly.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "In response to Claudia's words, the three members of Unity Edge nodded in agreement.",
+   "miss": true
+  },
+  {
+   "en": "I see... Well then, since I've been invited, I should really make the most of this event.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, we'll be counting on you then.",
+   "sp": "Dorothea",
+   "ru": "Фу-фу... тогда рассчитываю на вас."
+  },
+  {
+   "en": "Oh right—are those little lion dances and kadomatsu decorations all over the place just for show?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Huhu... It's not just that! Those little lion dances and kadomatsu move on their own!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "Huh? What do you mean...? You guys might be overworking yourselves a bit.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Both of them are mechanical. Liberty crafted them with their latest technology specifically for this event.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Liberty... so you're saying you incorporated Amatsu and Scalar culture, while receiving tech cooperation from Liberty?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yeah. The young lady negotiated directly.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "...It reminds me of that Scalar-LOC joint sports meet we had a while back. That one was largely about demonstrating inter-district cooperation.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes. Beyond events where nobles and commoners participate together, we've also prepared initiatives to experience other districts' cultures.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "In other words, it's not just about inter-district relations—it's also a celebration symbolizing the reconciliation of nobles and commoners within Nova Ceres!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "...They didn't stop at a simple PR stunt—they actually made it so people can experience it firsthand. Impressive.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes. We want to show a stance of embracing each other's cultures and joining hands.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "This time Amatsu customs are the main focus, but we've also incorporated some elements from Scalar that share similar traditions.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Indeed, I've been spotting quite a few Scalar-style food stalls since we got here...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "That giant lion dance was also resized based on a suggestion from Scalar. They said, 'Since it's a lucky charm, bigger is better,' and honestly... we agreed.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "But when we showed them the blueprint, their expression completely froze. Was there something that concerned them?",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(Wow, they're overwhelming free-spirited Scalar on the single point of sheer scale... This is what you'd expect from Nova Ceres.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Come to think of it, with this setup you can enjoy all the different districts without worrying about social standing in Nova Ceres... It really is a symbol of 'reconciliation.'",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...So you grasped the purpose of this event in no time. Your mind certainly works fast, doesn't it? A quick-witted villain is the hardest to deal with, you know.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Just compliment me and leave it at that! Why do I have to get roasted as a bonus? ...So, did you get cooperation from Redovka as well?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "No, I'm afraid not. Redovka hasn't finished their recovery efforts from the Izanami battle yet, so unfortunately they won't be joining this time.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...I see.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Вот как."
+  },
+  {
+   "en": "(It's probably just a cover story... I could sense it from the Olga incident, but the internal politics of Redovka must still be in turmoil...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "—And so, the serious conversation carried on for a while, until Dorothea suddenly spotted a food stall and her eyes lit up.",
+   "miss": true
+  },
+  {
+   "en": "And besides! Embracing the cultures of each region means we get to savor their wonderful local cuisine, too!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Huh? Y-Yeah, sure...",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Э, ну, конечно, можно..."
+  },
+  {
+   "en": "Especially Amatsu's! Today, we can enjoy the delicious food of Amatsu to our heart's content!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Sigh... Miss, since you're the host of this event, you must've already been tasting everything all over the place, right?",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Yes, I had a little taste earlier... So today, I get to enjoy it all over again!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Is that really why you do taste tests...?",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Hehe, we've been looking forward to it too! Let's all eat together, %usernameusernameuserna%!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "...Regardless of the reason, it's great to see everyone so fired up. Then let's get started—please show us around.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes! Then let's go. We'll start by walking through this street first.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "It's quite crowded, so please make sure you don't get separated from the group.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Well, we're heading back now. Claudia, the tour's all up to you, but make sure you enjoy it too, okay?",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "Yes, I'll do my best. Everyone, please take care as well.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "And so, I was going to be guided through the New Year festivities by Dorothea and the others. The group set off down the bustling street.",
+   "miss": true
+  },
+  {
+   "en": "(Hm...?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хм?..)"
+  },
+  {
+   "en": "At that moment, in the corner of my vision—Claudia's smile faded for just an instant, and a melancholic look crossed her face.",
+   "miss": true
+  },
+  {
+   "en": "And it wasn't just me—the Unity Edge members heading back to their posts, and even Dorothea—were all watching her with worried eyes...",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Euro Tower Noble Student 1",
+  "Euro Tower Noble Student 2"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
