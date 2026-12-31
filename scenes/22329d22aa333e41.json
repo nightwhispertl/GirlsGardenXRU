@@ -1,0 +1,659 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2026-12-31T16:50:20Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Guided by Dorothea and the others, I was touring the streets of Nova Ceres, buzzing with New Year celebrations.",
+   "miss": true
+  },
+  {
+   "en": "Crowds had gathered all along the street, and they were watching little kadomatsu dancing with cheerful charm.",
+   "miss": true
+  },
+  {
+   "en": "Oh... rather adorable, isn't it? We really shouldn't underestimate Amatsu's culture.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "No no no, there's no such thing as a dancing kadomatsu in Amatsu culture! What on earth is going on here!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Apparently, a little doodle a Scalar collaborator left in their notes caught the eye of a Liberty technician, who decided to bring it to life.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "You don't need to deepen inter-district relations through something like that! What is going on here!!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Wah! Look, look, Kei! The lion dance has started too!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "Hehe, how cute.\nOh wait, the lion dance turned toward us...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "As the small lion dance shook its head lightly, a New Year's message materialized in the air, and cheers erupted from the crowd.",
+   "miss": true
+  },
+  {
+   "en": "It's impressive, but the design is giving me a headache...\nAre people in Nova Ceres really okay with this...?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Indeed. I'm delighted to see everyone enjoying themselves.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...How are these things even moving?\nI get that they're made by Liberty, but are they autonomous?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "That enormous lion dance you saw from afar earlier functions as a mother system, overseeing the smaller lion dances and the kadomatsu decorations.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "A giant lion dance as a... mother system...?\nJust hearing that is already making my head spin...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Oh, look at that.\nEveryone over there is having fun playing hanetsuki.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Where she pointed, people held paddles and struck shuttlecocks against each other.\nLooking up, a kite floated in the clear blue sky.",
+   "miss": true
+  },
+  {
+   "en": "So that everyone can enjoy themselves, we've prepared hanetsuki paddles, kites, spinning tops, and other traditional Amatsu New Year toys.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "This really feels like I've come to Amatsu...\nI never imagined I'd see a scene like this in Nova Ceres...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hey hey, let's try it later too!\nThat thing called hanetsuki looks so much fun!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "I'm with you on that, but Milli, we're in the middle of Ms.Dorothea's guided tour, aren't we?",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Hehe, of course. Let's all have fun together later.\n...Then, let's continue. There are more things ahead related to Amatsu's New Year that—",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Just then, as Dorothea started walking, her gaze locked right onto a stall they were just passing by.",
+   "miss": true
+  },
+  {
+   "en": "...What we've prepared here is...\n...gulp... Ah, sorry. Let me continue my explanation.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "She gives earnest explanations, but again and again, she can't help but gaze longingly at the stalls they pass by.",
+   "miss": true
+  },
+  {
+   "en": "(She's got the same look as a kid begging for a trumpet...\nIs she holding herself back just for my sake?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hey, I know a bit about Amatsu's New Year, so you don't have to go into too much detail.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, that's right.\nThen, is there anything else you'd like to see...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Speaking of which... I'm curious about those stalls.\nSince we're here, how about we all grab something to eat together?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...! Is that alright!?\nWell then, there's something I absolutely want you all to try!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "As Lucie gestured an apology from the side, I was led by Dorothea to a beef skewer stall.",
+   "miss": true
+  },
+  {
+   "en": "These beef skewers look absolutely delicious.\nOh, the aroma of freshly grilled meat... I can barely stand it!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Excuse me, could I get one skewer per person?\nEveryone, let's enjoy this together.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Sure thing!",
+   "sp": "Beef Skewer Stall Clerk",
+   "ru": "Слушаюсь-слушаюсь♪"
+  },
+  {
+   "en": "After a short wait, freshly grilled beef skewers were prepared, one for each of us, and handed out.",
+   "miss": true
+  },
+  {
+   "en": "Mmm~ so tasty!\nThis meat is incredibly tender!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "They sear the outside to lock in the juices. How interesting...\nThis is quite informative for me!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(As for Claudia, what exactly is she taking notes on?\nI honestly can't see a future where this makes anything taste better.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Still, Dorothea, you've actually tried them, right? Don't you ever get tired of it?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Of course not... A street stall can show a different face every single day. No matter how often you visit, it never gets stale.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "For some reason, this is going deeper than I expected. We're talking about street food, right?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Street food... no, it also includes drinks and sweets. I'm sorry. I should have been more thorough.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "What do you mean?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Что именно?"
+  },
+  {
+   "en": "Don't force yourself to eat, %usernameusernameuserna%. Matching the young lady's pace will make your jaw ache.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Even Lady Lucie, who says that, has been eating quite enjoyably, hasn't she?",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "It'd be a waste to let freshly baked food go cold. ...Young lady, where's next?",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Hehe, then let's head here next! That stall over there has some delicious-looking treats too.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "After that, Dorothea moved from stall to stall with a blissful smile, and we savored all the food she recommended.",
+   "miss": true
+  },
+  {
+   "en": "Before long, our food crawl came to an end, and everyone decided to enjoy some New Year's games instead...",
+   "miss": true
+  },
+  {
+   "en": "Oh, hanetsuki paddles! ...Hmm, if I play now, my stomach might hurt...",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "I-I've... probably eaten more than I thought. I'd like to sit down and rest a little...",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "I... think it's better to wait until my stomach settles down a bit...",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "In that case, shall we head to the rest area over there? It should be just right to start playing after a short break.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Yeah. To enjoy ourselves to the fullest, we should be sure to rest along the way.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "We moved to the rest area together, but it was bustling with people taking a break as well.",
+   "miss": true
+  },
+  {
+   "en": "I'm sorry to keep you waiting! We're making them in order, so please bear with us for a moment!",
+   "sp": "Rest Area Clerk",
+   "miss": true
+  },
+  {
+   "en": "(Even the rest area has street stalls set up. But every place has a line... Just taking the orders must be tough.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's quite crowded. I wanted to have some amazake, but it looks like we'll have to wait a little.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "At a time like this, you're the only one still talking about food and drink.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "A little amazake should be fine. Let's drink it slowly and warm our stomachs.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Dorothea was saying this, but seeing the staff looking so busy, she rose from the chair she had just sat in.",
+   "miss": true
+  },
+  {
+   "en": "...At this rate, we'll end up keeping those who came all this way waiting. Shall I help out a little?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "No, no. If the young lady goes, that's a whole different matter. I'll go check on things for a bit, so wait here, host.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Then let me... too! One person's help won't be enough to keep up with everything!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Just as Dorothea, Claudia, and Lucie were about to go help at the stall—",
+   "miss": true
+  },
+  {
+   "en": "Wait, Ms.Dorothea! If it's that kind of help, please leave it to the three of us!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "My, Miriam?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "This is exactly when maids come in handy. Otherwise, we wouldn't be of any use.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Y-yes! Lucie and Claudia, please, take a seat...\nIf there's anything to help with around the shop, we'll do our best!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Wait, are you telling me to sit down too?\nEven with the three of you, working that line is pretty hard.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "If Lucie comes over too,\nthere won't be anyone left to attend to Dorothea.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "We're maids too, you know.\nThis is the perfect chance to show what we're made of!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "Mm... You're quite reassuring.\nThe three of you will surely manage. Then, please go ahead.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Yes!",
+   "sp": "All Three",
+   "ru": "Да!"
+  },
+  {
+   "en": "Beaming with joy, the three rushed to the food stall and called out to the flustered staff.",
+   "miss": true
+  },
+  {
+   "en": "Excuse me!\nShall we take orders, carry the food, and help out?",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "Oh, you're sure?\nIf so, could you take the orders from the customers in line...?",
+   "sp": "Rest Area Clerk",
+   "miss": true
+  },
+  {
+   "en": "Understood.\nWe'll help with the cooking too, so let us know if you need more hands.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "T-then, I'll go serve the sweet rice wine...!\nTo the customers waiting, one by one...",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Kate, who had just received the sweet rice wine from the staff,\nimmediately bustled among the people resting.",
+   "miss": true
+  },
+  {
+   "en": "S-sorry for the wait...!\nWhich... which customer ordered the sweet rice wine...?",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Meanwhile, Miriam was taking orders from the customers in line,\nwhile Harriet helped with cooking based on them.",
+   "miss": true
+  },
+  {
+   "en": "Y-yes! Next customer, what can I get you?\n...Harii, can I ask you to handle this side too?",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "Next is that side, got it...\nCustomer, I'll prepare it right away, so please wait a moment.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Ah, I forgot one for Kate...!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "You mean the oshiruko?\nDon't worry, I already put it in earlier.",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "Harii, nice! Ah, the broth over there—there's a customer with an allergy, so be careful!",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "(Milli and Harii are both working hard...!\nI-I have to do my best too...!)",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Ah, that sweet rice wine is what we ordered.\nCould you bring it over here?",
+   "sp": "Rest Area Customer",
+   "miss": true
+  },
+  {
+   "en": "Hya...! Y-yes! I'll bring it right away, so please wait a moment...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Every time someone called out, Kate's shoulders would flinch.\nStill, she hurried to the customer, trying not to spill the sweet rice wine.",
+   "miss": true
+  },
+  {
+   "en": "H-here you go... Sorry for the wait.\nIt's hot, so please be careful...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Thank you.\nOh, looks like the customer over there is calling for us too.",
+   "sp": "Rest Area Customer",
+   "miss": true
+  },
+  {
+   "en": "Ah, thank you...! Y-yes! I'm coming right over...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Without any time to rest, Kate was called by the next customer and turned around in a panic.\nCustomers were on both sides, and she looked like she was about to faint from dizziness.",
+   "miss": true
+  },
+  {
+   "en": "H-huhuhu... So many customers...\nBut I'm Dorothea's maid, so I have to do my best...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "(She's calling out to the customers one by one like that.\nI'll cheer her on from here.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "(Every time someone speaks to her, she's startled,\nbut even in her fluster, she never forgets to be considerate of the customers.)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Kate, you're amazing.\nDealing with so many people all on your own...",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Hehe, isn't she? She may be shy with strangers,\nbut she's even more dedicated.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "And Miriam, and Harriet, too...\nThey're my pride and joy as maids.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Narrowing her eyes as she watches the three of them at work,\nDorothea suddenly begins to speak in a gentle voice.",
+   "miss": true
+  },
+  {
+   "en": "...%usernameusernameuserna%.\nI think I have finally found it.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Found? What do you mean?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It is what I can do for the Nova Ceres that lies ahead.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "As we enter a new era, the path we walk\nwill no longer be the same as before, but...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Even in such an era, my wish to stand at the front\nand remain an example for people has not changed.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "However, rather than shouldering that responsibility alone,\nI want to fulfill it together with the comrades I trust.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...Together with your comrades? Is that what you mean?",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Yes. I believe showing that we can all stand at the front together\nis what matters most in the era ahead.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Being together with them, who are doing their best for everyone even now... no,\nrather, because we are together, I can move forward.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Saying so, Dorothea rose from her seat.\nLucie looked up at her face.",
+   "miss": true
+  },
+  {
+   "en": "So you're gonna help out, after all, miss.\nThey seemed to want to be given a bit more responsibility, but...",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "I'm truly grateful for your kind feelings.\nBut... wouldn't we finish sooner if everyone works together?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...Huh, you're right.\nLooks like it's our turn to show our skills.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Yes, let's begin.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Then I'm coming too.\nI need to move my body as much as I ate.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "After the two of them, I also stood up.\nHowever, Claudia, who was sitting next to me, made no move to get up.",
+   "miss": true
+  },
+  {
+   "en": "...Claudia, is something wrong?\nAh, no, I'm not forcing you to help or anything.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Ah. I-I'm sorry.\nIt's just, um... I feel a bit unwell, I suppose...",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Hey, are you okay?\nIf that's the case, you should rest here a bit. Want me to keep you company?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "N-No. I'll step out for a moment and rest somewhere quiet.\nI'll rejoin everyone for the venue guide later...",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "...Understood. Don't push yourself too hard.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...Thank you, %usernameusernameuserna%.\nThen, excuse me.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "As she said that and left the break room, Claudia's back seemed somehow smaller than usual.",
+   "miss": true
+  },
+  {
+   "en": "Claudia went to a small park a little way from the break room and sat down on a bench.",
+   "miss": true
+  },
+  {
+   "en": "……",
+   "sp": "Claudia"
+  },
+  {
+   "en": "(Now I can be by myself... Let me calm down a bit before heading back.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(...what Dorothea said... I can't stop thinking about it...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(Even in a new era, to remain a model for people. To stand at the forefront together with our comrades...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(But I am...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(...In moments like this, I always remember those days. I still can't forget... that day.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "—That was.",
+   "sp": "Claudia",
+   "ru": "Ч-что это сейчас..."
+  },
+  {
+   "en": "—It was when I was still so young... when I knew nothing about the world...",
+   "sp": "Claudia",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Beef Skewer Stall Clerk",
+  "Rest Area Clerk",
+  "Rest Area Customer"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
