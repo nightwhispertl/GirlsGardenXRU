@@ -1,0 +1,517 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2027-01-02T07:11:08Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "Amid the blaring alarm, I, Dorothea, and Claudia were sprinting back\ntoward the New Year's event venue.",
+   "miss": true
+  },
+  {
+   "en": "W-What on earth is this...!?",
+   "sp": "Claudia",
+   "ru": "Что происходит...?!"
+  },
+  {
+   "en": "What met our eyes was a scene straight out of hell—small kadomatsu and lion dance props rampaging about,\nwith panicking people fleeing in every direction.",
+   "miss": true
+  },
+  {
+   "en": "Whoa, what the hell is going on here...!\nThis isn't some kind of performance effect, right?!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "We have no such performance scheduled!\nFor now, let's get everyone to evacuate...!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Yes! Everyone, please move away from the lion dances and kadomatsu without panic!\nPlease don't push or jostle!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "As we began guiding people to safety, three Cavaliers rushed in.\nThey were the members of Unity Edge, who had been on standby in their machines for security.",
+   "miss": true
+  },
+  {
+   "en": "Leader! We'll handle the runaway machines here!\nYou focus on evacuating the civilians!",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "One Cavalier charged in front of the rampaging lion dance and pinned it down,\nwhile the two that arrived a moment later held back the kadomatsu.",
+   "miss": true
+  },
+  {
+   "en": "Ugh...! Each one is small, but\nno matter how many we pin down, more keep coming from behind!",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "We're getting swarmed and it's the worst...!\nAnd with this many, we don't have enough hands to go around...!",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "...There's an MG hangar right nearby.\nOur machines are parked there, so—",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "—Can you hear me! Pyxis Ma Soeur, emergency sortie!\nLucie, take everyone to the hangar!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "\"Copy!\nMiriam, Harriet, Kate—let's go!\"",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "Dorothea, please let me come with you!\nI'll provide cover for everyone!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Yes, let's go!",
+   "sp": "Dorothea",
+   "ru": "Да. Идём."
+  },
+  {
+   "en": "Leader, until then... we'll try to hold them off as best we can!",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "We're not gonna get taken down, but...\nnot letting a single one through might be tough, huh!?",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "Until Pyxis Ma Soeur and Claudia arrive, I'll be taking command!\nAll three of you, keep your comms open and follow my instructions!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "——Understood! I'm counting on you, Tactical Instructor...!",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "Miriam, Harriet, Kate.\nOnce you're ready, follow me and Lucie!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Yesss! I'm ready to go any time now!\nHarriet, Kate, you guys ready?",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "U-uh-huh! I'm ready too!",
+   "sp": "Kate",
+   "ru": "Я... я тоже... готова ко всему...!"
+  },
+  {
+   "en": "No problem.\nI can sortie at a moment's notice...",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "There are still people in the venue.\nBe careful not to involve bystanders.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "All units, let's sortie!\nClaudia, please follow us!",
+   "sp": "Dorothea",
+   "ru": "Да, пожалуйста.\n— Всем машинам, на выход!"
+  },
+  {
+   "en": "Yes, Dorothea!",
+   "sp": "Claudia",
+   "ru": "Да, Доротея-сама!.."
+  },
+  {
+   "en": "While waiting for Dorothea and the others to arrive, the three Unity Edge units\nused their machines as a wall to protect the citizens.",
+   "miss": true
+  },
+  {
+   "en": "Leave the Kadomatsu on the left to the adjacent unit!\nKeep holding off the Shishimai!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Understood! We'll hold off the Kadomatsu here!\nPlease keep holding off the Shishimai!",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "One unit braced the swarm of Kadomatsu bearing in from the side, while the rest blocked the Shishimai's advance.\nIt sounded simple, but given their numbers, it was nerve-wracking work.",
+   "miss": true
+  },
+  {
+   "en": "Civilian evacuation... has it been completed to some extent?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "The back area's safe now!\nShould we push them all back at once!?",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "Right! But don't bunch up all three of you.\nThey can slip past the sides quickly, so watch your flanks!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Understood! I'll cover the flank!\nYou two keep holding off the Shishimai!",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "They adjusted their units' positions, eliminated blind spots, and blocked the paths of the Shishimai and Kadomatsu.\nThe distance from the fleeing crowds gradually grew.",
+   "miss": true
+  },
+  {
+   "en": "Amazing...! I can move so much more freely now than before...! Is this the power of the Tactical Instructor...!?",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "Yeah, I get a rough idea of what to do next— We can do this!",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "I've got some breathing room too!\nThe ones coming from behind should be easy to hold off!",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "Keep it up!\nWatch not just the enemies in front of you, but each other's positions too!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Shifting their units' positions against the swarms of Shishimai and Kadomatsu pressing in,\nthe three bought time for the crowds to clear out.",
+   "miss": true
+  },
+  {
+   "en": "Ah— Dorothea and the others!",
+   "sp": "Unity Edge Member 2",
+   "ru": "И что сказали Доротея и остальные?"
+  },
+  {
+   "en": "They're here...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Sorry to keep you waiting...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Claudia, please provide support to everyone in Unity Edge.\nWe'll proceed with suppression in order.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Understood, Dorothea!\nEveryone, we'll provide support from here!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Leader! Understood!\nWe're holding off the ones coming from the front!",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "\"Miriam, Harriet! Flank left with me! Kate, stay by the young lady's side!\"",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "\"Roger! Harri, you take that Gate Pine over there! I'll handle the Lion Dance behind it!\"",
+   "sp": "Miriam",
+   "miss": true
+  },
+  {
+   "en": "\"Leave it to me. Mii, don't drift too far from me either...!\"",
+   "sp": "Harriet",
+   "miss": true
+  },
+  {
+   "en": "\"My lady Dorothea, I'll stop the Lion Dance heading your way! In the meantime...!\"",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "Yes, I'll take care of this side!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Pyxis Ma Soeur's five units successively subdued and disabled the small machines. Beside them, Claudia joined their ranks as well.",
+   "miss": true
+  },
+  {
+   "en": "All Unity Edge units, change formation! Take up a pincer position and subdue all hostile Lion Dance and Gate Pine units!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes! Everyone, be careful not to collide with Pyxis Ma Soeur's units while we close in!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Both teams' machines closed in, surrounding the pack of Lion Dance and Gate Pine. Gradually, the rampaging machines were disabled one by one.",
+   "miss": true
+  },
+  {
+   "en": "\"Alright, that's all on our end! Claudia, how's it looking over there?\"",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "We've got them pinned down! Control hasn't been restored, but their movements have been stopped!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "...Looks like that's a wrap then. Let's check for any damage or casualties.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "After checking the venue, fortunately no injuries or property damage were found.",
+   "miss": true
+  },
+  {
+   "en": "I see... that's a relief. Thank you all so much.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "It doesn't look like they were targeting anything specific. They just suddenly started moving on their own.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "However, despite no injuries, the citizens were staring at the Lion Dance and Gate Pine with worried expressions.",
+   "miss": true
+  },
+  {
+   "en": "...Everyone, please move to a safe location away from here for now.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "With this many people, we'll split the evacuation into several locations. Could you all help with the guidance?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Alright. Let's split into a team to keep watch on the Lion Dance and a team to guide the civilians.",
+   "sp": "Lucie",
+   "miss": true
+  },
+  {
+   "en": "We'll help out too!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "And so, at one of the evacuation sites, Kate was moving among the civilians with a tray of sweet sake in hand.",
+   "miss": true
+  },
+  {
+   "en": "U-um... hello. Everyone, are you... not hurt...?",
+   "sp": "Kate",
+   "ru": "Всем здравствуйте!"
+  },
+  {
+   "en": "Hey, those machines won't start moving again, right...? What on earth happened here...?",
+   "sp": "Citizen",
+   "miss": true
+  },
+  {
+   "en": "U-um, sorry. I don't know that yet... B-but! So that everyone can feel safe...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "You don't have to force an answer if you can't give one right away. Let's just listen to the people who need help first.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I decided to watch over Kate, who was fumbling around but still trying to ease people's worries by talking to them.",
+   "miss": true
+  },
+  {
+   "en": "U-um, if there's anything you need, please let me know! I-I can do anything I'm able to...!",
+   "sp": "Kate",
+   "miss": true
+  },
+  {
+   "en": "—And so, after finishing the evacuation guidance, I joined Dorothea and the others, who were analyzing the subdued Lion Dance and Gate Pine.",
+   "miss": true
+  },
+  {
+   "en": "Dorothea, did you figure anything out?\nWhat caused the lion dance and kadomatsu to run out of control?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "...The Liberty-made lion dance and kadomatsu deployed for the event are connected through a single control network, but—",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "It seems a virus was injected into it.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "A virus... Could someone have done it intentionally?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Probably. But when, who, and for what reason...\nAs for that, we still can't say.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "How about asking the manufacturer?\nThey might know more details than we do.",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Yes, I agree.\nLet's contact them.",
+   "sp": "Dorothea",
+   "ru": "Д-да...! Я согласна!"
+  },
+  {
+   "en": "Dorothea contacted the manufacturer and told the representative that the lion dance and kadomatsu had run out of control, along with what the analysis had revealed.",
+   "miss": true
+  },
+  {
+   "en": "Wh-Whaaat?! O-Our product did that?!",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "Yes. Fortunately, no one was injured, but...\nWe couldn't determine the cause.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Runaway? What...!\nWe're terribly sorry. We'll dispatch engineers immediately!",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "Only, we may not arrive until nightfall...\nI'm truly sorry!",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "Understood.\nThen, we will wait for the engineers.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...Ah. P-Please wait a moment.",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "Yes? What is it?",
+   "sp": "Dorothea",
+   "ru": "Да, что такое?"
+  },
+  {
+   "en": "There's something troubling about the virus... The control network should have sufficient measures against external intrusion.",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "So hacking from outside to make them all run out of control at once isn't easy.",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "...So that means they had been infected with a virus?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Easy to say, but each individual unit has a defense program built in, so it would need to be disabled.",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "So if we consider the runaway units as the virus's child units, it is natural to assume there is a master unit that is the infection source and holds command authority.",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "...So that 'master unit' is the true culprit?",
+   "sp": "Lucie",
+   "ru": "То есть преступник —"
+  },
+  {
+   "en": "Not only that, but if making the child units run out of control was done to confirm the virus's behavior, then—",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "—Next, I think the master unit will start moving.",
+   "sp": "Manufacturer Representative",
+   "miss": true
+  },
+  {
+   "en": "No one answered right away.\nAfter exchanging glances, we all silently looked up at a single point.",
+   "miss": true
+  },
+  {
+   "en": "In this case, the 'master unit' would be... No, surely not...",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "No way...?",
+   "sp": "Lucie",
+   "ru": "Да ладно?!"
+  },
+  {
+   "en": "Ahead of our gaze—the eyes of the giant lion dance towering over the venue suddenly blazed with light.",
+   "miss": true
+  },
+  {
+   "en": "……!?!?",
+   "sp": "Everyone"
+  },
+  {
+   "en": "The giant lion dance, activated without warning, began to sway its massive body and slowly advance out of the venue.",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Citizen",
+  "Manufacturer Representative"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
