@@ -1,0 +1,626 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 13:10",
+ "time": "2027-01-02T07:09:52Z",
+ "anchors": 0,
+ "gapFilled": 0,
+ "delta": -1,
+ "lines": [
+  {
+   "en": "(When I was young, my family lived in a place where people outside the noble class lived.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(Nowadays, noble status is becoming more of a formality, and people are no longer segregated by rank in where they live.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(Still, the commoners who had lived there from long ago have no reason to move, so they still live in the same district.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(For us... back then, the one true pride was that person who was in the Pilot Track.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Sister, welcome home!",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "I'm home, Claudia. Were you good?",
+   "sp": "Admired Woman",
+   "ru": "С дебютом, Клаудия."
+  },
+  {
+   "en": "Yes! It's not just me, everyone's been good!\nSister, you're staying for a while again, right? Tell me about the Maze!",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "Hehe... All right. But please speak a little more softly.\nThe doors here are thin, so Claudia's lovely voice carries too far.",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "(She put together a team of only commoners, entered the Maze, and sent the earnings to the district where we lived.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(My family was different, but there were people in the same district who couldn't get by on their own earnings, and she helped them.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Hey, do you think I can become like you someday? A great pilot who can help everyone!",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "Yes. If you keep working hard, you surely can. I did the same, after all.",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "Yeah! Then I'll do my best!",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "(Back then, I believed. That person would never lose, even against noble pilots.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(I never even considered... that there were things in this world beyond just winning and losing...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "...Why can't our team enter the official MG competition?\nWe've been properly completing Maze explorations...",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "...Um, what do you mean?\nSince you're a commoner team, you can't participate unless there's an open slot.",
+   "sp": "Noble Student 1",
+   "miss": true
+  },
+  {
+   "en": "It's difficult for us when we're spoken to that way.\nBesides, your Maze exploration count is insufficient in the first place.",
+   "sp": "Noble Student 2",
+   "miss": true
+  },
+  {
+   "en": "We have fewer explorations because of our maintenance budget... but for that reason, we get sufficient results from a single exploration!\nMore than you...",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "...Oh?",
+   "sp": "Noble Student 2",
+   "ru": "...Хм?"
+  },
+  {
+   "en": "...I'm sorry. That was an ill-chosen remark...\nBut at least, please judge us based on our abilities!",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "I understand you want to talk about strength... But you don't even stand on a stage where you can have that conversation, do you?",
+   "sp": "Noble Student 1",
+   "miss": true
+  },
+  {
+   "en": "...No way...",
+   "sp": "Admired Woman",
+   "ru": "...Нет, не могу..."
+  },
+  {
+   "en": "(...No matter how much strength one had, it was still an era where a commoner challenging a noble was simply unthinkable.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(Without even being given a chance, her team was eventually overtaken even in the number of Maze sorties by a newer noble team...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(In the end, her team lost its official chance to compete and disbanded. That person's path as a Pilot was shut off...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Ahh, Sis! It's been a while! ...Sis? What's wrong?",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "...Nothing.",
+   "sp": "Admired Woman",
+   "ru": "...Ничего нет."
+  },
+  {
+   "en": "I see. Oh, everyone's been wanting to see you! They want you to tell them about the 'Maze' again!",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "I see... Sorry, Claudia. I couldn't make you happy even though you waited for me.",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "Why are you apologizing? Sis, you're always trying so hard...",
+   "sp": "Claudia (Young)",
+   "miss": true
+  },
+  {
+   "en": "...Hehe, thank you. I'm going back inside now. You be careful on your way home, Claudia, okay?",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "Yeah... See you later, Sis.",
+   "sp": "Claudia (Young)",
+   "ru": "Ага... ну, до встречи."
+  },
+  {
+   "en": "(In front of me, she always showed a smile.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(After seeing her off and just as I was about to leave, I heard a voice from behind a closed door—...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "...Gh... Uu, ugh...!",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "(At first, I didn't realize. It didn't seem possible that it was the voice of that person who always smiled brightly...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Why... why is this...! I can do it too...!",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "I'm not allowed to do anything... I'm here, I'm right here...!",
+   "sp": "Admired Woman",
+   "miss": true
+  },
+  {
+   "en": "(That person's voice I heard through the door... It still remains clearly in my ears...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(No matter how hard one tries, without even being given a place to use one's abilities, one ends up giving up one's dream... No, there are people who are forced to give up their dreams.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(I want there to be no one who cries like that anymore. I've kept working hard with that thought... That has been my starting point...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(That's why I have been trying my best, representing the commoners, to promote reconciliation so that nobles and commoners can have equal opportunities.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(And I began working alongside Dorothea, who aims for the same future, together as Arcturus.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(I was so happy that I could walk side by side with Dorothea, and I thought I would keep working hard from now on...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "Even in such an era, my wish to take the lead and continue being a role model for people does not change.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "But I do not wish to bear that responsibility alone; I want to fulfill it together with trusted comrades.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "(After the battle with Izanami, Dorothea made her beliefs firm, and has already decided how to face the new era...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(Not just in words, but also in action. Even today's event, the seniors have taken this concrete form...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(...But I... I have been pleading for equality in words, but what I should do beyond that... I don't understand...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(When I look at Dorothea, I feel a stark difference between her and me.)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "(To stand beside Dorothea with my head held high...\nWhat on earth am I supposed to do...)",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "After finishing helping in the break room,\nI said I wanted to look around on my own for a bit, and parted from everyone.",
+   "miss": true
+  },
+  {
+   "en": "Claudia had left her seat saying she felt unwell,\nand the fact that she still hadn't come back was worrying.",
+   "miss": true
+  },
+  {
+   "en": "(She shouldn't be far away, but finding her in this crowd is no joke.\n...Huh, a comm? Is this from Unity Edge?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "\"Um, %usernameusernameuserna%.\nCould we have a moment of your time?\"",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "\"Ah, good timing.\nI'm looking for Claudia. Have you seen her anywhere?\"",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "\"No, we haven't seen her either.\nIsn't the leader with you?\"",
+   "sp": "Unity Edge Member 2",
+   "ru": "Курару?\nНет, мы её не видели..."
+  },
+  {
+   "en": "\"She seemed to feel unwell during the break.\nShe said she'd catch up with us later, but I'm worried.\"",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "\"...I see.\nUm, actually, we've also been a bit concerned about something...\"",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "The three in the comms feed wore unusually solemn expressions.",
+   "miss": true
+  },
+  {
+   "en": "\"...About the leader,\nwe wanted to consult with %usernameusernameuserna%.\"",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "\"Me? ...Did something happen to Claudia?\"",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Сенка? О каком сообщении ты говоришь?\nС Курарой что-то случилось?"
+  },
+  {
+   "en": "\"Lately, she seems off somehow.\nWe're not sure exactly why, but she looks anxious...\"",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "\"We tried to hear her out, but it didn't work at all...\"",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "\"So we thought a change of pace might help,\nand let only the leader step away from Unity Edge's mission.\"",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "So while you three were on security duty,\nonly Claudia came to guide us here. That's the reason, huh...",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "But even when you ask her directly, she doesn't open up?\nI thought she'd feel comfortable talking to you.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Even when we ask, 'Are you okay?'\nshe answers, 'I'm fine,' with her usual face. Completely unfazed.",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "It's not so much hiding as her not even realizing it herself.\nShe tends to tense up without realizing it.",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "...If that were all, we wouldn't worry too much.\nBut this time, she seems off from time to time. We were hoping to do something about it.",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "...I see. Thank you for telling me.\nYou were worried too, weren't you?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Понятно... Благодарю, что поделились."
+  },
+  {
+   "en": "...If it's just us being overly sensitive or overthinking,\nthen that would be great. A-haha!",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "Yeah, that makes sense. But first, I'll find Claudia and talk to her.\nI'll keep quiet about hearing this from you, too.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Sorry, and thank you.\nWe feel inadequate as teammates, but... please look after the leader.",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "Well then, we need to get back to security duty soon!\nSorry we couldn't stay with you!",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "Don't worry about it. Let's each do what we should.\nI'm counting on you to handle security too. I trust you.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Y-e-s!!",
+   "sp": "Unity Edge Members"
+  },
+  {
+   "en": "After ending the comms with the Unity Edge members,\nI kept walking around the venue, looking for Claudia—",
+   "miss": true
+  },
+  {
+   "en": "I honestly can't finish all the Mashi...\nbut if I order a smaller portion, wouldn't that be a disgrace to the Kirkland name...?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "(Dorothea looks unusually solemn... staring at a ramen stall...\nRamen has nothing to do with New Year's, right? Why is it set up here?)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hey, Dorothea. Why aren't you with everyone?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Ah, %usernameusernameuserna%.\nUm, I had a small errand and stepped away for a moment...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "By 'errand,' do you mean\nslipping away from Lucie and the others to sneakily eat ramen?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I-I merely... had my eyes caught for a moment...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Distracted... Ah, you were looking for Claudia too?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "My... from the way you put it,\nperhaps %usernameusernameuserna% as well?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "She still hasn't come back... I'm worried about all sorts of things.\nBut then, why were you trying to eat ramen?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "It's just... while I was looking for Claudia and couldn't find her, I kept wandering,\nand led by the delicious smell, before I knew it I ended up here...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "(She's less of a human and more of an animal...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "N-Now, I've already eaten quite a bit just now, so I'm not hungry, you know?\nAnd Claudia hasn't been found yet, either...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Ah... I'm looking too, but even if I find her, I don't know what to say.\nDo you have any leads?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I don't have a clear grasp of the situation.\nI thought it would be better to talk to her and ask directly.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...If anything, let's have some ramen\nand exchange information first.",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Yes, I suppose so.\nHonestly, even if I go meet her now, I don't know what to say...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Then it's settled. Excuse me, one bowl of ramen...\nHey, Dorothea, can you even finish this?",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "I-I should be able to manage if we share one bowl, but... will it be okay?",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Of course, sure! We even have a special menu for that!\nOne 'Couple's Lovey-Dovey Snuggle-Snuggle Super-Loaded Ramen,' please!",
+   "sp": "Stall Clerk",
+   "miss": true
+  },
+  {
+   "en": "My... my heart is beating so fast, %usernameusernameuserna%.",
+   "sp": "Dorothea",
+   "ru": "Твоё сердце, %usernameusernameuserna%...\nБьётся так быстро... прямо как моё... хи-хи..."
+  },
+  {
+   "en": "Wait, what district's culture is this?!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "After a little while, Dorothea and I got the ramen\nand sat down at a terrace table.",
+   "miss": true
+  },
+  {
+   "en": "Fwoo... fwoo... slurp, slurp...\nMm, it's delicious. The flavor is quite sharp, I suppose... fwoo...",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Ah, it's not like street-stall quality.\nBy the way, about Claudia—",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "—Phew. Yes, lately Claudia\nseems to be troubled by something.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "Fwoo... slurp... mm... That's why I've been worried, you know.\nFwoo... slurp, slurp.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "So even Dorothea sees it that way...\nWait, hey, you're eating a ton! Leave some chashu!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "Hehe, don't worry, the ramen isn't going anywhere.",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "It's about to disappear into your stomach!",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "In any case—it seems that not only the members of Unity Edge,\nbut Dorothea as well had noticed Claudia's strange behavior.",
+   "miss": true
+  },
+  {
+   "en": "(So it's unlikely that nothing's going on...\nOnce we're done eating, I'll find her quickly...)",
+   "sp": "%usernameusernameuserna%",
+   "miss": true
+  },
+  {
+   "en": "We finished the rest of the ramen together,\nand after the meal, we began looking for Claudia again.",
+   "miss": true
+  },
+  {
+   "en": "After wandering around the venue for a while,\nwe finally managed to spot Claudia.",
+   "miss": true
+  },
+  {
+   "en": "Ah... Claudia!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "...!  Dorothea...!\nAnd... %usernameusernameuserna%-san too...",
+   "sp": "Claudia",
+   "ru": "%usernameusernameuserna%-сан!.. Доротея-семпай!"
+  },
+  {
+   "en": "That's when it happened—\nA deafening alarm blared through the venue.",
+   "miss": true
+  },
+  {
+   "en": "Eh...!?",
+   "sp": "Claudia",
+   "ru": "Что...?!"
+  },
+  {
+   "en": "This is... different from Code 991, but...\nIt's an alert for an emergency situation requiring civilian evacuation...!",
+   "sp": "Dorothea",
+   "miss": true
+  },
+  {
+   "en": "\"—!! —dge! —This is Unity Edge!\nRequesting response! Situation assessment and instructions!\"",
+   "sp": "Unity Edge Member 1",
+   "miss": true
+  },
+  {
+   "en": "Is everyone okay?!",
+   "sp": "Claudia",
+   "miss": true
+  },
+  {
+   "en": "What's happening?",
+   "sp": "Dorothea",
+   "ru": "Что это значит...?"
+  },
+  {
+   "en": "\"Th-That's the—\"",
+   "sp": "Unity Edge Member 2",
+   "miss": true
+  },
+  {
+   "en": "\"—All over the venue, the kadomatsu and lion dance props are going wild!!\"",
+   "sp": "Unity Edge Member 3",
+   "miss": true
+  },
+  {
+   "en": "...Did I hear that right?",
+   "sp": "Dorothea・Claudia",
+   "miss": true
+  }
+ ],
+ "names": [
+  "Claudia (Young)",
+  "Admired Woman",
+  "Noble Student 1",
+  "Noble Student 2",
+  "Stall Clerk",
+  "Dorothea・Claudia"
+ ],
+ "launcher": "1.0.7",
+ "edition": "steam"
+}
