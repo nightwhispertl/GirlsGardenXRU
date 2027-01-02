@@ -1,0 +1,677 @@
+{
+ "v": 1,
+ "plugin": "0.2.2",
+ "pack": "2026-12-20 18:10",
+ "time": "2027-01-02T12:22:47Z",
+ "anchors": 68,
+ "gapFilled": 45,
+ "delta": 46761,
+ "lines": [
+  {
+   "en": "All right,\nshopping's done.\nTime to head home…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Так, за покупками сходили, пора бы и домой возвращаться..."
+  },
+  {
+   "en": "What'd you say?!\nSay that again!",
+   "sp": "???",
+   "ru": "Чего-о?! А ну повтори ещё раз!"
+  },
+  {
+   "en": "(Hm?\nSounds like someone's\narguing over there.)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Хм? Что такое? Кто-то там ругается.)"
+  },
+  {
+   "en": "Your parents never\ntaught you any manners!\nYou made me fall!",
+   "sp": "Middle-Aged Woman",
+   "ru": "Я же говорю: родители тебя совсем не воспитали!\nЭто из-за тебя я растянулась!"
+  },
+  {
+   "en": "I've already apologized\na dozen times!\nGive it a rest already!",
+   "sp": "Rami",
+   "ru": "Я же уже сто раз за это извинилась!\nТы сама-то не слишком ли прицепилась?!"
+  },
+  {
+   "en": "(Is that Rami?\nWhat's she doing\nmixed up in this?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Это же Рами? Похоже, она с кем-то сцепилась... Что там стряслось?)"
+  },
+  {
+   "en": "How dare you\ntalk to me like that\nafter what you did?!",
+   "sp": "Middle-Aged Woman",
+   "ru": "Что это ещё за тон?!\nТак, по-твоему, разговаривают, когда доставила людям неприятности?!"
+  },
+  {
+   "en": "I was just\nhanding out tissues!",
+   "sp": "Rami",
+   "ru": "Рами просто раздавала салфетки, и всё!"
+  },
+  {
+   "en": "You startled me,\nI slipped and fell!\nI could've been seriously hurt!",
+   "sp": "Middle-Aged Woman",
+   "ru": "Это из-за твоего внезапного окрика я поскользнулась и упала!\nЯ ведь чуть серьёзно не покалечилась!"
+  },
+  {
+   "en": "You were the one\nhauling that huge load\nthrough a packed crowd!",
+   "sp": "Rami",
+   "ru": "А сама-то! Пёрлась с огромными баулами прямо посреди толпы\nкак ни в чём не бывало — и всем вокруг мешала!"
+  },
+  {
+   "en": "Is that how you speak\nto your elders?!\nGet on your knees and apologize!",
+   "sp": "Middle-Aged Woman",
+   "ru": "И так ты смеешь разговаривать со старшими?!\nВсё, лопнуло моё терпение! Падай на колени и проси прощения!"
+  },
+  {
+   "en": "What?!\nGet on my knees?!",
+   "sp": "Rami",
+   "ru": "Чего?! На колени?!"
+  },
+  {
+   "en": "Are you kidding?!\nThere's no way\nI'm doing that!",
+   "sp": "Rami",
+   "ru": "Совсем сдурела?! С чего бы мне такое делать?!"
+  },
+  {
+   "en": "Fine, then!\nI'll sue you,\nand you'll pay for it!",
+   "sp": "Middle-Aged Woman",
+   "ru": "Ну тогда я на тебя в суд подам!\nПосмотрим, как ты взвоешь, когда придётся платить огромную компенсацию!"
+  },
+  {
+   "en": "Wh-what…?\nYou're really going\nto sue me?!",
+   "sp": "Rami",
+   "ru": "А?.. В суд... Серьёзно, до такого дойдёшь?!"
+  },
+  {
+   "en": "Hah! You look broke.\nNo way you could afford\nthe damages anyway.",
+   "sp": "Middle-Aged Woman",
+   "ru": "Ха! Да по тебе ж сразу видно, что ты беднячка!\nУж компенсацию-то тебе точно не потянуть, верно?"
+  },
+  {
+   "en": "Ngh…!",
+   "sp": "Rami",
+   "ru": "Кх...!"
+  },
+  {
+   "en": "Excuse me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Разрешите войти."
+  },
+  {
+   "en": "%usernameusernameuserna%…?\nWhat are you doing here…?",
+   "sp": "Rami",
+   "ru": "%usernameusernameuserna%...?\nТы чего здесь?.."
+  },
+  {
+   "en": "She's already apologized.\nCan't we just\nleave it at that?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Она ведь уже извинилась, может, на этом и разойдёмся?"
+  },
+  {
+   "en": "You know her?!\nI'm not leaving until\nshe gets on her knees!",
+   "sp": "Middle-Aged Woman",
+   "ru": "Чего, ты её дружок, что ли?! Не смеши меня!\nЯ эту девчонку не прощу, пока она на коленях прощения не вымолит!"
+  },
+  {
+   "en": "We're not getting\nanywhere like this.\nLet's call the Disciplinary Committee.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "От такой перепалки толку всё равно не будет,\nтак, может, вызовем сюда Дисциплинарный комитет?"
+  },
+  {
+   "en": "Huh…?!",
+   "sp": "Middle-Aged Woman",
+   "ru": "А?!"
+  },
+  {
+   "en": "The Disciplinary Committee\nisn't just a student club.\nThey have real authority.",
+   "ru": "В этой академии Дисциплинарный комитет — не просто кружок учениц.\nЭто полноценная служба охраны правопорядка с почти теми же функциями и полномочиями, что и у полиции за пределами академии."
+  },
+  {
+   "en": "If they step in,\nwe can settle this calmly.\nYou don't object, do you…?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Если вмешаются они, мы сможем поговорить спокойно.\nУ вас ведь нет причин опасаться их прихода... не так ли?"
+  },
+  {
+   "en": "Ugh!",
+   "sp": "Middle-Aged Woman",
+   "ru": "Угх!"
+  },
+  {
+   "en": "Oh, and making\nempty legal threats\ncan be a crime too.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ах да, кстати, угрожать «судом» ради запугивания собеседника —\nэто, чего доброго, уже преступление. Как и принуждение встать на колени —"
+  },
+  {
+   "en": "F-fine then!\nI'll let it go this time!\nJust stay out of my sight!",
+   "sp": "Middle-Aged Woman",
+   "ru": "П-поняла я! Ладно, на сегодня так уж и быть, прощаю!\nИ чтобы я вас больше перед глазами не видела!"
+  },
+  {
+   "en": "Good!\nI don't want to see you either!\nStay away from me!",
+   "sp": "Rami",
+   "ru": "Бе-е! Мне твоего прощения даром не надо!\nЭто ты больше на глаза Рами не попадайся!"
+  },
+  {
+   "en": "All right, that's enough.\nNow tell me--\nwhat happened here?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй, хватит уже. Что вообще тут произошло?"
+  },
+  {
+   "en": "I was just handing out tissues\nand she tripped on her own\nand picked a fight with me.",
+   "sp": "Rami",
+   "ru": "Да ничего особенного. Я подрабатывала, раздавала салфетки,\nа эта тётка грохнулась и давай на меня наезжать."
+  },
+  {
+   "en": "See that candy shop\nover there?",
+   "sp": "Rami",
+   "ru": "...Видишь вон там кондитерскую?"
+  },
+  {
+   "en": "There were a bunch of kids\ncrowding around it.\nI just tried to warn her.",
+   "sp": "Rami",
+   "ru": "Там возле входа куча малышни столпилась,\nвот я ту тётку и окликнула, чтобы осторожнее шла — а то собьёт ещё кого."
+  },
+  {
+   "en": "Then she turned around,\nlost her footing,\nand went flying.",
+   "sp": "Rami",
+   "ru": "А она обернулась, её, видать, сумками занесло...\nну и поскользнулась — бац!"
+  },
+  {
+   "en": "I see…\nSo you weren't just\npicking a fight.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Ясно, вот оно как было.\nЗначит, ты не просто так на рожон лезла."
+  },
+  {
+   "en": "Hey, it's not like\nI'm that bored!",
+   "sp": "Rami",
+   "ru": "У Рами нет времени на такую ерунду!"
+  },
+  {
+   "en": "Yet you still had time\nto help those kids,\ndidn't you?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Но чтобы выручить малышей, время всё-таки нашлось?"
+  },
+  {
+   "en": "T-that's not it!\nThey just happened\nto catch my eye!",
+   "sp": "Rami",
+   "ru": "Д-да ничего подобного!\nПросто на глаза попались, вот и... У-у-ух!"
+  },
+  {
+   "en": "Well, at least\nit didn't turn into\nsomething worse.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, хорошо, что обошлось без крупных проблем."
+  },
+  {
+   "en": "Hmph.\nI could've handled it\non my own.",
+   "sp": "Rami",
+   "ru": "Хмф, Рами и без твоей помощи сама бы справилась."
+  },
+  {
+   "en": "Sheesh…\nYou never\nchange.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну и ну, ничуть не меняешься."
+  },
+  {
+   "en": "Hey, Kutsuba?",
+   "sp": "Store Manager",
+   "ru": "Минуточку, Кучиба-сан."
+  },
+  {
+   "en": "Oh…\nHey there…",
+   "sp": "Rami",
+   "ru": "Ой, управляющая..."
+  },
+  {
+   "en": "I saw what happened.\nLooks like you got into\nanother argument.",
+   "sp": "Store Manager",
+   "ru": "Я видела вашу перепалку.\nСмотрю, снова с кем-то сцепились? Который это уже раз?"
+  },
+  {
+   "en": "Wh-what?! You saw\neverything?! Then why'd\nyou just stand there?!",
+   "sp": "Rami",
+   "ru": "Чего? Вы всё видели?! Тогда вы же знаете, что Рами не виновата!\nИ вообще, почему вы «просто» смотрели?!"
+  },
+  {
+   "en": "That's not the point.\nEvery time you cause trouble,\nit reflects on this shop.",
+   "sp": "Store Manager",
+   "ru": "Дело не в этом.\nКогда вы устраиваете скандалы, страдает наш магазин."
+  },
+  {
+   "en": "…",
+   "sp": "Rami"
+  },
+  {
+   "en": "I can't keep employing\nsomeone who's always\ngetting into fights.",
+   "sp": "Store Manager",
+   "ru": "Я не могу вечно держать сотрудницу,\nкоторая постоянно создаёт проблемы."
+  },
+  {
+   "en": "So you're saying…\nI'm fired?",
+   "sp": "Rami",
+   "ru": "То есть Рами... увольняют?"
+  },
+  {
+   "en": "I'm sorry,\nbut yes.",
+   "sp": "Store Manager",
+   "ru": "К сожалению, выходит именно так."
+  },
+  {
+   "en": "*Sigh*\nNot again…",
+   "sp": "Rami",
+   "ru": "...Эх, опять."
+  },
+  {
+   "en": "(Again…?)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(«Опять»...?)"
+  },
+  {
+   "en": "Fine, fire me.\nJust make sure you pay\nme what I'm owed!",
+   "sp": "Rami",
+   "ru": "Увольняйте сколько влезет, но за то,\nчто я уже отработала, заплатите как положено!"
+  },
+  {
+   "en": "Relax, you'll get paid.\nEven at your interview,\nmoney was all you asked about.",
+   "sp": "Store Manager",
+   "ru": "И без напоминаний заплачу. Ну до чего же вы зациклены на деньгах.\nНа собеседовании тоже только про почасовую ставку да дни выплат спрашивали."
+  },
+  {
+   "en": "Of course I did!\nWhat else am I supposed\nto care about?!",
+   "sp": "Rami",
+   "ru": "Естественно, когда устраиваешься на работу, первым делом спрашивают про деньги!\nОт временной работницы большего и не ждите!"
+  },
+  {
+   "en": "Um, Rami…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эм, Рами..."
+  },
+  {
+   "en": "%usernameusernameuserna%, why are you\nstill standing there?\nCome on, let's go.",
+   "sp": "Rami",
+   "ru": "И ты, %usernameusernameuserna%, чего столбом стоишь?\nПошли отсюда."
+  },
+  {
+   "en": "O-okay…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "О-ого..."
+  },
+  {
+   "en": "*Sigh*",
+   "sp": "Rami",
+   "ru": "...Ха-а."
+  },
+  {
+   "en": "Are you sure about that?\nMaybe she'd have understood\nif you explained.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Слушай, ты уверена насчёт подработки?\nЕсли бы ты всё нормально объяснила, она бы наверняка поняла."
+  },
+  {
+   "en": "Hmph. She just stood\nthere and watched.\nThen she blamed me.",
+   "sp": "Rami",
+   "ru": "Тьфу, меня эта управляющая и так бесила. Как проблема —\nтолько в сторонке стоит и смотрит, а потом трещит без умолку, лишь бы отчитать."
+  },
+  {
+   "en": "Besides, I was already\nthinking about quitting.\nThis just settled it.",
+   "sp": "Rami",
+   "ru": "Я и так собиралась скоро увольняться.\nТак что даже удачный повод подвернулся."
+  },
+  {
+   "en": "Aw, man…\nFired again.\nTime to find another job.",
+   "sp": "Rami",
+   "ru": "Эх-х, опять выперли.\nС завтрашнего дня придётся новую подработку искать."
+  },
+  {
+   "en": "You said \"again\"\nearlier too…\nHas this happened a lot?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ты и до этого сказала «опять»... Тебя что, уже много раз увольняли?"
+  },
+  {
+   "en": "Not that many.\nConvenience store, supermarket,\nrestaurant, and this job.",
+   "sp": "Rami",
+   "ru": "А? Да не так уж и много!\nКруглосуточный, супермаркет, ресторан... ну и вот эта раздача салфеток."
+  },
+  {
+   "en": "That's quite a lot…\nHow'd you get fired so much?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...По-моему, вполне достаточно. И за что тебя столько раз выгоняли?"
+  },
+  {
+   "en": "Same way as today.\nI got into fights\nwith customers or the boss.",
+   "sp": "Rami",
+   "ru": "Да всё так же, как сегодня. Просто с клиентами да начальством ругалась."
+  },
+  {
+   "en": "Any other reasons?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Другие сообщники есть?"
+  },
+  {
+   "en": "That's it.",
+   "sp": "Rami",
+   "ru": "И больше ни за что?"
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "What?!\nGot something to say?!",
+   "sp": "Rami",
+   "ru": "Что?! Претензии какие-то есть?!"
+  },
+  {
+   "en": "Rami, if you're\ngoing to keep working,\nyou need more patience.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Послушай, если работаешь, иногда ведь приходится и потерпеть."
+  },
+  {
+   "en": "I can't help it!\nIf someone treats me like dirt,\nI'm gonna push back!",
+   "sp": "Rami",
+   "ru": "А как тут стерпишь?! Когда на тебя свысока смотрят\nи ни во что не ставят, само собой хочется отбрить!"
+  },
+  {
+   "en": "I get how you feel,\nbut every job has unfair parts.\nYou can't fight everyone.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Я тебя понимаю, но на работе всегда хватает несправедливости.\nЕсли каждый раз лезть в бутылку, ни на одном месте не удержишься."
+  },
+  {
+   "en": "Oh, be quiet!\nI can put up with a lot,\nbut not that!",
+   "sp": "Rami",
+   "ru": "Заткнись! Не лезь не в своё дело!\nТерпеть, когда об меня ноги вытирают, я точно не стану!"
+  },
+  {
+   "en": "(She's not exactly\ncut out for society…)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Вот же асоциальная натура...)"
+  },
+  {
+   "en": "Now I've gotta figure out\nwhat job to take next.\nMaze Dives don't pay enough.",
+   "sp": "Rami",
+   "ru": "Блин, и какую работу теперь искать...\nОдних вылазок в Лабиринт всё равно маловато..."
+  },
+  {
+   "en": "Why do you need\nthe money so badly?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Почему тебе так срочно нужны деньги?"
+  },
+  {
+   "en": "I've got my reasons!\nLike…\nsending money home…",
+   "sp": "Rami",
+   "ru": "Да мало ли причин!\nСемье, например, отправлять..."
+  },
+  {
+   "en": "Sending money home…?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Отправлять семье..."
+  },
+  {
+   "en": "N-never mind!\nThe point is, I need money\nfor all sorts of things!",
+   "sp": "Rami",
+   "ru": "Д-да забудь!\nКороче, у Рами полно расходов, вот деньги и нужны!"
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "All right.\nThen I've got\nan idea.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Понятно. Тогда есть один хороший выход."
+  },
+  {
+   "en": "Wait, don't tell me\nyou're gonna give me\nmoney?!",
+   "sp": "Rami",
+   "ru": "Неужели %usernameusernameuserna%\nподбросит мне деньжат?!"
+  },
+  {
+   "en": "Yeah, right.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ещё чего."
+  },
+  {
+   "en": "Worth a shot.\nAnyway, what's\nyour plan?",
+   "sp": "Rami",
+   "ru": "Да я просто так ляпнула.\n...И что же это за выход?"
+  },
+  {
+   "en": "You can vent\nall your job frustrations\nto me.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "...Все твои жалобы на работу я буду выслушивать сам."
+  },
+  {
+   "en": "Huh?",
+   "sp": "Rami",
+   "ru": "А?"
+  },
+  {
+   "en": "Whenever customers or bosses\ngot on your nerves,\nyou snapped at them, right?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Раньше ты злилась на клиентов или начальство и сразу на них срывалась, так?"
+  },
+  {
+   "en": "From now on,\ntake it out on me instead.\nJust hold it in at work.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Значит, отныне всё твоё раздражение я приму на себя.\nА взамен ты хотя бы на смене держи себя в руках."
+  },
+  {
+   "en": "So you'll let me vent\nto you instead,\nso I can keep my job?",
+   "sp": "Rami",
+   "ru": "То есть... чтобы Рами удержалась на работе,\n%usernameusernameuserna% поработает её громоотводом?"
+  },
+  {
+   "en": "More or less.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ну, примерно так и выходит."
+  },
+  {
+   "en": "Are you crazy?\nYou get nothing out of\nlistening to my complaints!",
+   "sp": "Rami",
+   "ru": "Ты совсем дурак? От того, что Рами будет выливать на тебя жалобы,\nтебе, %usernameusernameuserna%, никакой выгоды нет!"
+  },
+  {
+   "en": "Oh, I get it!\nYou're trying to put me\nin your debt, aren't you?",
+   "sp": "Rami",
+   "ru": "А, дошло! Хочешь, чтобы Рами осталась у тебя в долгу?!\nТипа: «Сделаю её должницей, а потом заставлю плясать под свою дудку», да?!"
+  },
+  {
+   "en": "That's not it.\nI just want to help you\nas a friend.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "И в мыслях такого не было.\nЯ просто хочу помочь Рами как товарищ."
+  },
+  {
+   "en": "Friend…?",
+   "sp": "Rami",
+   "ru": "...Товарищ?"
+  },
+  {
+   "en": "Yeah. That's what friends do.\nWhen someone's in trouble,\nyou help them out.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ага. Товарищи ведь выручают друг друга в трудную минуту, верно?"
+  },
+  {
+   "en": "Meru and the others would help too.\nIf you asked,\nthey'd even hear you out.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да и Меру с остальными наверняка помогут тебе, если попросишь.\nУж жалобы-то точно выслушают."
+  },
+  {
+   "en": "…",
+   "sp": "Rami"
+  },
+  {
+   "en": "*Sigh*",
+   "sp": "Rami",
+   "ru": "...Ха-а."
+  },
+  {
+   "en": "I wouldn't do that\nto an important friend.\nYou're enough, %usernameusernameuserna%.",
+   "sp": "Rami",
+   "ru": "...С-с чего бы мне грузить такой нудятиной дорогих товарищей?!\nЧтоб пар выпустить, мне и тебя, %usernameusernameuserna%, за глаза хватит."
+  },
+  {
+   "en": "Hey now.\nI'm not in the \"important\"\ncategory?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эй-эй, а я в число «дорогих» не вхожу, что ли?"
+  },
+  {
+   "en": "You thought you were?\nThat's hilarious.\nMaybe you're halfway there.",
+   "sp": "Rami",
+   "ru": "Ты правда думал, что входишь~? Ну умора~!\nНу ладно, одной ногой ты туда, может, и попал."
+  },
+  {
+   "en": "What's that supposed\nto mean…?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Это ещё что за оценка..."
+  },
+  {
+   "en": "You're really gonna\nhear me out, right?\nNo backing out later.",
+   "sp": "Rami",
+   "ru": "Слушай, ты ведь серьёзно будешь моим громоотводом?\nПотом «ой, я передумал» не прокатит, ясно?!"
+  },
+  {
+   "en": "Yeah. A promise is a promise.\nI'll listen\nas long as you need.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Да, слово мужчины — закон. Буду слушать сколько угодно."
+  },
+  {
+   "en": "Heh heh, gotcha!\nYou're stuck with me\nuntil I'm satisfied!",
+   "sp": "Rami",
+   "ru": "Ни-хи-хи, поймала на сло-ове!\nТеперь будешь терпеть, пока Рами не выговорится, так что готовься!"
+  },
+  {
+   "en": "A few weeks later--",
+   "ru": "Несколько недель спустя —"
+  },
+  {
+   "en": "And then my new manager\nwouldn't stop lecturing me.\nAll over one tiny mistake.",
+   "sp": "Rami",
+   "ru": "И прикинь, на новой подработке директор до того занудный...\nСтоило Рами чуть-чуть ошибиться, как завёл шарманку и давай пилить."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "Hey!\nAre you actually listening\nto me or not?",
+   "sp": "Rami",
+   "ru": "Эй, алло! Ты вообще Рами слушаешь?!"
+  },
+  {
+   "en": "O-of course…\nI'm listening…\nally…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "А, ага... слушаю... очень внимательно..."
+  },
+  {
+   "en": "Since then,\nRami's been calling me out\nalmost every day--",
+   "ru": "С тех пор Рами вытаскивает меня чуть ли не каждый день —"
+  },
+  {
+   "en": "And the assistant manager\nis a pain too.\nShe's jealous of me…",
+   "sp": "Rami",
+   "ru": "А ещё и замдиректора там — та ещё заноза!\nЗавидует, что Рами такая милашка..."
+  },
+  {
+   "en": "…",
+   "sp": "%usernameusernameuserna%"
+  },
+  {
+   "en": "Oh, right!\nAnd the other day\nat the convenience store--",
+   "sp": "Rami",
+   "ru": "О, точно.\nА ещё на днях в круглосуточном —"
+  },
+  {
+   "en": "H-how do you even\nhave this much to say…?\nIt's been five hours…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "С-слушай, да откуда в тебе столько всего берётся...\nМы уже 5 часов разговариваем..."
+  },
+  {
+   "en": "Huh?! It's only been\nfive hours!\nWe're just getting started!",
+   "sp": "Rami",
+   "ru": "Чего? Не «уже», а «всего» 5 часов!\nВсё самое интересное ещё впереди!"
+  },
+  {
+   "en": "O-okay…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "О-ого..."
+  },
+  {
+   "en": "What, tired already?\nYou're the one who said\nyou'd hear me out.",
+   "sp": "Rami",
+   "ru": "Ой? Неужели~ ты уже выдохся~?\nА ведь сам вызвался жалобы слушать, забы-ыл?"
+  },
+  {
+   "en": "Ugh… You've got a point…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Угх... Это-то да, но..."
+  },
+  {
+   "en": "And you called yourself\na man of his word?\nPathetic!",
+   "sp": "Rami",
+   "ru": "Сам же говорил: «Слово мужчины — закон», а на деле такой хиляк!\nХа-ха, слабак, слабак!"
+  },
+  {
+   "en": "Ugh!",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Угх!"
+  },
+  {
+   "en": "(This is so annoying!\n(But since it was my idea,\nI can't complain!)",
+   "sp": "%usernameusernameuserna%",
+   "ru": "(Как же это бесит...! Но раз уж я сам это предложил,\nвозразить мне нечего...!)"
+  },
+  {
+   "en": "Still…",
+   "sp": "Rami",
+   "ru": "И всё же..."
+  },
+  {
+   "en": "Hm…?",
+   "sp": "%usernameusernameuserna%",
+   "ru": "М-м...?"
+  },
+  {
+   "en": "Thanks to you,\nI've managed to keep\nmy cashier job.",
+   "sp": "Rami",
+   "ru": "Благодаря тебе, %usernameusernameuserna%,\nРами пока ещё держится на этой подработке за кассой."
+  },
+  {
+   "en": "Rami…",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Рами..."
+  },
+  {
+   "en": "Once I started thinking,\n\"I'll tell him about this later,\"\nit stopped bothering me so much.",
+   "sp": "Rami",
+   "ru": "Ну а что — как подумаю, что любую бесячую выходку потом тебе перескажу,\nтак и нагоняи уже не так раздражают."
+  },
+  {
+   "en": "Heh…\nSo my efforts\nhave paid off after all.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Ха-ха... Значит, все мои мучения всё-таки не напрасны."
+  },
+  {
+   "en": "Pretty much!",
+   "sp": "Rami",
+   "ru": "Ну, типа того!"
+  },
+  {
+   "en": "So! If I'm gonna keep\nmaking lots of money,\nyou're sticking with me!",
+   "sp": "Rami",
+   "ru": "А посему! Чтобы Рами и дальше зашибала кучу денег,\nтебе придётся выслушивать меня и дальше!"
+  },
+  {
+   "en": "Good grief…\nA promise is a promise.\nI'll stick with you to the end.",
+   "sp": "%usernameusernameuserna%",
+   "ru": "Эх... ну что с тобой поделаешь. Я ведь сказал: слово мужчины — закон.\nРаз так вышло, буду слушать до победного."
+  },
+  {
+   "en": "Obviously!\nI'm counting on you\nfrom now on, too!",
+   "sp": "Rami",
+   "ru": "Да, я и дальше буду на тебя полагаться...♪"
+  }
+ ],
+ "names": [
+  "Store Manager"
+ ],
+ "launcher": "1.0.7",
+ "edition": "erolabs"
+}
